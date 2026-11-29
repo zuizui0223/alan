@@ -1,0 +1,1355 @@
+{
+  "base": "e6c567d7496cf05ff6394f596935371a961ce8b3",
+  "inputs": {
+    "catalogue": [
+      "database/alan_experiments/catalogue_evidence_view.csv",
+      "fc64faf8f986635cc8134320b8b1b578ea64f643"
+    ],
+    "stage": [
+      "database/alan_experiments/stage_discordance_20261125/cross_system_stage_profiles_summary_20261128.json",
+      "69100055209248e153545ef943878d3e2e456a49"
+    ],
+    "night": [
+      "database/alan_experiments/stage_discordance_20261125/nocturnal_visitation_diel_stage_20261126.json",
+      "3a75ef57157d6f16aa4e6885fa4f2ba21c4aea3d"
+    ],
+    "flight": [
+      "database/alan_experiments/stage_discordance_20261125/flight_interception_two_programmes_20261125.json",
+      "214333274b9ac8e1e2619b8d9187c67a598a00eb"
+    ],
+    "flow": [
+      "database/alan_experiments/stage_discordance_20261125/eeres_flow_stage_interaction_20261129.json",
+      "61c5ca7c3ce3dc77b0d67efee7fc318ccfe9a33e"
+    ],
+    "grognuz": [
+      "database/alan_experiments/stage_discordance_20261125/grognuz_herbivore_mix_20261129.json",
+      "854fbadde73af8b9886199d5e198b69bd3ada628"
+    ],
+    "predator": [
+      "database/alan_experiments/stage_discordance_20261125/aquatic_predator_bridge_20261129.json",
+      "95275d3b1f06462d1633f72151521ace57407931"
+    ],
+    "diel": [
+      "database/alan_experiments/stage_discordance_20261125/global_diel_fourarm_20261129.json",
+      "cf25f471469e17c2af9ec8ac1216b579af15c0a7"
+    ],
+    "recruitment": [
+      "database/alan_experiments/stage_discordance_20261125/lundgren_visits_to_recruits_20261129.json",
+      "254d633a20a738c2c4b8d231c427c24a73049fb9"
+    ],
+    "koren": [
+      "database/alan_experiments/stage_discordance_20261125/koren_diel_seed_20261129.json",
+      "612bf51318d705c3467cdee83fad9ad116dfe991"
+    ],
+    "wet": [
+      "database/alan_experiments/stage_discordance_20261125/giavi_wet_common_rounds_20261129.json",
+      "539ea85b929bf78e85eeab3130f1937b5f6b29e1"
+    ],
+    "origin": [
+      "database/alan_experiments/capture_origin_synthesis/README.md",
+      "e9bf8a0f98fb7f4b73eb728fb21c2eebf0cc33eb"
+    ],
+    "aphid": [
+      "database/alan_experiments/aphid_predator_synthesis/README.md",
+      "214b2fad973494e0c47d965062705c6a68e9681c"
+    ],
+    "leaf": [
+      "database/alan_experiments/leaf_damage_synthesis/README.md",
+      "7632d1cb2573d93d9432645c0bb78209cc7aa922"
+    ],
+    "compact": [
+      "manuscript/biotic_synthesis/RESULTS_compact_ja.md",
+      "9d5a5aaa3ba29b85e7af94b47757d2a9ab8932fb"
+    ],
+    "physical": [
+      "database/alan_experiments/arthropod_expansion_20261122/cross_programme/physical_programme_ledger.csv",
+      "7df98593be35242e3bad87ce11cf653c4eb43f22"
+    ],
+    "wetEvidence": [
+      "database/alan_experiments/stage_discordance_20261125/WET_PLANT_POLLINATION_EVIDENCE_20261129_ja.md",
+      "2b7d842686fda32e36264171c19c1ae5b5ba0084"
+    ]
+  },
+  "catalogue": {
+    "rows": 108,
+    "programme_labels": 10,
+    "study_labels": 11,
+    "groups": [
+      {
+        "programme": "Parkinson2016",
+        "rows": 6,
+        "studies": [
+          "Parkinson2020"
+        ],
+        "families": [
+          "capture",
+          "predator_presence",
+          "web_prey_proxy"
+        ],
+        "status": [
+          "not_adjudicated"
+        ]
+      },
+      {
+        "programme": "Penryn2012_2016",
+        "rows": 10,
+        "studies": [
+          "Anic2022",
+          "Bennie2015"
+        ],
+        "families": [
+          "herbivore_abundance",
+          "vegetative_biomass"
+        ],
+        "status": [
+          "not_adjudicated"
+        ]
+      },
+      {
+        "programme": "KnopGiavi_overlap_unresolved",
+        "rows": 4,
+        "studies": [
+          "Giavi2021"
+        ],
+        "families": [
+          "day_visitation"
+        ],
+        "status": [
+          "not_adjudicated"
+        ]
+      },
+      {
+        "programme": "Hey2017_Blandy",
+        "rows": 4,
+        "studies": [
+          "hey2020"
+        ],
+        "families": [
+          "vegetative_biomass"
+        ],
+        "status": [
+          "not_adjudicated"
+        ]
+      },
+      {
+        "programme": "Lu2024_Gannan_companion_overlap_unresolved",
+        "rows": 7,
+        "studies": [
+          "Lu2026"
+        ],
+        "families": [
+          "day_visitation"
+        ],
+        "status": [
+          "not_adjudicated"
+        ]
+      },
+      {
+        "programme": "Guo2024_HongKong",
+        "rows": 3,
+        "studies": [
+          "Guo2025"
+        ],
+        "families": [
+          "leaf_damage",
+          "predator_presence"
+        ],
+        "status": [
+          "not_adjudicated"
+        ]
+      },
+      {
+        "programme": "Xue2026_monoculture",
+        "rows": 4,
+        "studies": [
+          "xue2026"
+        ],
+        "families": [
+          "vegetative_biomass"
+        ],
+        "status": [
+          "not_adjudicated"
+        ]
+      },
+      {
+        "programme": "SevenPonds2022",
+        "rows": 28,
+        "studies": [
+          "Parkinson2023"
+        ],
+        "families": [
+          "capture"
+        ],
+        "status": [
+          "not_adjudicated"
+        ]
+      },
+      {
+        "programme": "Sanders2016_field48",
+        "rows": 14,
+        "studies": [
+          "Sanders2018"
+        ],
+        "families": [
+          "herbivore_abundance",
+          "parasitism_proxy"
+        ],
+        "status": [
+          "not_adjudicated"
+        ]
+      },
+      {
+        "programme": "Lizard2012_2015_30plots",
+        "rows": 28,
+        "studies": [
+          "Bennie2018"
+        ],
+        "families": [
+          "vegetative_biomass"
+        ],
+        "status": [
+          "not_adjudicated"
+        ]
+      }
+    ],
+    "families": [
+      {
+        "family": "capture",
+        "rows": 30,
+        "programmes": 2
+      },
+      {
+        "family": "predator_presence",
+        "rows": 3,
+        "programmes": 2
+      },
+      {
+        "family": "web_prey_proxy",
+        "rows": 2,
+        "programmes": 1
+      },
+      {
+        "family": "vegetative_biomass",
+        "rows": 42,
+        "programmes": 4
+      },
+      {
+        "family": "day_visitation",
+        "rows": 11,
+        "programmes": 2
+      },
+      {
+        "family": "leaf_damage",
+        "rows": 2,
+        "programmes": 1
+      },
+      {
+        "family": "herbivore_abundance",
+        "rows": 11,
+        "programmes": 2
+      },
+      {
+        "family": "parasitism_proxy",
+        "rows": 7,
+        "programmes": 1
+      }
+    ],
+    "multifamily_programmes": 4,
+    "co_presence_only": true,
+    "registered_finite_reproductive_effect_rows": 0,
+    "final_eligibility": [
+      "not_adjudicated"
+    ]
+  },
+  "physical_ledger": {
+    "rows": 20,
+    "programmes": 7,
+    "publications": 12,
+    "physical": [
+      {
+        "programme": "Michigan2016_Parkinson20",
+        "n_records": 3,
+        "publications": [
+          "10.1371/journal.pone.0240138"
+        ],
+        "measurements": [
+          {
+            "measurement": "emergent_aquatic_origin_pan_captures",
+            "direction": "lit_above_dark",
+            "status": "existing_catalogue"
+          },
+          {
+            "measurement": "tetragnathid_spider_count",
+            "direction": "lit_above_dark",
+            "status": "existing_catalogue"
+          },
+          {
+            "measurement": "web_prey_count",
+            "direction": "lit_above_dark",
+            "status": "existing_catalogue"
+          }
+        ]
+      },
+      {
+        "programme": "Ohio2013_Sullivan15",
+        "n_records": 3,
+        "publications": [
+          "10.1002/eap.1821"
+        ],
+        "measurements": [
+          {
+            "measurement": "aquatic_emergence_trap_catches",
+            "direction": "lit_above_dark_for_4_colors",
+            "status": "provisional_not_catalogue"
+          },
+          {
+            "measurement": "terrestrial_arthropod_catch",
+            "direction": "mixed_by_spectrum",
+            "status": "provisional_not_catalogue"
+          },
+          {
+            "measurement": "spider_web_count",
+            "direction": "lit_below_dark_for_4_colors",
+            "status": "provisional_not_catalogue"
+          }
+        ]
+      },
+      {
+        "programme": "Westhavelland2012_2014_Manfrin",
+        "n_records": 3,
+        "publications": [
+          "10.3389/fenvs.2017.00061",
+          "10.1007/s00027-025-01161-7"
+        ],
+        "measurements": [
+          {
+            "measurement": "aquatic_insect_emergence_all_taxa",
+            "direction": "2013_lit_above_dark",
+            "status": "descriptive_only"
+          },
+          {
+            "measurement": "diptera_emergence",
+            "direction": "lit_below_dark",
+            "status": "descriptive_only"
+          },
+          {
+            "measurement": "diptera_flying_adult_catch",
+            "direction": "lit_above_dark",
+            "status": "descriptive_only"
+          }
+        ]
+      },
+      {
+        "programme": "Landau_RSM_2022_16flumes_ALAN_crayfish",
+        "n_records": 5,
+        "publications": [
+          "10.1016/j.gecco.2025.e03577",
+          "10.1111/1365-2435.70335",
+          "10.1186/s12302-026-01345-4"
+        ],
+        "measurements": [
+          {
+            "measurement": "aquatic_insect_emergence",
+            "direction": "ALAN_no_clear_effect",
+            "status": "source_replay_pending_grain_audit"
+          },
+          {
+            "measurement": "riparian_spider_pitfall_catch",
+            "direction": "ALAN_plus_22_percent_week1",
+            "status": "published_only"
+          },
+          {
+            "measurement": "riparian_spider_suction_catch",
+            "direction": "ALAN_minus_25_percent_week1",
+            "status": "published_only"
+          },
+          {
+            "measurement": "spider_aquatic_diet_and_trophic_niche",
+            "direction": "ALAN_trophic_niche_width_increased",
+            "status": "published_only"
+          },
+          {
+            "measurement": "emergent_insect_fatty_acid_flux_and_spider_fatty_acids",
+            "direction": "multiple_responses_mostly_null",
+            "status": "published_only"
+          }
+        ]
+      },
+      {
+        "programme": "SwissGurbe2021_Carannante",
+        "n_records": 1,
+        "publications": [
+          "10.1002/2688-8319.12053"
+        ],
+        "measurements": [
+          {
+            "measurement": "aquatic_insect_flying_trap_capture",
+            "direction": "lit_above_dark_near_water",
+            "status": "data_access_stop"
+          }
+        ]
+      },
+      {
+        "programme": "EERES2021_Disconnected18flumes_6headers",
+        "n_records": 3,
+        "publications": [
+          "10.1002/ecog.07758",
+          "10.1016/j.scitotenv.2023.168836"
+        ],
+        "measurements": [
+          {
+            "measurement": "upstream_drift_in_stream_abundance",
+            "direction": "light_only_RR_1.240_vs_dark",
+            "status": "provisional_not_catalogue"
+          },
+          {
+            "measurement": "upstream_benthic_invertebrate_abundance",
+            "direction": "light_only_RR_0.743_vs_dark",
+            "status": "provisional_not_catalogue"
+          },
+          {
+            "measurement": "leafbag_invertebrates_and_litter_decomposition",
+            "direction": "ALAN_effect_not_detected_on_leafbag_community",
+            "status": "published_only_same_programme"
+          }
+        ]
+      },
+      {
+        "programme": "SevenPonds2022_Parkinson30plots",
+        "n_records": 2,
+        "publications": [
+          "10.1098/rstb.2022.0361",
+          "10.1111/fwb.70236"
+        ],
+        "measurements": [
+          {
+            "measurement": "one_night_aquatic_origin_and_terrestrial_pan_catch",
+            "direction": "spectra_and_habitat_dependent",
+            "status": "existing_catalogue"
+          },
+          {
+            "measurement": "seven_nights_pan_catch_abundance_biomass",
+            "direction": "color_by_date_interactions_nonuniform",
+            "status": "followup_same_programme_not_new_k"
+          }
+        ]
+      }
+    ]
+  },
+  "core": {
+    "n": 4,
+    "n_lineage": 3,
+    "upstream_increase": 4,
+    "relative_downstream_attenuation": 4,
+    "absolute_downstream_decrease": 1,
+    "relative_ci_excludes_one": 2,
+    "geomean_rr": 0.27505598759338423,
+    "equal_programme_reference": [
+      0.03888079573865895,
+      1.9458397101617908
+    ],
+    "programme_values": [
+      {
+        "programme": "Parkinson2016",
+        "upstream": 5.775510204081633,
+        "downstream": 2.3987341772151898,
+        "relative": 0.41532853245068657,
+        "ci": [
+          0.25775449450231613,
+          0.6692329078517425
+        ]
+      },
+      {
+        "programme": "Robert2025",
+        "upstream": 16.523809523809526,
+        "downstream": 0.7416666666666667,
+        "relative": 0.04488472622478386,
+        "ci": [
+          0.0026031835358209534,
+          0.7739134104651033
+        ]
+      },
+      {
+        "programme": "Sanders2016",
+        "upstream": 2.3378151260504194,
+        "downstream": 1.0383275261324043,
+        "relative": 0.4441444126878365,
+        "ci": [
+          0.15870728017087407,
+          1.2429439853637232
+        ]
+      },
+      {
+        "programme": "Sanders2017",
+        "upstream": 4.634090909090911,
+        "downstream": 3.203571428571429,
+        "relative": 0.6913052616828976,
+        "ci": [
+          0.1201410254630664,
+          3.9778498892318512
+        ]
+      }
+    ]
+  },
+  "background_diel": {
+    "n_cells": 183,
+    "n_labels": 86,
+    "strict_independence_cells": 55,
+    "strict_independence_study_labels": 30,
+    "additive_abs": {
+      "rows": 55,
+      "positive": 18,
+      "negative": 37,
+      "median": -0.0820668693009119,
+      "study_n": 30,
+      "study_equal_mean": -0.09670031590006568,
+      "study_equal_median": -0.07342604006163334,
+      "study_positive": 11,
+      "study_negative": 19,
+      "study_bootstrap95": [
+        -0.16595093830112767,
+        -0.028179153245432846
+      ],
+      "study_loo_range": [
+        -0.1118520509311024,
+        -0.08394285552880361
+      ]
+    },
+    "independent_abs": {
+      "rows": 55,
+      "positive": 21,
+      "negative": 33,
+      "median": -0.028085950413223787,
+      "study_n": 30,
+      "study_equal_mean": -0.01590922019818591,
+      "study_equal_median": -0.009770735436910899,
+      "study_positive": 13,
+      "study_negative": 16,
+      "study_bootstrap95": [
+        -0.06572038066387002,
+        0.035833347518974934
+      ],
+      "study_loo_range": [
+        -0.028355482963640596,
+        -0.00506994746623168
+      ]
+    },
+    "wet_matches": 1
+  },
+  "lanes": [
+    {
+      "lane": "flight_capture",
+      "n_records": 2,
+      "n_programme_labels": 2,
+      "n_lineage_labels": 2,
+      "positive_numeric_rows": 2,
+      "negative_numeric_rows": 0,
+      "non_numeric_rows": 0,
+      "individual_intervals_exclude_null": 2,
+      "all_direct_light": true,
+      "no_cross_lane_k_sum": true
+    },
+    {
+      "lane": "aquatic_relative_capture",
+      "n_records": 2,
+      "n_programme_labels": 2,
+      "n_lineage_labels": 1,
+      "positive_numeric_rows": 2,
+      "negative_numeric_rows": 0,
+      "non_numeric_rows": 0,
+      "individual_intervals_exclude_null": 0,
+      "all_direct_light": true,
+      "no_cross_lane_k_sum": true
+    },
+    {
+      "lane": "resource_function_relative",
+      "n_records": 4,
+      "n_programme_labels": 4,
+      "n_lineage_labels": 3,
+      "positive_numeric_rows": 0,
+      "negative_numeric_rows": 4,
+      "non_numeric_rows": 0,
+      "individual_intervals_exclude_null": 2,
+      "all_direct_light": true,
+      "no_cross_lane_k_sum": true
+    },
+    {
+      "lane": "night_visitation",
+      "n_records": 2,
+      "n_programme_labels": 2,
+      "n_lineage_labels": 2,
+      "positive_numeric_rows": 0,
+      "negative_numeric_rows": 2,
+      "non_numeric_rows": 0,
+      "individual_intervals_exclude_null": 1,
+      "all_direct_light": true,
+      "no_cross_lane_k_sum": true
+    },
+    {
+      "lane": "day_visitation",
+      "n_records": 1,
+      "n_programme_labels": 1,
+      "n_lineage_labels": 1,
+      "positive_numeric_rows": 0,
+      "negative_numeric_rows": 1,
+      "non_numeric_rows": 0,
+      "individual_intervals_exclude_null": 0,
+      "all_direct_light": true,
+      "no_cross_lane_k_sum": true
+    },
+    {
+      "lane": "flow_modifier",
+      "n_records": 1,
+      "n_programme_labels": 1,
+      "n_lineage_labels": 1,
+      "positive_numeric_rows": 0,
+      "negative_numeric_rows": 1,
+      "non_numeric_rows": 0,
+      "individual_intervals_exclude_null": 1,
+      "all_direct_light": true,
+      "no_cross_lane_k_sum": true
+    },
+    {
+      "lane": "water_addition_modifier",
+      "n_records": 1,
+      "n_programme_labels": 1,
+      "n_lineage_labels": 1,
+      "positive_numeric_rows": 0,
+      "negative_numeric_rows": 1,
+      "non_numeric_rows": 0,
+      "individual_intervals_exclude_null": 0,
+      "all_direct_light": true,
+      "no_cross_lane_k_sum": true
+    },
+    {
+      "lane": "aphid_predator_modifier",
+      "n_records": 2,
+      "n_programme_labels": 2,
+      "n_lineage_labels": 2,
+      "positive_numeric_rows": 0,
+      "negative_numeric_rows": 2,
+      "non_numeric_rows": 0,
+      "individual_intervals_exclude_null": 0,
+      "all_direct_light": true,
+      "no_cross_lane_k_sum": true
+    },
+    {
+      "lane": "leaf_damage",
+      "n_records": 3,
+      "n_programme_labels": 3,
+      "n_lineage_labels": 3,
+      "positive_numeric_rows": 1,
+      "negative_numeric_rows": 2,
+      "non_numeric_rows": 0,
+      "individual_intervals_exclude_null": 0,
+      "all_direct_light": true,
+      "no_cross_lane_k_sum": true
+    },
+    {
+      "lane": "reproduction_context",
+      "n_records": 8,
+      "n_programme_labels": 7,
+      "n_lineage_labels": 6,
+      "positive_numeric_rows": 1,
+      "negative_numeric_rows": 4,
+      "non_numeric_rows": 3,
+      "individual_intervals_exclude_null": 0,
+      "all_direct_light": true,
+      "no_cross_lane_k_sum": true
+    },
+    {
+      "lane": "postfruit_relative",
+      "n_records": 2,
+      "n_programme_labels": 2,
+      "n_lineage_labels": 2,
+      "positive_numeric_rows": 1,
+      "negative_numeric_rows": 1,
+      "non_numeric_rows": 0,
+      "individual_intervals_exclude_null": 0,
+      "all_direct_light": true,
+      "no_cross_lane_k_sum": true
+    },
+    {
+      "lane": "predator_to_visit",
+      "n_records": 2,
+      "n_programme_labels": 2,
+      "n_lineage_labels": 2,
+      "positive_numeric_rows": 0,
+      "negative_numeric_rows": 2,
+      "non_numeric_rows": 0,
+      "individual_intervals_exclude_null": 0,
+      "all_direct_light": false,
+      "no_cross_lane_k_sum": true
+    },
+    {
+      "lane": "herbivore_modifier",
+      "n_records": 2,
+      "n_programme_labels": 1,
+      "n_lineage_labels": 1,
+      "positive_numeric_rows": 1,
+      "negative_numeric_rows": 1,
+      "non_numeric_rows": 0,
+      "individual_intervals_exclude_null": 0,
+      "all_direct_light": true,
+      "no_cross_lane_k_sum": true
+    },
+    {
+      "lane": "wet_candidate_vs_reference",
+      "n_records": 2,
+      "n_programme_labels": 1,
+      "n_lineage_labels": 1,
+      "positive_numeric_rows": 1,
+      "negative_numeric_rows": 1,
+      "non_numeric_rows": 0,
+      "individual_intervals_exclude_null": 0,
+      "all_direct_light": true,
+      "no_cross_lane_k_sum": true
+    },
+    {
+      "lane": "visit_to_recruitment",
+      "n_records": 3,
+      "n_programme_labels": 1,
+      "n_lineage_labels": 1,
+      "positive_numeric_rows": 1,
+      "negative_numeric_rows": 2,
+      "non_numeric_rows": 0,
+      "individual_intervals_exclude_null": 0,
+      "all_direct_light": false,
+      "no_cross_lane_k_sum": true
+    }
+  ],
+  "rows": [
+    {
+      "lane": "flight_capture",
+      "programme": "Robert2025",
+      "lineage": "Robert",
+      "light": true,
+      "measurement": "flight interception lit/dark",
+      "estimate": 16.523809523809526,
+      "ci": [
+        4.46355067176185,
+        61.17019862829641
+      ],
+      "scale": "ratio",
+      "sign": 1,
+      "precision": "positive",
+      "source": "flight",
+      "basis": "original_reanalysis",
+      "caveat": "4 blocks; not production",
+      "reported_direction": null
+    },
+    {
+      "lane": "flight_capture",
+      "programme": "SwissForest2021",
+      "lineage": "SwissForest",
+      "light": true,
+      "measurement": "flight interception lit/dark",
+      "estimate": 60.754437869822496,
+      "ci": [
+        26.57359377791587,
+        138.90111182273102
+      ],
+      "scale": "ratio",
+      "sign": 1,
+      "precision": "positive",
+      "source": "flight",
+      "basis": "original_reanalysis",
+      "caveat": "3 forests; incomplete common weeks",
+      "reported_direction": null
+    },
+    {
+      "lane": "aquatic_relative_capture",
+      "programme": "Parkinson2016",
+      "lineage": "Parkinson",
+      "light": true,
+      "measurement": "aquatic-origin/terrestrial-origin RR",
+      "estimate": 5.125,
+      "ci": null,
+      "scale": "ratio",
+      "sign": 1,
+      "precision": null,
+      "source": "origin",
+      "basis": "prior_synthesis_transcription",
+      "caveat": "Ephydridae excluded; not emergence",
+      "reported_direction": null
+    },
+    {
+      "lane": "aquatic_relative_capture",
+      "programme": "SevenPonds2022",
+      "lineage": "Parkinson",
+      "light": true,
+      "measurement": "aquatic-origin/terrestrial-origin RR",
+      "estimate": 12.176,
+      "ci": null,
+      "scale": "ratio",
+      "sign": 1,
+      "precision": null,
+      "source": "origin",
+      "basis": "prior_synthesis_transcription",
+      "caveat": "one pond one night; same research lineage",
+      "reported_direction": null
+    },
+    {
+      "lane": "resource_function_relative",
+      "programme": "Parkinson2016",
+      "lineage": "Parkinson",
+      "light": true,
+      "measurement": "downstream proxy RR / resource or host proxy RR",
+      "estimate": 0.41532853245068657,
+      "ci": [
+        0.25775449450231613,
+        0.6692329078517425
+      ],
+      "scale": "ratio",
+      "sign": -1,
+      "precision": "negative",
+      "source": "stage",
+      "basis": "original_reanalysis",
+      "caveat": "all-origin pan catches from frozen source summary, known family-total discrepancies; catch and web prey windows differ",
+      "reported_direction": null
+    },
+    {
+      "lane": "resource_function_relative",
+      "programme": "Robert2025",
+      "lineage": "Robert",
+      "light": true,
+      "measurement": "downstream proxy RR / resource or host proxy RR",
+      "estimate": 0.04488472622478386,
+      "ci": [
+        0.0026031835358209534,
+        0.7739134104651033
+      ],
+      "scale": "ratio",
+      "sign": -1,
+      "precision": "negative",
+      "source": "stage",
+      "basis": "original_reanalysis",
+      "caveat": "capture count, acoustic passes and buzz attempts; not ingestion",
+      "reported_direction": null
+    },
+    {
+      "lane": "resource_function_relative",
+      "programme": "Sanders2016",
+      "lineage": "Sanders",
+      "light": true,
+      "measurement": "downstream proxy RR / resource or host proxy RR",
+      "estimate": 0.4441444126878365,
+      "ci": [
+        0.15870728017087407,
+        1.2429439853637232
+      ],
+      "scale": "ratio",
+      "sign": -1,
+      "precision": "includes_null",
+      "source": "stage",
+      "basis": "original_reanalysis",
+      "caveat": "host and mummy abundance; shared research lineage",
+      "reported_direction": null
+    },
+    {
+      "lane": "resource_function_relative",
+      "programme": "Sanders2017",
+      "lineage": "Sanders",
+      "light": true,
+      "measurement": "downstream proxy RR / resource or host proxy RR",
+      "estimate": 0.6913052616828976,
+      "ci": [
+        0.1201410254630664,
+        3.9778498892318512
+      ],
+      "scale": "ratio",
+      "sign": -1,
+      "precision": "includes_null",
+      "source": "stage",
+      "basis": "original_reanalysis",
+      "caveat": "host and mummy abundance; shared research lineage",
+      "reported_direction": null
+    },
+    {
+      "lane": "night_visitation",
+      "programme": "SwissKnopGiavi",
+      "lineage": "SwissKnopGiavi",
+      "light": true,
+      "measurement": "total nocturnal visits",
+      "estimate": 0.37865911237016053,
+      "ci": [
+        0.13221075153426978,
+        1.0845012354671641
+      ],
+      "scale": "ratio",
+      "sign": -1,
+      "precision": "includes_null",
+      "source": "night",
+      "basis": "published_means_covariance_bound",
+      "caveat": "unknown covariance",
+      "reported_direction": null
+    },
+    {
+      "lane": "night_visitation",
+      "programme": "LuGannan2024",
+      "lineage": "Lu",
+      "light": true,
+      "measurement": "total nocturnal visits",
+      "estimate": 0.6463414634146342,
+      "ci": [
+        0.49243660617547813,
+        0.8483473447952903
+      ],
+      "scale": "ratio",
+      "sign": -1,
+      "precision": "negative",
+      "source": "night",
+      "basis": "original_reanalysis",
+      "caveat": "5 paired plots; companion JPE overlap unresolved",
+      "reported_direction": null
+    },
+    {
+      "lane": "day_visitation",
+      "programme": "LuGannan2024",
+      "lineage": "Lu",
+      "light": true,
+      "measurement": "total diurnal visits",
+      "estimate": 0.9622751015670342,
+      "ci": [
+        0.7596562140893007,
+        1.2189374007898184
+      ],
+      "scale": "ratio",
+      "sign": -1,
+      "precision": "includes_null",
+      "source": "night",
+      "basis": "original_reanalysis",
+      "caveat": "same plots as night; not pollen",
+      "reported_direction": null
+    },
+    {
+      "lane": "flow_modifier",
+      "programme": "EERES2021",
+      "lineage": "EERES",
+      "light": true,
+      "measurement": "flow reduction vs normal flow: drift RR / benthic RR",
+      "estimate": 0.4197032813942969,
+      "ci": [
+        0.32269219476476924,
+        0.545878850715766
+      ],
+      "scale": "ratio",
+      "sign": -1,
+      "precision": "negative",
+      "source": "flow",
+      "basis": "original_reanalysis",
+      "caveat": "six header tanks; flow measurement conflict; not emergence",
+      "reported_direction": null
+    },
+    {
+      "lane": "water_addition_modifier",
+      "programme": "Hey2017_Blandy",
+      "lineage": "Hey",
+      "light": true,
+      "measurement": "water addition/ambient: biomass RR at low density",
+      "estimate": 0.295,
+      "ci": [
+        0.068,
+        1.269
+      ],
+      "scale": "ratio",
+      "sign": -1,
+      "precision": "includes_null",
+      "source": "compact",
+      "basis": "prior_reanalysis_transcription",
+      "caveat": "high density .937 [.425,2.067]; different endpoint from EERES",
+      "reported_direction": null
+    },
+    {
+      "lane": "aphid_predator_modifier",
+      "programme": "Penryn2012_2016",
+      "lineage": "Sanders",
+      "light": true,
+      "measurement": "predator present/absent: aphid RR",
+      "estimate": 0.902,
+      "ci": [
+        0.0564,
+        14.4
+      ],
+      "scale": "ratio",
+      "sign": -1,
+      "precision": "includes_null",
+      "source": "aphid",
+      "basis": "prior_synthesis_transcription",
+      "caveat": "2013 only; later dark zero",
+      "reported_direction": null
+    },
+    {
+      "lane": "aphid_predator_modifier",
+      "programme": "Miller2017",
+      "lineage": "Miller",
+      "light": true,
+      "measurement": "predator present/absent: aphid RR",
+      "estimate": 0.602,
+      "ci": [
+        0.1207,
+        3.003
+      ],
+      "scale": "ratio",
+      "sign": -1,
+      "precision": "includes_null",
+      "source": "aphid",
+      "basis": "prior_synthesis_transcription",
+      "caveat": "non-heated subset",
+      "reported_direction": null
+    },
+    {
+      "lane": "leaf_damage",
+      "programme": "local_leaf_programme_1",
+      "lineage": "local_leaf_programme_1",
+      "light": true,
+      "measurement": "terminal leaf damage lit/dark",
+      "estimate": 1.908,
+      "ci": null,
+      "scale": "ratio",
+      "sign": 1,
+      "precision": null,
+      "source": "leaf",
+      "basis": "prior_synthesis_transcription",
+      "caveat": "local programme labels only; not globally deduplicated",
+      "reported_direction": null
+    },
+    {
+      "lane": "leaf_damage",
+      "programme": "local_leaf_programme_2",
+      "lineage": "local_leaf_programme_2",
+      "light": true,
+      "measurement": "terminal leaf damage lit/dark",
+      "estimate": 0.68,
+      "ci": null,
+      "scale": "ratio",
+      "sign": -1,
+      "precision": null,
+      "source": "leaf",
+      "basis": "prior_synthesis_transcription",
+      "caveat": "local programme labels only; not globally deduplicated",
+      "reported_direction": null
+    },
+    {
+      "lane": "leaf_damage",
+      "programme": "local_leaf_programme_3",
+      "lineage": "local_leaf_programme_3",
+      "light": true,
+      "measurement": "terminal leaf damage lit/dark",
+      "estimate": 0.72,
+      "ci": null,
+      "scale": "ratio",
+      "sign": -1,
+      "precision": null,
+      "source": "leaf",
+      "basis": "prior_synthesis_transcription",
+      "caveat": "local programme labels only; not globally deduplicated",
+      "reported_direction": null
+    },
+    {
+      "lane": "reproduction_context",
+      "programme": "SwissKnopGiavi",
+      "lineage": "SwissKnopGiavi",
+      "light": true,
+      "measurement": "C. oleraceum fruit set approximate",
+      "estimate": 0.87,
+      "ci": null,
+      "scale": "ratio",
+      "sign": -1,
+      "precision": null,
+      "source": "wetEvidence",
+      "basis": "published_rounded",
+      "caveat": "wet candidate; later-year seed effect unresolved",
+      "reported_direction": null
+    },
+    {
+      "lane": "reproduction_context",
+      "programme": "LuGannan2024",
+      "lineage": "Lu",
+      "light": true,
+      "measurement": "P. kansuensis night-access seed set",
+      "estimate": 0.44,
+      "ci": null,
+      "scale": "ratio",
+      "sign": -1,
+      "precision": null,
+      "source": "night",
+      "basis": "published_rounded",
+      "caveat": "night-only access; E. regelii contrasting",
+      "reported_direction": null
+    },
+    {
+      "lane": "reproduction_context",
+      "programme": "Koren2022",
+      "lineage": "Koren",
+      "light": true,
+      "measurement": "S. palaestina total seed dry mass",
+      "estimate": 1.33,
+      "ci": null,
+      "scale": "ratio",
+      "sign": 1,
+      "precision": null,
+      "source": "koren",
+      "basis": "digitized_published_figure",
+      "caveat": "one rooftop; no time-specific access outcome",
+      "reported_direction": null
+    },
+    {
+      "lane": "reproduction_context",
+      "programme": "Grognuz2023_2024",
+      "lineage": "SwissKnopGiavi",
+      "light": true,
+      "measurement": "seed count at equal slug-treatment mixture: T",
+      "estimate": 0.7144670050761421,
+      "ci": null,
+      "scale": "ratio",
+      "sign": -1,
+      "precision": null,
+      "source": "grognuz",
+      "basis": "printed_table_transcription",
+      "caveat": "reused plants and lamps; missing seed outcomes; species not independent",
+      "reported_direction": null
+    },
+    {
+      "lane": "reproduction_context",
+      "programme": "Grognuz2023_2024",
+      "lineage": "SwissKnopGiavi",
+      "light": true,
+      "measurement": "seed count at equal slug-treatment mixture: C",
+      "estimate": 0.8225000000000001,
+      "ci": null,
+      "scale": "ratio",
+      "sign": -1,
+      "precision": null,
+      "source": "grognuz",
+      "basis": "printed_table_transcription",
+      "caveat": "reused plants and lamps; missing seed outcomes; species not independent",
+      "reported_direction": null
+    },
+    {
+      "lane": "reproduction_context",
+      "programme": "Macgregor2015",
+      "lineage": "Macgregor",
+      "light": true,
+      "measurement": "S. latifolia seed formation success under full-night light",
+      "estimate": null,
+      "ci": null,
+      "scale": "reported_direction",
+      "sign": null,
+      "precision": null,
+      "source": "compact",
+      "basis": "published_direction",
+      "caveat": "no numeric contrast",
+      "reported_direction": "positive"
+    },
+    {
+      "lane": "reproduction_context",
+      "programme": "Boom2020",
+      "lineage": "LightOnNature",
+      "light": true,
+      "measurement": "S. latifolia fruit set; estimated seeds per flower",
+      "estimate": null,
+      "ci": null,
+      "scale": "reported_direction",
+      "sign": null,
+      "precision": null,
+      "source": "compact",
+      "basis": "published_models",
+      "caveat": "different colour and endpoint definitions",
+      "reported_direction": "uncertain"
+    },
+    {
+      "lane": "reproduction_context",
+      "programme": "Wilson2019",
+      "lineage": "Wilson",
+      "light": true,
+      "measurement": "mature fruit count light vs dark",
+      "estimate": null,
+      "ci": null,
+      "scale": "reported_direction",
+      "sign": null,
+      "precision": null,
+      "source": "compact",
+      "basis": "published_models",
+      "caveat": "direct illuminance/skyglow gradients are different estimands",
+      "reported_direction": "uncertain"
+    },
+    {
+      "lane": "postfruit_relative",
+      "programme": "Li2026",
+      "lineage": "Li",
+      "light": true,
+      "measurement": "seed RR/fruit RR common support",
+      "estimate": 1.1176117928406646,
+      "ci": null,
+      "scale": "ratio",
+      "sign": 1,
+      "precision": null,
+      "source": "stage",
+      "basis": "original_reanalysis",
+      "caveat": "strict support reverses direction to 0.7340559577831982",
+      "reported_direction": null
+    },
+    {
+      "lane": "postfruit_relative",
+      "programme": "Boom2020",
+      "lineage": "LightOnNature",
+      "light": true,
+      "measurement": "estimated seed per flower RR/fruit set RR",
+      "estimate": 0.6511622153080967,
+      "ci": null,
+      "scale": "ratio",
+      "sign": -1,
+      "precision": null,
+      "source": "stage",
+      "basis": "derived_reported_means",
+      "caveat": "unknown covariance; not directly measured seeds per fruit",
+      "reported_direction": null
+    },
+    {
+      "lane": "predator_to_visit",
+      "programme": "Rieken2025",
+      "lineage": "Rieken",
+      "light": false,
+      "measurement": "dragonfly model vs blank, Diptera visits",
+      "estimate": 0.5044052863436124,
+      "ci": null,
+      "scale": "ratio",
+      "sign": -1,
+      "precision": null,
+      "source": "predator",
+      "basis": "published_EMM",
+      "caveat": "model vs neutral object 0.748 non-significant; no real predation",
+      "reported_direction": null
+    },
+    {
+      "lane": "predator_to_visit",
+      "programme": "Knight2005",
+      "lineage": "Knight",
+      "light": false,
+      "measurement": "live dragonfly vs control, standardized paired difference",
+      "estimate": -1.1067971810589328,
+      "ci": null,
+      "scale": "difference",
+      "sign": -1,
+      "precision": null,
+      "source": "predator",
+      "basis": "published_t",
+      "caveat": "10 pairs one pond; consumption and avoidance mixed",
+      "reported_direction": null
+    },
+    {
+      "lane": "herbivore_modifier",
+      "programme": "Grognuz2023_2024",
+      "lineage": "SwissKnopGiavi",
+      "light": true,
+      "measurement": "T seed interaction",
+      "estimate": -1.0541666666666667,
+      "ci": null,
+      "scale": "difference",
+      "sign": -1,
+      "precision": null,
+      "source": "grognuz",
+      "basis": "printed_table_transcription",
+      "caveat": "assigned slug presence; missing outcome sensitivity",
+      "reported_direction": null
+    },
+    {
+      "lane": "herbivore_modifier",
+      "programme": "Grognuz2023_2024",
+      "lineage": "SwissKnopGiavi",
+      "light": true,
+      "measurement": "C seed interaction",
+      "estimate": 1.340277777777778,
+      "ci": null,
+      "scale": "difference",
+      "sign": 1,
+      "precision": null,
+      "source": "grognuz",
+      "basis": "printed_table_transcription",
+      "caveat": "assigned slug presence; missing outcome sensitivity",
+      "reported_direction": null
+    },
+    {
+      "lane": "wet_candidate_vs_reference",
+      "programme": "SwissKnopGiavi",
+      "lineage": "SwissKnopGiavi",
+      "light": true,
+      "measurement": "candidate/reference relative total day visits",
+      "estimate": 7.621301775147929,
+      "ci": null,
+      "scale": "ratio",
+      "sign": 1,
+      "precision": null,
+      "source": "wet",
+      "basis": "original_reanalysis",
+      "caveat": "2 meadow pairs, 3 rounds; flower cover unadjusted",
+      "reported_direction": null
+    },
+    {
+      "lane": "wet_candidate_vs_reference",
+      "programme": "SwissKnopGiavi",
+      "lineage": "SwissKnopGiavi",
+      "light": true,
+      "measurement": "candidate/reference relative visits per floral cover",
+      "estimate": 0.8388138523887018,
+      "ci": null,
+      "scale": "ratio",
+      "sign": -1,
+      "precision": null,
+      "source": "wet",
+      "basis": "original_reanalysis",
+      "caveat": "same pairs; denominator changes estimand",
+      "reported_direction": null
+    },
+    {
+      "lane": "visit_to_recruitment",
+      "programme": "Lundgren2006_2008",
+      "lineage": "Lundgren",
+      "light": false,
+      "measurement": "visits_per_head_20min",
+      "estimate": 0.2178064943719421,
+      "ci": null,
+      "scale": "ratio",
+      "sign": -1,
+      "precision": null,
+      "source": "recruitment",
+      "basis": "original_reanalysis",
+      "caveat": "same 5 pairs; no ALAN; seedlings not traced to sampled flowers",
+      "reported_direction": null
+    },
+    {
+      "lane": "visit_to_recruitment",
+      "programme": "Lundgren2006_2008",
+      "lineage": "Lundgren",
+      "light": false,
+      "measurement": "seed_set",
+      "estimate": 0.8033614414056685,
+      "ci": null,
+      "scale": "ratio",
+      "sign": -1,
+      "precision": null,
+      "source": "recruitment",
+      "basis": "original_reanalysis",
+      "caveat": "same 5 pairs; no ALAN; seedlings not traced to sampled flowers",
+      "reported_direction": null
+    },
+    {
+      "lane": "visit_to_recruitment",
+      "programme": "Lundgren2006_2008",
+      "lineage": "Lundgren",
+      "light": false,
+      "measurement": "next_year_seedlings",
+      "estimate": 1.106382978723404,
+      "ci": null,
+      "scale": "ratio",
+      "sign": 1,
+      "precision": null,
+      "source": "recruitment",
+      "basis": "original_reanalysis",
+      "caveat": "same 5 pairs; no ALAN; seedlings not traced to sampled flowers",
+      "reported_direction": null
+    }
+  ],
+  "scope": "Selected source-locked inventory, NOT exhaustive search or final adjudication. Different endpoint definitions, treatments, scales, units and source quality retained. No pooled cross-lane effect, no vote-count inference, no summing programme counts across lanes. Local leaf IDs are local labels. Catalogue co-presence is not co-measurement or mediation. No new primary experiment, no new formal ALAN admission."
+}
