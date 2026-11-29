@@ -1,0 +1,307 @@
+{
+  "run_id": 46280756962,
+  "job_id": 141402148997,
+  "stage": "cover_success_light_failed_2013_variant",
+  "results": {
+    "1992": {
+      "metadata_pairs": 938,
+      "projects": 22,
+      "permanent": 373,
+      "cover": {
+        "L6_Fle7_min1": {
+          "summary": {
+            "plots": 305,
+            "projects": 15,
+            "published_coordinates": 49,
+            "permanent": 102,
+            "span_median": 16,
+            "mean": {
+              "wet": -0.64950010156217,
+              "ref": -1.1900438524862496,
+              "difference": 0.5405437509240797,
+              "initial_wet": 2.2470294277671328,
+              "initial_ref": 4.010365356716126,
+              "wet_lost": 0.7643976060369503,
+              "ref_lost": 0.4533773701434773
+            },
+            "project_equal": {
+              "wet": -0.37870575371537263,
+              "ref": -0.7510060176986387,
+              "difference": 0.37230026398326616
+            }
+          },
+          "reject": {
+            "missing_layer": 2,
+            "invalid_cover": 0,
+            "insufficient_traits": 631
+          }
+        },
+        "L6_Fle7_min3": {
+          "summary": {
+            "plots": 37,
+            "projects": 9,
+            "published_coordinates": 16,
+            "permanent": 3,
+            "span_median": 18,
+            "mean": {
+              "wet": -1.050814348096957,
+              "ref": -1.6091582914952478,
+              "difference": 0.5583439433982912,
+              "initial_wet": 3.898683748683749,
+              "initial_ref": 4.203664803664803,
+              "wet_lost": 0.5815958815958816,
+              "ref_lost": 0.48588056088056086
+            },
+            "project_equal": {
+              "wet": -0.5206901282096817,
+              "ref": -1.2433713751188447,
+              "difference": 0.7226812469091626
+            }
+          },
+          "reject": {
+            "missing_layer": 2,
+            "invalid_cover": 0,
+            "insufficient_traits": 899
+          }
+        },
+        "L6_Fle5_min1": {
+          "summary": {
+            "plots": 235,
+            "projects": 11,
+            "published_coordinates": 33,
+            "permanent": 95,
+            "span_median": 16,
+            "mean": {
+              "wet": -0.6550590971410417,
+              "ref": -1.6823516405659291,
+              "difference": 1.0272925434248876,
+              "initial_wet": 1.461545086119554,
+              "initial_ref": 4.412042787036793,
+              "wet_lost": 0.8573758865248227,
+              "ref_lost": 0.44148236734611146
+            },
+            "project_equal": {
+              "wet": -0.19566602297573074,
+              "ref": -1.2820613387114235,
+              "difference": 1.086395315735693
+            }
+          },
+          "reject": {
+            "missing_layer": 2,
+            "invalid_cover": 0,
+            "insufficient_traits": 701
+          }
+        },
+        "L6_Fle5_min3": {
+          "summary": {
+            "plots": 2,
+            "projects": 2,
+            "published_coordinates": 2,
+            "permanent": 1,
+            "span_median": 11.5,
+            "mean": {
+              "wet": -1.1410256410256412,
+              "ref": -0.05641025641025629,
+              "difference": -1.084615384615385,
+              "initial_wet": 3.75,
+              "initial_ref": 1.0333333333333332,
+              "wet_lost": 0.5,
+              "ref_lost": 0.5
+            },
+            "project_equal": {
+              "wet": -1.1410256410256412,
+              "ref": -0.05641025641025629,
+              "difference": -1.084615384615385
+            }
+          },
+          "reject": {
+            "missing_layer": 2,
+            "invalid_cover": 0,
+            "insufficient_traits": 934
+          }
+        },
+        "L0_Fle7_min1": {
+          "summary": {
+            "plots": 0
+          },
+          "reject": {
+            "missing_layer": 924,
+            "invalid_cover": 0,
+            "insufficient_traits": 14
+          }
+        },
+        "L0_Fle7_min3": {
+          "summary": {
+            "plots": 0
+          },
+          "reject": {
+            "missing_layer": 924,
+            "invalid_cover": 0,
+            "insufficient_traits": 14
+          }
+        },
+        "L0_Fle5_min1": {
+          "summary": {
+            "plots": 0
+          },
+          "reject": {
+            "missing_layer": 924,
+            "invalid_cover": 0,
+            "insufficient_traits": 14
+          }
+        },
+        "L0_Fle5_min3": {
+          "summary": {
+            "plots": 0
+          },
+          "reject": {
+            "missing_layer": 924,
+            "invalid_cover": 0,
+            "insufficient_traits": 14
+          }
+        }
+      }
+    },
+    "2000": {
+      "metadata_pairs": 571,
+      "projects": 11,
+      "permanent": 324,
+      "cover": {
+        "L6_Fle7_min1": {
+          "summary": {
+            "plots": 146,
+            "projects": 7,
+            "published_coordinates": 37,
+            "permanent": 96,
+            "span_median": 11,
+            "mean": {
+              "wet": -1.206066663886917,
+              "ref": -0.4670273317595552,
+              "difference": -0.7390393321273618,
+              "initial_wet": 2.2862741900413135,
+              "initial_ref": 3.568595092686248,
+              "wet_lost": 0.7839611872146118,
+              "ref_lost": 0.3823460059667827
+            },
+            "project_equal": {
+              "wet": -0.77398475730951,
+              "ref": -0.2919507770734288,
+              "difference": -0.48203398023608107
+            }
+          },
+          "reject": {
+            "missing_layer": 0,
+            "invalid_cover": 0,
+            "insufficient_traits": 425
+          }
+        },
+        "L6_Fle7_min3": {
+          "summary": {
+            "plots": 5,
+            "projects": 3,
+            "published_coordinates": 5,
+            "permanent": 0,
+            "span_median": 13,
+            "mean": {
+              "wet": -1.0738825988825986,
+              "ref": -1.2116064491064489,
+              "difference": 0.13772385022384998,
+              "initial_wet": 3.5280952380952377,
+              "initial_ref": 5.115833333333333,
+              "wet_lost": 0.6333333333333333,
+              "ref_lost": 0.3466666666666667
+            },
+            "project_equal": {
+              "wet": -0.3763032235254456,
+              "ref": -2.128081023914357,
+              "difference": 1.7517778003889113
+            }
+          },
+          "reject": {
+            "missing_layer": 0,
+            "invalid_cover": 0,
+            "insufficient_traits": 566
+          }
+        },
+        "L6_Fle5_min1": {
+          "summary": {
+            "plots": 118,
+            "projects": 5,
+            "published_coordinates": 24,
+            "permanent": 96,
+            "span_median": 11,
+            "mean": {
+              "wet": -1.2226194721258872,
+              "ref": -0.5549171425547158,
+              "difference": -0.667702329571171,
+              "initial_wet": 2.0074858757062146,
+              "initial_ref": 3.374243522732595,
+              "wet_lost": 0.8686440677966102,
+              "ref_lost": 0.31735568622604887
+            },
+            "project_equal": {
+              "wet": -0.5262915577016294,
+              "ref": -0.5409072984994422,
+              "difference": 0.01461574079781296
+            }
+          },
+          "reject": {
+            "missing_layer": 0,
+            "invalid_cover": 0,
+            "insufficient_traits": 453
+          }
+        },
+        "L6_Fle5_min3": {
+          "summary": {
+            "plots": 0
+          },
+          "reject": {
+            "missing_layer": 0,
+            "invalid_cover": 0,
+            "insufficient_traits": 571
+          }
+        },
+        "L0_Fle7_min1": {
+          "summary": {
+            "plots": 0
+          },
+          "reject": {
+            "missing_layer": 570,
+            "invalid_cover": 0,
+            "insufficient_traits": 1
+          }
+        },
+        "L0_Fle7_min3": {
+          "summary": {
+            "plots": 0
+          },
+          "reject": {
+            "missing_layer": 570,
+            "invalid_cover": 0,
+            "insufficient_traits": 1
+          }
+        },
+        "L0_Fle5_min1": {
+          "summary": {
+            "plots": 0
+          },
+          "reject": {
+            "missing_layer": 570,
+            "invalid_cover": 0,
+            "insufficient_traits": 1
+          }
+        },
+        "L0_Fle5_min3": {
+          "summary": {
+            "plots": 0
+          },
+          "reject": {
+            "missing_layer": 570,
+            "invalid_cover": 0,
+            "insufficient_traits": 1
+          }
+        }
+      }
+    }
+  }
+}

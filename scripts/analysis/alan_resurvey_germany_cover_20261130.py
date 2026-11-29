@@ -124,7 +124,7 @@ def light(ep):
     files=requests.get(old.FIG,timeout=45).json()['files']
     def one(item):
         year,g=item;year=int(year)
-        files0=[f for f in files if re.search(r'(?<!\d)'+str(year)+r'(?!\d)',f['name']) and f['name'].lower().endswith('.tif')]
+        files0=[f for f in files if re.search(r'(?<!\d)'+str(year)+r'(?!\d)',f['name']) and f['name'].startswith('Harmonized_DN_NTL_') and f['name'].lower().endswith('.tif')]
         assert len(files0)==1,(year,[f['name'] for f in files0])
         f=files0[0];p=WORK/f['name'];m=old.download(f['download_url'],p,f.get('supplied_md5') or f.get('computed_md5'))
         vals=[]
