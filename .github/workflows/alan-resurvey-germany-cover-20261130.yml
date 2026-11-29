@@ -1,0 +1,35 @@
+name: ALAN German repeated vegetation cover and light water
+on:
+  push:
+    branches: [analysis/alan-evidence-map-robustness-20261129]
+    paths:
+      - 'scripts/analysis/alan_resurvey_germany_cover_20261130.py'
+      - '.github/workflows/alan-resurvey-germany-cover-20261130.yml'
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install dependencies
+        run: pip install numpy pandas duckdb requests rasterio pyproj scipy
+      - name: Acquire and verify German resurvey archive
+        run: python scripts/acquisition/alan_resurvey_germany_source_gate_20261130.py results/german_cover
+      - name: Reconstruct matched herb-layer cover pairs
+        run: python scripts/analysis/alan_resurvey_germany_cover_20261130.py /tmp/alan-german results/german_cover prepare
+      - name: Match observed endpoint light
+        run: python scripts/analysis/alan_resurvey_germany_cover_20261130.py /tmp/alan-german results/german_cover light
+      - name: Match observed endpoint open water
+        run: python scripts/analysis/alan_resurvey_germany_cover_20261130.py /tmp/alan-german results/german_cover water
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: alan-german-cover-results
+          path: results/german_cover
