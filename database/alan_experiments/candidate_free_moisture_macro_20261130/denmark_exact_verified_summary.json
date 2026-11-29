@@ -1,0 +1,23 @@
+{
+  "run_id": 46274143122,
+  "job_id": 141381458620,
+  "source": {
+    "url": "https://b0401prodmediasto.blob.core.windows.net/gbifoccurrences/dwcarchive.zip",
+    "bytes": 549879674,
+    "sha256": "db9d1a96d25bf366ff16e3d64a59abc5cbf94d5c63e2f80a2be9df612b92ac10",
+    "archive_rows": 12362473,
+    "quality_rows": 9350759,
+    "evaluated_vascular_name_rows": 9088296,
+    "denominator": ">=5 distinct frozen evaluated vascular species; independent of F and candidate labels",
+    "occurrence_status_field_absent": true
+  },
+  "support": {
+    "obs": 9088296,
+    "detections": 8955078,
+    "days": 520825,
+    "years": 520216,
+    "eligible": 0,
+    "initial": 0,
+    "trait_species_joined": 0
+  }
+}
