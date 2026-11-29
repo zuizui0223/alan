@@ -1,0 +1,230 @@
+{
+  "source": {
+    "artifact": 14407371052,
+    "inner_sha256": "b30777c5dfbe2c6a508504effc0b9726e5b71648c67ad0e877abe4da776c069e",
+    "doi": "10.1002/ajb2.1764"
+  },
+  "scenario": "largest pollen contributor loses fraction r; other taxa retain baseline visits and can expand to c-fold; fixed total visit count; fixed single-visit effectiveness",
+  "columns": [
+    "count_infeasible",
+    "impossible_even_optimistic",
+    "unresolved",
+    "constructively_recoverable"
+  ],
+  "cap2": [
+    {
+      "r": 0.1,
+      "counts": [
+        2,
+        18,
+        34,
+        18
+      ],
+      "newly_resolved": 3
+    },
+    {
+      "r": 0.25,
+      "counts": [
+        4,
+        22,
+        30,
+        16
+      ],
+      "newly_resolved": 2
+    },
+    {
+      "r": 0.5,
+      "counts": [
+        14,
+        20,
+        25,
+        13
+      ],
+      "newly_resolved": 2
+    },
+    {
+      "r": 0.75,
+      "counts": [
+        18,
+        23,
+        19,
+        12
+      ],
+      "newly_resolved": 3
+    },
+    {
+      "r": 1,
+      "counts": [
+        27,
+        28,
+        12,
+        5
+      ],
+      "newly_resolved": 3
+    }
+  ],
+  "full_loss": [
+    {
+      "c": 1.25,
+      "counts": [
+        67,
+        5,
+        0,
+        0
+      ]
+    },
+    {
+      "c": 1.5,
+      "counts": [
+        47,
+        19,
+        3,
+        3
+      ]
+    },
+    {
+      "c": 2,
+      "counts": [
+        27,
+        28,
+        12,
+        5
+      ]
+    },
+    {
+      "c": 3,
+      "counts": [
+        14,
+        20,
+        25,
+        13
+      ]
+    },
+    {
+      "c": 5,
+      "counts": [
+        4,
+        22,
+        30,
+        16
+      ]
+    },
+    {
+      "c": 10,
+      "counts": [
+        2,
+        18,
+        34,
+        18
+      ]
+    }
+  ],
+  "full_loss_cap2_sensitivity": {
+    "positive_q": {
+      "n": 58,
+      "counts": [
+        23,
+        20,
+        10,
+        5
+      ]
+    },
+    "at_least5": {
+      "n": 43,
+      "counts": [
+        11,
+        16,
+        12,
+        4
+      ]
+    },
+    "omit_Cunnold": {
+      "n": 51,
+      "counts": [
+        21,
+        21,
+        7,
+        2
+      ]
+    },
+    "vanessa_excluded": {
+      "n": 72,
+      "counts": [
+        27,
+        28,
+        12,
+        5
+      ]
+    }
+  },
+  "critical_capacity": {
+    "cap": 2,
+    "formula": "r_visit=min(1,(1-v)/v); r_pollen=min(1,(1-p)/p); separate maxima, not joint equality",
+    "median_visit": 1,
+    "median_pollen": 0.8707897797986093,
+    "function_limit_lower": 39,
+    "visit_limit_lower": 11,
+    "equal": 22,
+    "gap_at_least25pp": 16,
+    "study_equal_mean_visit": 0.75732949,
+    "study_equal_mean_pollen": 0.63569629,
+    "study_equal_difference": 0.1216332,
+    "study_cluster_bootstrap95_difference": [
+      0.01820423,
+      0.22466132
+    ],
+    "caveat": "Descriptive fixed capacity counterfactual; these separate limits do not guarantee equal-count recovery."
+  },
+  "wet": [
+    {
+      "plant": "Erica tetralix",
+      "study": "Ballantyne_2015_1",
+      "r_visit": 0.46863468634686345,
+      "r_pollen": 0.4901190426917213,
+      "status_full_cap2": "count_infeasible"
+    },
+    {
+      "plant": "Erica tetralix",
+      "study": "Moquet_2017_1",
+      "r_visit": 1,
+      "r_pollen": 1,
+      "status_full_cap2": "impossible_even_optimistic",
+      "equal_count_pollen_bounds": [
+        0.8555205342431571,
+        0.9263625995540596
+      ]
+    },
+    {
+      "plant": "Eupatorium cannabinum",
+      "study": "Cunnold_2018_1",
+      "r_visit": 0.6284289276807982,
+      "r_pollen": 1,
+      "status_full_cap2": "count_infeasible"
+    }
+  ],
+  "newly_resolved_full_cap2": [
+    {
+      "plant": "Cucurbita pepo",
+      "upper_prior": 1.043212229338876,
+      "upper_new": 0.8885200377905407
+    },
+    {
+      "plant": "Aloe ferox",
+      "upper_prior": 1.2972681157539787,
+      "upper_new": 0.9498860107975847
+    },
+    {
+      "plant": "Pitcairnia angustifolia",
+      "upper_prior": 1.0119532966400295,
+      "upper_new": 0.9980690302374322
+    }
+  ],
+  "validation": {
+    "n_scenarios": 8640,
+    "extra_resolved_per_version": 92,
+    "grid_checks_published": 2507,
+    "synthetic_feasible_tests": 2938,
+    "synthetic_max_bound_violation": 3.1086244689504383e-15
+  },
+  "scope": "No new ALAN data, no actual measured capacity or inferred treatment response. Moment constraints are conservative outer bounds; unknown joint distribution retained. Previously acquired archived source shares. Full local output produced from original artifact. Repository script includes additionally the critical-limit bootstrap; no independent CI execution."
+}
