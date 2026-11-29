@@ -1,0 +1,148 @@
+{
+  "source": {
+    "DOI": "10.1002/ajb2.1764",
+    "data_DOI": "10.6084/m9.figshare.16160265.v1",
+    "artifact_id": 14407371052,
+    "artifact_zip_sha256": "ab7bdb9a4a57bb01353a3e52e0230817a6c21ac62da7305c6e34a074a3544190",
+    "artifact_json_sha256": "b30777c5dfbe2c6a508504effc0b9726e5b71648c67ad0e877abe4da776c069e",
+    "original_csv_sha256": "e28ebe99e0dfb27b73fbe6638e568bf98fa95b92c920e1d3d981e8eaea27519a"
+  },
+  "scope": "Archived complete 72 source network shares recovered and actually recomputed locally in Python. Static counterfactual of proportional increases in remaining visitors, fixed SVE, no density or behavioural response, not experimental ALAN effect, no new independent programme. Summary rounded for repository; full outputs reproducible by running script on pinned artifact.",
+  "definition": "v=visit share and p=estimated conspecific pollen delivery share of removed taxon. If fraction r of its visits disappears and lost visits are redistributed among the remaining taxa proportional to their original visits, pollen ratio=1+r*(v-p)/(1-v). Complete removal: total visits needed relative to original=(1-v)/(1-p); replacements needed per lost visit=p*(1-v)/(v*(1-p)).",
+  "published": {
+    "all": {
+      "n": 72,
+      "studies": 33,
+      "top_visit": {
+        "mean": 1.1232,
+        "median": 0.9777,
+        "shortfall": 39,
+        "below80": 23,
+        "below50": 5,
+        "half_loss_below80": 10,
+        "study_equal_mean": 1.1481,
+        "study_bootstrap95": [
+          0.9346662654708207,
+          1.4023240114473532
+        ],
+        "median_visit_multiplier": 1.0228,
+        "median_replacement_per_lost_visit": 1.0772
+      },
+      "top_pollen": {
+        "mean": 0.8269,
+        "median": 0.8018,
+        "shortfall": 57,
+        "below80": 36,
+        "below50": 10,
+        "half_loss_below80": 18,
+        "study_equal_mean": 0.8752,
+        "study_bootstrap95": [
+          0.7070408369034582,
+          1.1059600395130271
+        ],
+        "median_visit_multiplier": 1.2474,
+        "median_replacement_per_lost_visit": 1.6741,
+        "loo_mean_range": [
+          0.7841200204745647,
+          0.89553133257776
+        ]
+      }
+    },
+    "sensitivity": [
+      {
+        "panel": "all_q_positive",
+        "n": 58,
+        "studies": 30,
+        "top_pollen_shortfall": 45,
+        "below80": 27,
+        "median": 0.8172,
+        "study_equal": 0.9049,
+        "ci": [
+          0.7254125257486708,
+          1.154738599898398
+        ]
+      },
+      {
+        "panel": "at_least5",
+        "n": 43,
+        "studies": 16,
+        "top_pollen_shortfall": 34,
+        "below80": 19,
+        "median": 0.8431,
+        "study_equal": 0.7485,
+        "ci": [
+          0.6356271035832584,
+          0.8457110730770955
+        ]
+      },
+      {
+        "panel": "omit_Cunnold",
+        "n": 51,
+        "studies": 32,
+        "top_pollen_shortfall": 42,
+        "below80": 27,
+        "median": 0.7859,
+        "study_equal": 0.8757,
+        "ci": [
+          0.6991870021388248,
+          1.113898726799048
+        ]
+      },
+      {
+        "panel": "rank_mismatch",
+        "n": 21,
+        "studies": 12,
+        "top_visit_shortfall": 2,
+        "top_pollen_shortfall": 20,
+        "below80": 13,
+        "median_top_pollen": 0.6803,
+        "median_top_visit": 1.621,
+        "median_replacements_per_lost_visit_top_pollen": 2.4964
+      }
+    ]
+  },
+  "vanessa_excluded": {
+    "n": 72,
+    "studies": 33,
+    "top_visit_shortfall": 39,
+    "top_pollen_shortfall": 57,
+    "top_pollen_below80": 36,
+    "top_pollen_median": 0.8018,
+    "study_equal": 0.8752,
+    "ci": [
+      0.7070610506118927,
+      1.1059994562444746
+    ]
+  },
+  "wet": [
+    {
+      "species": "Erica tetralix",
+      "group": "candidate",
+      "study": "Ballantyne_2015_1",
+      "taxon": "Bombus spp.",
+      "v": 0.6809045226130653,
+      "p": 0.6710873234621711,
+      "rr": 1.0307657107248496
+    },
+    {
+      "species": "Erica tetralix",
+      "group": "candidate",
+      "study": "Moquet_2017_1",
+      "taxon": "Bombus pascuorum",
+      "v": 0.3113377328270398,
+      "p": 0.43470992133868813,
+      "rr": 0.8208524056093479,
+      "replacements_per_lost_visit": 1.700993751818039
+    },
+    {
+      "species": "Eupatorium cannabinum",
+      "group": "reference",
+      "study": "Cunnold_2018_1",
+      "taxon": "Calliphoridae",
+      "v": 0.6140888208269525,
+      "p": 0.482059126498383,
+      "rr": 1.3421245650656979
+    }
+  ],
+  "notes": "No p=1 cases; all hypothetical finite replacement, not biological feasibility. Selection by maximal pollen share implies more damaging removal relative to most frequent visitor if ranks differ, do not test as independent hypothesis. Bootstrap study label resampling, not measurement uncertainty or design-based inference. Original DOI download DNS failure; prior validated CI artifact available. No same-plant direct moth/fly efficiency match to Lu alpine experiment. No functional parameter transferred across plants."
+}
