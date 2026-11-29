@@ -1,0 +1,1072 @@
+{
+  "source_ref": "6a9a484",
+  "source_blob": "1c025bcf6c28a6a3cd125ad05628169e126aef0d",
+  "n": 1707,
+  "source_state_counts": {
+    "little_initial_open_water": 1229,
+    "maintained": 425,
+    "expanding": 14,
+    "lost_low_cover": 14,
+    "shrinking": 25
+  },
+  "descriptive": {
+    "all": {
+      "n": 1707,
+      "blocks": 79,
+      "stats": {
+        "candidate": {
+          "mean": -2.6875003526166705,
+          "cluster_ci": [
+            -4.552830407778844,
+            -0.8221702974544978
+          ],
+          "block_equal_mean": -4.8424203119563005
+        },
+        "reference": {
+          "mean": -2.0258614221911535,
+          "cluster_ci": [
+            -3.847434959349677,
+            -0.20428788503263018
+          ],
+          "block_equal_mean": -4.503683622001477
+        },
+        "difference": {
+          "mean": -0.6616389304255212,
+          "cluster_ci": [
+            -1.385957266485962,
+            0.0626794056349197
+          ],
+          "block_equal_mean": -0.3387366899548233
+        },
+        "common_mean": {
+          "mean": -2.3566808874039125,
+          "cluster_ci": [
+            -4.164340678403155,
+            -0.5490210964046702
+          ],
+          "block_equal_mean": -4.673051966978885
+        }
+      },
+      "counts": {
+        "relative_decline": 877,
+        "candidate_decline": 970,
+        "reference_decline": 948,
+        "both_decline": 776,
+        "relative_gain": 823,
+        "tie": 7
+      },
+      "relative_decline_decomposition": {
+        "both_decline_candidate_more": 469,
+        "candidate_declines_reference_nonnegative": 194,
+        "both_nonnegative_candidate_lags": 214
+      },
+      "percent_of_relative_decline": {
+        "both_decline_candidate_more": 53.47776510832383,
+        "candidate_declines_reference_nonnegative": 22.120866590649943,
+        "both_nonnegative_candidate_lags": 24.401368301026224
+      }
+    },
+    "bright": {
+      "n": 331,
+      "blocks": 48,
+      "stats": {
+        "candidate": {
+          "mean": -5.329310644473682,
+          "cluster_ci": [
+            -8.129118597619478,
+            -2.529502691327886
+          ],
+          "block_equal_mean": -6.720467730392315
+        },
+        "reference": {
+          "mean": -4.032282708161027,
+          "cluster_ci": [
+            -6.505950057112264,
+            -1.5586153592097909
+          ],
+          "block_equal_mean": -4.312555133343782
+        },
+        "difference": {
+          "mean": -1.2970279363126533,
+          "cluster_ci": [
+            -2.29359810162961,
+            -0.3004577709956968
+          ],
+          "block_equal_mean": -2.4079125970485293
+        },
+        "common_mean": {
+          "mean": -4.680796676317354,
+          "cluster_ci": [
+            -7.27515388770575,
+            -2.0864394649289575
+          ],
+          "block_equal_mean": -5.5165114318680475
+        }
+      },
+      "counts": {
+        "relative_decline": 182,
+        "candidate_decline": 211,
+        "reference_decline": 200,
+        "both_decline": 173,
+        "relative_gain": 147,
+        "tie": 2
+      },
+      "relative_decline_decomposition": {
+        "both_decline_candidate_more": 107,
+        "candidate_declines_reference_nonnegative": 38,
+        "both_nonnegative_candidate_lags": 37
+      },
+      "percent_of_relative_decline": {
+        "both_decline_candidate_more": 58.79120879120879,
+        "candidate_declines_reference_nonnegative": 20.87912087912088,
+        "both_nonnegative_candidate_lags": 20.32967032967033
+      }
+    },
+    "darkening": {
+      "n": 1310,
+      "blocks": 56,
+      "stats": {
+        "candidate": {
+          "mean": -1.9645398758852477,
+          "cluster_ci": [
+            -3.854626994943228,
+            -0.07445275682726726
+          ],
+          "block_equal_mean": -2.120266515385136
+        },
+        "reference": {
+          "mean": -1.4131667910122327,
+          "cluster_ci": [
+            -3.3104785565679435,
+            0.48414497454347827
+          ],
+          "block_equal_mean": -3.4303489380980707
+        },
+        "difference": {
+          "mean": -0.5513730848730151,
+          "cluster_ci": [
+            -1.449132100128669,
+            0.34638593038263876
+          ],
+          "block_equal_mean": 1.3100824227129348
+        },
+        "common_mean": {
+          "mean": -1.6888533334487412,
+          "cluster_ci": [
+            -3.528586415801807,
+            0.15087974890432476
+          ],
+          "block_equal_mean": -2.7753077267416004
+        }
+      },
+      "counts": {
+        "relative_decline": 657,
+        "candidate_decline": 717,
+        "reference_decline": 706,
+        "both_decline": 565,
+        "relative_gain": 648,
+        "tie": 5
+      },
+      "relative_decline_decomposition": {
+        "both_decline_candidate_more": 337,
+        "candidate_declines_reference_nonnegative": 152,
+        "both_nonnegative_candidate_lags": 168
+      },
+      "percent_of_relative_decline": {
+        "both_decline_candidate_more": 51.2937595129376,
+        "candidate_declines_reference_nonnegative": 23.135464231354643,
+        "both_nonnegative_candidate_lags": 25.570776255707763
+      }
+    },
+    "bright_ge1": {
+      "n": 202,
+      "blocks": 42,
+      "stats": {
+        "candidate": {
+          "mean": -7.748236503602568,
+          "cluster_ci": [
+            -11.115357591173222,
+            -4.381115416031915
+          ],
+          "block_equal_mean": -9.060154336288187
+        },
+        "reference": {
+          "mean": -5.918573126020991,
+          "cluster_ci": [
+            -8.863221204919991,
+            -2.9739250471219907
+          ],
+          "block_equal_mean": -5.831906334592188
+        },
+        "difference": {
+          "mean": -1.8296633775815774,
+          "cluster_ci": [
+            -3.3110631973364635,
+            -0.34826355782669105
+          ],
+          "block_equal_mean": -3.2282480016960013
+        },
+        "common_mean": {
+          "mean": -6.8334048148117805,
+          "cluster_ci": [
+            -9.90839945008691,
+            -3.758410179536652
+          ],
+          "block_equal_mean": -7.446030335440186
+        }
+      },
+      "counts": {
+        "relative_decline": 118,
+        "candidate_decline": 142,
+        "reference_decline": 137,
+        "both_decline": 121,
+        "relative_gain": 83,
+        "tie": 1
+      },
+      "relative_decline_decomposition": {
+        "both_decline_candidate_more": 78,
+        "candidate_declines_reference_nonnegative": 21,
+        "both_nonnegative_candidate_lags": 19
+      },
+      "percent_of_relative_decline": {
+        "both_decline_candidate_more": 66.10169491525424,
+        "candidate_declines_reference_nonnegative": 17.796610169491526,
+        "both_nonnegative_candidate_lags": 16.10169491525424
+      }
+    },
+    "bright_ge5": {
+      "n": 56,
+      "blocks": 20,
+      "stats": {
+        "candidate": {
+          "mean": -12.212218761268991,
+          "cluster_ci": [
+            -16.426108177059533,
+            -7.99832934547845
+          ],
+          "block_equal_mean": -9.600755570615314
+        },
+        "reference": {
+          "mean": -10.431484447989886,
+          "cluster_ci": [
+            -14.696899691824019,
+            -6.166069204155753
+          ],
+          "block_equal_mean": -7.595248009685472
+        },
+        "difference": {
+          "mean": -1.780734313279106,
+          "cluster_ci": [
+            -5.295373611433,
+            1.7339049848747878
+          ],
+          "block_equal_mean": -2.00550756092984
+        },
+        "common_mean": {
+          "mean": -11.321851604629439,
+          "cluster_ci": [
+            -15.180237699409243,
+            -7.463465509849634
+          ],
+          "block_equal_mean": -8.598001790150391
+        }
+      },
+      "counts": {
+        "relative_decline": 35,
+        "candidate_decline": 46,
+        "reference_decline": 42,
+        "both_decline": 39,
+        "relative_gain": 21,
+        "tie": 0
+      },
+      "relative_decline_decomposition": {
+        "both_decline_candidate_more": 26,
+        "candidate_declines_reference_nonnegative": 7,
+        "both_nonnegative_candidate_lags": 2
+      },
+      "percent_of_relative_decline": {
+        "both_decline_candidate_more": 74.28571428571429,
+        "candidate_declines_reference_nonnegative": 20,
+        "both_nonnegative_candidate_lags": 5.714285714285714
+      }
+    },
+    "bright_maintained": {
+      "n": 108,
+      "blocks": 30,
+      "stats": {
+        "candidate": {
+          "mean": -4.818909334510084,
+          "cluster_ci": [
+            -10.48123256464284,
+            0.8434138956226711
+          ],
+          "block_equal_mean": -7.939696315100461
+        },
+        "reference": {
+          "mean": -3.967973973042944,
+          "cluster_ci": [
+            -9.268688713195866,
+            1.332740767109978
+          ],
+          "block_equal_mean": -6.619797602961782
+        },
+        "difference": {
+          "mean": -0.8509353614671438,
+          "cluster_ci": [
+            -2.4062788308793177,
+            0.7044081079450304
+          ],
+          "block_equal_mean": -1.3198987121386792
+        },
+        "common_mean": {
+          "mean": -4.393441653776514,
+          "cluster_ci": [
+            -9.82252695726245,
+            1.0356436497094217
+          ],
+          "block_equal_mean": -7.27974695903112
+        }
+      },
+      "counts": {
+        "relative_decline": 58,
+        "candidate_decline": 67,
+        "reference_decline": 65,
+        "both_decline": 56,
+        "relative_gain": 50,
+        "tie": 0
+      },
+      "relative_decline_decomposition": {
+        "both_decline_candidate_more": 34,
+        "candidate_declines_reference_nonnegative": 11,
+        "both_nonnegative_candidate_lags": 13
+      },
+      "percent_of_relative_decline": {
+        "both_decline_candidate_more": 58.62068965517241,
+        "candidate_declines_reference_nonnegative": 18.96551724137931,
+        "both_nonnegative_candidate_lags": 22.413793103448278
+      }
+    },
+    "bright_little_water": {
+      "n": 204,
+      "blocks": 41,
+      "stats": {
+        "candidate": {
+          "mean": -5.598414376125606,
+          "cluster_ci": [
+            -8.564968882299015,
+            -2.6318598699521973
+          ],
+          "block_equal_mean": -5.8406889243680675
+        },
+        "reference": {
+          "mean": -4.079841091111658,
+          "cluster_ci": [
+            -6.50938199023188,
+            -1.6503001919914362
+          ],
+          "block_equal_mean": -2.9090541337782643
+        },
+        "difference": {
+          "mean": -1.5185732850139424,
+          "cluster_ci": [
+            -2.9717257204466825,
+            -0.06542084958120231
+          ],
+          "block_equal_mean": -2.931634790589806
+        },
+        "common_mean": {
+          "mean": -4.83912773361863,
+          "cluster_ci": [
+            -7.451338350920919,
+            -2.226917116316342
+          ],
+          "block_equal_mean": -4.374871529073167
+        }
+      },
+      "counts": {
+        "relative_decline": 112,
+        "candidate_decline": 129,
+        "reference_decline": 122,
+        "both_decline": 104,
+        "relative_gain": 90,
+        "tie": 2
+      },
+      "relative_decline_decomposition": {
+        "both_decline_candidate_more": 65,
+        "candidate_declines_reference_nonnegative": 25,
+        "both_nonnegative_candidate_lags": 22
+      },
+      "percent_of_relative_decline": {
+        "both_decline_candidate_more": 58.035714285714285,
+        "candidate_declines_reference_nonnegative": 22.321428571428573,
+        "both_nonnegative_candidate_lags": 19.642857142857142
+      }
+    }
+  },
+  "models": {
+    "all": {
+      "block_only": {
+        "n": 1683,
+        "blocks": 55,
+        "covariate_rank": 0,
+        "dropped": [],
+        "residual_light_ss": 265.046702762244,
+        "df": 1627,
+        "components": {
+          "candidate": {
+            "beta": -0.2349369884429527,
+            "se": 0.8502918490253417,
+            "cluster_ci": [
+              -1.939669345139326,
+              1.4697953682534208
+            ]
+          },
+          "reference": {
+            "beta": 0.4331506873127769,
+            "se": 0.5481453992606592,
+            "cluster_ci": [
+              -0.6658145672230789,
+              1.5321159418486325
+            ]
+          },
+          "difference": {
+            "beta": -0.6680876757557291,
+            "se": 0.5962378598385484,
+            "cluster_ci": [
+              -1.8634724993539589,
+              0.5272971478425005
+            ]
+          },
+          "common_mean": {
+            "beta": 0.09910684943491244,
+            "se": 0.650272948267547,
+            "cluster_ci": [
+              -1.2046117936012575,
+              1.4028254924710821
+            ]
+          }
+        }
+      },
+      "covariates": {
+        "n": 1683,
+        "blocks": 55,
+        "covariate_rank": 18,
+        "dropped": [],
+        "residual_light_ss": 242.42880933024517,
+        "df": 1609,
+        "components": {
+          "candidate": {
+            "beta": -0.9966863379438508,
+            "se": 0.6676451588795904,
+            "cluster_ci": [
+              -2.335234162950471,
+              0.34186148706276975
+            ]
+          },
+          "reference": {
+            "beta": -0.01651067020204017,
+            "se": 0.4638580518005119,
+            "cluster_ci": [
+              -0.9464899834518228,
+              0.9134686430477423
+            ]
+          },
+          "difference": {
+            "beta": -0.9801756677418106,
+            "se": 0.6478289606440634,
+            "cluster_ci": [
+              -2.2789944110719045,
+              0.3186430755882833
+            ]
+          },
+          "common_mean": {
+            "beta": -0.5065985040729466,
+            "se": 0.47490692207575586,
+            "cluster_ci": [
+              -1.4587294664120853,
+              0.44553245826619214
+            ]
+          }
+        }
+      },
+      "water_adjusted": {
+        "n": 1683,
+        "blocks": 55,
+        "covariate_rank": 22,
+        "dropped": [],
+        "residual_light_ss": 239.86770802911826,
+        "df": 1605,
+        "components": {
+          "candidate": {
+            "beta": -0.9489636997460061,
+            "se": 0.6642061595280618,
+            "cluster_ci": [
+              -2.2806167468291068,
+              0.3826893473370946
+            ]
+          },
+          "reference": {
+            "beta": 0.10694857594711203,
+            "se": 0.481082923750738,
+            "cluster_ci": [
+              -0.8575645230694762,
+              1.0714616749637003
+            ]
+          },
+          "difference": {
+            "beta": -1.0559122756931165,
+            "se": 0.6616410795323557,
+            "cluster_ci": [
+              -2.3824226475039483,
+              0.270598096117715
+            ]
+          },
+          "common_mean": {
+            "beta": -0.42100756189944655,
+            "se": 0.4763014501432917,
+            "cluster_ci": [
+              -1.375934384415035,
+              0.5339192606161418
+            ]
+          }
+        }
+      }
+    },
+    "bright": {
+      "block_only": {
+        "n": 316,
+        "blocks": 33,
+        "covariate_rank": 0,
+        "dropped": [],
+        "residual_light_ss": 34.500274351265986,
+        "df": 282,
+        "components": {
+          "candidate": {
+            "beta": -1.213351961814521,
+            "se": 2.433670862553846,
+            "cluster_ci": [
+              -6.170573544977196,
+              3.7438696213481544
+            ]
+          },
+          "reference": {
+            "beta": -2.9014348466183506,
+            "se": 2.1717529787796255,
+            "cluster_ci": [
+              -7.325147561988049,
+              1.522277868751348
+            ]
+          },
+          "difference": {
+            "beta": 1.6880828848038325,
+            "se": 1.9072710203343837,
+            "cluster_ci": [
+              -2.196898117524749,
+              5.573063887132414
+            ]
+          },
+          "common_mean": {
+            "beta": -2.0573934042164392,
+            "se": 2.100050415535075,
+            "cluster_ci": [
+              -6.335052888003715,
+              2.2202660795708367
+            ]
+          }
+        }
+      },
+      "covariates": {
+        "n": 316,
+        "blocks": 33,
+        "covariate_rank": 18,
+        "dropped": [],
+        "residual_light_ss": 26.65183652411548,
+        "df": 264,
+        "components": {
+          "candidate": {
+            "beta": 2.3363891024268466,
+            "se": 2.1104362990167407,
+            "cluster_ci": [
+              -1.9624257177486446,
+              6.635203922602338
+            ]
+          },
+          "reference": {
+            "beta": -0.1097309950943821,
+            "se": 1.6847244011134104,
+            "cluster_ci": [
+              -3.5413997106068225,
+              3.3219377204180587
+            ]
+          },
+          "difference": {
+            "beta": 2.4461200975212316,
+            "se": 2.2794832369497318,
+            "cluster_ci": [
+              -2.1970318070904025,
+              7.089272002132866
+            ]
+          },
+          "common_mean": {
+            "beta": 1.1133290536662312,
+            "se": 1.5320273767376027,
+            "cluster_ci": [
+              -2.0073062363458773,
+              4.233964343678339
+            ]
+          }
+        }
+      },
+      "water_adjusted": {
+        "n": 316,
+        "blocks": 33,
+        "covariate_rank": 22,
+        "dropped": [],
+        "residual_light_ss": 26.518165324428605,
+        "df": 260,
+        "components": {
+          "candidate": {
+            "beta": 2.614535248326345,
+            "se": 2.167903591135273,
+            "cluster_ci": [
+              -1.8013365269202848,
+              7.030407023572975
+            ]
+          },
+          "reference": {
+            "beta": -0.11785553441698551,
+            "se": 1.576622414244186,
+            "cluster_ci": [
+              -3.329327874677376,
+              3.0936168058434053
+            ]
+          },
+          "difference": {
+            "beta": 2.7323907827433267,
+            "se": 2.1867102777532708,
+            "cluster_ci": [
+              -1.7217889306246814,
+              7.186570496111335
+            ]
+          },
+          "common_mean": {
+            "beta": 1.2483398569546775,
+            "se": 1.5483367363300673,
+            "cluster_ci": [
+              -1.9055164863326817,
+              4.402196200242036
+            ]
+          }
+        }
+      }
+    },
+    "bright_maintained": {
+      "block_only": {
+        "n": 97,
+        "blocks": 19,
+        "covariate_rank": 0,
+        "dropped": [],
+        "residual_light_ss": 9.050803649104294,
+        "df": 77,
+        "components": {
+          "candidate": {
+            "beta": 7.414109377700179,
+            "se": 3.8754220380877085,
+            "cluster_ci": [
+              -0.727789941273616,
+              15.556008696673974
+            ]
+          },
+          "reference": {
+            "beta": 4.762188238571868,
+            "se": 3.6620392678301,
+            "cluster_ci": [
+              -2.931413833091428,
+              12.455790310235164
+            ]
+          },
+          "difference": {
+            "beta": 2.651921139128315,
+            "se": 3.9628758058549605,
+            "cluster_ci": [
+              -5.6737103682956525,
+              10.977552646552283
+            ]
+          },
+          "common_mean": {
+            "beta": 6.0881488081360216,
+            "se": 3.207587508245894,
+            "cluster_ci": [
+              -0.6506926115259075,
+              12.82699022779795
+            ]
+          }
+        }
+      },
+      "covariates": {
+        "n": 97,
+        "blocks": 19,
+        "covariate_rank": 18,
+        "dropped": [],
+        "residual_light_ss": 6.248300568845573,
+        "df": 59,
+        "components": {
+          "candidate": {
+            "beta": 3.8393950102655348,
+            "se": 4.663095779313805,
+            "cluster_ci": [
+              -5.957333185210913,
+              13.636123205741981
+            ]
+          },
+          "reference": {
+            "beta": 1.2820574112008847,
+            "se": 2.175131920726427,
+            "cluster_ci": [
+              -3.2876913619622448,
+              5.851806184364015
+            ]
+          },
+          "difference": {
+            "beta": 2.55733759906465,
+            "se": 4.173837371918131,
+            "cluster_ci": [
+              -6.211504432059317,
+              11.326179630188616
+            ]
+          },
+          "common_mean": {
+            "beta": 2.5607262107332103,
+            "se": 2.9803692653769454,
+            "cluster_ci": [
+              -3.7007509273894685,
+              8.82220334885589
+            ]
+          }
+        }
+      },
+      "water_adjusted": {
+        "n": 97,
+        "blocks": 19,
+        "covariate_rank": 22,
+        "dropped": [],
+        "residual_light_ss": 5.757108880270962,
+        "df": 55,
+        "components": {
+          "candidate": {
+            "beta": 5.334171502770508,
+            "se": 4.771772834303279,
+            "cluster_ci": [
+              -4.690877023062396,
+              15.359220028603414
+            ]
+          },
+          "reference": {
+            "beta": 3.0393425933746343,
+            "se": 2.2906222413868402,
+            "cluster_ci": [
+              -1.7730405442245996,
+              7.851725730973868
+            ]
+          },
+          "difference": {
+            "beta": 2.2948289093958714,
+            "se": 4.347449537801895,
+            "cluster_ci": [
+              -6.83875604811969,
+              11.428413866911432
+            ]
+          },
+          "common_mean": {
+            "beta": 4.18675704807257,
+            "se": 3.046851448057802,
+            "cluster_ci": [
+              -2.2143929392452,
+              10.58790703539034
+            ]
+          }
+        }
+      }
+    },
+    "bright_little_water": {
+      "block_only": {
+        "n": 188,
+        "blocks": 25,
+        "covariate_rank": 0,
+        "dropped": [],
+        "residual_light_ss": 20.917896632730617,
+        "df": 162,
+        "components": {
+          "candidate": {
+            "beta": -2.9525567789285065,
+            "se": 2.620755201525667,
+            "cluster_ci": [
+              -8.361516863875039,
+              2.4564033060180255
+            ]
+          },
+          "reference": {
+            "beta": -4.260351156695551,
+            "se": 2.431802101912043,
+            "cluster_ci": [
+              -9.279332134420606,
+              0.7586298210295057
+            ]
+          },
+          "difference": {
+            "beta": 1.307794377767044,
+            "se": 1.9201650324457296,
+            "cluster_ci": [
+              -2.655222088235874,
+              5.2708108437699615
+            ]
+          },
+          "common_mean": {
+            "beta": -3.6064539678120298,
+            "se": 2.338643026765096,
+            "cluster_ci": [
+              -8.433164519544217,
+              1.2202565839201567
+            ]
+          }
+        }
+      },
+      "covariates": {
+        "n": 188,
+        "blocks": 25,
+        "covariate_rank": 17,
+        "dropped": [
+          "island"
+        ],
+        "residual_light_ss": 15.365462745218192,
+        "df": 145,
+        "components": {
+          "candidate": {
+            "beta": 2.137469352062806,
+            "se": 2.5162276269584534,
+            "cluster_ci": [
+              -3.0557569328396808,
+              7.3306956369652925
+            ]
+          },
+          "reference": {
+            "beta": -0.4965650131046742,
+            "se": 2.221873127841987,
+            "cluster_ci": [
+              -5.082274908983673,
+              4.089144882774325
+            ]
+          },
+          "difference": {
+            "beta": 2.6340343651674796,
+            "se": 2.370343586993018,
+            "cluster_ci": [
+              -2.258102772322679,
+              7.526171502657638
+            ]
+          },
+          "common_mean": {
+            "beta": 0.8204521694790645,
+            "se": 2.0565574763054704,
+            "cluster_ci": [
+              -3.4240637987651055,
+              5.064968137723234
+            ]
+          }
+        }
+      },
+      "water_adjusted": {
+        "n": 188,
+        "blocks": 25,
+        "covariate_rank": 21,
+        "dropped": [
+          "island"
+        ],
+        "residual_light_ss": 15.28030443152164,
+        "df": 141,
+        "components": {
+          "candidate": {
+            "beta": 2.376728707535623,
+            "se": 2.3805680685091266,
+            "cluster_ci": [
+              -2.5365106726888866,
+              7.2899680877601325
+            ]
+          },
+          "reference": {
+            "beta": -0.27938402915940846,
+            "se": 2.219495787729341,
+            "cluster_ci": [
+              -4.860187347815873,
+              4.301419289497056
+            ]
+          },
+          "difference": {
+            "beta": 2.6561127366950297,
+            "se": 2.3719135653385717,
+            "cluster_ci": [
+              -2.239264669172881,
+              7.55149014256294
+            ]
+          },
+          "common_mean": {
+            "beta": 1.0486723391881088,
+            "se": 1.9723436439721904,
+            "cluster_ci": [
+              -3.02203523313037,
+              5.119379911506587
+            ]
+          }
+        }
+      }
+    }
+  },
+  "common_blocks_direction_comparison": {
+    "blocks": 31,
+    "groups": {
+      "bright": {
+        "n": 286,
+        "blocks": 31,
+        "stats": {
+          "candidate": {
+            "mean": -3.8816458885985594,
+            "cluster_ci": [
+              -6.623222486911493,
+              -1.1400692902856258
+            ],
+            "block_equal_mean": -5.774296163680564
+          },
+          "reference": {
+            "mean": -2.740481627119225,
+            "cluster_ci": [
+              -5.024717567740177,
+              -0.4562456864982729
+            ],
+            "block_equal_mean": -3.0399860989227596
+          },
+          "difference": {
+            "mean": -1.14116426147933,
+            "cluster_ci": [
+              -2.1503882886499794,
+              -0.13194023430868063
+            ],
+            "block_equal_mean": -2.734310064757807
+          },
+          "common_mean": {
+            "mean": -3.311063757858892,
+            "cluster_ci": [
+              -5.783381446621031,
+              -0.8387460690967528
+            ],
+            "block_equal_mean": -4.407141131301663
+          }
+        },
+        "counts": {
+          "relative_decline": 155,
+          "candidate_decline": 173,
+          "reference_decline": 166,
+          "both_decline": 141,
+          "relative_gain": 129,
+          "tie": 2
+        },
+        "relative_decline_decomposition": {
+          "both_decline_candidate_more": 87,
+          "candidate_declines_reference_nonnegative": 32,
+          "both_nonnegative_candidate_lags": 36
+        },
+        "percent_of_relative_decline": {
+          "both_decline_candidate_more": 56.12903225806452,
+          "candidate_declines_reference_nonnegative": 20.64516129032258,
+          "both_nonnegative_candidate_lags": 23.225806451612904
+        }
+      },
+      "darkening": {
+        "n": 1124,
+        "blocks": 31,
+        "stats": {
+          "candidate": {
+            "mean": -2.2847182893743376,
+            "cluster_ci": [
+              -4.477898032206303,
+              -0.09153854654237215
+            ],
+            "block_equal_mean": -2.171796778037963
+          },
+          "reference": {
+            "mean": -1.51256463940317,
+            "cluster_ci": [
+              -3.709841263559966,
+              0.6847119847536256
+            ],
+            "block_equal_mean": -5.231737425077787
+          },
+          "difference": {
+            "mean": -0.7721536499711676,
+            "cluster_ci": [
+              -1.765435844911468,
+              0.2211285449691326
+            ],
+            "block_equal_mean": 3.059940647039823
+          },
+          "common_mean": {
+            "mean": -1.8986414643887544,
+            "cluster_ci": [
+              -4.036953554337466,
+              0.23967062555995766
+            ],
+            "block_equal_mean": -3.701767101557876
+          }
+        },
+        "counts": {
+          "relative_decline": 571,
+          "candidate_decline": 627,
+          "reference_decline": 619,
+          "both_decline": 500,
+          "relative_gain": 548,
+          "tie": 5
+        },
+        "relative_decline_decomposition": {
+          "both_decline_candidate_more": 303,
+          "candidate_declines_reference_nonnegative": 127,
+          "both_nonnegative_candidate_lags": 141
+        },
+        "percent_of_relative_decline": {
+          "both_decline_candidate_more": 53.06479859894921,
+          "candidate_declines_reference_nonnegative": 22.241681260945708,
+          "both_nonnegative_candidate_lags": 24.69352014010508
+        }
+      }
+    },
+    "equal_block_bright_minus_dark": {
+      "candidate": {
+        "mean": -3.6024993856426004,
+        "block_t_interval": [
+          -9.9809052892018,
+          2.7759065179165994
+        ]
+      },
+      "reference": {
+        "mean": 2.191751326155027,
+        "block_t_interval": [
+          -4.2928423187775095,
+          8.676344971087564
+        ]
+      },
+      "difference": {
+        "mean": -5.794250711797628,
+        "block_t_interval": [
+          -11.639629899050544,
+          0.05112847545528876
+        ]
+      },
+      "common_mean": {
+        "mean": -0.7053740297437865,
+        "block_t_interval": [
+          -6.434675369744744,
+          5.02392731025717
+        ]
+      }
+    }
+  },
+  "caution": "same selected wet candidates and wet references; not wet versus dry; no independent validation; recording rates not population abundance"
+}
