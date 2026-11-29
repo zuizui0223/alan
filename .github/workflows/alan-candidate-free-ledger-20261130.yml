@@ -1,0 +1,25 @@
+name: ALAN candidate-blind frozen species ledger
+on:
+  push:
+    branches: [analysis/alan-evidence-map-robustness-20261129]
+    paths:
+      - '.github/workflows/alan-candidate-free-ledger-20261130.yml'
+      - 'database/alan_experiments/candidate_free_moisture_macro_20261130/species_ledger_replay.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+      - name: Verify original public blobs and calculate
+        run: python database/alan_experiments/candidate_free_moisture_macro_20261130/species_ledger_replay.py /tmp/alan-frozen results/candidate_free_species_ledger.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: alan-candidate-free-species-ledger
+          path: results/candidate_free_species_ledger.json
