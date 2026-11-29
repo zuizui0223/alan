@@ -1,0 +1,683 @@
+{
+  "run_id": 46314525565,
+  "job_id": 141508263102,
+  "ECOTRON_SCHEMA": {
+    "columns": [
+      "Identifier",
+      "EcoUnit",
+      "Date",
+      "PhaseNr",
+      "Lux",
+      "log.Lux14",
+      "Light.type",
+      "bas",
+      "cmic",
+      "qo2",
+      "h2of",
+      "log.bas",
+      "log.cmic",
+      "log.qo2",
+      "log.h2of",
+      "n.g",
+      "log.n.g",
+      "shannon",
+      "r_g",
+      "log.r_g",
+      "K_g",
+      "log.K_g",
+      "BF_g",
+      "log.BF_g",
+      "HF_g",
+      "PR_g",
+      "OM_g",
+      "PF_g",
+      "log.PF_g",
+      "OM_PR_g",
+      "log.OM_PR_g",
+      "EI",
+      "SI",
+      "CI",
+      "log.CI",
+      "plant.biomass",
+      "plant.SR",
+      "plant.H",
+      "Unnamed: 38",
+      "Unnamed: 39",
+      "RhabditidaeDauerlarvae_prop",
+      "Mesorhabditis_prop",
+      "Rhabditis_prop",
+      "Acrobeles_prop",
+      "Acrobeloides_prop",
+      "Cephalobidae_prop",
+      "Cephalobus_prop",
+      "Cervidellus_prop",
+      "Geomonhystera_prop",
+      "Heterocephalobus_prop",
+      "Monhysteridae_prop",
+      "Plectus_prop",
+      "Tylocephalus_prop",
+      "Wilsonema_prop",
+      "Prismatolaimus_prop",
+      "Alaimus_prop",
+      "Aphelenchoides_prop",
+      "Aphelenchus_prop",
+      "Ditylenchus_prop",
+      "Filenchus_prop",
+      "Paraphelenchus_prop",
+      "Diphtherophora_prop",
+      "Leptonchidae_prop",
+      "Tylencholaimellus_prop",
+      "Tylencholaimus_prop",
+      "Dorylaimoides_prop",
+      "Eudorylaimus_prop",
+      "Qudsianematidae_prop",
+      "Mesodorylaimus_prop",
+      "Clarkus_prop",
+      "Mylonchulus_prop",
+      "Discolaimus_prop",
+      "Paraxonchium_prop",
+      "Paratylenchus_prop",
+      "Tylenchidae_prop",
+      "Tylenchus_prop",
+      "Dolichodoridae_prop",
+      "Hoplolaimidae_prop",
+      "Meloidogyne_prop",
+      "Pratylenchus_prop",
+      "Rotylenchus_prop",
+      "Longidorella_prop_prop",
+      "P_10_0",
+      "P_11_0",
+      "P_12_0",
+      "P_13_0",
+      "P_14_0",
+      "P_14_1",
+      "P_15_0",
+      "P_15_1",
+      "P_16_0",
+      "P_16_1",
+      "P_17_0",
+      "P_18_0",
+      "P_20_0",
+      "P_20_1",
+      "P_21_0",
+      "P_22_0",
+      "P_23_0",
+      "P_24_0",
+      "P_16_1n5",
+      "N_16_1n5",
+      "P_16_1n7",
+      "N_16_1n7",
+      "P_16_3n3",
+      "N_16_3n3",
+      "P_17_1n7",
+      "P_18_1n9c",
+      "P_18_1n9t",
+      "P_18_2n6c",
+      "P_18_2nt",
+      "P_18_3n3",
+      "P_18_3n6",
+      "P_20_2n6",
+      "P_20_3n6",
+      "P_20_4n6",
+      "P_20_5n3",
+      "P_22_1n9",
+      "P_22_2n6",
+      "P_22_6n3",
+      "P_24_1n9",
+      "P_a15_0",
+      "P_cy17_0",
+      "P_cy19_0",
+      "P_i15_0",
+      "P_i16_0",
+      "P_i17_0"
+    ],
+    "n": 36,
+    "nonmissing": {
+      "Identifier": 36,
+      "EcoUnit": 36,
+      "Date": 36,
+      "PhaseNr": 36,
+      "Lux": 36,
+      "log.Lux14": 36,
+      "Light.type": 36,
+      "bas": 36,
+      "cmic": 36,
+      "qo2": 36,
+      "h2of": 36,
+      "log.bas": 36,
+      "log.cmic": 36,
+      "log.qo2": 36,
+      "log.h2of": 36,
+      "n.g": 36,
+      "log.n.g": 36,
+      "shannon": 36,
+      "r_g": 36,
+      "log.r_g": 36,
+      "K_g": 36,
+      "log.K_g": 36,
+      "BF_g": 36,
+      "log.BF_g": 36,
+      "HF_g": 36,
+      "PR_g": 36,
+      "OM_g": 36,
+      "PF_g": 36,
+      "log.PF_g": 36,
+      "OM_PR_g": 36,
+      "log.OM_PR_g": 36,
+      "EI": 36,
+      "SI": 36,
+      "CI": 36,
+      "log.CI": 36,
+      "plant.biomass": 24,
+      "plant.SR": 24,
+      "plant.H": 24,
+      "Unnamed: 38": 0,
+      "Unnamed: 39": 0,
+      "RhabditidaeDauerlarvae_prop": 36,
+      "Mesorhabditis_prop": 36,
+      "Rhabditis_prop": 36,
+      "Acrobeles_prop": 36,
+      "Acrobeloides_prop": 36,
+      "Cephalobidae_prop": 36,
+      "Cephalobus_prop": 36,
+      "Cervidellus_prop": 36,
+      "Geomonhystera_prop": 36,
+      "Heterocephalobus_prop": 36,
+      "Monhysteridae_prop": 36,
+      "Plectus_prop": 36,
+      "Tylocephalus_prop": 36,
+      "Wilsonema_prop": 36,
+      "Prismatolaimus_prop": 36,
+      "Alaimus_prop": 36,
+      "Aphelenchoides_prop": 36,
+      "Aphelenchus_prop": 36,
+      "Ditylenchus_prop": 36,
+      "Filenchus_prop": 36,
+      "Paraphelenchus_prop": 36,
+      "Diphtherophora_prop": 36,
+      "Leptonchidae_prop": 36,
+      "Tylencholaimellus_prop": 36,
+      "Tylencholaimus_prop": 36,
+      "Dorylaimoides_prop": 36,
+      "Eudorylaimus_prop": 36,
+      "Qudsianematidae_prop": 36,
+      "Mesodorylaimus_prop": 36,
+      "Clarkus_prop": 36,
+      "Mylonchulus_prop": 36,
+      "Discolaimus_prop": 36,
+      "Paraxonchium_prop": 36,
+      "Paratylenchus_prop": 36,
+      "Tylenchidae_prop": 36,
+      "Tylenchus_prop": 36,
+      "Dolichodoridae_prop": 36,
+      "Hoplolaimidae_prop": 36,
+      "Meloidogyne_prop": 36,
+      "Pratylenchus_prop": 36,
+      "Rotylenchus_prop": 36,
+      "Longidorella_prop_prop": 36,
+      "P_10_0": 36,
+      "P_11_0": 36,
+      "P_12_0": 36,
+      "P_13_0": 36,
+      "P_14_0": 36,
+      "P_14_1": 36,
+      "P_15_0": 36,
+      "P_15_1": 36,
+      "P_16_0": 36,
+      "P_16_1": 36,
+      "P_17_0": 36,
+      "P_18_0": 36,
+      "P_20_0": 36,
+      "P_20_1": 36,
+      "P_21_0": 36,
+      "P_22_0": 36,
+      "P_23_0": 36,
+      "P_24_0": 36,
+      "P_16_1n5": 36,
+      "N_16_1n5": 36,
+      "P_16_1n7": 36,
+      "N_16_1n7": 36,
+      "P_16_3n3": 36,
+      "N_16_3n3": 36,
+      "P_17_1n7": 36,
+      "P_18_1n9c": 36,
+      "P_18_1n9t": 36,
+      "P_18_2n6c": 36,
+      "P_18_2nt": 36,
+      "P_18_3n3": 36,
+      "P_18_3n6": 36,
+      "P_20_2n6": 36,
+      "P_20_3n6": 36,
+      "P_20_4n6": 36,
+      "P_20_5n3": 36,
+      "P_22_1n9": 36,
+      "P_22_2n6": 36,
+      "P_22_6n3": 36,
+      "P_24_1n9": 36,
+      "P_a15_0": 36,
+      "P_cy17_0": 36,
+      "P_cy19_0": 36,
+      "P_i15_0": 36,
+      "P_i16_0": 36,
+      "P_i17_0": 36
+    }
+  },
+  "ECOTRON_RESULT": {
+    "source": "https://ndownloader.figshare.com/files/42504285",
+    "sha256": "6fb6269122e721316e7e67c0c7f61dd6a606b3a8b946f33c727d48a471a0f18c",
+    "water_candidates": [],
+    "columns": [
+      "Identifier",
+      "EcoUnit",
+      "Date",
+      "PhaseNr",
+      "Lux",
+      "log.Lux14",
+      "Light.type",
+      "bas",
+      "cmic",
+      "qo2",
+      "h2of",
+      "log.bas",
+      "log.cmic",
+      "log.qo2",
+      "log.h2of",
+      "n.g",
+      "log.n.g",
+      "shannon",
+      "r_g",
+      "log.r_g",
+      "K_g",
+      "log.K_g",
+      "BF_g",
+      "log.BF_g",
+      "HF_g",
+      "PR_g",
+      "OM_g",
+      "PF_g",
+      "log.PF_g",
+      "OM_PR_g",
+      "log.OM_PR_g",
+      "EI",
+      "SI",
+      "CI",
+      "log.CI",
+      "plant.biomass",
+      "plant.SR",
+      "plant.H",
+      "Unnamed: 38",
+      "Unnamed: 39",
+      "RhabditidaeDauerlarvae_prop",
+      "Mesorhabditis_prop",
+      "Rhabditis_prop",
+      "Acrobeles_prop",
+      "Acrobeloides_prop",
+      "Cephalobidae_prop",
+      "Cephalobus_prop",
+      "Cervidellus_prop",
+      "Geomonhystera_prop",
+      "Heterocephalobus_prop",
+      "Monhysteridae_prop",
+      "Plectus_prop",
+      "Tylocephalus_prop",
+      "Wilsonema_prop",
+      "Prismatolaimus_prop",
+      "Alaimus_prop",
+      "Aphelenchoides_prop",
+      "Aphelenchus_prop",
+      "Ditylenchus_prop",
+      "Filenchus_prop",
+      "Paraphelenchus_prop",
+      "Diphtherophora_prop",
+      "Leptonchidae_prop",
+      "Tylencholaimellus_prop",
+      "Tylencholaimus_prop",
+      "Dorylaimoides_prop",
+      "Eudorylaimus_prop",
+      "Qudsianematidae_prop",
+      "Mesodorylaimus_prop",
+      "Clarkus_prop",
+      "Mylonchulus_prop",
+      "Discolaimus_prop",
+      "Paraxonchium_prop",
+      "Paratylenchus_prop",
+      "Tylenchidae_prop",
+      "Tylenchus_prop",
+      "Dolichodoridae_prop",
+      "Hoplolaimidae_prop",
+      "Meloidogyne_prop",
+      "Pratylenchus_prop",
+      "Rotylenchus_prop",
+      "Longidorella_prop_prop",
+      "P_10_0",
+      "P_11_0",
+      "P_12_0",
+      "P_13_0",
+      "P_14_0",
+      "P_14_1",
+      "P_15_0",
+      "P_15_1",
+      "P_16_0",
+      "P_16_1",
+      "P_17_0",
+      "P_18_0",
+      "P_20_0",
+      "P_20_1",
+      "P_21_0",
+      "P_22_0",
+      "P_23_0",
+      "P_24_0",
+      "P_16_1n5",
+      "N_16_1n5",
+      "P_16_1n7",
+      "N_16_1n7",
+      "P_16_3n3",
+      "N_16_3n3",
+      "P_17_1n7",
+      "P_18_1n9c",
+      "P_18_1n9t",
+      "P_18_2n6c",
+      "P_18_2nt",
+      "P_18_3n3",
+      "P_18_3n6",
+      "P_20_2n6",
+      "P_20_3n6",
+      "P_20_4n6",
+      "P_20_5n3",
+      "P_22_1n9",
+      "P_22_2n6",
+      "P_22_6n3",
+      "P_24_1n9",
+      "P_a15_0",
+      "P_cy17_0",
+      "P_cy19_0",
+      "P_i15_0",
+      "P_i16_0",
+      "P_i17_0"
+    ],
+    "endpoints": {
+      "plant_biomass": {
+        "phase": {
+          "Phase 2": {
+            "n": [
+              6,
+              6
+            ],
+            "effect": {
+              "means": [
+                848.9533333333334,
+                1015.3666666666668
+              ],
+              "rr": 0.8361051836774892,
+              "ci": [
+                0.7173428465657264,
+                0.9745296569404287
+              ]
+            },
+            "difference": -166.4133333333334
+          },
+          "Phase 3": {
+            "n": [
+              6,
+              6
+            ],
+            "effect": {
+              "means": [
+                343.6716666666667,
+                319.84999999999997
+              ],
+              "rr": 1.074477619717576,
+              "ci": [
+                0.7653182720693293,
+                1.5085255342882535
+              ]
+            },
+            "difference": 23.821666666666715
+          }
+        },
+        "complete_trajectories": [
+          0,
+          0
+        ],
+        "phase2_vs_phase3": null
+      },
+      "plant_feeding_nematodes": {
+        "phase": {
+          "Phase 1": {
+            "n": [
+              6,
+              6
+            ],
+            "effect": {
+              "means": [
+                0.23573710733333333,
+                0.16049033583333336
+              ],
+              "rr": 1.4688554678964754,
+              "ci": [
+                0.5424173032103958,
+                3.9776319317241553
+              ]
+            },
+            "difference": 0.07524677149999998
+          },
+          "Phase 2": {
+            "n": [
+              6,
+              6
+            ],
+            "effect": {
+              "means": [
+                3.9011065016666664,
+                0.6815710861666666
+              ],
+              "rr": 5.723697176779469,
+              "ci": [
+                1.2220574567420264,
+                26.807830671736557
+              ]
+            },
+            "difference": 3.2195354154999998
+          },
+          "Phase 3": {
+            "n": [
+              6,
+              6
+            ],
+            "effect": {
+              "means": [
+                3.7518964471666667,
+                2.935408659833333
+              ],
+              "rr": 1.2781513179087276,
+              "ci": [
+                0.5176172445794989,
+                3.1561367179700053
+              ]
+            },
+            "difference": 0.8164877873333336
+          }
+        },
+        "complete_trajectories": [
+          6,
+          6
+        ],
+        "phase2_vs_phase3": {
+          "rrr": 4.4781060713096235,
+          "ci": [
+            0.91138509742031,
+            22.00324982563537
+          ],
+          "permutation_two_sided": 0.09523809523809523,
+          "permutations": 924
+        }
+      },
+      "basal_respiration": {
+        "phase": {
+          "Phase 1": {
+            "n": [
+              6,
+              6
+            ],
+            "effect": {
+              "means": [
+                0.37999999999999995,
+                0.3475
+              ],
+              "rr": 1.093525179856115,
+              "ci": [
+                0.8093651150736269,
+                1.4774510251415622
+              ]
+            },
+            "difference": 0.03249999999999997
+          },
+          "Phase 2": {
+            "n": [
+              6,
+              6
+            ],
+            "effect": {
+              "means": [
+                0.4758333333333334,
+                0.6408333333333333
+              ],
+              "rr": 0.7425227568270483,
+              "ci": [
+                0.5624081971569841,
+                0.9803200721346265
+              ]
+            },
+            "difference": -0.16499999999999987
+          },
+          "Phase 3": {
+            "n": [
+              6,
+              6
+            ],
+            "effect": {
+              "means": [
+                0.6325,
+                0.6849999999999999
+              ],
+              "rr": 0.9233576642335767,
+              "ci": [
+                0.7406614590391596,
+                1.151118862327369
+              ]
+            },
+            "difference": -0.05249999999999999
+          }
+        },
+        "complete_trajectories": [
+          6,
+          6
+        ],
+        "phase2_vs_phase3": {
+          "rrr": 0.8041550805162498,
+          "ci": [
+            0.5918155096238249,
+            1.09268071384465
+          ],
+          "permutation_two_sided": 0.08225108225108226,
+          "permutations": 924
+        }
+      },
+      "microbial_biomass": {
+        "phase": {
+          "Phase 1": {
+            "n": [
+              6,
+              6
+            ],
+            "effect": {
+              "means": [
+                134.97666666666666,
+                131.91666666666666
+              ],
+              "rr": 1.0231964624131396,
+              "ci": [
+                0.7660776503466808,
+                1.3666121185247802
+              ]
+            },
+            "difference": 3.0600000000000023
+          },
+          "Phase 2": {
+            "n": [
+              6,
+              6
+            ],
+            "effect": {
+              "means": [
+                150.34,
+                142.67249999999999
+              ],
+              "rr": 1.0537419614852197,
+              "ci": [
+                0.8200630638680911,
+                1.3540082102433575
+              ]
+            },
+            "difference": 7.667500000000018
+          },
+          "Phase 3": {
+            "n": [
+              6,
+              6
+            ],
+            "effect": {
+              "means": [
+                131.94583333333333,
+                127.15333333333331
+              ],
+              "rr": 1.0376907146227654,
+              "ci": [
+                0.8861190080115143,
+                1.2151889413033712
+              ]
+            },
+            "difference": 4.792500000000018
+          }
+        },
+        "complete_trajectories": [
+          6,
+          6
+        ],
+        "phase2_vs_phase3": {
+          "rrr": 1.0154682379212474,
+          "ci": [
+            0.7571814443617092,
+            1.3618608193656232
+          ],
+          "permutation_two_sided": 0.8939393939393939,
+          "permutations": 924
+        }
+      }
+    },
+    "relative_feeders_to_biomass": {
+      "Phase 2": {
+        "n": [
+          6,
+          6
+        ],
+        "rrr": 6.845666416759438,
+        "ci": [
+          1.5298730835397019,
+          30.632049935227094
+        ]
+      },
+      "Phase 3": {
+        "n": [
+          6,
+          6
+        ],
+        "rrr": 1.1895560172250839,
+        "ci": [
+          0.49659839399956146,
+          2.8494726024378845
+        ]
+      }
+    }
+  }
+}

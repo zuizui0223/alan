@@ -42,9 +42,9 @@ def stats(d,col):
         x=a.loc[lab.eq('high'),ph].dropna();y=a.loc[lab.eq('low'),ph].dropna()
         if min(len(x),len(y))>=3:
             phases[ph]={'n':[len(x),len(y)],'effect':ci_rr(x,y),'difference':float(x.mean()-y.mean())}
-    traj=a.dropna();lab=lab.reindex(traj.index)
+    traj=a.dropna(subset=['Phase 2','Phase 3']);lab=lab.reindex(traj.index)
     A=traj.loc[lab.eq('high')].to_numpy();B=traj.loc[lab.eq('low')].to_numpy()
-    ans={'phase':phases,'complete_trajectories':[len(A),len(B)],'phase2_vs_phase3':None}
+    ans={'phase':phases,'complete_phase2_phase3_pairs':[len(A),len(B)],'phase2_vs_phase3':None}
     if min(len(A),len(B))<3:return ans
     # Ratio of high/low means in phase 2 vs phase 3, retaining paired chamber covariance.
     def effect(a,b):
@@ -72,6 +72,7 @@ def main():
     candidates=[k for k in d if k.lower().replace('_','').replace('.','').replace(' ','') in {'swc','soilwatercontent','watercontent','soilmoisture','soilwater','swcpercent','swcperc'}]
     endpoints={'plant_biomass':'plant.biomass','plant_feeding_nematodes':'PF_g','basal_respiration':'bas','microbial_biomass':'cmic'}
     if len(candidates)==1:endpoints['soil_water_content']=candidates[0]
+    if 'h2of' in d:endpoints['h2of_source_field_unconfirmed_water_label']='h2of'
     # Ratio of separate endpoint mean responses, not an individual feeding rate.
     result={'source':URL,'sha256':SHA,'water_candidates':candidates,'columns':d.columns.tolist(),'endpoints':{},'relative_feeders_to_biomass':{}}
     for k,c in endpoints.items():
