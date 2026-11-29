@@ -1,0 +1,305 @@
+{
+  "source_doi": "10.6084/m9.figshare.14607882.v1",
+  "figshare_file": 28041726,
+  "source_sha256": "38ffb9b6438e8e0f683c0f1504ff500c59603b641dcf6936e4e29f232bc66e6a",
+  "macro_commit": "db82976f834cc048e76e69e6f621ba11e3ef33e5",
+  "published_dataset": {
+    "records": 1528,
+    "binomials": 1174,
+    "study_strings": 614,
+    "population_codes": 1392,
+    "max_absolute_error_pc": 5.551115123125783e-16
+  },
+  "denominators": {
+    "all": {
+      "candidate": 283,
+      "reference": 3618
+    },
+    "wet_EIV_gt_7": {
+      "candidate": 58,
+      "reference": 305
+    }
+  },
+  "summary": {
+    "source_labels": {
+      "all_exact_binomials": {
+        "candidate": 10,
+        "reference": 75
+      },
+      "all_unstratified": {
+        "strata": 1,
+        "candidates": 10,
+        "references": 75,
+        "mean_difference_candidate_minus_reference": 0.12204702365034814
+      },
+      "all_matched": {
+        "strata": 6,
+        "candidates": 8,
+        "references": 16,
+        "mean_difference_candidate_minus_reference": 0.006007261968867771,
+        "exact_within_stratum_label_permutation": {
+          "assignments": 14400,
+          "as_or_more_extreme": 13972,
+          "two_sided_p": 0.9702777777777778
+        }
+      },
+      "wet_exact_binomials": {
+        "candidate": 2,
+        "reference": 9
+      },
+      "wet_with_accepted_names": {
+        "candidate": 2,
+        "reference": 9
+      },
+      "wet_matched": {
+        "strata": 0,
+        "candidates": 0,
+        "references": 0,
+        "mean_difference_candidate_minus_reference": null
+      },
+      "wet_region_only": {
+        "strata": 0,
+        "candidates": 0,
+        "references": 0,
+        "mean_difference_candidate_minus_reference": null
+      },
+      "wet_matched_labels": [
+        {
+          "id": "6JQ94",
+          "name": "Fritillaria meleagris",
+          "candidate": false,
+          "EIV": 7.6,
+          "mean_pc": 0.966398052991349
+        },
+        {
+          "id": "6JLFV",
+          "name": "Frangula alnus",
+          "candidate": false,
+          "EIV": 7.6,
+          "mean_pc": 1.0
+        },
+        {
+          "id": "746DD",
+          "name": "Narthecium ossifragum",
+          "candidate": false,
+          "EIV": 9.4,
+          "mean_pc": 0.325474410580794
+        },
+        {
+          "id": "3ZSPG",
+          "name": "Menyanthes trifoliata",
+          "candidate": false,
+          "EIV": 9.6,
+          "mean_pc": 0.991
+        },
+        {
+          "id": "7F6VG",
+          "name": "Vaccinium oxycoccos",
+          "candidate": true,
+          "EIV": 8.8,
+          "mean_pc": 0.807692307692308
+        },
+        {
+          "id": "3NPJY",
+          "name": "Hypericum elodes",
+          "candidate": false,
+          "EIV": 9.8,
+          "mean_pc": 0.163224475628752
+        },
+        {
+          "id": "7F6W2",
+          "name": "Vaccinium microcarpum",
+          "candidate": true,
+          "EIV": 8.6,
+          "mean_pc": 0.807692307692308
+        },
+        {
+          "id": "66NRN",
+          "name": "Andromeda polifolia",
+          "candidate": false,
+          "EIV": 8.8,
+          "mean_pc": 0.4242025033815427
+        },
+        {
+          "id": "3FMM8",
+          "name": "Gentiana pneumonanthe",
+          "candidate": false,
+          "EIV": 7.4,
+          "mean_pc": 0.8567285382830625
+        },
+        {
+          "id": "55725",
+          "name": "Tellima grandiflora",
+          "candidate": false,
+          "EIV": 8.0,
+          "mean_pc": 0.910769716420266
+        },
+        {
+          "id": "6DKF9",
+          "name": "Drosera anglica",
+          "candidate": false,
+          "EIV": 9.3,
+          "mean_pc": 0.0467061561103672
+        }
+      ]
+    },
+    "withhold_uncorroborated_label": {
+      "all_exact_binomials": {
+        "candidate": 9,
+        "reference": 75
+      },
+      "all_unstratified": {
+        "strata": 1,
+        "candidates": 9,
+        "references": 75,
+        "mean_difference_candidate_minus_reference": 0.11362865902878783
+      },
+      "all_matched": {
+        "strata": 6,
+        "candidates": 8,
+        "references": 16,
+        "mean_difference_candidate_minus_reference": 0.006007261968867771,
+        "exact_within_stratum_label_permutation": {
+          "assignments": 14400,
+          "as_or_more_extreme": 13972,
+          "two_sided_p": 0.9702777777777778
+        }
+      },
+      "wet_exact_binomials": {
+        "candidate": 1,
+        "reference": 9
+      },
+      "wet_with_accepted_names": {
+        "candidate": 1,
+        "reference": 9
+      },
+      "wet_matched": {
+        "strata": 0,
+        "candidates": 0,
+        "references": 0,
+        "mean_difference_candidate_minus_reference": null
+      },
+      "wet_region_only": {
+        "strata": 0,
+        "candidates": 0,
+        "references": 0,
+        "mean_difference_candidate_minus_reference": null
+      },
+      "wet_matched_labels": [
+        {
+          "id": "6JQ94",
+          "name": "Fritillaria meleagris",
+          "candidate": false,
+          "EIV": 7.6,
+          "mean_pc": 0.966398052991349
+        },
+        {
+          "id": "6JLFV",
+          "name": "Frangula alnus",
+          "candidate": false,
+          "EIV": 7.6,
+          "mean_pc": 1.0
+        },
+        {
+          "id": "746DD",
+          "name": "Narthecium ossifragum",
+          "candidate": false,
+          "EIV": 9.4,
+          "mean_pc": 0.325474410580794
+        },
+        {
+          "id": "3ZSPG",
+          "name": "Menyanthes trifoliata",
+          "candidate": false,
+          "EIV": 9.6,
+          "mean_pc": 0.991
+        },
+        {
+          "id": "7F6VG",
+          "name": "Vaccinium oxycoccos",
+          "candidate": true,
+          "EIV": 8.8,
+          "mean_pc": 0.807692307692308
+        },
+        {
+          "id": "3NPJY",
+          "name": "Hypericum elodes",
+          "candidate": false,
+          "EIV": 9.8,
+          "mean_pc": 0.163224475628752
+        },
+        {
+          "id": "66NRN",
+          "name": "Andromeda polifolia",
+          "candidate": false,
+          "EIV": 8.8,
+          "mean_pc": 0.4242025033815427
+        },
+        {
+          "id": "3FMM8",
+          "name": "Gentiana pneumonanthe",
+          "candidate": false,
+          "EIV": 7.4,
+          "mean_pc": 0.8567285382830625
+        },
+        {
+          "id": "55725",
+          "name": "Tellima grandiflora",
+          "candidate": false,
+          "EIV": 8.0,
+          "mean_pc": 0.910769716420266
+        },
+        {
+          "id": "6DKF9",
+          "name": "Drosera anglica",
+          "candidate": false,
+          "EIV": 9.3,
+          "mean_pc": 0.0467061561103672
+        }
+      ]
+    }
+  },
+  "source_rows_for_wet_candidates": [
+    {
+      "pc.unique.number": "339",
+      "study": "Froborg, Can. J Bot., 1996",
+      "source.dataset": "glopl",
+      "year.study.estimate": "1991",
+      "genus.species": "Vaccinium_microcarpum",
+      "taxon.population.code": "2918",
+      "latitude": "58.950662",
+      "longitude": "17.583941",
+      "open.fs.x": "0.104",
+      "auto.fs.x": "0.02",
+      "pc.comb.r": "0.807692307692308"
+    },
+    {
+      "pc.unique.number": "343",
+      "study": "Froborg, Canadian Journal of Botany, 1996",
+      "source.dataset": "konstanz",
+      "year.study.estimate": "1991",
+      "genus.species": "Vaccinium_oxycoccos",
+      "taxon.population.code": "2923",
+      "latitude": "58.949886",
+      "longitude": "17.584819",
+      "open.fs.x": "0.104",
+      "auto.fs.x": "0.02",
+      "pc.comb.r": "0.807692307692308"
+    },
+    {
+      "pc.unique.number": "344",
+      "study": "Froborg, Canadian Journal of Botany, 1996",
+      "source.dataset": "konstanz",
+      "year.study.estimate": "1991",
+      "genus.species": "Vaccinium_oxycoccos",
+      "taxon.population.code": "2923",
+      "latitude": "58.949886",
+      "longitude": "17.584819",
+      "open.fs.x": "0.104",
+      "auto.fs.x": "0.02",
+      "pc.comb.r": "0.807692307692308"
+    }
+  ],
+  "primary_reference": "10.1139/b96-165",
+  "interpretation": "1 independent source publication for the 3 wet candidate matches in this dataset. Primary paper names V. oxycoccos. Species identity under a modern narrow taxonomy is unresolved. Removing the paper removes all candidate matches. Visitor exclusion assesses baseline reproductive contribution, without a light or time-of-day treatment."
+}

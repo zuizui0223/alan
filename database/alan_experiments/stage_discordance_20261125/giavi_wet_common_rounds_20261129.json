@@ -1,0 +1,388 @@
+{
+  "provenance": {
+    "doi": "10.5281/zenodo.4540407",
+    "paper": "10.1038/s41467-021-22011-8",
+    "sha256_data_Rdata": "fb72e4e8a238371acacfb83e950348d9765eb24f72923802084c8fe5cff7e4bf",
+    "macro_crosswalk": "results/all_species_forest/wet_environment/giavi_diurnal.csv",
+    "macro_crosswalk_git_blob": "b54cadf945edf2eac129d1b45ce9d5edcbda78cf"
+  },
+  "analysis": "For each plant and both arms of a meadow-pair survey round, sum the three recorded insect orders. Retain both species and both arms for joint comparisons. Average within meadow pairs first, then equally across pairs. Floral cover units estimate circles ~5 cm in diameter. Rates divide visits by cover within each arm and round before averaging. Both metrics are descriptive. This is one programme; the deposited data specify round IDs, without calendar dates.",
+  "source_dimensions": {
+    "order_rows": 1884,
+    "sampled_plant_arm_round_cells": 628,
+    "daytime_visits": 2384,
+    "meadows_paired": 6,
+    "survey_rounds_within_meadow_pairs": 37
+  },
+  "plant_coverage": [
+    {
+      "label": "Angelica_sylvestris",
+      "macro_screened": true,
+      "macro_candidate": false,
+      "moisture_EIV": null,
+      "own_paired_rounds": 5,
+      "own_meadow_pairs": 2,
+      "joint_rounds_with_cirsium": 5,
+      "joint_meadow_pairs_with_cirsium": 2
+    },
+    {
+      "label": "Centaurea_sp",
+      "macro_screened": false,
+      "macro_candidate": null,
+      "moisture_EIV": null,
+      "own_paired_rounds": 0,
+      "own_meadow_pairs": 0,
+      "joint_rounds_with_cirsium": 0,
+      "joint_meadow_pairs_with_cirsium": 0
+    },
+    {
+      "label": "Cirsium_oleraceum",
+      "macro_screened": true,
+      "macro_candidate": true,
+      "moisture_EIV": 7.2,
+      "own_paired_rounds": 24,
+      "own_meadow_pairs": 6,
+      "joint_rounds_with_cirsium": 24,
+      "joint_meadow_pairs_with_cirsium": 6
+    },
+    {
+      "label": "Crepis_sp",
+      "macro_screened": false,
+      "macro_candidate": null,
+      "moisture_EIV": null,
+      "own_paired_rounds": 2,
+      "own_meadow_pairs": 2,
+      "joint_rounds_with_cirsium": 2,
+      "joint_meadow_pairs_with_cirsium": 2
+    },
+    {
+      "label": "Daucus_carota",
+      "macro_screened": true,
+      "macro_candidate": false,
+      "moisture_EIV": 4.1,
+      "own_paired_rounds": 4,
+      "own_meadow_pairs": 1,
+      "joint_rounds_with_cirsium": 4,
+      "joint_meadow_pairs_with_cirsium": 1
+    },
+    {
+      "label": "Epilobium_sp",
+      "macro_screened": false,
+      "macro_candidate": null,
+      "moisture_EIV": null,
+      "own_paired_rounds": 13,
+      "own_meadow_pairs": 5,
+      "joint_rounds_with_cirsium": 10,
+      "joint_meadow_pairs_with_cirsium": 5
+    },
+    {
+      "label": "Erigeron_annuus_s.l.",
+      "macro_screened": false,
+      "macro_candidate": null,
+      "moisture_EIV": null,
+      "own_paired_rounds": 4,
+      "own_meadow_pairs": 1,
+      "joint_rounds_with_cirsium": 4,
+      "joint_meadow_pairs_with_cirsium": 1
+    },
+    {
+      "label": "Filipendula_ulmaria",
+      "macro_screened": true,
+      "macro_candidate": false,
+      "moisture_EIV": 7.9,
+      "own_paired_rounds": 3,
+      "own_meadow_pairs": 2,
+      "joint_rounds_with_cirsium": 3,
+      "joint_meadow_pairs_with_cirsium": 2
+    },
+    {
+      "label": "Galium_sp",
+      "macro_screened": false,
+      "macro_candidate": null,
+      "moisture_EIV": null,
+      "own_paired_rounds": 17,
+      "own_meadow_pairs": 5,
+      "joint_rounds_with_cirsium": 11,
+      "joint_meadow_pairs_with_cirsium": 5
+    },
+    {
+      "label": "Geranium_molle",
+      "macro_screened": true,
+      "macro_candidate": false,
+      "moisture_EIV": null,
+      "own_paired_rounds": 0,
+      "own_meadow_pairs": 0,
+      "joint_rounds_with_cirsium": 0,
+      "joint_meadow_pairs_with_cirsium": 0
+    },
+    {
+      "label": "Geranium_sp",
+      "macro_screened": false,
+      "macro_candidate": null,
+      "moisture_EIV": null,
+      "own_paired_rounds": 21,
+      "own_meadow_pairs": 5,
+      "joint_rounds_with_cirsium": 11,
+      "joint_meadow_pairs_with_cirsium": 4
+    },
+    {
+      "label": "Geranium_sylvaticum",
+      "macro_screened": true,
+      "macro_candidate": false,
+      "moisture_EIV": null,
+      "own_paired_rounds": 6,
+      "own_meadow_pairs": 1,
+      "joint_rounds_with_cirsium": 4,
+      "joint_meadow_pairs_with_cirsium": 1
+    },
+    {
+      "label": "Heracleum_sphondylium",
+      "macro_screened": true,
+      "macro_candidate": false,
+      "moisture_EIV": 5.5,
+      "own_paired_rounds": 1,
+      "own_meadow_pairs": 1,
+      "joint_rounds_with_cirsium": 1,
+      "joint_meadow_pairs_with_cirsium": 1
+    },
+    {
+      "label": "Knautia_dipsacifolia",
+      "macro_screened": true,
+      "macro_candidate": false,
+      "moisture_EIV": null,
+      "own_paired_rounds": 11,
+      "own_meadow_pairs": 3,
+      "joint_rounds_with_cirsium": 10,
+      "joint_meadow_pairs_with_cirsium": 3
+    },
+    {
+      "label": "Leontodon_sp",
+      "macro_screened": false,
+      "macro_candidate": null,
+      "moisture_EIV": null,
+      "own_paired_rounds": 7,
+      "own_meadow_pairs": 4,
+      "joint_rounds_with_cirsium": 1,
+      "joint_meadow_pairs_with_cirsium": 1
+    },
+    {
+      "label": "Lotus_corniculatus",
+      "macro_screened": true,
+      "macro_candidate": false,
+      "moisture_EIV": null,
+      "own_paired_rounds": 17,
+      "own_meadow_pairs": 6,
+      "joint_rounds_with_cirsium": 10,
+      "joint_meadow_pairs_with_cirsium": 6
+    },
+    {
+      "label": "Ranunculus_sp",
+      "macro_screened": false,
+      "macro_candidate": null,
+      "moisture_EIV": null,
+      "own_paired_rounds": 9,
+      "own_meadow_pairs": 5,
+      "joint_rounds_with_cirsium": 2,
+      "joint_meadow_pairs_with_cirsium": 1
+    },
+    {
+      "label": "Rubus_sp",
+      "macro_screened": false,
+      "macro_candidate": null,
+      "moisture_EIV": null,
+      "own_paired_rounds": 18,
+      "own_meadow_pairs": 6,
+      "joint_rounds_with_cirsium": 11,
+      "joint_meadow_pairs_with_cirsium": 5
+    },
+    {
+      "label": "Stachys_sp",
+      "macro_screened": false,
+      "macro_candidate": null,
+      "moisture_EIV": null,
+      "own_paired_rounds": 7,
+      "own_meadow_pairs": 3,
+      "joint_rounds_with_cirsium": 5,
+      "joint_meadow_pairs_with_cirsium": 3
+    },
+    {
+      "label": "Trifolium_pratense",
+      "macro_screened": true,
+      "macro_candidate": false,
+      "moisture_EIV": null,
+      "own_paired_rounds": 17,
+      "own_meadow_pairs": 5,
+      "joint_rounds_with_cirsium": 9,
+      "joint_meadow_pairs_with_cirsium": 4
+    },
+    {
+      "label": "Valeriana_officinalis_aggr.",
+      "macro_screened": false,
+      "macro_candidate": null,
+      "moisture_EIV": null,
+      "own_paired_rounds": 7,
+      "own_meadow_pairs": 4,
+      "joint_rounds_with_cirsium": 6,
+      "joint_meadow_pairs_with_cirsium": 3
+    }
+  ],
+  "all_available_per_wet_species": {
+    "Cirsium_oleraceum": {
+      "paired_rounds": 24,
+      "meadow_pairs": 6,
+      "by_arm": {
+        "C": {
+          "mean_visits": 15.863888888888889,
+          "mean_flower_cover_units": 74.96111111111111,
+          "mean_visits_per_cover_unit": 0.3226245352663812
+        },
+        "T": {
+          "mean_visits": 15.549999999999999,
+          "mean_flower_cover_units": 72.22777777777777,
+          "mean_visits_per_cover_unit": 0.17456300644865244
+        }
+      },
+      "mean_lit_minus_dark_log1p_total_visits": -0.7765452130889486,
+      "lit_over_dark_ratio_of_mean_visits": 0.980213622833129,
+      "lit_over_dark_ratio_of_mean_visits_per_cover_unit": 0.5410717021398299
+    },
+    "Filipendula_ulmaria": {
+      "paired_rounds": 3,
+      "meadow_pairs": 2,
+      "by_arm": {
+        "C": {
+          "mean_visits": 23.0,
+          "mean_flower_cover_units": 282.75,
+          "mean_visits_per_cover_unit": 0.10195767195767196
+        },
+        "T": {
+          "mean_visits": 3.25,
+          "mean_flower_cover_units": 24.0,
+          "mean_visits_per_cover_unit": 0.1004201680672269
+        }
+      },
+      "mean_lit_minus_dark_log1p_total_visits": -1.3752104076648777,
+      "lit_over_dark_ratio_of_mean_visits": 0.14130434782608695,
+      "lit_over_dark_ratio_of_mean_visits_per_cover_unit": 0.9849201746085046
+    }
+  },
+  "common_round_observations": [
+    {
+      "meadow_pair": 1,
+      "survey_round": 4,
+      "Cirsium_oleraceum": {
+        "C": {
+          "visits": 34,
+          "cover": 103.0
+        },
+        "T": {
+          "visits": 17,
+          "cover": 155.0
+        }
+      },
+      "Filipendula_ulmaria": {
+        "C": {
+          "visits": 14,
+          "cover": 54.0
+        },
+        "T": {
+          "visits": 0,
+          "cover": 9.0
+        }
+      }
+    },
+    {
+      "meadow_pair": 1,
+      "survey_round": 6,
+      "Cirsium_oleraceum": {
+        "C": {
+          "visits": 31,
+          "cover": 380.0
+        },
+        "T": {
+          "visits": 53,
+          "cover": 230.0
+        }
+      },
+      "Filipendula_ulmaria": {
+        "C": {
+          "visits": 0,
+          "cover": 27.0
+        },
+        "T": {
+          "visits": 1,
+          "cover": 17.0
+        }
+      }
+    },
+    {
+      "meadow_pair": 6,
+      "survey_round": 3,
+      "Cirsium_oleraceum": {
+        "C": {
+          "visits": 0,
+          "cover": 2.0
+        },
+        "T": {
+          "visits": 0,
+          "cover": 2.0
+        }
+      },
+      "Filipendula_ulmaria": {
+        "C": {
+          "visits": 39,
+          "cover": 525.0
+        },
+        "T": {
+          "visits": 6,
+          "cover": 35.0
+        }
+      }
+    }
+  ],
+  "on_common_rounds": {
+    "Cirsium_oleraceum": {
+      "paired_rounds": 3,
+      "meadow_pairs": 2,
+      "by_arm": {
+        "C": {
+          "mean_visits": 16.25,
+          "mean_flower_cover_units": 121.75,
+          "mean_visits_per_cover_unit": 0.10291900868676546
+        },
+        "T": {
+          "mean_visits": 17.5,
+          "mean_flower_cover_units": 97.25,
+          "mean_visits_per_cover_unit": 0.08502805049088359
+        }
+      },
+      "mean_lit_minus_dark_log1p_total_visits": -0.035432039957175254,
+      "lit_over_dark_ratio_of_mean_visits": 1.0769230769230769,
+      "lit_over_dark_ratio_of_mean_visits_per_cover_unit": 0.8261646859587125
+    },
+    "Filipendula_ulmaria": {
+      "paired_rounds": 3,
+      "meadow_pairs": 2,
+      "by_arm": {
+        "C": {
+          "mean_visits": 23.0,
+          "mean_flower_cover_units": 282.75,
+          "mean_visits_per_cover_unit": 0.10195767195767196
+        },
+        "T": {
+          "mean_visits": 3.25,
+          "mean_flower_cover_units": 24.0,
+          "mean_visits_per_cover_unit": 0.1004201680672269
+        }
+      },
+      "mean_lit_minus_dark_log1p_total_visits": -1.3752104076648777,
+      "lit_over_dark_ratio_of_mean_visits": 0.14130434782608695,
+      "lit_over_dark_ratio_of_mean_visits_per_cover_unit": 0.9849201746085046
+    }
+  },
+  "on_common_rounds_candidate_over_reference": {
+    "lit_over_dark_ratio_of_mean_visits": 7.621301775147929,
+    "lit_over_dark_ratio_of_mean_visits_per_cover_unit": 0.8388138523887018
+  },
+  "on_common_rounds_difference_of_mean_log1p_visit_contrasts": 1.3397783677077024
+}
