@@ -1,17 +1,27 @@
 import csv,io,json,hashlib,zipfile,sys
 from pathlib import Path
 import requests
+import time
 import pandas as pd
 url='https://idata.idiv.de/ddm/Data/DownloadZip/3514?version=5513'
 out=Path(sys.argv[1]);out.mkdir(parents=True,exist_ok=True)
 p=Path('/tmp/alan-resurveygermany.zip')
-h=hashlib.sha256();n=0
-with requests.get(url,stream=True,timeout=(20,90)) as r:
-    r.raise_for_status();print('GERMAN_HTTP='+json.dumps({'url':r.url,'type':r.headers.get('Content-Type'),'length':r.headers.get('Content-Length')}),flush=True)
-    with p.open('wb') as f:
-        for chunk in r.iter_content(2**20):
-            n+=len(chunk);assert n<300*2**20
-            h.update(chunk);f.write(chunk)
+errors=[]
+for attempt in range(4):
+    try:
+        h=hashlib.sha256();n=0
+        with requests.get(url,stream=True,timeout=(20,60),headers={'User-Agent':'ALAN vegetation source verification'}) as r:
+            r.raise_for_status();print('GERMAN_HTTP='+json.dumps({'url':r.url,'type':r.headers.get('Content-Type'),'length':r.headers.get('Content-Length')}),flush=True)
+            with p.open('wb') as f:
+                for chunk in r.iter_content(2**20):
+                    n+=len(chunk);assert n<300*2**20
+                    h.update(chunk);f.write(chunk)
+        assert zipfile.is_zipfile(p)
+        break
+    except (requests.RequestException,AssertionError) as e:
+        errors.append(str(e));print('GERMAN_RETRY='+json.dumps({'attempt':attempt+1,'error':str(e)}),flush=True)
+        if attempt==3:raise
+        time.sleep(2**attempt)
 with zipfile.ZipFile(p) as outer:
     nested=[k for k in outer.namelist() if Path(k).name.lower()=='resurveygermany.zip']
     assert len(nested)==1
