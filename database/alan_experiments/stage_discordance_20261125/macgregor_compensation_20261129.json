@@ -1,0 +1,927 @@
+{
+  "sources": {
+    "data_doi": "10.5285/31cc5cec-d33b-4dd6-a932-061ff947e708",
+    "study_doi": "10.1111/gcb.13371",
+    "subsequent_other_site_seed_study_doi": "10.1002/ecs2.2550",
+    "csv_sha256": {
+      "F1_sites.csv": "0584befa8a5068be620ba977f179d55238222ddecab492076ff8864d2238c6e6",
+      "F2_moths.csv": "6a460e3314a51a609523553b04248416aa4494afe411f70d63ab702991cadc11",
+      "F4_pollen.csv": "e205e9d7320ec12e97e4d8bcbd1e31ed03fbde92d03dcf4688f520e595b9735b"
+    },
+    "moisture_roster_sha256": "f50c1d28447ab44f13e19269c1521a1ba0feafa69a081e3c2bc448c26640bac9"
+  },
+  "interpretation": "2014 Oxfordshire observational matched-pair samples. All contrasts are lit minus unlit. Both-arm-capture sensitivity conditions on detecting at least one moth in each arm. The sign test describes paired directions under sign symmetry and is not a randomized lighting test. Published Methods report 46 paired sessions per method. Individual capture data need not identify all zero-capture dates or failed traps. Sensitivity assumes a zero catch on the unrecorded side of a date with a capture on its opposite side. Carriers per captured moth include nonfeeding moths. Morphotypes on proboscides measure transport, not confirmed species-specific deposition or fertilisation. The separate 2015 Yorkshire experiment used potted S. latifolia; days, fields, plants and moths do not link.",
+  "source_counts": {
+    "physical_site_pairs": 20,
+    "captured_moths": 1599,
+    "morphotypes": 28,
+    "pollen_rows": 361,
+    "unique_pollen_ids": 359,
+    "unique_matched_carriers": 358,
+    "paper_reported_carriers": 363,
+    "duplicates_merged": [
+      "C19",
+      "L23"
+    ],
+    "unlinked_rows_excluded": [
+      {
+        "id": "ZZZ",
+        "moth_species": "Autographa gamma",
+        "grains": {
+          "Lamium spp": 5
+        }
+      }
+    ]
+  },
+  "macro": {
+    "species_level_morphotypes": [
+      "Buddleja davidii",
+      "Hedera helix",
+      "Jacobaea vulgaris",
+      "Lonicera periclymenum"
+    ],
+    "matched_species": {
+      "Lonicera periclymenum": {
+        "key": "6QMQP",
+        "candidate": false,
+        "indicator": null
+      },
+      "Silene latifolia": {
+        "key": "4XCGC",
+        "candidate": false,
+        "indicator": null
+      },
+      "Hedera helix": {
+        "key": "6LH6Y",
+        "candidate": false,
+        "indicator": null
+      },
+      "Jacobaea vulgaris": {
+        "key": "3QJJ5",
+        "candidate": false,
+        "indicator": null
+      },
+      "Buddleja davidii": {
+        "key": "NN2L",
+        "candidate": false,
+        "indicator": 5.0
+      }
+    },
+    "silene_genus_roster_size": 26,
+    "silene_genus_candidate_names": [
+      "Silene uniflora"
+    ],
+    "silene_pollen_label": "Silene spp."
+  },
+  "methods": {
+    "Transect": {
+      "sessions_with_at_least_one_capture_in_either_arm": 46,
+      "sessions_with_at_least_one_capture_in_both_arms": 45,
+      "physical_pairs_with_both_arm_support": 20,
+      "single_arm_capture_sessions": [
+        {
+          "site": 12,
+          "date": "30/05/2014",
+          "only_arm_with_captures": "Lit"
+        }
+      ],
+      "sensitivity_missing_arm_as_zero_pair_equal_difference_per_session": {
+        "captured_moths": -2.9,
+        "any_carrier": -0.8666666666666666,
+        "all_grains": -11.141666666666667,
+        "silene_carrier": -0.15,
+        "silene_grains": 0.85
+      },
+      "all_capture_rows_totals": {
+        "Lit": {
+          "captured_moths": 242,
+          "any_carrier": 52,
+          "all_grains": 690,
+          "silene_carrier": 5,
+          "silene_grains": 94
+        },
+        "Unlit": {
+          "captured_moths": 367,
+          "any_carrier": 90,
+          "all_grains": 1177,
+          "silene_carrier": 12,
+          "silene_grains": 36
+        }
+      },
+      "both_arm_capture_sessions_totals": {
+        "Lit": {
+          "captured_moths": 240,
+          "any_carrier": 51,
+          "all_grains": 689,
+          "silene_carrier": 5,
+          "silene_grains": 94
+        },
+        "Unlit": {
+          "captured_moths": 367,
+          "any_carrier": 90,
+          "all_grains": 1177,
+          "silene_carrier": 12,
+          "silene_grains": 36
+        }
+      },
+      "both_arm_pooled_carriers_per_captured_moth": {
+        "Lit": {
+          "silene_carrier": 0.020833333333333332,
+          "any_carrier": 0.2125
+        },
+        "Unlit": {
+          "silene_carrier": 0.0326975476839237,
+          "any_carrier": 0.2452316076294278
+        }
+      },
+      "both_arm_pair_equal_results": {
+        "captured_moths_per_session": {
+          "lit_mean": 5.341666666666667,
+          "unlit_mean": 8.241666666666667,
+          "difference": -2.9,
+          "leave_one_site_out_min_max": [
+            -3.1842105263157894,
+            -2.5789473684210527
+          ],
+          "positive_negative_tied_pairs": [
+            2,
+            17,
+            1
+          ],
+          "two_sided_sign_p_excluding_ties": 0.000728607177734375
+        },
+        "any_carrier_per_session": {
+          "lit_mean": 1.1,
+          "unlit_mean": 2.0,
+          "difference": -0.9,
+          "leave_one_site_out_min_max": [
+            -1.0263157894736843,
+            -0.7894736842105263
+          ],
+          "positive_negative_tied_pairs": [
+            3,
+            15,
+            2
+          ],
+          "two_sided_sign_p_excluding_ties": 0.007537841796875
+        },
+        "all_grains_per_session": {
+          "lit_mean": 14.725,
+          "unlit_mean": 25.94166666666667,
+          "difference": -11.216666666666667,
+          "leave_one_site_out_min_max": [
+            -14.675438596491228,
+            -0.6228070175438597
+          ],
+          "positive_negative_tied_pairs": [
+            6,
+            13,
+            1
+          ],
+          "two_sided_sign_p_excluding_ties": 0.1670684814453125
+        },
+        "silene_carrier_per_session": {
+          "lit_mean": 0.1,
+          "unlit_mean": 0.25,
+          "difference": -0.15,
+          "leave_one_site_out_min_max": [
+            -0.19298245614035087,
+            -0.10526315789473684
+          ],
+          "positive_negative_tied_pairs": [
+            2,
+            7,
+            11
+          ],
+          "two_sided_sign_p_excluding_ties": 0.1796875
+        },
+        "silene_grains_per_session": {
+          "lit_mean": 1.6166666666666667,
+          "unlit_mean": 0.7666666666666667,
+          "difference": 0.85,
+          "leave_one_site_out_min_max": [
+            -0.45614035087719307,
+            1.131578947368421
+          ],
+          "positive_negative_tied_pairs": [
+            3,
+            6,
+            11
+          ],
+          "two_sided_sign_p_excluding_ties": 0.5078125
+        },
+        "silene_carrier_per_captured_moth": {
+          "lit_mean": 0.011547619047619048,
+          "unlit_mean": 0.0280550468050468,
+          "difference": -0.016507427757427758,
+          "leave_one_site_out_min_max": [
+            -0.021762204656941498,
+            -0.011528286528286528
+          ],
+          "positive_negative_tied_pairs": [
+            2,
+            7,
+            11
+          ],
+          "two_sided_sign_p_excluding_ties": 0.1796875
+        },
+        "any_carrier_per_captured_moth": {
+          "lit_mean": 0.22758267195767196,
+          "unlit_mean": 0.2689996305437482,
+          "difference": -0.04141695858607625,
+          "leave_one_site_out_min_max": [
+            -0.07429855289762412,
+            -0.026052938862536394
+          ],
+          "positive_negative_tied_pairs": [
+            8,
+            12,
+            0
+          ],
+          "two_sided_sign_p_excluding_ties": 0.5034446716308594
+        }
+      },
+      "largest_silene_load": {
+        "grains": 80,
+        "moth_reference": "B52",
+        "treatment": "Lit",
+        "site": 22,
+        "date": "17/06/2014",
+        "moth_species": "Diachrysia chrysitis"
+      },
+      "both_arm_silene_grains_after_omitting_largest_load": {
+        "Lit": 14,
+        "Unlit": 36
+      },
+      "site_audit": [
+        {
+          "site": 1,
+          "dates": 3,
+          "silene_carriers_lit_unlit": [
+            0,
+            0
+          ],
+          "silene_grains_lit_unlit": [
+            0,
+            0
+          ]
+        },
+        {
+          "site": 12,
+          "dates": 2,
+          "silene_carriers_lit_unlit": [
+            0,
+            0
+          ],
+          "silene_grains_lit_unlit": [
+            0,
+            0
+          ]
+        },
+        {
+          "site": 17,
+          "dates": 2,
+          "silene_carriers_lit_unlit": [
+            0,
+            0
+          ],
+          "silene_grains_lit_unlit": [
+            0,
+            0
+          ]
+        },
+        {
+          "site": 21,
+          "dates": 2,
+          "silene_carriers_lit_unlit": [
+            0,
+            1
+          ],
+          "silene_grains_lit_unlit": [
+            0,
+            2
+          ]
+        },
+        {
+          "site": 22,
+          "dates": 3,
+          "silene_carriers_lit_unlit": [
+            1,
+            2
+          ],
+          "silene_grains_lit_unlit": [
+            80,
+            3
+          ]
+        },
+        {
+          "site": 29,
+          "dates": 2,
+          "silene_carriers_lit_unlit": [
+            0,
+            0
+          ],
+          "silene_grains_lit_unlit": [
+            0,
+            0
+          ]
+        },
+        {
+          "site": 30,
+          "dates": 2,
+          "silene_carriers_lit_unlit": [
+            0,
+            0
+          ],
+          "silene_grains_lit_unlit": [
+            0,
+            0
+          ]
+        },
+        {
+          "site": 32,
+          "dates": 2,
+          "silene_carriers_lit_unlit": [
+            0,
+            0
+          ],
+          "silene_grains_lit_unlit": [
+            0,
+            0
+          ]
+        },
+        {
+          "site": 38,
+          "dates": 2,
+          "silene_carriers_lit_unlit": [
+            2,
+            1
+          ],
+          "silene_grains_lit_unlit": [
+            6,
+            5
+          ]
+        },
+        {
+          "site": 41,
+          "dates": 3,
+          "silene_carriers_lit_unlit": [
+            2,
+            0
+          ],
+          "silene_grains_lit_unlit": [
+            8,
+            0
+          ]
+        },
+        {
+          "site": 44,
+          "dates": 2,
+          "silene_carriers_lit_unlit": [
+            0,
+            0
+          ],
+          "silene_grains_lit_unlit": [
+            0,
+            0
+          ]
+        },
+        {
+          "site": 55,
+          "dates": 3,
+          "silene_carriers_lit_unlit": [
+            0,
+            2
+          ],
+          "silene_grains_lit_unlit": [
+            0,
+            3
+          ]
+        },
+        {
+          "site": 59,
+          "dates": 2,
+          "silene_carriers_lit_unlit": [
+            0,
+            1
+          ],
+          "silene_grains_lit_unlit": [
+            0,
+            1
+          ]
+        },
+        {
+          "site": 60,
+          "dates": 2,
+          "silene_carriers_lit_unlit": [
+            0,
+            0
+          ],
+          "silene_grains_lit_unlit": [
+            0,
+            0
+          ]
+        },
+        {
+          "site": 61,
+          "dates": 3,
+          "silene_carriers_lit_unlit": [
+            0,
+            2
+          ],
+          "silene_grains_lit_unlit": [
+            0,
+            10
+          ]
+        },
+        {
+          "site": 62,
+          "dates": 2,
+          "silene_carriers_lit_unlit": [
+            0,
+            2
+          ],
+          "silene_grains_lit_unlit": [
+            0,
+            9
+          ]
+        },
+        {
+          "site": 63,
+          "dates": 2,
+          "silene_carriers_lit_unlit": [
+            0,
+            0
+          ],
+          "silene_grains_lit_unlit": [
+            0,
+            0
+          ]
+        },
+        {
+          "site": 64,
+          "dates": 2,
+          "silene_carriers_lit_unlit": [
+            0,
+            1
+          ],
+          "silene_grains_lit_unlit": [
+            0,
+            3
+          ]
+        },
+        {
+          "site": 67,
+          "dates": 2,
+          "silene_carriers_lit_unlit": [
+            0,
+            0
+          ],
+          "silene_grains_lit_unlit": [
+            0,
+            0
+          ]
+        },
+        {
+          "site": 69,
+          "dates": 2,
+          "silene_carriers_lit_unlit": [
+            0,
+            0
+          ],
+          "silene_grains_lit_unlit": [
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    "Trap": {
+      "sessions_with_at_least_one_capture_in_either_arm": 42,
+      "sessions_with_at_least_one_capture_in_both_arms": 40,
+      "physical_pairs_with_both_arm_support": 20,
+      "single_arm_capture_sessions": [
+        {
+          "site": 21,
+          "date": "15/09/2014",
+          "only_arm_with_captures": "Unlit"
+        },
+        {
+          "site": 29,
+          "date": "11/09/2014",
+          "only_arm_with_captures": "Unlit"
+        }
+      ],
+      "sensitivity_missing_arm_as_zero_pair_equal_difference_per_session": {
+        "captured_moths": -2.041666666666667,
+        "any_carrier": -1.2,
+        "all_grains": -227.41666666666666,
+        "silene_carrier": 0.09166666666666667,
+        "silene_grains": 0.7666666666666667
+      },
+      "all_capture_rows_totals": {
+        "Lit": {
+          "captured_moths": 455,
+          "any_carrier": 85,
+          "all_grains": 3305,
+          "silene_carrier": 13,
+          "silene_grains": 48
+        },
+        "Unlit": {
+          "captured_moths": 535,
+          "any_carrier": 131,
+          "all_grains": 12209,
+          "silene_carrier": 9,
+          "silene_grains": 13
+        }
+      },
+      "both_arm_capture_sessions_totals": {
+        "Lit": {
+          "captured_moths": 455,
+          "any_carrier": 85,
+          "all_grains": 3305,
+          "silene_carrier": 13,
+          "silene_grains": 48
+        },
+        "Unlit": {
+          "captured_moths": 529,
+          "any_carrier": 129,
+          "all_grains": 12174,
+          "silene_carrier": 9,
+          "silene_grains": 13
+        }
+      },
+      "both_arm_pooled_carriers_per_captured_moth": {
+        "Lit": {
+          "silene_carrier": 0.02857142857142857,
+          "any_carrier": 0.18681318681318682
+        },
+        "Unlit": {
+          "silene_carrier": 0.017013232514177693,
+          "any_carrier": 0.2438563327032136
+        }
+      },
+      "both_arm_pair_equal_results": {
+        "captured_moths_per_session": {
+          "lit_mean": 12.108333333333333,
+          "unlit_mean": 14.025,
+          "difference": -1.9166666666666667,
+          "leave_one_site_out_min_max": [
+            -3.175438596491228,
+            -0.8070175438596493
+          ],
+          "positive_negative_tied_pairs": [
+            7,
+            12,
+            1
+          ],
+          "two_sided_sign_p_excluding_ties": 0.359283447265625
+        },
+        "any_carrier_per_session": {
+          "lit_mean": 2.025,
+          "unlit_mean": 3.425,
+          "difference": -1.4,
+          "leave_one_site_out_min_max": [
+            -1.631578947368421,
+            -1.0
+          ],
+          "positive_negative_tied_pairs": [
+            4,
+            14,
+            2
+          ],
+          "two_sided_sign_p_excluding_ties": 0.0308837890625
+        },
+        "all_grains_per_session": {
+          "lit_mean": 89.63333333333334,
+          "unlit_mean": 351.6,
+          "difference": -261.96666666666664,
+          "leave_one_site_out_min_max": [
+            -295.4912280701754,
+            -194.7543859649123
+          ],
+          "positive_negative_tied_pairs": [
+            7,
+            12,
+            1
+          ],
+          "two_sided_sign_p_excluding_ties": 0.359283447265625
+        },
+        "silene_carrier_per_session": {
+          "lit_mean": 0.33333333333333337,
+          "unlit_mean": 0.19166666666666668,
+          "difference": 0.14166666666666666,
+          "leave_one_site_out_min_max": [
+            0.09649122807017543,
+            0.20175438596491227
+          ],
+          "positive_negative_tied_pairs": [
+            7,
+            3,
+            10
+          ],
+          "two_sided_sign_p_excluding_ties": 0.34375
+        },
+        "silene_grains_per_session": {
+          "lit_mean": 1.3916666666666666,
+          "unlit_mean": 0.275,
+          "difference": 1.1166666666666667,
+          "leave_one_site_out_min_max": [
+            0.5964912280701754,
+            1.2543859649122806
+          ],
+          "positive_negative_tied_pairs": [
+            8,
+            3,
+            9
+          ],
+          "two_sided_sign_p_excluding_ties": 0.2265625
+        },
+        "silene_carrier_per_captured_moth": {
+          "lit_mean": 0.025397467599479983,
+          "unlit_mean": 0.015665363367569247,
+          "difference": 0.009732104231910734,
+          "leave_one_site_out_min_max": [
+            0.0003758991914849822,
+            0.016022654969819708
+          ],
+          "positive_negative_tied_pairs": [
+            7,
+            4,
+            9
+          ],
+          "two_sided_sign_p_excluding_ties": 0.548828125
+        },
+        "any_carrier_per_captured_moth": {
+          "lit_mean": 0.16442411851564326,
+          "unlit_mean": 0.21569604296900927,
+          "difference": -0.051271924453365994,
+          "leave_one_site_out_min_max": [
+            -0.06633089336398972,
+            -0.040227756734537296
+          ],
+          "positive_negative_tied_pairs": [
+            5,
+            14,
+            1
+          ],
+          "two_sided_sign_p_excluding_ties": 0.063568115234375
+        }
+      },
+      "largest_silene_load": {
+        "grains": 13,
+        "moth_reference": "A42",
+        "treatment": "Lit",
+        "site": 12,
+        "date": "17/06/2014",
+        "moth_species": "Deilephila porcellus"
+      },
+      "both_arm_silene_grains_after_omitting_largest_load": {
+        "Lit": 35,
+        "Unlit": 13
+      },
+      "site_audit": [
+        {
+          "site": 1,
+          "dates": 2,
+          "silene_carriers_lit_unlit": [
+            0,
+            0
+          ],
+          "silene_grains_lit_unlit": [
+            0,
+            0
+          ]
+        },
+        {
+          "site": 12,
+          "dates": 3,
+          "silene_carriers_lit_unlit": [
+            1,
+            0
+          ],
+          "silene_grains_lit_unlit": [
+            13,
+            0
+          ]
+        },
+        {
+          "site": 17,
+          "dates": 1,
+          "silene_carriers_lit_unlit": [
+            0,
+            0
+          ],
+          "silene_grains_lit_unlit": [
+            0,
+            0
+          ]
+        },
+        {
+          "site": 21,
+          "dates": 1,
+          "silene_carriers_lit_unlit": [
+            1,
+            0
+          ],
+          "silene_grains_lit_unlit": [
+            11,
+            0
+          ]
+        },
+        {
+          "site": 22,
+          "dates": 3,
+          "silene_carriers_lit_unlit": [
+            0,
+            1
+          ],
+          "silene_grains_lit_unlit": [
+            0,
+            1
+          ]
+        },
+        {
+          "site": 29,
+          "dates": 1,
+          "silene_carriers_lit_unlit": [
+            1,
+            0
+          ],
+          "silene_grains_lit_unlit": [
+            3,
+            0
+          ]
+        },
+        {
+          "site": 30,
+          "dates": 1,
+          "silene_carriers_lit_unlit": [
+            0,
+            0
+          ],
+          "silene_grains_lit_unlit": [
+            0,
+            0
+          ]
+        },
+        {
+          "site": 32,
+          "dates": 3,
+          "silene_carriers_lit_unlit": [
+            1,
+            3
+          ],
+          "silene_grains_lit_unlit": [
+            1,
+            5
+          ]
+        },
+        {
+          "site": 38,
+          "dates": 2,
+          "silene_carriers_lit_unlit": [
+            1,
+            1
+          ],
+          "silene_grains_lit_unlit": [
+            2,
+            1
+          ]
+        },
+        {
+          "site": 41,
+          "dates": 2,
+          "silene_carriers_lit_unlit": [
+            2,
+            1
+          ],
+          "silene_grains_lit_unlit": [
+            8,
+            2
+          ]
+        },
+        {
+          "site": 44,
+          "dates": 2,
+          "silene_carriers_lit_unlit": [
+            1,
+            0
+          ],
+          "silene_grains_lit_unlit": [
+            1,
+            0
+          ]
+        },
+        {
+          "site": 55,
+          "dates": 2,
+          "silene_carriers_lit_unlit": [
+            0,
+            0
+          ],
+          "silene_grains_lit_unlit": [
+            0,
+            0
+          ]
+        },
+        {
+          "site": 59,
+          "dates": 2,
+          "silene_carriers_lit_unlit": [
+            0,
+            0
+          ],
+          "silene_grains_lit_unlit": [
+            0,
+            0
+          ]
+        },
+        {
+          "site": 60,
+          "dates": 2,
+          "silene_carriers_lit_unlit": [
+            0,
+            0
+          ],
+          "silene_grains_lit_unlit": [
+            0,
+            0
+          ]
+        },
+        {
+          "site": 61,
+          "dates": 2,
+          "silene_carriers_lit_unlit": [
+            1,
+            3
+          ],
+          "silene_grains_lit_unlit": [
+            1,
+            4
+          ]
+        },
+        {
+          "site": 62,
+          "dates": 2,
+          "silene_carriers_lit_unlit": [
+            0,
+            0
+          ],
+          "silene_grains_lit_unlit": [
+            0,
+            0
+          ]
+        },
+        {
+          "site": 63,
+          "dates": 3,
+          "silene_carriers_lit_unlit": [
+            3,
+            0
+          ],
+          "silene_grains_lit_unlit": [
+            5,
+            0
+          ]
+        },
+        {
+          "site": 64,
+          "dates": 2,
+          "silene_carriers_lit_unlit": [
+            0,
+            0
+          ],
+          "silene_grains_lit_unlit": [
+            0,
+            0
+          ]
+        },
+        {
+          "site": 67,
+          "dates": 2,
+          "silene_carriers_lit_unlit": [
+            1,
+            0
+          ],
+          "silene_grains_lit_unlit": [
+            3,
+            0
+          ]
+        },
+        {
+          "site": 69,
+          "dates": 2,
+          "silene_carriers_lit_unlit": [
+            0,
+            0
+          ],
+          "silene_grains_lit_unlit": [
+            0,
+            0
+          ]
+        }
+      ]
+    }
+  }
+}

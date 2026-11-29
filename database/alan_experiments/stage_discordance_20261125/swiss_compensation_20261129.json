@@ -1,0 +1,1085 @@
+{
+  "sources": {
+    "appendix_a": "https://ars.els-cdn.com/content/image/1-s2.0-S1439179124000318-mmc1.docx",
+    "original": "10.1016/j.baae.2024.04.008",
+    "knop_ED2_ED4": "10.1038/nature23288",
+    "later_paper": "10.1038/s41467-021-22011-8",
+    "later_data": "10.5281/zenodo.4540407",
+    "macro": "results/all_species_forest/decline_traits/moisture_evidence.csv.gz",
+    "later_roster": "results/all_species_forest/wet_environment/giavi_diurnal.csv",
+    "roster_commit_prefix": "db82976",
+    "wcvp": "https://sftp.kew.org/pub/data-repositories/WCVP/wcvp.zip",
+    "wcvp_version": "v16 (2026-06-04)",
+    "sha256": {
+      "appendix": "d65aeb6fccae783ae7e824c59efae86ba1525c2b8a4531a7e01f497c1c6885f2",
+      "macro": "f50c1d28447ab44f13e19269c1521a1ba0feafa69a081e3c2bc448c26640bac9",
+      "wcvp": "d32ea2b3a85e489b14e83bcc9eae7274532e1d113753f7be290d4b2dfde573fa",
+      "giavi": "1691b60b459742ad59e0e62044cbefb98d3e0a41d4b9f7dc1498e399e03351d1"
+    }
+  },
+  "measurement": "2014 observations in eight Swiss meadows. Night 22:00-05:59; other hours day. Source flags pooled over meadows, dates and flower visitors; no per-species count, effort, conspecific pollen quantity or stigma deposition in Appendix A Table 2. A missing visit is a non-detection. The 2016 crosswalk describes the selected daytime plant labels and their shared meadow pairs only; correspondence does not link events or individuals.",
+  "selection": "Preserve literal labels. Match exact roster name or uniquely resolved species-level WCVP accepted ID, dropping ambiguous or unranked matches. No spelling correction or genus-to-species assignment. Daytime survey species matched by exact source or roster name. Macro wet group EIV > 7.",
+  "cirsium_knop_sampling_windows_by_year": {
+    "methods": "Knop et al. ED2, eight sites in 2014 with afternoon and early-night sampling; ED4, seven site pairs in 2015 with night sampling only. Counts are mean numbers per site for each sampling regime, not hourly rates or a full-day time budget. The strict subset filters putative pollinators by taxon; neither species-specific deposition nor pollen per visit was measured.",
+    "counts_from_printed_means_and_within_year_ratios": {
+      "all_visitors": {
+        "2014_day": 27.8,
+        "2014_night": 34.9,
+        "2014_night_over_day": 1.2553956834532374,
+        "2015_night_dark": 74.6,
+        "2015_night_lit": 27.2,
+        "2015_night_lit_over_dark": 0.3646112600536193
+      },
+      "author_strict_taxonomic_subset": {
+        "2014_day": 26.5,
+        "2014_night": 26.6,
+        "2014_night_over_day": 1.0037735849056604,
+        "2015_night_dark": 43.7,
+        "2015_night_lit": 13.7,
+        "2015_night_lit_over_dark": 0.3135011441647597
+      }
+    }
+  },
+  "counts_all_source_labels": {
+    "day_and_night": 31,
+    "day_only": 55,
+    "night_only": 4
+  },
+  "day_also_observed_among_source_labels_seen_at_night": 0.8857142857142857,
+  "exact_roster_name_after_ambiguity_check": {
+    "candidate": {
+      "day_and_night": 1,
+      "day_only": 4,
+      "night_only": 1
+    },
+    "reference": {
+      "day_and_night": 25,
+      "day_only": 36,
+      "night_only": 2
+    }
+  },
+  "alias_inclusive_roster_group_counts": {
+    "candidate": {
+      "day_and_night": 1,
+      "day_only": 4,
+      "night_only": 1
+    },
+    "reference": {
+      "day_and_night": 27,
+      "day_only": 36,
+      "night_only": 2
+    }
+  },
+  "alias_inclusive_wet_counts": {
+    "candidate": {
+      "day_and_night": 1,
+      "day_only": 0,
+      "night_only": 0
+    },
+    "reference": {
+      "day_and_night": 2,
+      "day_only": 5,
+      "night_only": 0
+    }
+  },
+  "roster_coverage": {
+    "candidate": {
+      "all": 283,
+      "wet": 58,
+      "matched_missing_moisture": 3
+    },
+    "reference": {
+      "all": 3618,
+      "wet": 305,
+      "matched_missing_moisture": 30
+    }
+  },
+  "wet_rows": [
+    {
+      "source_name": "Carduus personata",
+      "roster_name": "Carduus personata",
+      "macro_id": "R72F",
+      "exact_roster_name": true,
+      "group": "reference",
+      "eiv_moisture": 7.3,
+      "observed_2014": "day_only",
+      "selected_daytime_label_2016": null,
+      "shared_meadow_pairs_2016": null
+    },
+    {
+      "source_name": "Chaerophyllum hirsutum",
+      "roster_name": "Chaerophyllum hirsutum",
+      "macro_id": "5XMJ9",
+      "exact_roster_name": true,
+      "group": "reference",
+      "eiv_moisture": 8.3,
+      "observed_2014": "day_and_night",
+      "selected_daytime_label_2016": null,
+      "shared_meadow_pairs_2016": null
+    },
+    {
+      "source_name": "Cirsium oleraceum",
+      "roster_name": "Cirsium oleraceum",
+      "macro_id": "VJ8V",
+      "exact_roster_name": true,
+      "group": "candidate",
+      "eiv_moisture": 7.2,
+      "observed_2014": "day_and_night",
+      "selected_daytime_label_2016": "Cirsium oleraceum",
+      "shared_meadow_pairs_2016": 6
+    },
+    {
+      "source_name": "Eupatorium cannabinum",
+      "roster_name": "Eupatorium cannabinum",
+      "macro_id": "3CJKF",
+      "exact_roster_name": true,
+      "group": "reference",
+      "eiv_moisture": 7.3,
+      "observed_2014": "day_and_night",
+      "selected_daytime_label_2016": null,
+      "shared_meadow_pairs_2016": null
+    },
+    {
+      "source_name": "Filipendula ulmaria",
+      "roster_name": "Filipendula ulmaria",
+      "macro_id": "6J2MQ",
+      "exact_roster_name": true,
+      "group": "reference",
+      "eiv_moisture": 7.9,
+      "observed_2014": "day_only",
+      "selected_daytime_label_2016": "Filipendula ulmaria",
+      "shared_meadow_pairs_2016": 2
+    },
+    {
+      "source_name": "Geranium palustre",
+      "roster_name": "Geranium palustre",
+      "macro_id": "6KDL7",
+      "exact_roster_name": true,
+      "group": "reference",
+      "eiv_moisture": 7.1,
+      "observed_2014": "day_only",
+      "selected_daytime_label_2016": null,
+      "shared_meadow_pairs_2016": null
+    },
+    {
+      "source_name": "Mentha longifolia",
+      "roster_name": "Mentha longifolia",
+      "macro_id": "8WY2G",
+      "exact_roster_name": true,
+      "group": "reference",
+      "eiv_moisture": 8.0,
+      "observed_2014": "day_only",
+      "selected_daytime_label_2016": null,
+      "shared_meadow_pairs_2016": null
+    },
+    {
+      "source_name": "Symphytum officinale",
+      "roster_name": "Symphytum officinale",
+      "macro_id": "53QG6",
+      "exact_roster_name": true,
+      "group": "reference",
+      "eiv_moisture": 7.2,
+      "observed_2014": "day_only",
+      "selected_daytime_label_2016": null,
+      "shared_meadow_pairs_2016": null
+    }
+  ],
+  "wet_observed_both_2014_with_both_arms_in_2016": [
+    {
+      "source_name": "Cirsium oleraceum",
+      "roster_name": "Cirsium oleraceum",
+      "macro_id": "VJ8V",
+      "exact_roster_name": true,
+      "group": "candidate",
+      "eiv_moisture": 7.2,
+      "observed_2014": "day_and_night",
+      "selected_daytime_label_2016": "Cirsium oleraceum",
+      "shared_meadow_pairs_2016": 6
+    }
+  ],
+  "matched_records": [
+    {
+      "source_name": "Achillea millefolium",
+      "roster_name": "Achillea millefolium",
+      "macro_id": "97H4",
+      "exact_roster_name": true,
+      "group": "reference",
+      "eiv_moisture": null,
+      "observed_2014": "day_and_night",
+      "selected_daytime_label_2016": null,
+      "shared_meadow_pairs_2016": null
+    },
+    {
+      "source_name": "Aegopodium podagraria",
+      "roster_name": "Aegopodium podagraria",
+      "macro_id": "6594Z",
+      "exact_roster_name": true,
+      "group": "reference",
+      "eiv_moisture": 6.0,
+      "observed_2014": "day_and_night",
+      "selected_daytime_label_2016": null,
+      "shared_meadow_pairs_2016": null
+    },
+    {
+      "source_name": "Alliaria petiolata",
+      "roster_name": "Alliaria petiolata",
+      "macro_id": "BTPF",
+      "exact_roster_name": true,
+      "group": "reference",
+      "eiv_moisture": 5.4,
+      "observed_2014": "day_only",
+      "selected_daytime_label_2016": null,
+      "shared_meadow_pairs_2016": null
+    },
+    {
+      "source_name": "Anthriscus sylvestris",
+      "roster_name": "Anthriscus sylvestris",
+      "macro_id": "67HWS",
+      "exact_roster_name": true,
+      "group": "reference",
+      "eiv_moisture": null,
+      "observed_2014": "day_and_night",
+      "selected_daytime_label_2016": null,
+      "shared_meadow_pairs_2016": null
+    },
+    {
+      "source_name": "Anthyllis vulneraria",
+      "roster_name": "Anthyllis vulneraria",
+      "macro_id": "5VK74",
+      "exact_roster_name": true,
+      "group": "reference",
+      "eiv_moisture": 3.8,
+      "observed_2014": "day_and_night",
+      "selected_daytime_label_2016": null,
+      "shared_meadow_pairs_2016": null
+    },
+    {
+      "source_name": "Aquilegia atrata",
+      "roster_name": "Aquilegia atrata",
+      "macro_id": "FZP2",
+      "exact_roster_name": true,
+      "group": "reference",
+      "eiv_moisture": 4.0,
+      "observed_2014": "day_only",
+      "selected_daytime_label_2016": null,
+      "shared_meadow_pairs_2016": null
+    },
+    {
+      "source_name": "Arctium minus",
+      "roster_name": "Arctium minus",
+      "macro_id": "5W3Q6",
+      "exact_roster_name": true,
+      "group": "reference",
+      "eiv_moisture": null,
+      "observed_2014": "day_only",
+      "selected_daytime_label_2016": null,
+      "shared_meadow_pairs_2016": null
+    },
+    {
+      "source_name": "Aruncus dioicus",
+      "roster_name": "Aruncus dioicus",
+      "macro_id": "683V9",
+      "exact_roster_name": true,
+      "group": "reference",
+      "eiv_moisture": 6.2,
+      "observed_2014": "day_and_night",
+      "selected_daytime_label_2016": null,
+      "shared_meadow_pairs_2016": null
+    },
+    {
+      "source_name": "Campanula trachelium",
+      "roster_name": "Campanula trachelium",
+      "macro_id": "QC4G",
+      "exact_roster_name": true,
+      "group": "reference",
+      "eiv_moisture": 5.5,
+      "observed_2014": "day_only",
+      "selected_daytime_label_2016": null,
+      "shared_meadow_pairs_2016": null
+    },
+    {
+      "source_name": "Carduus personata",
+      "roster_name": "Carduus personata",
+      "macro_id": "R72F",
+      "exact_roster_name": true,
+      "group": "reference",
+      "eiv_moisture": 7.3,
+      "observed_2014": "day_only",
+      "selected_daytime_label_2016": null,
+      "shared_meadow_pairs_2016": null
+    },
+    {
+      "source_name": "Chaerophyllum hirsutum",
+      "roster_name": "Chaerophyllum hirsutum",
+      "macro_id": "5XMJ9",
+      "exact_roster_name": true,
+      "group": "reference",
+      "eiv_moisture": 8.3,
+      "observed_2014": "day_and_night",
+      "selected_daytime_label_2016": null,
+      "shared_meadow_pairs_2016": null
+    },
+    {
+      "source_name": "Circaea lutetiana",
+      "roster_name": "Circaea lutetiana",
+      "macro_id": "VFR9",
+      "exact_roster_name": true,
+      "group": "reference",
+      "eiv_moisture": null,
+      "observed_2014": "day_only",
+      "selected_daytime_label_2016": null,
+      "shared_meadow_pairs_2016": null
+    },
+    {
+      "source_name": "Cirsium arvense",
+      "roster_name": "Cirsium arvense",
+      "macro_id": "VHPB",
+      "exact_roster_name": true,
+      "group": "reference",
+      "eiv_moisture": null,
+      "observed_2014": "day_and_night",
+      "selected_daytime_label_2016": null,
+      "shared_meadow_pairs_2016": null
+    },
+    {
+      "source_name": "Cirsium oleraceum",
+      "roster_name": "Cirsium oleraceum",
+      "macro_id": "VJ8V",
+      "exact_roster_name": true,
+      "group": "candidate",
+      "eiv_moisture": 7.2,
+      "observed_2014": "day_and_night",
+      "selected_daytime_label_2016": "Cirsium oleraceum",
+      "shared_meadow_pairs_2016": 6
+    },
+    {
+      "source_name": "Cirsium vulgare",
+      "roster_name": "Cirsium vulgare",
+      "macro_id": "VJJT",
+      "exact_roster_name": true,
+      "group": "reference",
+      "eiv_moisture": null,
+      "observed_2014": "day_and_night",
+      "selected_daytime_label_2016": null,
+      "shared_meadow_pairs_2016": null
+    },
+    {
+      "source_name": "Crepis pyrenaica",
+      "roster_name": "Crepis pyrenaica",
+      "macro_id": "6BFK2",
+      "exact_roster_name": true,
+      "group": "reference",
+      "eiv_moisture": 5.5,
+      "observed_2014": "day_only",
+      "selected_daytime_label_2016": null,
+      "shared_meadow_pairs_2016": null
+    },
+    {
+      "source_name": "Daucus carota",
+      "roster_name": "Daucus carota",
+      "macro_id": "6CFRZ",
+      "exact_roster_name": true,
+      "group": "reference",
+      "eiv_moisture": 4.1,
+      "observed_2014": "day_and_night",
+      "selected_daytime_label_2016": "Daucus carota",
+      "shared_meadow_pairs_2016": 1
+    },
+    {
+      "source_name": "Epilobium angustifolium",
+      "roster_name": "Chamaenerion angustifolium",
+      "macro_id": "7NFK8",
+      "exact_roster_name": false,
+      "group": "reference",
+      "eiv_moisture": null,
+      "observed_2014": "day_and_night",
+      "selected_daytime_label_2016": null,
+      "shared_meadow_pairs_2016": null
+    },
+    {
+      "source_name": "Erigeron annuus",
+      "roster_name": "Erigeron annuus",
+      "macro_id": "6GNJG",
+      "exact_roster_name": true,
+      "group": "reference",
+      "eiv_moisture": 6.0,
+      "observed_2014": "day_and_night",
+      "selected_daytime_label_2016": null,
+      "shared_meadow_pairs_2016": null
+    },
+    {
+      "source_name": "Eupatorium cannabinum",
+      "roster_name": "Eupatorium cannabinum",
+      "macro_id": "3CJKF",
+      "exact_roster_name": true,
+      "group": "reference",
+      "eiv_moisture": 7.3,
+      "observed_2014": "day_and_night",
+      "selected_daytime_label_2016": null,
+      "shared_meadow_pairs_2016": null
+    },
+    {
+      "source_name": "Filipendula ulmaria",
+      "roster_name": "Filipendula ulmaria",
+      "macro_id": "6J2MQ",
+      "exact_roster_name": true,
+      "group": "reference",
+      "eiv_moisture": 7.9,
+      "observed_2014": "day_only",
+      "selected_daytime_label_2016": "Filipendula ulmaria",
+      "shared_meadow_pairs_2016": 2
+    },
+    {
+      "source_name": "Galium album",
+      "roster_name": "Galium album",
+      "macro_id": "6JVJQ",
+      "exact_roster_name": true,
+      "group": "reference",
+      "eiv_moisture": null,
+      "observed_2014": "day_and_night",
+      "selected_daytime_label_2016": null,
+      "shared_meadow_pairs_2016": null
+    },
+    {
+      "source_name": "Galium odoratum",
+      "roster_name": "Galium odoratum",
+      "macro_id": "3F66X",
+      "exact_roster_name": true,
+      "group": "reference",
+      "eiv_moisture": 5.4,
+      "observed_2014": "day_only",
+      "selected_daytime_label_2016": null,
+      "shared_meadow_pairs_2016": null
+    },
+    {
+      "source_name": "Galium sylvaticum",
+      "roster_name": "Galium sylvaticum",
+      "macro_id": "3F6KH",
+      "exact_roster_name": true,
+      "group": "reference",
+      "eiv_moisture": null,
+      "observed_2014": "day_and_night",
+      "selected_daytime_label_2016": null,
+      "shared_meadow_pairs_2016": null
+    },
+    {
+      "source_name": "Galium verum",
+      "roster_name": "Galium verum",
+      "macro_id": "3F6PX",
+      "exact_roster_name": true,
+      "group": "reference",
+      "eiv_moisture": null,
+      "observed_2014": "day_and_night",
+      "selected_daytime_label_2016": null,
+      "shared_meadow_pairs_2016": null
+    },
+    {
+      "source_name": "Geranium molle",
+      "roster_name": "Geranium molle",
+      "macro_id": "6KDH8",
+      "exact_roster_name": true,
+      "group": "reference",
+      "eiv_moisture": null,
+      "observed_2014": "day_only",
+      "selected_daytime_label_2016": "Geranium molle",
+      "shared_meadow_pairs_2016": 1
+    },
+    {
+      "source_name": "Geranium palustre",
+      "roster_name": "Geranium palustre",
+      "macro_id": "6KDL7",
+      "exact_roster_name": true,
+      "group": "reference",
+      "eiv_moisture": 7.1,
+      "observed_2014": "day_only",
+      "selected_daytime_label_2016": null,
+      "shared_meadow_pairs_2016": null
+    },
+    {
+      "source_name": "Geranium pyrenaicum",
+      "roster_name": "Geranium pyrenaicum",
+      "macro_id": "3FV3V",
+      "exact_roster_name": true,
+      "group": "reference",
+      "eiv_moisture": null,
+      "observed_2014": "day_only",
+      "selected_daytime_label_2016": null,
+      "shared_meadow_pairs_2016": null
+    },
+    {
+      "source_name": "Geranium robertianum",
+      "roster_name": "Geranium robertianum",
+      "macro_id": "3FV57",
+      "exact_roster_name": true,
+      "group": "reference",
+      "eiv_moisture": 5.5,
+      "observed_2014": "day_only",
+      "selected_daytime_label_2016": null,
+      "shared_meadow_pairs_2016": null
+    },
+    {
+      "source_name": "Geranium sylvaticum",
+      "roster_name": "Geranium sylvaticum",
+      "macro_id": "3FV8Q",
+      "exact_roster_name": true,
+      "group": "reference",
+      "eiv_moisture": null,
+      "observed_2014": "day_and_night",
+      "selected_daytime_label_2016": "Geranium sylvaticum",
+      "shared_meadow_pairs_2016": 1
+    },
+    {
+      "source_name": "Geum urbanum",
+      "roster_name": "Geum urbanum",
+      "macro_id": "6KFWB",
+      "exact_roster_name": true,
+      "group": "reference",
+      "eiv_moisture": 5.7,
+      "observed_2014": "day_only",
+      "selected_daytime_label_2016": null,
+      "shared_meadow_pairs_2016": null
+    },
+    {
+      "source_name": "Glechoma hederacea",
+      "roster_name": "Glechoma hederacea",
+      "macro_id": "3G6WF",
+      "exact_roster_name": true,
+      "group": "reference",
+      "eiv_moisture": 5.9,
+      "observed_2014": "day_only",
+      "selected_daytime_label_2016": null,
+      "shared_meadow_pairs_2016": null
+    },
+    {
+      "source_name": "Helianthemum nummularium",
+      "roster_name": "Helianthemum nummularium",
+      "macro_id": "6LHN7",
+      "exact_roster_name": true,
+      "group": "candidate",
+      "eiv_moisture": null,
+      "observed_2014": "day_only",
+      "selected_daytime_label_2016": null,
+      "shared_meadow_pairs_2016": null
+    },
+    {
+      "source_name": "Heracleum sphondylium",
+      "roster_name": "Heracleum sphondylium",
+      "macro_id": "3KXGQ",
+      "exact_roster_name": true,
+      "group": "reference",
+      "eiv_moisture": 5.5,
+      "observed_2014": "day_and_night",
+      "selected_daytime_label_2016": "Heracleum sphondylium",
+      "shared_meadow_pairs_2016": 1
+    },
+    {
+      "source_name": "Hypericum perforatum",
+      "roster_name": "Hypericum perforatum",
+      "macro_id": "3NPZ3",
+      "exact_roster_name": true,
+      "group": "reference",
+      "eiv_moisture": 3.9,
+      "observed_2014": "day_and_night",
+      "selected_daytime_label_2016": null,
+      "shared_meadow_pairs_2016": null
+    },
+    {
+      "source_name": "Hypochaeris radicata",
+      "roster_name": "Hypochaeris radicata",
+      "macro_id": "3NTPS",
+      "exact_roster_name": true,
+      "group": "reference",
+      "eiv_moisture": null,
+      "observed_2014": "day_only",
+      "selected_daytime_label_2016": null,
+      "shared_meadow_pairs_2016": null
+    },
+    {
+      "source_name": "Impatiens parviflora",
+      "roster_name": "Impatiens parviflora",
+      "macro_id": "3PK9K",
+      "exact_roster_name": true,
+      "group": "reference",
+      "eiv_moisture": 5.4,
+      "observed_2014": "day_only",
+      "selected_daytime_label_2016": null,
+      "shared_meadow_pairs_2016": null
+    },
+    {
+      "source_name": "Lamium album",
+      "roster_name": "Lamium album",
+      "macro_id": "3S28Q",
+      "exact_roster_name": true,
+      "group": "reference",
+      "eiv_moisture": null,
+      "observed_2014": "day_only",
+      "selected_daytime_label_2016": null,
+      "shared_meadow_pairs_2016": null
+    },
+    {
+      "source_name": "Lamium maculatum",
+      "roster_name": "Lamium maculatum",
+      "macro_id": "6NVWM",
+      "exact_roster_name": true,
+      "group": "reference",
+      "eiv_moisture": 5.8,
+      "observed_2014": "day_only",
+      "selected_daytime_label_2016": null,
+      "shared_meadow_pairs_2016": null
+    },
+    {
+      "source_name": "Lamium purpureum",
+      "roster_name": "Lamium purpureum",
+      "macro_id": "3S2DF",
+      "exact_roster_name": true,
+      "group": "candidate",
+      "eiv_moisture": null,
+      "observed_2014": "day_only",
+      "selected_daytime_label_2016": null,
+      "shared_meadow_pairs_2016": null
+    },
+    {
+      "source_name": "Lapsana communis",
+      "roster_name": "Lapsana communis",
+      "macro_id": "6NY5X",
+      "exact_roster_name": true,
+      "group": "reference",
+      "eiv_moisture": null,
+      "observed_2014": "day_only",
+      "selected_daytime_label_2016": null,
+      "shared_meadow_pairs_2016": null
+    },
+    {
+      "source_name": "Leontodon hispidus",
+      "roster_name": "Leontodon hispidus",
+      "macro_id": "6P8JN",
+      "exact_roster_name": true,
+      "group": "reference",
+      "eiv_moisture": null,
+      "observed_2014": "day_only",
+      "selected_daytime_label_2016": null,
+      "shared_meadow_pairs_2016": null
+    },
+    {
+      "source_name": "Leucanthemum vulgare",
+      "roster_name": "Leucanthemum vulgare",
+      "macro_id": "723WW",
+      "exact_roster_name": true,
+      "group": "candidate",
+      "eiv_moisture": null,
+      "observed_2014": "day_only",
+      "selected_daytime_label_2016": null,
+      "shared_meadow_pairs_2016": null
+    },
+    {
+      "source_name": "Lotus corniculatus",
+      "roster_name": "Lotus corniculatus",
+      "macro_id": "3W7ZK",
+      "exact_roster_name": true,
+      "group": "reference",
+      "eiv_moisture": null,
+      "observed_2014": "day_and_night",
+      "selected_daytime_label_2016": "Lotus corniculatus",
+      "shared_meadow_pairs_2016": 6
+    },
+    {
+      "source_name": "Matricaria discoidea",
+      "roster_name": "Matricaria discoidea",
+      "macro_id": "736RP",
+      "exact_roster_name": true,
+      "group": "reference",
+      "eiv_moisture": 5.1,
+      "observed_2014": "day_only",
+      "selected_daytime_label_2016": null,
+      "shared_meadow_pairs_2016": null
+    },
+    {
+      "source_name": "Medicago lupulina",
+      "roster_name": "Medicago lupulina",
+      "macro_id": "3YNM2",
+      "exact_roster_name": true,
+      "group": "reference",
+      "eiv_moisture": 4.1,
+      "observed_2014": "day_only",
+      "selected_daytime_label_2016": null,
+      "shared_meadow_pairs_2016": null
+    },
+    {
+      "source_name": "Mentha longifolia",
+      "roster_name": "Mentha longifolia",
+      "macro_id": "8WY2G",
+      "exact_roster_name": true,
+      "group": "reference",
+      "eiv_moisture": 8.0,
+      "observed_2014": "day_only",
+      "selected_daytime_label_2016": null,
+      "shared_meadow_pairs_2016": null
+    },
+    {
+      "source_name": "Myosotis scorpioides",
+      "roster_name": "Myosotis scorpioides",
+      "macro_id": "4564N",
+      "exact_roster_name": true,
+      "group": "reference",
+      "eiv_moisture": null,
+      "observed_2014": "day_only",
+      "selected_daytime_label_2016": null,
+      "shared_meadow_pairs_2016": null
+    },
+    {
+      "source_name": "Polygonum bistorta",
+      "roster_name": "Bistorta officinalis",
+      "macro_id": "LX6F",
+      "exact_roster_name": false,
+      "group": "reference",
+      "eiv_moisture": 7.0,
+      "observed_2014": "day_and_night",
+      "selected_daytime_label_2016": null,
+      "shared_meadow_pairs_2016": null
+    },
+    {
+      "source_name": "Potentilla erecta",
+      "roster_name": "Potentilla erecta",
+      "macro_id": "6VVPW",
+      "exact_roster_name": true,
+      "group": "reference",
+      "eiv_moisture": null,
+      "observed_2014": "day_only",
+      "selected_daytime_label_2016": null,
+      "shared_meadow_pairs_2016": null
+    },
+    {
+      "source_name": "Ranunculus acris",
+      "roster_name": "Ranunculus acris",
+      "macro_id": "4RFJN",
+      "exact_roster_name": true,
+      "group": "reference",
+      "eiv_moisture": null,
+      "observed_2014": "day_and_night",
+      "selected_daytime_label_2016": null,
+      "shared_meadow_pairs_2016": null
+    },
+    {
+      "source_name": "Rorippa sylvestris",
+      "roster_name": "Rorippa sylvestris",
+      "macro_id": "4TCRZ",
+      "exact_roster_name": true,
+      "group": "reference",
+      "eiv_moisture": null,
+      "observed_2014": "day_only",
+      "selected_daytime_label_2016": null,
+      "shared_meadow_pairs_2016": null
+    },
+    {
+      "source_name": "Rumex acetosa",
+      "roster_name": "Rumex acetosa",
+      "macro_id": "4TPGJ",
+      "exact_roster_name": true,
+      "group": "reference",
+      "eiv_moisture": null,
+      "observed_2014": "night_only",
+      "selected_daytime_label_2016": null,
+      "shared_meadow_pairs_2016": null
+    },
+    {
+      "source_name": "Salvia glutinosa",
+      "roster_name": "Salvia glutinosa",
+      "macro_id": "6XGY5",
+      "exact_roster_name": true,
+      "group": "reference",
+      "eiv_moisture": 6.1,
+      "observed_2014": "day_only",
+      "selected_daytime_label_2016": null,
+      "shared_meadow_pairs_2016": null
+    },
+    {
+      "source_name": "Salvia pratensis",
+      "roster_name": "Salvia pratensis",
+      "macro_id": "79H3H",
+      "exact_roster_name": true,
+      "group": "reference",
+      "eiv_moisture": 3.4,
+      "observed_2014": "day_only",
+      "selected_daytime_label_2016": null,
+      "shared_meadow_pairs_2016": null
+    },
+    {
+      "source_name": "Silene dioica",
+      "roster_name": "Silene dioica",
+      "macro_id": "4XC2G",
+      "exact_roster_name": true,
+      "group": "reference",
+      "eiv_moisture": null,
+      "observed_2014": "night_only",
+      "selected_daytime_label_2016": null,
+      "shared_meadow_pairs_2016": null
+    },
+    {
+      "source_name": "Silene vulgaris",
+      "roster_name": "Silene vulgaris",
+      "macro_id": "4XDFW",
+      "exact_roster_name": true,
+      "group": "reference",
+      "eiv_moisture": 4.1,
+      "observed_2014": "day_and_night",
+      "selected_daytime_label_2016": null,
+      "shared_meadow_pairs_2016": null
+    },
+    {
+      "source_name": "Stachys sylvatica",
+      "roster_name": "Stachys sylvatica",
+      "macro_id": "4ZFZC",
+      "exact_roster_name": true,
+      "group": "reference",
+      "eiv_moisture": 7.0,
+      "observed_2014": "day_only",
+      "selected_daytime_label_2016": null,
+      "shared_meadow_pairs_2016": null
+    },
+    {
+      "source_name": "Symphoricarpos albus",
+      "roster_name": "Symphoricarpos albus",
+      "macro_id": "99TB4",
+      "exact_roster_name": true,
+      "group": "reference",
+      "eiv_moisture": 5.3,
+      "observed_2014": "day_and_night",
+      "selected_daytime_label_2016": null,
+      "shared_meadow_pairs_2016": null
+    },
+    {
+      "source_name": "Symphytum officinale",
+      "roster_name": "Symphytum officinale",
+      "macro_id": "53QG6",
+      "exact_roster_name": true,
+      "group": "reference",
+      "eiv_moisture": 7.2,
+      "observed_2014": "day_only",
+      "selected_daytime_label_2016": null,
+      "shared_meadow_pairs_2016": null
+    },
+    {
+      "source_name": "Syringa vulgaris",
+      "roster_name": "Syringa vulgaris",
+      "macro_id": "542H2",
+      "exact_roster_name": true,
+      "group": "reference",
+      "eiv_moisture": 4.9,
+      "observed_2014": "day_and_night",
+      "selected_daytime_label_2016": null,
+      "shared_meadow_pairs_2016": null
+    },
+    {
+      "source_name": "Taraxacum officinale",
+      "roster_name": "Taraxacum officinale",
+      "macro_id": "54VX8",
+      "exact_roster_name": true,
+      "group": "reference",
+      "eiv_moisture": 5.1,
+      "observed_2014": "day_only",
+      "selected_daytime_label_2016": null,
+      "shared_meadow_pairs_2016": null
+    },
+    {
+      "source_name": "Thymus serpyllum",
+      "roster_name": "Thymus serpyllum",
+      "macro_id": "56RDY",
+      "exact_roster_name": true,
+      "group": "reference",
+      "eiv_moisture": 2.8,
+      "observed_2014": "day_only",
+      "selected_daytime_label_2016": null,
+      "shared_meadow_pairs_2016": null
+    },
+    {
+      "source_name": "Trifolium montanum",
+      "roster_name": "Trifolium montanum",
+      "macro_id": "58PYX",
+      "exact_roster_name": true,
+      "group": "candidate",
+      "eiv_moisture": 3.3,
+      "observed_2014": "night_only",
+      "selected_daytime_label_2016": null,
+      "shared_meadow_pairs_2016": null
+    },
+    {
+      "source_name": "Trifolium pratense",
+      "roster_name": "Trifolium pratense",
+      "macro_id": "58Q42",
+      "exact_roster_name": true,
+      "group": "reference",
+      "eiv_moisture": null,
+      "observed_2014": "day_and_night",
+      "selected_daytime_label_2016": "Trifolium pratense",
+      "shared_meadow_pairs_2016": 5
+    },
+    {
+      "source_name": "Trifolium repens",
+      "roster_name": "Trifolium repens",
+      "macro_id": "58Q4Y",
+      "exact_roster_name": true,
+      "group": "reference",
+      "eiv_moisture": null,
+      "observed_2014": "day_and_night",
+      "selected_daytime_label_2016": null,
+      "shared_meadow_pairs_2016": null
+    },
+    {
+      "source_name": "Valeriana officinalis",
+      "roster_name": "Valeriana officinalis",
+      "macro_id": "7FCMV",
+      "exact_roster_name": true,
+      "group": "reference",
+      "eiv_moisture": null,
+      "observed_2014": "day_and_night",
+      "selected_daytime_label_2016": null,
+      "shared_meadow_pairs_2016": null
+    },
+    {
+      "source_name": "Veronica chamaedrys",
+      "roster_name": "Veronica chamaedrys",
+      "macro_id": "5B6L3",
+      "exact_roster_name": true,
+      "group": "reference",
+      "eiv_moisture": null,
+      "observed_2014": "day_only",
+      "selected_daytime_label_2016": null,
+      "shared_meadow_pairs_2016": null
+    },
+    {
+      "source_name": "Vicia cracca",
+      "roster_name": "Vicia cracca",
+      "macro_id": "5BCMF",
+      "exact_roster_name": true,
+      "group": "reference",
+      "eiv_moisture": null,
+      "observed_2014": "day_only",
+      "selected_daytime_label_2016": null,
+      "shared_meadow_pairs_2016": null
+    },
+    {
+      "source_name": "Vicia lutea",
+      "roster_name": "Vicia lutea",
+      "macro_id": "5BCS7",
+      "exact_roster_name": true,
+      "group": "reference",
+      "eiv_moisture": null,
+      "observed_2014": "day_only",
+      "selected_daytime_label_2016": null,
+      "shared_meadow_pairs_2016": null
+    },
+    {
+      "source_name": "Vicia sepium",
+      "roster_name": "Vicia sepium",
+      "macro_id": "5BCWQ",
+      "exact_roster_name": true,
+      "group": "candidate",
+      "eiv_moisture": 5.0,
+      "observed_2014": "day_only",
+      "selected_daytime_label_2016": null,
+      "shared_meadow_pairs_2016": null
+    }
+  ],
+  "unmatched_source_labels": [
+    {
+      "source": "Apiaceae unid.",
+      "observed_2014": "day_only",
+      "possible_roster_ids": []
+    },
+    {
+      "source": "Asteraceae unid.",
+      "observed_2014": "day_only",
+      "possible_roster_ids": []
+    },
+    {
+      "source": "Campanula sp",
+      "observed_2014": "day_only",
+      "possible_roster_ids": []
+    },
+    {
+      "source": "Centaurea sp",
+      "observed_2014": "day_and_night",
+      "possible_roster_ids": []
+    },
+    {
+      "source": "Crepis sp",
+      "observed_2014": "day_only",
+      "possible_roster_ids": []
+    },
+    {
+      "source": "Eupatorium sp",
+      "observed_2014": "day_only",
+      "possible_roster_ids": []
+    },
+    {
+      "source": "Geranium sp",
+      "observed_2014": "day_only",
+      "possible_roster_ids": []
+    },
+    {
+      "source": "Heracleum sp",
+      "observed_2014": "day_only",
+      "possible_roster_ids": []
+    },
+    {
+      "source": "Hieracium sp",
+      "observed_2014": "day_only",
+      "possible_roster_ids": []
+    },
+    {
+      "source": "Leontodon sp",
+      "observed_2014": "day_only",
+      "possible_roster_ids": []
+    },
+    {
+      "source": "Leucantum vulgare",
+      "observed_2014": "day_only",
+      "possible_roster_ids": []
+    },
+    {
+      "source": "Oenothera biennis",
+      "observed_2014": "day_only",
+      "possible_roster_ids": [
+        "48XQP",
+        "48XRR",
+        "48Y6K",
+        "74K2K"
+      ]
+    },
+    {
+      "source": "Rubus sp",
+      "observed_2014": "day_only",
+      "possible_roster_ids": []
+    },
+    {
+      "source": "Senecio jacobaea",
+      "observed_2014": "day_only",
+      "possible_roster_ids": []
+    },
+    {
+      "source": "Silene sp",
+      "observed_2014": "day_only",
+      "possible_roster_ids": []
+    },
+    {
+      "source": "Stachys alpina",
+      "observed_2014": "day_and_night",
+      "possible_roster_ids": []
+    },
+    {
+      "source": "Taraxacum sp",
+      "observed_2014": "day_only",
+      "possible_roster_ids": []
+    },
+    {
+      "source": "Urtica doica",
+      "observed_2014": "night_only",
+      "possible_roster_ids": []
+    },
+    {
+      "source": "Verbascum sp",
+      "observed_2014": "day_and_night",
+      "possible_roster_ids": []
+    }
+  ]
+}

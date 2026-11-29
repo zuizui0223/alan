@@ -1,0 +1,1514 @@
+{
+  "companion_audit": {
+    "data_doi": "10.3389/fpls.2024.1464970.s005",
+    "paper": "10.3389/fpls.2024.1464970",
+    "file": "Table1.xlsx",
+    "sha256": "ee10fd434f24967dc4f63fe00d8e7901efe10e9e4deaab98fac8975be1d58de1",
+    "same_field_programme": true,
+    "plant_labels_differing_by_inventory_number": [
+      {
+        "id": 8,
+        "main": "Clinopodium repens",
+        "companion": "Clinopodium chinense",
+        "night_flags": [
+          "yes",
+          "yes"
+        ]
+      },
+      {
+        "id": 10,
+        "main": "Spiraea japonica var.acuminata",
+        "companion": "Spiraea japonica",
+        "night_flags": [
+          "yes",
+          "yes"
+        ]
+      },
+      {
+        "id": 15,
+        "main": "Coreopsis lanceolata",
+        "companion": "Coreopsis basalis",
+        "night_flags": [
+          "no",
+          "no"
+        ]
+      },
+      {
+        "id": 16,
+        "main": "Bupleurum longicaule var.franchetii",
+        "companion": "Bupleurum longicaule",
+        "night_flags": [
+          "no",
+          "no"
+        ]
+      },
+      {
+        "id": 19,
+        "main": "Ligusticum sinense",
+        "companion": "Nothosmyrnium japonicum",
+        "night_flags": [
+          "no",
+          "no"
+        ]
+      },
+      {
+        "id": 24,
+        "main": "Picris hieracioides subsp. japonica",
+        "companion": "Picris hieracioides",
+        "night_flags": [
+          "no",
+          "no"
+        ]
+      },
+      {
+        "id": 27,
+        "main": "Taraxacum abbreviatulum",
+        "companion": "Taraxacum mongolicum",
+        "night_flags": [
+          "no",
+          "no"
+        ]
+      },
+      {
+        "id": 30,
+        "main": "Lespedeza thunbergii",
+        "companion": "Lespedeza thunbergii subsp. formosa",
+        "night_flags": [
+          "no",
+          "no"
+        ]
+      },
+      {
+        "id": 32,
+        "main": "Ligularia fischeri",
+        "companion": "Ligularia veitchiana",
+        "night_flags": [
+          "no",
+          "no"
+        ]
+      }
+    ],
+    "companion_focal_matrix_labels": {
+      "Vd matrix": {},
+      "Pd matrix": {
+        "Epelobium sp.": [
+          "Bombus hypnorum"
+        ]
+      },
+      "VdPd matrix": {
+        "Epelobium hirsutum": [
+          "Bombus hypnorum"
+        ]
+      },
+      "Pn matrix": {
+        "Epelobium hirsutum": [
+          "Gryllotalpa unispina"
+        ]
+      },
+      "VdPdPn matrix": {
+        "Epelobium hirsutum": [
+          "Bombus hypnorum",
+          "Cechenena lineosa"
+        ]
+      }
+    },
+    "support_comparison": {
+      "plants": 18,
+      "insects": 46,
+      "same_plant_and_insect_headers_in_same_order": true,
+      "positive_links_main": 96,
+      "positive_links_companion": 96,
+      "shared_named_links": 13,
+      "equal_multisets_of_plant_incidence_profiles_across_insect_columns": true,
+      "main_column_matches_to_focal_companion_pn_column": {
+        "Gryllotalpa unispina": [
+          "Cechenena lineosa"
+        ]
+      }
+    },
+    "interpretation": "Main night rows sum to one within plant. The companion matrices are binary. A unit entry is not a count of insects or grains. The same column profiles are present under a permutation of insect labels. The integrated and separate nighttime matrices disagree about the named insect at the focal plant. The daytime pollen-only block uses the genus-level plant label. The two reports share field data."
+  },
+  "source": {
+    "study": "10.1016/j.gecco.2024.e02798",
+    "data": "10.6084/m9.figshare.23004563.v20",
+    "figshare_file": 43138696,
+    "sha256": {
+      "workbook": "54e6a184524ca75bc0119ced5c9094056f1181f3a76af1eca456a87e6caa8930",
+      "macro": "f50c1d28447ab44f13e19269c1521a1ba0feafa69a081e3c2bc448c26640bac9"
+    },
+    "role": "Diel access under ambient conditions; no ALAN manipulation."
+  },
+  "network_n": 41,
+  "exact_and_conditional_spelling_matches": {
+    "Trifolium repens": {
+      "macro_name": "Trifolium repens",
+      "match": "exact",
+      "candidate": false,
+      "macro_id": "58Q4Y",
+      "moisture": null,
+      "in_access_experiment": true,
+      "plot_abundance": 8.29,
+      "day_transect": "yes",
+      "day_pollen": "yes",
+      "night_trap": "yes"
+    },
+    "Sanguisorba officinalis": {
+      "macro_name": "Sanguisorba officinalis",
+      "match": "exact",
+      "candidate": false,
+      "macro_id": "6XJBC",
+      "moisture": 6.4,
+      "in_access_experiment": true,
+      "plot_abundance": 5,
+      "day_transect": "yes",
+      "day_pollen": "yes",
+      "night_trap": "no"
+    },
+    "Hypericum perforatum": {
+      "macro_name": "Hypericum perforatum",
+      "match": "exact",
+      "candidate": false,
+      "macro_id": "3NPZ3",
+      "moisture": 3.9,
+      "in_access_experiment": false,
+      "plot_abundance": 1.87,
+      "day_transect": "yes",
+      "day_pollen": "yes",
+      "night_trap": "yes"
+    },
+    "Vicia cracca": {
+      "macro_name": "Vicia cracca",
+      "match": "exact",
+      "candidate": false,
+      "macro_id": "5BCMF",
+      "moisture": null,
+      "in_access_experiment": false,
+      "plot_abundance": 0.34,
+      "day_transect": "yes",
+      "day_pollen": "yes",
+      "night_trap": "no"
+    },
+    "Trifolium pratense": {
+      "macro_name": "Trifolium pratense",
+      "match": "exact",
+      "candidate": false,
+      "macro_id": "58Q42",
+      "moisture": null,
+      "in_access_experiment": true,
+      "plot_abundance": 23.05,
+      "day_transect": "yes",
+      "day_pollen": "yes",
+      "night_trap": "yes"
+    },
+    "Coreopsis lanceolata": {
+      "macro_name": "Coreopsis lanceolata",
+      "match": "exact",
+      "candidate": false,
+      "macro_id": "YDRV",
+      "moisture": null,
+      "in_access_experiment": false,
+      "plot_abundance": 0,
+      "day_transect": "no",
+      "day_pollen": "yes",
+      "night_trap": "no"
+    },
+    "Bidens frondosa": {
+      "macro_name": "Bidens frondosa",
+      "match": "exact",
+      "candidate": false,
+      "macro_id": "LS97",
+      "moisture": null,
+      "in_access_experiment": false,
+      "plot_abundance": 0.07,
+      "day_transect": "yes",
+      "day_pollen": "yes",
+      "night_trap": "no"
+    },
+    "Epelobium hirsutum": {
+      "macro_name": "Epilobium hirsutum",
+      "match": "probable_spelling",
+      "candidate": true,
+      "macro_id": "6G4YN",
+      "moisture": 8.0,
+      "in_access_experiment": false,
+      "plot_abundance": 0,
+      "day_transect": "no",
+      "day_pollen": "yes",
+      "night_trap": "yes"
+    },
+    "Hemerocallis fulva": {
+      "macro_name": "Hemerocallis fulva",
+      "match": "exact",
+      "candidate": false,
+      "macro_id": "3KKX8",
+      "moisture": null,
+      "in_access_experiment": false,
+      "plot_abundance": 0.34,
+      "day_transect": "yes",
+      "day_pollen": "yes",
+      "night_trap": "no"
+    },
+    "Erigeron annuus": {
+      "macro_name": "Erigeron annuus",
+      "match": "exact",
+      "candidate": false,
+      "macro_id": "6GNJG",
+      "moisture": 6.0,
+      "in_access_experiment": true,
+      "plot_abundance": 137.86,
+      "day_transect": "yes",
+      "day_pollen": "yes",
+      "night_trap": "yes"
+    },
+    "Oenothera stricta": {
+      "macro_name": "Oenothera stricta",
+      "match": "exact",
+      "candidate": false,
+      "macro_id": "VJTC4",
+      "moisture": null,
+      "in_access_experiment": false,
+      "plot_abundance": 0,
+      "day_transect": "no",
+      "day_pollen": "yes",
+      "night_trap": "no"
+    }
+  },
+  "focal_network_positive_entries": {
+    "source_label": "Epelobium hirsutum",
+    "day_pollen": {
+      "Bombus hypnorum": 1
+    },
+    "night_pollen": {
+      "Cechenena lineosa": 1
+    }
+  },
+  "norfolk_same_candidate": {
+    "study": "10.1098/rsbl.2019.0877",
+    "dataset": "10.6084/m9.figshare.c.4633631.v1",
+    "species": "Epilobium hirsutum",
+    "matrices": {
+      "moth_pollen": {
+        "figshare_file": 17357477,
+        "sha256": "eb6a22bd8363d2e688f26355e05b4b7c0876f2b4e5323ae1982f94e36fd7cecb",
+        "partner_count": 7,
+        "frequency_sum": 14,
+        "by_partner": {
+          "Globia sparganii": 1,
+          "Hydriomena furcata": 1,
+          "Mythimna impura": 1,
+          "Mythimna pudorina": 4,
+          "Noctua janthe": 1,
+          "Noctua pronuba": 4,
+          "Xestia xanthographa": 2
+        }
+      },
+      "day_flower_visits_other": {
+        "figshare_file": 17357714,
+        "sha256": "b723442b39022a38bd0d3db3d68aed18d0eb17db1e4ecc28cbebd4a7b69dbfe8",
+        "partner_count": 13,
+        "frequency_sum": 23,
+        "by_partner": {
+          "Episyrphus balteatus": 3,
+          "Eristalis horticola": 2,
+          "Eristalis pertinax": 1,
+          "Eupeodes corollae": 4,
+          "Helophilus hybridus": 1,
+          "Helophilus pendulus": 1,
+          "Helophilus trivittatus": 1,
+          "Maniola jurtina": 2,
+          "Melangyna umbellatarum": 1,
+          "Meliscaeva auricollis": 1,
+          "Platycheirus manicatus": 1,
+          "Sphaerophoria scripta": 4,
+          "Vespula vulgaris": 1
+        }
+      },
+      "day_flower_visits_social_bees": {
+        "figshare_file": 17357720,
+        "sha256": "e12d91673727f68eafbd91e5764e275c340c2b10893e47bbc3cbbd9f0336ca62",
+        "partner_count": 7,
+        "frequency_sum": 87,
+        "by_partner": {
+          "Apis mellifera": 29,
+          "Bombus hortorum": 5,
+          "Bombus lapidarius": 9,
+          "Bombus lucorum": 13,
+          "Bombus pascuorum": 13,
+          "Bombus spp.": 4,
+          "Bombus terrestris": 14
+        }
+      }
+    }
+  },
+  "access_rows": 2389,
+  "distinct_species_id_keys": 2329,
+  "distinct_species_arm_id_keys": 2330,
+  "species_id_keys_used_in_multiple_arms": [
+    [
+      "Polygonum nepalense",
+      85,
+      [
+        "control",
+        "day"
+      ]
+    ]
+  ],
+  "raw_total_discrepancies": [
+    {
+      "row": 747,
+      "species": "Trifolium repens",
+      "arm": "day",
+      "id": 233,
+      "deposited": 0,
+      "germinated": 0,
+      "ungerminated": 24
+    },
+    {
+      "row": 1205,
+      "species": "Geranium rosthornii",
+      "arm": "autogamy",
+      "id": 15,
+      "deposited": 0,
+      "germinated": 0,
+      "ungerminated": 1
+    }
+  ],
+  "species_results": {
+    "Anaphalis aureopunctata": {
+      "as_recorded": {
+        "arms": {
+          "autogamy": {
+            "n": 52,
+            "deposited": 0.17307692307692307,
+            "germinated": 0.17307692307692307
+          },
+          "day": {
+            "n": 50,
+            "deposited": 0.74,
+            "germinated": 0.6
+          },
+          "night": {
+            "n": 48,
+            "deposited": 0.7291666666666666,
+            "germinated": 0.625
+          },
+          "control": {
+            "n": 50,
+            "deposited": 1.1,
+            "germinated": 0.98
+          }
+        },
+        "contrasts": {
+          "deposited": {
+            "day_over_open": 0.6727272727272726,
+            "night_over_open": 0.6628787878787878,
+            "bag_over_open": 0.15734265734265732,
+            "open_minus_day": 0.3600000000000001,
+            "night_minus_bag": 0.5560897435897436
+          },
+          "germinated": {
+            "day_over_open": 0.6122448979591837,
+            "night_over_open": 0.6377551020408163,
+            "bag_over_open": 0.17660910518053374,
+            "open_minus_day": 0.38,
+            "night_minus_bag": 0.4519230769230769
+          }
+        }
+      },
+      "equal_weight_ids_within_arm": {
+        "arms": {
+          "autogamy": {
+            "n": 49,
+            "deposited": 0.1836734693877551,
+            "germinated": 0.1836734693877551
+          },
+          "day": {
+            "n": 50,
+            "deposited": 0.74,
+            "germinated": 0.6
+          },
+          "night": {
+            "n": 48,
+            "deposited": 0.7291666666666666,
+            "germinated": 0.625
+          },
+          "control": {
+            "n": 49,
+            "deposited": 1.1020408163265305,
+            "germinated": 0.9795918367346939
+          }
+        },
+        "contrasts": {
+          "deposited": {
+            "day_over_open": 0.6714814814814816,
+            "night_over_open": 0.6616512345679013,
+            "bag_over_open": 0.16666666666666669,
+            "open_minus_day": 0.3620408163265305,
+            "night_minus_bag": 0.5454931972789115
+          },
+          "germinated": {
+            "day_over_open": 0.6125,
+            "night_over_open": 0.6380208333333334,
+            "bag_over_open": 0.18750000000000003,
+            "open_minus_day": 0.3795918367346939,
+            "night_minus_bag": 0.4413265306122449
+          }
+        }
+      },
+      "exclude_inconsistent_totals": {
+        "arms": {
+          "autogamy": {
+            "n": 52,
+            "deposited": 0.17307692307692307,
+            "germinated": 0.17307692307692307
+          },
+          "day": {
+            "n": 50,
+            "deposited": 0.74,
+            "germinated": 0.6
+          },
+          "night": {
+            "n": 48,
+            "deposited": 0.7291666666666666,
+            "germinated": 0.625
+          },
+          "control": {
+            "n": 50,
+            "deposited": 1.1,
+            "germinated": 0.98
+          }
+        },
+        "contrasts": {
+          "deposited": {
+            "day_over_open": 0.6727272727272726,
+            "night_over_open": 0.6628787878787878,
+            "bag_over_open": 0.15734265734265732,
+            "open_minus_day": 0.3600000000000001,
+            "night_minus_bag": 0.5560897435897436
+          },
+          "germinated": {
+            "day_over_open": 0.6122448979591837,
+            "night_over_open": 0.6377551020408163,
+            "bag_over_open": 0.17660910518053374,
+            "open_minus_day": 0.38,
+            "night_minus_bag": 0.4519230769230769
+          }
+        }
+      }
+    },
+    "Clinopodium repens": {
+      "as_recorded": {
+        "arms": {
+          "autogamy": {
+            "n": 60,
+            "deposited": 1.7,
+            "germinated": 1.55
+          },
+          "day": {
+            "n": 118,
+            "deposited": 10.042372881355933,
+            "germinated": 7.533898305084746
+          },
+          "night": {
+            "n": 83,
+            "deposited": 3.0,
+            "germinated": 2.4939759036144578
+          },
+          "control": {
+            "n": 109,
+            "deposited": 10.53211009174312,
+            "germinated": 8.577981651376147
+          }
+        },
+        "contrasts": {
+          "deposited": {
+            "day_over_open": 0.9535005610346661,
+            "night_over_open": 0.2848432055749129,
+            "bag_over_open": 0.16141114982578397,
+            "open_minus_day": 0.48973721038718665,
+            "night_minus_bag": 1.3
+          },
+          "germinated": {
+            "day_over_open": 0.8782833318227137,
+            "night_over_open": 0.290741575929386,
+            "bag_over_open": 0.1806951871657754,
+            "open_minus_day": 1.0440833462914014,
+            "night_minus_bag": 0.9439759036144577
+          }
+        }
+      },
+      "equal_weight_ids_within_arm": {
+        "arms": {
+          "autogamy": {
+            "n": 57,
+            "deposited": 1.7894736842105263,
+            "germinated": 1.631578947368421
+          },
+          "day": {
+            "n": 116,
+            "deposited": 10.185344827586206,
+            "germinated": 7.637931034482759
+          },
+          "night": {
+            "n": 82,
+            "deposited": 2.9695121951219514,
+            "germinated": 2.4634146341463414
+          },
+          "control": {
+            "n": 107,
+            "deposited": 10.542056074766355,
+            "germinated": 8.560747663551401
+          }
+        },
+        "contrasts": {
+          "deposited": {
+            "day_over_open": 0.9661630288579114,
+            "night_over_open": 0.281682451133022,
+            "bag_over_open": 0.16974617394550204,
+            "open_minus_day": 0.356711247180149,
+            "night_minus_bag": 1.180038510911425
+          },
+          "germinated": {
+            "day_over_open": 0.8922037343773529,
+            "night_over_open": 0.28775694962189796,
+            "bag_over_open": 0.19058837048954264,
+            "open_minus_day": 0.9228166290686426,
+            "night_minus_bag": 0.8318356867779204
+          }
+        }
+      },
+      "exclude_inconsistent_totals": {
+        "arms": {
+          "autogamy": {
+            "n": 60,
+            "deposited": 1.7,
+            "germinated": 1.55
+          },
+          "day": {
+            "n": 118,
+            "deposited": 10.042372881355933,
+            "germinated": 7.533898305084746
+          },
+          "night": {
+            "n": 83,
+            "deposited": 3.0,
+            "germinated": 2.4939759036144578
+          },
+          "control": {
+            "n": 109,
+            "deposited": 10.53211009174312,
+            "germinated": 8.577981651376147
+          }
+        },
+        "contrasts": {
+          "deposited": {
+            "day_over_open": 0.9535005610346661,
+            "night_over_open": 0.2848432055749129,
+            "bag_over_open": 0.16141114982578397,
+            "open_minus_day": 0.48973721038718665,
+            "night_minus_bag": 1.3
+          },
+          "germinated": {
+            "day_over_open": 0.8782833318227137,
+            "night_over_open": 0.290741575929386,
+            "bag_over_open": 0.1806951871657754,
+            "open_minus_day": 1.0440833462914014,
+            "night_minus_bag": 0.9439759036144577
+          }
+        }
+      }
+    },
+    "Erigeron annuus": {
+      "as_recorded": {
+        "arms": {
+          "autogamy": {
+            "n": 45,
+            "deposited": 3.977777777777778,
+            "germinated": 3.4444444444444446
+          },
+          "day": {
+            "n": 47,
+            "deposited": 6.042553191489362,
+            "germinated": 5.382978723404255
+          },
+          "night": {
+            "n": 44,
+            "deposited": 5.2727272727272725,
+            "germinated": 4.931818181818182
+          },
+          "control": {
+            "n": 82,
+            "deposited": 10.646341463414634,
+            "germinated": 8.975609756097562
+          }
+        },
+        "contrasts": {
+          "deposited": {
+            "day_over_open": 0.5675708610562745,
+            "night_over_open": 0.495261897323753,
+            "bag_over_open": 0.3736286114292987,
+            "open_minus_day": 4.603788271925272,
+            "night_minus_bag": 1.2949494949494946
+          },
+          "germinated": {
+            "day_over_open": 0.5997340425531914,
+            "night_over_open": 0.5494688735177865,
+            "bag_over_open": 0.383756038647343,
+            "open_minus_day": 3.5926310326933066,
+            "night_minus_bag": 1.487373737373737
+          }
+        }
+      },
+      "equal_weight_ids_within_arm": {
+        "arms": {
+          "autogamy": {
+            "n": 45,
+            "deposited": 3.977777777777778,
+            "germinated": 3.4444444444444446
+          },
+          "day": {
+            "n": 47,
+            "deposited": 6.042553191489362,
+            "germinated": 5.382978723404255
+          },
+          "night": {
+            "n": 44,
+            "deposited": 5.2727272727272725,
+            "germinated": 4.931818181818182
+          },
+          "control": {
+            "n": 82,
+            "deposited": 10.646341463414634,
+            "germinated": 8.975609756097562
+          }
+        },
+        "contrasts": {
+          "deposited": {
+            "day_over_open": 0.5675708610562745,
+            "night_over_open": 0.495261897323753,
+            "bag_over_open": 0.3736286114292987,
+            "open_minus_day": 4.603788271925272,
+            "night_minus_bag": 1.2949494949494946
+          },
+          "germinated": {
+            "day_over_open": 0.5997340425531914,
+            "night_over_open": 0.5494688735177865,
+            "bag_over_open": 0.383756038647343,
+            "open_minus_day": 3.5926310326933066,
+            "night_minus_bag": 1.487373737373737
+          }
+        }
+      },
+      "exclude_inconsistent_totals": {
+        "arms": {
+          "autogamy": {
+            "n": 45,
+            "deposited": 3.977777777777778,
+            "germinated": 3.4444444444444446
+          },
+          "day": {
+            "n": 47,
+            "deposited": 6.042553191489362,
+            "germinated": 5.382978723404255
+          },
+          "night": {
+            "n": 44,
+            "deposited": 5.2727272727272725,
+            "germinated": 4.931818181818182
+          },
+          "control": {
+            "n": 82,
+            "deposited": 10.646341463414634,
+            "germinated": 8.975609756097562
+          }
+        },
+        "contrasts": {
+          "deposited": {
+            "day_over_open": 0.5675708610562745,
+            "night_over_open": 0.495261897323753,
+            "bag_over_open": 0.3736286114292987,
+            "open_minus_day": 4.603788271925272,
+            "night_minus_bag": 1.2949494949494946
+          },
+          "germinated": {
+            "day_over_open": 0.5997340425531914,
+            "night_over_open": 0.5494688735177865,
+            "bag_over_open": 0.383756038647343,
+            "open_minus_day": 3.5926310326933066,
+            "night_minus_bag": 1.487373737373737
+          }
+        }
+      }
+    },
+    "Geranium rosthornii": {
+      "as_recorded": {
+        "arms": {
+          "autogamy": {
+            "n": 51,
+            "deposited": 0.9411764705882353,
+            "germinated": 0.8235294117647058
+          },
+          "day": {
+            "n": 46,
+            "deposited": 9.08695652173913,
+            "germinated": 7.630434782608695
+          },
+          "night": {
+            "n": 46,
+            "deposited": 1.6956521739130435,
+            "germinated": 1.1521739130434783
+          },
+          "control": {
+            "n": 45,
+            "deposited": 11.533333333333333,
+            "germinated": 9.6
+          }
+        },
+        "contrasts": {
+          "deposited": {
+            "day_over_open": 0.7878864036189998,
+            "night_over_open": 0.14702186479014828,
+            "bag_over_open": 0.08160489629377762,
+            "open_minus_day": 2.4463768115942024,
+            "night_minus_bag": 0.7544757033248082
+          },
+          "germinated": {
+            "day_over_open": 0.7948369565217391,
+            "night_over_open": 0.12001811594202899,
+            "bag_over_open": 0.0857843137254902,
+            "open_minus_day": 1.9695652173913043,
+            "night_minus_bag": 0.3286445012787724
+          }
+        }
+      },
+      "equal_weight_ids_within_arm": {
+        "arms": {
+          "autogamy": {
+            "n": 51,
+            "deposited": 0.9411764705882353,
+            "germinated": 0.8235294117647058
+          },
+          "day": {
+            "n": 46,
+            "deposited": 9.08695652173913,
+            "germinated": 7.630434782608695
+          },
+          "night": {
+            "n": 46,
+            "deposited": 1.6956521739130435,
+            "germinated": 1.1521739130434783
+          },
+          "control": {
+            "n": 45,
+            "deposited": 11.533333333333333,
+            "germinated": 9.6
+          }
+        },
+        "contrasts": {
+          "deposited": {
+            "day_over_open": 0.7878864036189998,
+            "night_over_open": 0.14702186479014828,
+            "bag_over_open": 0.08160489629377762,
+            "open_minus_day": 2.4463768115942024,
+            "night_minus_bag": 0.7544757033248082
+          },
+          "germinated": {
+            "day_over_open": 0.7948369565217391,
+            "night_over_open": 0.12001811594202899,
+            "bag_over_open": 0.0857843137254902,
+            "open_minus_day": 1.9695652173913043,
+            "night_minus_bag": 0.3286445012787724
+          }
+        }
+      },
+      "exclude_inconsistent_totals": {
+        "arms": {
+          "autogamy": {
+            "n": 50,
+            "deposited": 0.96,
+            "germinated": 0.84
+          },
+          "day": {
+            "n": 46,
+            "deposited": 9.08695652173913,
+            "germinated": 7.630434782608695
+          },
+          "night": {
+            "n": 46,
+            "deposited": 1.6956521739130435,
+            "germinated": 1.1521739130434783
+          },
+          "control": {
+            "n": 45,
+            "deposited": 11.533333333333333,
+            "germinated": 9.6
+          }
+        },
+        "contrasts": {
+          "deposited": {
+            "day_over_open": 0.7878864036189998,
+            "night_over_open": 0.14702186479014828,
+            "bag_over_open": 0.08323699421965318,
+            "open_minus_day": 2.4463768115942024,
+            "night_minus_bag": 0.7356521739130435
+          },
+          "germinated": {
+            "day_over_open": 0.7948369565217391,
+            "night_over_open": 0.12001811594202899,
+            "bag_over_open": 0.0875,
+            "open_minus_day": 1.9695652173913043,
+            "night_minus_bag": 0.3121739130434783
+          }
+        }
+      }
+    },
+    "Inula hupehensis": {
+      "as_recorded": {
+        "arms": {
+          "autogamy": {
+            "n": 50,
+            "deposited": 11.22,
+            "germinated": 2.54
+          },
+          "day": {
+            "n": 46,
+            "deposited": 17.652173913043477,
+            "germinated": 6.195652173913044
+          },
+          "night": {
+            "n": 46,
+            "deposited": 15.782608695652174,
+            "germinated": 7.3478260869565215
+          },
+          "control": {
+            "n": 83,
+            "deposited": 21.518072289156628,
+            "germinated": 11.048192771084338
+          }
+        },
+        "contrasts": {
+          "deposited": {
+            "day_over_open": 0.820341788792054,
+            "night_over_open": 0.7334582988460976,
+            "bag_over_open": 0.5214221724524076,
+            "open_minus_day": 3.865898376113151,
+            "night_minus_bag": 4.562608695652173
+          },
+          "germinated": {
+            "day_over_open": 0.5607842207576692,
+            "night_over_open": 0.6650704091792707,
+            "bag_over_open": 0.2299018538713195,
+            "open_minus_day": 4.852540597171294,
+            "night_minus_bag": 4.8078260869565215
+          }
+        }
+      },
+      "equal_weight_ids_within_arm": {
+        "arms": {
+          "autogamy": {
+            "n": 50,
+            "deposited": 11.22,
+            "germinated": 2.54
+          },
+          "day": {
+            "n": 44,
+            "deposited": 17.227272727272727,
+            "germinated": 5.9772727272727275
+          },
+          "night": {
+            "n": 44,
+            "deposited": 15.409090909090908,
+            "germinated": 7.488636363636363
+          },
+          "control": {
+            "n": 81,
+            "deposited": 21.771604938271604,
+            "germinated": 11.141975308641975
+          }
+        },
+        "contrasts": {
+          "deposited": {
+            "day_over_open": 0.7912725210712168,
+            "night_over_open": 0.707760909348661,
+            "bag_over_open": 0.5153501559398923,
+            "open_minus_day": 4.544332210998878,
+            "night_minus_bag": 4.189090909090908
+          },
+          "germinated": {
+            "day_over_open": 0.5364643666582726,
+            "night_over_open": 0.6721102996726266,
+            "bag_over_open": 0.2279667590027701,
+            "open_minus_day": 5.164702581369247,
+            "night_minus_bag": 4.948636363636363
+          }
+        }
+      },
+      "exclude_inconsistent_totals": {
+        "arms": {
+          "autogamy": {
+            "n": 50,
+            "deposited": 11.22,
+            "germinated": 2.54
+          },
+          "day": {
+            "n": 46,
+            "deposited": 17.652173913043477,
+            "germinated": 6.195652173913044
+          },
+          "night": {
+            "n": 46,
+            "deposited": 15.782608695652174,
+            "germinated": 7.3478260869565215
+          },
+          "control": {
+            "n": 83,
+            "deposited": 21.518072289156628,
+            "germinated": 11.048192771084338
+          }
+        },
+        "contrasts": {
+          "deposited": {
+            "day_over_open": 0.820341788792054,
+            "night_over_open": 0.7334582988460976,
+            "bag_over_open": 0.5214221724524076,
+            "open_minus_day": 3.865898376113151,
+            "night_minus_bag": 4.562608695652173
+          },
+          "germinated": {
+            "day_over_open": 0.5607842207576692,
+            "night_over_open": 0.6650704091792707,
+            "bag_over_open": 0.2299018538713195,
+            "open_minus_day": 4.852540597171294,
+            "night_minus_bag": 4.8078260869565215
+          }
+        }
+      }
+    },
+    "Polygonum nepalense": {
+      "as_recorded": {
+        "arms": {
+          "autogamy": {
+            "n": 40,
+            "deposited": 4.275,
+            "germinated": 4.025
+          },
+          "day": {
+            "n": 47,
+            "deposited": 5.957446808510638,
+            "germinated": 5.829787234042553
+          },
+          "night": {
+            "n": 45,
+            "deposited": 4.688888888888889,
+            "germinated": 4.488888888888889
+          },
+          "control": {
+            "n": 45,
+            "deposited": 6.155555555555556,
+            "germinated": 5.888888888888889
+          }
+        },
+        "contrasts": {
+          "deposited": {
+            "day_over_open": 0.967816268530609,
+            "night_over_open": 0.7617328519855595,
+            "bag_over_open": 0.6944945848375451,
+            "open_minus_day": 0.19810874704491788,
+            "night_minus_bag": 0.41388888888888875
+          },
+          "germinated": {
+            "day_over_open": 0.9899638699317542,
+            "night_over_open": 0.7622641509433962,
+            "bag_over_open": 0.6834905660377358,
+            "open_minus_day": 0.05910165484633634,
+            "night_minus_bag": 0.4638888888888886
+          }
+        }
+      },
+      "equal_weight_ids_within_arm": {
+        "arms": {
+          "autogamy": {
+            "n": 38,
+            "deposited": 4.394736842105263,
+            "germinated": 4.131578947368421
+          },
+          "day": {
+            "n": 45,
+            "deposited": 5.9,
+            "germinated": 5.788888888888889
+          },
+          "night": {
+            "n": 44,
+            "deposited": 4.625,
+            "germinated": 4.420454545454546
+          },
+          "control": {
+            "n": 43,
+            "deposited": 5.906976744186046,
+            "germinated": 5.627906976744186
+          }
+        },
+        "contrasts": {
+          "deposited": {
+            "day_over_open": 0.9988188976377954,
+            "night_over_open": 0.7829724409448819,
+            "bag_over_open": 0.7439908827186075,
+            "open_minus_day": 0.006976744186045991,
+            "night_minus_bag": 0.23026315789473717
+          },
+          "germinated": {
+            "day_over_open": 1.0286042240587694,
+            "night_over_open": 0.7854526671675433,
+            "bag_over_open": 0.7341235319704219,
+            "open_minus_day": -0.16098191214470248,
+            "night_minus_bag": 0.2888755980861246
+          }
+        }
+      },
+      "exclude_inconsistent_totals": {
+        "arms": {
+          "autogamy": {
+            "n": 40,
+            "deposited": 4.275,
+            "germinated": 4.025
+          },
+          "day": {
+            "n": 47,
+            "deposited": 5.957446808510638,
+            "germinated": 5.829787234042553
+          },
+          "night": {
+            "n": 45,
+            "deposited": 4.688888888888889,
+            "germinated": 4.488888888888889
+          },
+          "control": {
+            "n": 45,
+            "deposited": 6.155555555555556,
+            "germinated": 5.888888888888889
+          }
+        },
+        "contrasts": {
+          "deposited": {
+            "day_over_open": 0.967816268530609,
+            "night_over_open": 0.7617328519855595,
+            "bag_over_open": 0.6944945848375451,
+            "open_minus_day": 0.19810874704491788,
+            "night_minus_bag": 0.41388888888888875
+          },
+          "germinated": {
+            "day_over_open": 0.9899638699317542,
+            "night_over_open": 0.7622641509433962,
+            "bag_over_open": 0.6834905660377358,
+            "open_minus_day": 0.05910165484633634,
+            "night_minus_bag": 0.4638888888888886
+          }
+        }
+      }
+    },
+    "Sanguisorba officinalis": {
+      "as_recorded": {
+        "arms": {
+          "autogamy": {
+            "n": 43,
+            "deposited": 81.37209302325581,
+            "germinated": 72.46511627906976
+          },
+          "day": {
+            "n": 62,
+            "deposited": 110.09677419354838,
+            "germinated": 103.20967741935483
+          },
+          "night": {
+            "n": 44,
+            "deposited": 93.31818181818181,
+            "germinated": 83.02272727272727
+          },
+          "control": {
+            "n": 43,
+            "deposited": 113.93023255813954,
+            "germinated": 100.20930232558139
+          }
+        },
+        "contrasts": {
+          "deposited": {
+            "day_over_open": 0.9663525801842376,
+            "night_over_open": 0.8190818163261518,
+            "bag_over_open": 0.7142273933455807,
+            "open_minus_day": 3.833458364591152,
+            "night_minus_bag": 11.946088794925998
+          },
+          "germinated": {
+            "day_over_open": 1.0299410835535525,
+            "night_over_open": 0.82849321715648,
+            "bag_over_open": 0.7231376189371084,
+            "open_minus_day": -3.0003750937734424,
+            "night_minus_bag": 10.557610993657505
+          }
+        }
+      },
+      "equal_weight_ids_within_arm": {
+        "arms": {
+          "autogamy": {
+            "n": 41,
+            "deposited": 80.8780487804878,
+            "germinated": 72.8170731707317
+          },
+          "day": {
+            "n": 60,
+            "deposited": 111.875,
+            "germinated": 104.8
+          },
+          "night": {
+            "n": 42,
+            "deposited": 91.66666666666667,
+            "germinated": 82.76190476190476
+          },
+          "control": {
+            "n": 41,
+            "deposited": 115.73170731707317,
+            "germinated": 101.79268292682927
+          }
+        },
+        "contrasts": {
+          "deposited": {
+            "day_over_open": 0.9666754478398314,
+            "night_over_open": 0.7920618194590797,
+            "bag_over_open": 0.698840885142255,
+            "open_minus_day": 3.856707317073173,
+            "night_minus_bag": 10.78861788617887
+          },
+          "germinated": {
+            "day_over_open": 1.0295435485803281,
+            "night_over_open": 0.81304375110533,
+            "bag_over_open": 0.7153468311968372,
+            "open_minus_day": -3.007317073170725,
+            "night_minus_bag": 9.944831591173056
+          }
+        }
+      },
+      "exclude_inconsistent_totals": {
+        "arms": {
+          "autogamy": {
+            "n": 43,
+            "deposited": 81.37209302325581,
+            "germinated": 72.46511627906976
+          },
+          "day": {
+            "n": 62,
+            "deposited": 110.09677419354838,
+            "germinated": 103.20967741935483
+          },
+          "night": {
+            "n": 44,
+            "deposited": 93.31818181818181,
+            "germinated": 83.02272727272727
+          },
+          "control": {
+            "n": 43,
+            "deposited": 113.93023255813954,
+            "germinated": 100.20930232558139
+          }
+        },
+        "contrasts": {
+          "deposited": {
+            "day_over_open": 0.9663525801842376,
+            "night_over_open": 0.8190818163261518,
+            "bag_over_open": 0.7142273933455807,
+            "open_minus_day": 3.833458364591152,
+            "night_minus_bag": 11.946088794925998
+          },
+          "germinated": {
+            "day_over_open": 1.0299410835535525,
+            "night_over_open": 0.82849321715648,
+            "bag_over_open": 0.7231376189371084,
+            "open_minus_day": -3.0003750937734424,
+            "night_minus_bag": 10.557610993657505
+          }
+        }
+      }
+    },
+    "Trifolium pratense": {
+      "as_recorded": {
+        "arms": {
+          "autogamy": {
+            "n": 157,
+            "deposited": 2.0955414012738856,
+            "germinated": 0.9936305732484076
+          },
+          "day": {
+            "n": 124,
+            "deposited": 11.35483870967742,
+            "germinated": 10.193548387096774
+          },
+          "night": {
+            "n": 100,
+            "deposited": 2.89,
+            "germinated": 1.53
+          },
+          "control": {
+            "n": 132,
+            "deposited": 14.696969696969697,
+            "germinated": 12.280303030303031
+          }
+        },
+        "contrasts": {
+          "deposited": {
+            "day_over_open": 0.7725972730295976,
+            "night_over_open": 0.19663917525773197,
+            "bag_over_open": 0.14258322936502726,
+            "open_minus_day": 3.3421309872922773,
+            "night_minus_bag": 0.7944585987261146
+          },
+          "germinated": {
+            "day_over_open": 0.8300730333724702,
+            "night_over_open": 0.12458975940777298,
+            "bag_over_open": 0.08091254513805664,
+            "open_minus_day": 2.086754643206257,
+            "night_minus_bag": 0.5363694267515924
+          }
+        }
+      },
+      "equal_weight_ids_within_arm": {
+        "arms": {
+          "autogamy": {
+            "n": 151,
+            "deposited": 1.9966887417218544,
+            "germinated": 0.9834437086092715
+          },
+          "day": {
+            "n": 120,
+            "deposited": 11.3,
+            "germinated": 10.2
+          },
+          "night": {
+            "n": 99,
+            "deposited": 2.909090909090909,
+            "germinated": 1.5454545454545454
+          },
+          "control": {
+            "n": 128,
+            "deposited": 14.8515625,
+            "germinated": 12.4609375
+          }
+        },
+        "contrasts": {
+          "deposited": {
+            "day_over_open": 0.7608627038400843,
+            "night_over_open": 0.1958777676820812,
+            "bag_over_open": 0.1344430083852695,
+            "open_minus_day": 3.5515624999999993,
+            "night_minus_bag": 0.9124021673690548
+          },
+          "germinated": {
+            "day_over_open": 0.8185579937304075,
+            "night_over_open": 0.12402393844400114,
+            "bag_over_open": 0.07892212833980361,
+            "open_minus_day": 2.2609375000000007,
+            "night_minus_bag": 0.5620108368452739
+          }
+        }
+      },
+      "exclude_inconsistent_totals": {
+        "arms": {
+          "autogamy": {
+            "n": 157,
+            "deposited": 2.0955414012738856,
+            "germinated": 0.9936305732484076
+          },
+          "day": {
+            "n": 124,
+            "deposited": 11.35483870967742,
+            "germinated": 10.193548387096774
+          },
+          "night": {
+            "n": 100,
+            "deposited": 2.89,
+            "germinated": 1.53
+          },
+          "control": {
+            "n": 132,
+            "deposited": 14.696969696969697,
+            "germinated": 12.280303030303031
+          }
+        },
+        "contrasts": {
+          "deposited": {
+            "day_over_open": 0.7725972730295976,
+            "night_over_open": 0.19663917525773197,
+            "bag_over_open": 0.14258322936502726,
+            "open_minus_day": 3.3421309872922773,
+            "night_minus_bag": 0.7944585987261146
+          },
+          "germinated": {
+            "day_over_open": 0.8300730333724702,
+            "night_over_open": 0.12458975940777298,
+            "bag_over_open": 0.08091254513805664,
+            "open_minus_day": 2.086754643206257,
+            "night_minus_bag": 0.5363694267515924
+          }
+        }
+      }
+    },
+    "Trifolium repens": {
+      "as_recorded": {
+        "arms": {
+          "autogamy": {
+            "n": 71,
+            "deposited": 10.309859154929578,
+            "germinated": 8.535211267605634
+          },
+          "day": {
+            "n": 50,
+            "deposited": 88.22,
+            "germinated": 61.94
+          },
+          "night": {
+            "n": 51,
+            "deposited": 17.215686274509803,
+            "germinated": 13.333333333333334
+          },
+          "control": {
+            "n": 134,
+            "deposited": 82.08208955223881,
+            "germinated": 72.35074626865672
+          }
+        },
+        "contrasts": {
+          "deposited": {
+            "day_over_open": 1.0747777070642786,
+            "night_over_open": 0.2097374271101294,
+            "bag_over_open": 0.12560424827353062,
+            "open_minus_day": -6.137910447761186,
+            "night_minus_bag": 6.905827119580225
+          },
+          "germinated": {
+            "day_over_open": 0.8561072717895821,
+            "night_over_open": 0.1842874333849063,
+            "bag_over_open": 0.11796991334287311,
+            "open_minus_day": 10.410746268656723,
+            "night_minus_bag": 4.7981220657277
+          }
+        }
+      },
+      "equal_weight_ids_within_arm": {
+        "arms": {
+          "autogamy": {
+            "n": 67,
+            "deposited": 10.477611940298507,
+            "germinated": 8.850746268656716
+          },
+          "day": {
+            "n": 48,
+            "deposited": 86.96875,
+            "germinated": 62.40625
+          },
+          "night": {
+            "n": 50,
+            "deposited": 17.25,
+            "germinated": 13.32
+          },
+          "control": {
+            "n": 130,
+            "deposited": 80.17692307692307,
+            "germinated": 70.59615384615384
+          }
+        },
+        "contrasts": {
+          "deposited": {
+            "day_over_open": 1.0847104960184208,
+            "night_over_open": 0.2151491892929099,
+            "bag_over_open": 0.1306811428800543,
+            "open_minus_day": -6.7918269230769255,
+            "night_minus_bag": 6.772388059701493
+          },
+          "germinated": {
+            "day_over_open": 0.8839893761917734,
+            "night_over_open": 0.1886788341051485,
+            "bag_over_open": 0.125371508027826,
+            "open_minus_day": 8.18990384615384,
+            "night_minus_bag": 4.469253731343285
+          }
+        }
+      },
+      "exclude_inconsistent_totals": {
+        "arms": {
+          "autogamy": {
+            "n": 71,
+            "deposited": 10.309859154929578,
+            "germinated": 8.535211267605634
+          },
+          "day": {
+            "n": 49,
+            "deposited": 90.0204081632653,
+            "germinated": 63.204081632653065
+          },
+          "night": {
+            "n": 51,
+            "deposited": 17.215686274509803,
+            "germinated": 13.333333333333334
+          },
+          "control": {
+            "n": 134,
+            "deposited": 82.08208955223881,
+            "germinated": 72.35074626865672
+          }
+        },
+        "contrasts": {
+          "deposited": {
+            "day_over_open": 1.0967119459839576,
+            "night_over_open": 0.2097374271101294,
+            "bag_over_open": 0.12560424827353062,
+            "open_minus_day": -7.938318611026489,
+            "night_minus_bag": 6.905827119580225
+          },
+          "germinated": {
+            "day_over_open": 0.8735788487648799,
+            "night_over_open": 0.1842874333849063,
+            "bag_over_open": 0.11796991334287311,
+            "open_minus_day": 9.146664636003656,
+            "night_minus_bag": 4.7981220657277
+          }
+        }
+      }
+    }
+  },
+  "access_by_detection_in_night_transport_network": {
+    "yes": {
+      "species": [
+        "Anaphalis aureopunctata",
+        "Clinopodium repens",
+        "Erigeron annuus",
+        "Inula hupehensis",
+        "Trifolium pratense",
+        "Trifolium repens"
+      ],
+      "median_day_over_open_germinated_count": 0.7211589656658269,
+      "min_max": [
+        0.5607842207576692,
+        0.8782833318227137
+      ],
+      "sensitivity_medians": {
+        "equal_weight_ids_within_arm": 0.7155289968652038,
+        "exclude_inconsistent_totals": 0.7211589656658269
+      }
+    },
+    "no": {
+      "species": [
+        "Geranium rosthornii",
+        "Polygonum nepalense",
+        "Sanguisorba officinalis"
+      ],
+      "median_day_over_open_germinated_count": 0.9899638699317542,
+      "min_max": [
+        0.7948369565217391,
+        1.0299410835535525
+      ],
+      "sensitivity_medians": {
+        "equal_weight_ids_within_arm": 1.0286042240587694,
+        "exclude_inconsistent_totals": 0.9899638699317542
+      }
+    }
+  },
+  "scope": "Counts of conspecific pollen on stigmas, not seeds. No site or sampling-round key in the four-arm sheet. Ratios are descriptive. Night-trap pollen does not timestamp flower contact."
+}
