@@ -1,0 +1,25 @@
+name: ALAN German permanent vegetation source gate
+on:
+  push:
+    branches: [analysis/alan-evidence-map-robustness-20261129]
+    paths:
+      - 'scripts/acquisition/alan_resurvey_germany_source_gate_20261130.py'
+      - '.github/workflows/alan-resurvey-germany-gate-20261130.yml'
+permissions:
+  contents: read
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Inspect public resurvey archive
+        run: pip install pandas requests && python scripts/acquisition/alan_resurvey_germany_source_gate_20261130.py results/germany_gate
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: alan-germany-source-gate
+          path: results/germany_gate
+          if-no-files-found: warn
