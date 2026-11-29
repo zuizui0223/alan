@@ -1,0 +1,1404 @@
+{
+  "source_doi": "10.5061/dryad.dt437",
+  "dryad_version": 22216,
+  "inputs_sha256": [
+    "3ddd2b995865464402b89933196e5804daf664dd77e59c30743f2d0c535cf27d",
+    "f50c1d28447ab44f13e19269c1521a1ba0feafa69a081e3c2bc448c26640bac9",
+    "acf851b087e81b0897437db187a34437ed9ffe9ad75d220b7e1e3ea239f390ae"
+  ],
+  "rosters_commit": "db82976f834cc048e76e69e6f621ba11e3ef33e5",
+  "wet_denominators": {
+    "reference": 305,
+    "candidate": 58
+  },
+  "all_source_records": 2969,
+  "aliases": {
+    "Saxifraga stellaris": "Micranthes stellaris",
+    "Mimulus guttatus": "Erythranthe guttata"
+  },
+  "all_wet_records": 123,
+  "wet_primary_arms": {
+    "Bagout": 7,
+    "Sup": 116
+  },
+  "species": [
+    {
+      "id": "33WLL",
+      "species": "Dactylorhiza incarnata",
+      "candidate": false,
+      "published_median": 0.288361373108656,
+      "reconstructed_median": 0.2883613731086559,
+      "source_accepted": [
+        "Dactylorhiza incarnata"
+      ],
+      "source_author_names": [
+        "Dactylorhiza incarnata"
+      ],
+      "study_ids": [
+        "10.1034/j.1600-0706.2000.890217.x"
+      ],
+      "arm_counts": {
+        "Sup": 4
+      }
+    },
+    {
+      "id": "3BCS5",
+      "species": "Erythranthe guttata",
+      "candidate": false,
+      "published_median": 0.1680998802151153,
+      "reconstructed_median": 0.16809988021511527,
+      "source_accepted": [
+        "Mimulus guttatus"
+      ],
+      "source_author_names": [
+        "Mimulus guttatus"
+      ],
+      "study_ids": [
+        "10.1111/j.1469-8137.2007.02265.x",
+        "10.2307/2444854"
+      ],
+      "arm_counts": {
+        "Sup": 4
+      }
+    },
+    {
+      "id": "3FYD8",
+      "species": "Geum rivale",
+      "candidate": false,
+      "published_median": 0.10648348040245,
+      "reconstructed_median": 0.10648348040245013,
+      "source_accepted": [
+        "Geum rivale"
+      ],
+      "source_author_names": [
+        "Geum rivale"
+      ],
+      "study_ids": [
+        "10.1111/j.2008.0030-1299.16561.x"
+      ],
+      "arm_counts": {
+        "Sup": 1
+      }
+    },
+    {
+      "id": "3N63F",
+      "species": "Hydrocharis morsus-ranae",
+      "candidate": false,
+      "published_median": -0.0342179573103416,
+      "reconstructed_median": -0.03421795731034138,
+      "source_accepted": [
+        "Hydrocharis morsus-ranae"
+      ],
+      "source_author_names": [
+        "Hydrocharis morsus-ranae"
+      ],
+      "study_ids": [
+        "10.1139/b84-370"
+      ],
+      "arm_counts": {
+        "Bagout": 1
+      }
+    },
+    {
+      "id": "3WVHJ",
+      "species": "Lythrum salicaria",
+      "candidate": true,
+      "published_median": 0.221615667136156,
+      "reconstructed_median": 0.22161566713615666,
+      "source_accepted": [
+        "Lythrum salicaria"
+      ],
+      "source_author_names": [
+        "Lythrum salicaria"
+      ],
+      "study_ids": [
+        "10.2307/2265783",
+        "10.2307/2410787",
+        "10.2307/2444912"
+      ],
+      "arm_counts": {
+        "Sup": 27
+      }
+    },
+    {
+      "id": "4DQ82",
+      "species": "Parnassia palustris",
+      "candidate": false,
+      "published_median": 0.3498928808686999,
+      "reconstructed_median": 0.34989288086869963,
+      "source_accepted": [
+        "Parnassia palustris"
+      ],
+      "source_author_names": [
+        "Parnassia palustris"
+      ],
+      "study_ids": [
+        "10.1007/s11258-009-9594-3",
+        "10.1139/b03-006"
+      ],
+      "arm_counts": {
+        "Sup": 4
+      }
+    },
+    {
+      "id": "4GTZX",
+      "species": "Phragmites australis",
+      "candidate": false,
+      "published_median": 1.4772114878760696,
+      "reconstructed_median": 1.4772114878760703,
+      "source_accepted": [
+        "Phragmites australis"
+      ],
+      "source_author_names": [
+        "Phragmites australis"
+      ],
+      "study_ids": [
+        "10.1016/S0304-3770(01)00218-2"
+      ],
+      "arm_counts": {
+        "Sup": 2
+      }
+    },
+    {
+      "id": "4MCSM",
+      "species": "Primula farinosa",
+      "candidate": false,
+      "published_median": 0.0795309077401288,
+      "reconstructed_median": 0.07953090774012864,
+      "source_accepted": [
+        "Primula farinosa"
+      ],
+      "source_author_names": [
+        "Primula farinosa"
+      ],
+      "study_ids": [
+        "10.1034/j.1600-0706.2002.970104.x",
+        "10.1111/j.1469-8137.2005.01615.x"
+      ],
+      "arm_counts": {
+        "Sup": 20
+      }
+    },
+    {
+      "id": "4TJR6",
+      "species": "Rubus chamaemorus",
+      "candidate": false,
+      "published_median": 0.1415916428866405,
+      "reconstructed_median": 0.14159164288664036,
+      "source_accepted": [
+        "Rubus chamaemorus"
+      ],
+      "source_author_names": [
+        "Rubus chamaemorus"
+      ],
+      "study_ids": [
+        "10.1046/j.1570-7458.2001.00906.x",
+        "10.2307/2260824",
+        "Agren 1988",
+        "Agren_et_al 1986"
+      ],
+      "arm_counts": {
+        "Sup": 16
+      }
+    },
+    {
+      "id": "66NRN",
+      "species": "Andromeda polifolia",
+      "candidate": false,
+      "published_median": 0.22129569122573,
+      "reconstructed_median": 0.2212956912257301,
+      "source_accepted": [
+        "Andromeda polifolia"
+      ],
+      "source_author_names": [
+        "Andromeda polifolia"
+      ],
+      "study_ids": [
+        "Froborg 1996"
+      ],
+      "arm_counts": {
+        "Bagout": 1
+      }
+    },
+    {
+      "id": "6FVKF",
+      "species": "Epipactis palustris",
+      "candidate": false,
+      "published_median": 0.294574152015308,
+      "reconstructed_median": 0.29457415201530757,
+      "source_accepted": [
+        "Epipactis palustris"
+      ],
+      "source_author_names": [
+        "Epipactis palustris"
+      ],
+      "study_ids": [
+        "10.3732/ajb.1400449"
+      ],
+      "arm_counts": {
+        "Sup": 2
+      }
+    },
+    {
+      "id": "6JQ94",
+      "species": "Fritillaria meleagris",
+      "candidate": false,
+      "published_median": -0.2177540166020577,
+      "reconstructed_median": -0.21775401660205776,
+      "source_accepted": [
+        "Fritillaria meleagris"
+      ],
+      "source_author_names": [
+        "Fritillaria meleagris"
+      ],
+      "study_ids": [
+        "10.1111/j.1438-8677.2011.00510.x"
+      ],
+      "arm_counts": {
+        "Bagout": 2
+      }
+    },
+    {
+      "id": "6RG7N",
+      "species": "Micranthes stellaris",
+      "candidate": false,
+      "published_median": -0.0205101466842095,
+      "reconstructed_median": -0.020510146684209855,
+      "source_accepted": [
+        "Saxifraga stellaris"
+      ],
+      "source_author_names": [
+        "Saxifraga stellaris"
+      ],
+      "study_ids": [
+        "10.2307/1552609"
+      ],
+      "arm_counts": {
+        "Sup": 1
+      }
+    },
+    {
+      "id": "6TX94",
+      "species": "Pedicularis palustris",
+      "candidate": false,
+      "published_median": 0.2316628476302505,
+      "reconstructed_median": 0.23166284763024986,
+      "source_accepted": [
+        "Pedicularis palustris"
+      ],
+      "source_author_names": [
+        "Pedicularis palustris"
+      ],
+      "study_ids": [
+        "10.1007/BF02803097"
+      ],
+      "arm_counts": {
+        "Bagout": 2
+      }
+    },
+    {
+      "id": "6XC9W",
+      "species": "Salix myrsinifolia",
+      "candidate": false,
+      "published_median": 0.0819914884976215,
+      "reconstructed_median": 0.0819914884976215,
+      "source_accepted": [
+        "Salix myrsinifolia"
+      ],
+      "source_author_names": [
+        "Salix myrsinifolia-phylicifolia"
+      ],
+      "study_ids": [
+        "10.2307/3565306"
+      ],
+      "arm_counts": {
+        "Sup": 2
+      }
+    },
+    {
+      "id": "7F6W2",
+      "species": "Vaccinium microcarpum",
+      "candidate": true,
+      "published_median": -0.517256514096281,
+      "reconstructed_median": -0.5172565140962812,
+      "source_accepted": [
+        "Vaccinium microcarpum"
+      ],
+      "source_author_names": [
+        "Vaccinium oxycoccus"
+      ],
+      "study_ids": [
+        "Froborg 1996"
+      ],
+      "arm_counts": {
+        "Bagout": 1
+      }
+    },
+    {
+      "id": "XDR2",
+      "species": "Comarum palustre",
+      "candidate": false,
+      "published_median": 0.111282601777619,
+      "reconstructed_median": 0.11128260177761841,
+      "source_accepted": [
+        "Comarum palustre"
+      ],
+      "source_author_names": [
+        "Comarum palustre",
+        "Potentilla palustris"
+      ],
+      "study_ids": [
+        "10.1111/j.1756-1051.1992.tb01318.x",
+        "10.1371/journal.pone.0099295"
+      ],
+      "arm_counts": {
+        "Sup": 33
+      }
+    }
+  ],
+  "max_wet_published_log_ratio_error": 4.938440767432439e-10,
+  "wet_strict_groups": {
+    "candidate": {
+      "records": 27,
+      "names": [
+        "Lythrum salicaria"
+      ]
+    },
+    "reference": {
+      "records": 90,
+      "names": [
+        "Andromeda polifolia",
+        "Comarum palustre",
+        "Dactylorhiza incarnata",
+        "Epipactis palustris",
+        "Erythranthe guttata",
+        "Geum rivale",
+        "Micranthes stellaris",
+        "Parnassia palustris",
+        "Phragmites australis",
+        "Primula farinosa",
+        "Rubus chamaemorus",
+        "Salix myrsinifolia"
+      ]
+    }
+  },
+  "supplementation_available_only_at_secondary_endpoint": [
+    {
+      "csv_record": 398,
+      "id": "66NRN",
+      "name": "Andromeda polifolia",
+      "candidate": false,
+      "source_accepted": "Andromeda polifolia",
+      "source_author_name": "Andromeda polifolia",
+      "study": "Froborg 1996",
+      "author": "Froborg",
+      "publication_year": "1996",
+      "population": "1",
+      "study_year": "NA",
+      "coordinates": [
+        58.1,
+        17.06666667
+      ],
+      "group": "NA",
+      "level_as_deposited": "flower",
+      "endpoint": "FS",
+      "arm": "Bagout",
+      "natural": 0.65,
+      "hand": 0.811,
+      "lnRR": 0.2212956912257301,
+      "paired_sup_endpoints": {
+        "SO": {
+          "natural": 0.431,
+          "supplemented": 0.341
+        }
+      }
+    }
+  ],
+  "old_recording_strata_in_wet_trait": [
+    {
+      "stratum": [
+        "3628",
+        "1",
+        "5"
+      ],
+      "candidates": [
+        "3WVHJ"
+      ],
+      "references": [
+        "4GTZX"
+      ],
+      "candidate_minus_reference_old_medians": -1.2555958207399136
+    }
+  ],
+  "supplementation_source_geography": {
+    "minimum_distance_any_endpoint": {
+      "km": 20.279556759226715,
+      "same_endpoint": false,
+      "same_publication": false,
+      "shared_endpoints": [],
+      "candidate_csv_record": 356,
+      "reference_csv_record": 120,
+      "candidate": "Lythrum salicaria",
+      "reference": "Salix myrsinifolia"
+    },
+    "minimum_distance_shared_endpoint": {
+      "km": 747.8360130401396,
+      "same_endpoint": true,
+      "same_publication": false,
+      "shared_endpoints": [
+        "SPFL"
+      ],
+      "candidate_csv_record": 356,
+      "reference_csv_record": 1410,
+      "candidate": "Lythrum salicaria",
+      "reference": "Geum rivale"
+    },
+    "same_publication_pairs": 0,
+    "reference_species_at_distance": {
+      "1": {
+        "any_endpoint": [],
+        "shared_endpoint": []
+      },
+      "10": {
+        "any_endpoint": [],
+        "shared_endpoint": []
+      },
+      "100": {
+        "any_endpoint": [
+          "Rubus chamaemorus",
+          "Salix myrsinifolia"
+        ],
+        "shared_endpoint": []
+      }
+    }
+  },
+  "focal_study_summaries": [
+    {
+      "study": "10.2307/2265783",
+      "author": "Agren",
+      "endpoint": "SPFL",
+      "records": 16,
+      "positive_records": 15,
+      "represented_population_years": 6,
+      "pop_year_equal_mean_lnRR": 0.3624945516273976,
+      "geometric_ratio": 1.4369093921470328
+    },
+    {
+      "study": "10.2307/2410787",
+      "author": "Agren_&_Ericson",
+      "endpoint": "SPFL",
+      "records": 6,
+      "positive_records": 6,
+      "represented_population_years": 2,
+      "pop_year_equal_mean_lnRR": 0.18484895146152375,
+      "geometric_ratio": 1.2030367094662673
+    },
+    {
+      "study": "10.2307/2444912",
+      "author": "O'Neil",
+      "endpoint": "SPFR",
+      "records": 5,
+      "positive_records": 3,
+      "represented_population_years": 2,
+      "pop_year_equal_mean_lnRR": 0.1502725031103051,
+      "geometric_ratio": 1.1621508893147159
+    }
+  ],
+  "focal_and_previous_comparator_records": [
+    {
+      "csv_record": 259,
+      "id": "3WVHJ",
+      "name": "Lythrum salicaria",
+      "candidate": true,
+      "source_accepted": "Lythrum salicaria",
+      "source_author_name": "Lythrum salicaria",
+      "study": "10.2307/2444912",
+      "author": "O'Neil",
+      "publication_year": "1992",
+      "population": "1",
+      "study_year": "1988",
+      "coordinates": [
+        44.114054,
+        -69.76666667
+      ],
+      "group": "Caratunk_1988_long",
+      "level_as_deposited": "inflorescense",
+      "endpoint": "SPFR",
+      "arm": "Sup",
+      "natural": 67.2,
+      "hand": 61.2,
+      "lnRR": -0.09352605801082348,
+      "paired_sup_endpoints": {
+        "SPFR": {
+          "natural": 67.2,
+          "supplemented": 61.2
+        }
+      }
+    },
+    {
+      "csv_record": 260,
+      "id": "3WVHJ",
+      "name": "Lythrum salicaria",
+      "candidate": true,
+      "source_accepted": "Lythrum salicaria",
+      "source_author_name": "Lythrum salicaria",
+      "study": "10.2307/2444912",
+      "author": "O'Neil",
+      "publication_year": "1992",
+      "population": "1",
+      "study_year": "1988",
+      "coordinates": [
+        44.114054,
+        -69.76666667
+      ],
+      "group": "Caratunk_1988_short",
+      "level_as_deposited": "inflorescense",
+      "endpoint": "SPFR",
+      "arm": "Sup",
+      "natural": 55.4,
+      "hand": 83.2,
+      "lnRR": 0.4066677540739248,
+      "paired_sup_endpoints": {
+        "SPFR": {
+          "natural": 55.4,
+          "supplemented": 83.2
+        }
+      }
+    },
+    {
+      "csv_record": 261,
+      "id": "3WVHJ",
+      "name": "Lythrum salicaria",
+      "candidate": true,
+      "source_accepted": "Lythrum salicaria",
+      "source_author_name": "Lythrum salicaria",
+      "study": "10.2307/2444912",
+      "author": "O'Neil",
+      "publication_year": "1992",
+      "population": "2",
+      "study_year": "1989",
+      "coordinates": [
+        44.114054,
+        -69.76666667
+      ],
+      "group": "Dresden_1989_long",
+      "level_as_deposited": "inflorescense",
+      "endpoint": "SPFR",
+      "arm": "Sup",
+      "natural": 68.0,
+      "hand": 65.1,
+      "lnRR": -0.043583155961583214,
+      "paired_sup_endpoints": {
+        "SPFR": {
+          "natural": 68.0,
+          "supplemented": 65.1
+        }
+      }
+    },
+    {
+      "csv_record": 262,
+      "id": "3WVHJ",
+      "name": "Lythrum salicaria",
+      "candidate": true,
+      "source_accepted": "Lythrum salicaria",
+      "source_author_name": "Lythrum salicaria",
+      "study": "10.2307/2444912",
+      "author": "O'Neil",
+      "publication_year": "1992",
+      "population": "2",
+      "study_year": "1989",
+      "coordinates": [
+        44.114054,
+        -69.76666667
+      ],
+      "group": "Dresden_1989_mid",
+      "level_as_deposited": "inflorescense",
+      "endpoint": "SPFR",
+      "arm": "Sup",
+      "natural": 65.3,
+      "hand": 71.6,
+      "lnRR": 0.09210303768421449,
+      "paired_sup_endpoints": {
+        "SPFR": {
+          "natural": 65.3,
+          "supplemented": 71.6
+        }
+      }
+    },
+    {
+      "csv_record": 263,
+      "id": "3WVHJ",
+      "name": "Lythrum salicaria",
+      "candidate": true,
+      "source_accepted": "Lythrum salicaria",
+      "source_author_name": "Lythrum salicaria",
+      "study": "10.2307/2444912",
+      "author": "O'Neil",
+      "publication_year": "1992",
+      "population": "2",
+      "study_year": "1989",
+      "coordinates": [
+        44.114054,
+        -69.76666667
+      ],
+      "group": "Dresden_1989_short",
+      "level_as_deposited": "inflorescense",
+      "endpoint": "SPFR",
+      "arm": "Sup",
+      "natural": 44.3,
+      "hand": 65.0,
+      "lnRR": 0.38340259284454725,
+      "paired_sup_endpoints": {
+        "SPFR": {
+          "natural": 44.3,
+          "supplemented": 65.0
+        }
+      }
+    },
+    {
+      "csv_record": 356,
+      "id": "3WVHJ",
+      "name": "Lythrum salicaria",
+      "candidate": true,
+      "source_accepted": "Lythrum salicaria",
+      "source_author_name": "Lythrum salicaria",
+      "study": "10.2307/2265783",
+      "author": "Agren",
+      "publication_year": "1996",
+      "population": "1",
+      "study_year": "1993",
+      "coordinates": [
+        63.78333333,
+        20.61666667
+      ],
+      "group": "1993_s3_long",
+      "level_as_deposited": "flower",
+      "endpoint": "SPFL",
+      "arm": "Sup",
+      "natural": 35.0,
+      "hand": 66.0,
+      "lnRR": 0.6343066805370119,
+      "paired_sup_endpoints": {
+        "SPFL": {
+          "natural": 35.0,
+          "supplemented": 66.0
+        }
+      }
+    },
+    {
+      "csv_record": 357,
+      "id": "3WVHJ",
+      "name": "Lythrum salicaria",
+      "candidate": true,
+      "source_accepted": "Lythrum salicaria",
+      "source_author_name": "Lythrum salicaria",
+      "study": "10.2307/2265783",
+      "author": "Agren",
+      "publication_year": "1996",
+      "population": "1",
+      "study_year": "1993",
+      "coordinates": [
+        63.78333333,
+        20.61666667
+      ],
+      "group": "1993_s3_medium",
+      "level_as_deposited": "flower",
+      "endpoint": "SPFL",
+      "arm": "Sup",
+      "natural": 30.0,
+      "hand": 54.0,
+      "lnRR": 0.5877866649021191,
+      "paired_sup_endpoints": {
+        "SPFL": {
+          "natural": 30.0,
+          "supplemented": 54.0
+        }
+      }
+    },
+    {
+      "csv_record": 358,
+      "id": "3WVHJ",
+      "name": "Lythrum salicaria",
+      "candidate": true,
+      "source_accepted": "Lythrum salicaria",
+      "source_author_name": "Lythrum salicaria",
+      "study": "10.2307/2265783",
+      "author": "Agren",
+      "publication_year": "1996",
+      "population": "1",
+      "study_year": "1993",
+      "coordinates": [
+        63.78333333,
+        20.61666667
+      ],
+      "group": "1993_s3_short",
+      "level_as_deposited": "flower",
+      "endpoint": "SPFL",
+      "arm": "Sup",
+      "natural": 43.0,
+      "hand": 75.0,
+      "lnRR": 0.556287997842748,
+      "paired_sup_endpoints": {
+        "SPFL": {
+          "natural": 43.0,
+          "supplemented": 75.0
+        }
+      }
+    },
+    {
+      "csv_record": 359,
+      "id": "3WVHJ",
+      "name": "Lythrum salicaria",
+      "candidate": true,
+      "source_accepted": "Lythrum salicaria",
+      "source_author_name": "Lythrum salicaria",
+      "study": "10.2307/2265783",
+      "author": "Agren",
+      "publication_year": "1996",
+      "population": "2",
+      "study_year": "1993",
+      "coordinates": [
+        63.78333333,
+        20.61666667
+      ],
+      "group": "1993_s23_long",
+      "level_as_deposited": "flower",
+      "endpoint": "SPFL",
+      "arm": "Sup",
+      "natural": 16.0,
+      "hand": 62.0,
+      "lnRR": 1.3545456628053103,
+      "paired_sup_endpoints": {
+        "SPFL": {
+          "natural": 16.0,
+          "supplemented": 62.0
+        }
+      }
+    },
+    {
+      "csv_record": 360,
+      "id": "3WVHJ",
+      "name": "Lythrum salicaria",
+      "candidate": true,
+      "source_accepted": "Lythrum salicaria",
+      "source_author_name": "Lythrum salicaria",
+      "study": "10.2307/2265783",
+      "author": "Agren",
+      "publication_year": "1996",
+      "population": "2",
+      "study_year": "1993",
+      "coordinates": [
+        63.78333333,
+        20.61666667
+      ],
+      "group": "1993_s23_medium",
+      "level_as_deposited": "flower",
+      "endpoint": "SPFL",
+      "arm": "Sup",
+      "natural": 74.0,
+      "hand": 95.0,
+      "lnRR": 0.24981179839637108,
+      "paired_sup_endpoints": {
+        "SPFL": {
+          "natural": 74.0,
+          "supplemented": 95.0
+        }
+      }
+    },
+    {
+      "csv_record": 361,
+      "id": "3WVHJ",
+      "name": "Lythrum salicaria",
+      "candidate": true,
+      "source_accepted": "Lythrum salicaria",
+      "source_author_name": "Lythrum salicaria",
+      "study": "10.2307/2265783",
+      "author": "Agren",
+      "publication_year": "1996",
+      "population": "2",
+      "study_year": "1993",
+      "coordinates": [
+        63.78333333,
+        20.61666667
+      ],
+      "group": "1993_s23_short",
+      "level_as_deposited": "flower",
+      "endpoint": "SPFL",
+      "arm": "Sup",
+      "natural": 55.0,
+      "hand": 74.0,
+      "lnRR": 0.29673190797169885,
+      "paired_sup_endpoints": {
+        "SPFL": {
+          "natural": 55.0,
+          "supplemented": 74.0
+        }
+      }
+    },
+    {
+      "csv_record": 362,
+      "id": "3WVHJ",
+      "name": "Lythrum salicaria",
+      "candidate": true,
+      "source_accepted": "Lythrum salicaria",
+      "source_author_name": "Lythrum salicaria",
+      "study": "10.2307/2265783",
+      "author": "Agren",
+      "publication_year": "1996",
+      "population": "3",
+      "study_year": "1994",
+      "coordinates": [
+        63.78333333,
+        20.61666667
+      ],
+      "group": "1994_s1_long",
+      "level_as_deposited": "flower",
+      "endpoint": "SPFL",
+      "arm": "Sup",
+      "natural": 65.0,
+      "hand": 89.0,
+      "lnRR": 0.31424909983650273,
+      "paired_sup_endpoints": {
+        "SPFL": {
+          "natural": 65.0,
+          "supplemented": 89.0
+        }
+      }
+    },
+    {
+      "csv_record": 363,
+      "id": "3WVHJ",
+      "name": "Lythrum salicaria",
+      "candidate": true,
+      "source_accepted": "Lythrum salicaria",
+      "source_author_name": "Lythrum salicaria",
+      "study": "10.2307/2265783",
+      "author": "Agren",
+      "publication_year": "1996",
+      "population": "3",
+      "study_year": "1994",
+      "coordinates": [
+        63.78333333,
+        20.61666667
+      ],
+      "group": "1994_s1_medium",
+      "level_as_deposited": "flower",
+      "endpoint": "SPFL",
+      "arm": "Sup",
+      "natural": 55.0,
+      "hand": 78.0,
+      "lnRR": 0.34937564145712086,
+      "paired_sup_endpoints": {
+        "SPFL": {
+          "natural": 55.0,
+          "supplemented": 78.0
+        }
+      }
+    },
+    {
+      "csv_record": 364,
+      "id": "3WVHJ",
+      "name": "Lythrum salicaria",
+      "candidate": true,
+      "source_accepted": "Lythrum salicaria",
+      "source_author_name": "Lythrum salicaria",
+      "study": "10.2307/2265783",
+      "author": "Agren",
+      "publication_year": "1996",
+      "population": "3",
+      "study_year": "1994",
+      "coordinates": [
+        63.78333333,
+        20.61666667
+      ],
+      "group": "1994_s1_short",
+      "level_as_deposited": "flower",
+      "endpoint": "SPFL",
+      "arm": "Sup",
+      "natural": 77.0,
+      "hand": 87.0,
+      "lnRR": 0.12210269680089991,
+      "paired_sup_endpoints": {
+        "SPFL": {
+          "natural": 77.0,
+          "supplemented": 87.0
+        }
+      }
+    },
+    {
+      "csv_record": 365,
+      "id": "3WVHJ",
+      "name": "Lythrum salicaria",
+      "candidate": true,
+      "source_accepted": "Lythrum salicaria",
+      "source_author_name": "Lythrum salicaria",
+      "study": "10.2307/2265783",
+      "author": "Agren",
+      "publication_year": "1996",
+      "population": "1",
+      "study_year": "1994",
+      "coordinates": [
+        63.78333333,
+        20.61666667
+      ],
+      "group": "1994_s3_long",
+      "level_as_deposited": "flower",
+      "endpoint": "SPFL",
+      "arm": "Sup",
+      "natural": 77.0,
+      "hand": 79.0,
+      "lnRR": 0.025642430613337652,
+      "paired_sup_endpoints": {
+        "SPFL": {
+          "natural": 77.0,
+          "supplemented": 79.0
+        }
+      }
+    },
+    {
+      "csv_record": 366,
+      "id": "3WVHJ",
+      "name": "Lythrum salicaria",
+      "candidate": true,
+      "source_accepted": "Lythrum salicaria",
+      "source_author_name": "Lythrum salicaria",
+      "study": "10.2307/2265783",
+      "author": "Agren",
+      "publication_year": "1996",
+      "population": "1",
+      "study_year": "1994",
+      "coordinates": [
+        63.78333333,
+        20.61666667
+      ],
+      "group": "1994_s3_medium",
+      "level_as_deposited": "flower",
+      "endpoint": "SPFL",
+      "arm": "Sup",
+      "natural": 75.0,
+      "hand": 84.0,
+      "lnRR": 0.11332868530700327,
+      "paired_sup_endpoints": {
+        "SPFL": {
+          "natural": 75.0,
+          "supplemented": 84.0
+        }
+      }
+    },
+    {
+      "csv_record": 367,
+      "id": "3WVHJ",
+      "name": "Lythrum salicaria",
+      "candidate": true,
+      "source_accepted": "Lythrum salicaria",
+      "source_author_name": "Lythrum salicaria",
+      "study": "10.2307/2265783",
+      "author": "Agren",
+      "publication_year": "1996",
+      "population": "1",
+      "study_year": "1994",
+      "coordinates": [
+        63.78333333,
+        20.61666667
+      ],
+      "group": "1994_s3_short",
+      "level_as_deposited": "flower",
+      "endpoint": "SPFL",
+      "arm": "Sup",
+      "natural": 56.0,
+      "hand": 65.0,
+      "lnRR": 0.14903557916048796,
+      "paired_sup_endpoints": {
+        "SPFL": {
+          "natural": 56.0,
+          "supplemented": 65.0
+        }
+      }
+    },
+    {
+      "csv_record": 368,
+      "id": "3WVHJ",
+      "name": "Lythrum salicaria",
+      "candidate": true,
+      "source_accepted": "Lythrum salicaria",
+      "source_author_name": "Lythrum salicaria",
+      "study": "10.2307/2265783",
+      "author": "Agren",
+      "publication_year": "1996",
+      "population": "4",
+      "study_year": "1994",
+      "coordinates": [
+        63.78333333,
+        20.61666667
+      ],
+      "group": "1994_s2_long",
+      "level_as_deposited": "flower",
+      "endpoint": "SPFL",
+      "arm": "Sup",
+      "natural": 56.0,
+      "hand": 86.0,
+      "lnRR": 0.4289956055183586,
+      "paired_sup_endpoints": {
+        "SPFL": {
+          "natural": 56.0,
+          "supplemented": 86.0
+        }
+      }
+    },
+    {
+      "csv_record": 369,
+      "id": "3WVHJ",
+      "name": "Lythrum salicaria",
+      "candidate": true,
+      "source_accepted": "Lythrum salicaria",
+      "source_author_name": "Lythrum salicaria",
+      "study": "10.2307/2265783",
+      "author": "Agren",
+      "publication_year": "1996",
+      "population": "4",
+      "study_year": "1994",
+      "coordinates": [
+        63.78333333,
+        20.61666667
+      ],
+      "group": "1994_s2_short",
+      "level_as_deposited": "flower",
+      "endpoint": "SPFL",
+      "arm": "Sup",
+      "natural": 77.0,
+      "hand": 79.0,
+      "lnRR": 0.025642430613337652,
+      "paired_sup_endpoints": {
+        "SPFL": {
+          "natural": 77.0,
+          "supplemented": 79.0
+        }
+      }
+    },
+    {
+      "csv_record": 370,
+      "id": "3WVHJ",
+      "name": "Lythrum salicaria",
+      "candidate": true,
+      "source_accepted": "Lythrum salicaria",
+      "source_author_name": "Lythrum salicaria",
+      "study": "10.2307/2265783",
+      "author": "Agren",
+      "publication_year": "1996",
+      "population": "5",
+      "study_year": "1994",
+      "coordinates": [
+        63.78333333,
+        20.61666667
+      ],
+      "group": "1994_s25_long",
+      "level_as_deposited": "flower",
+      "endpoint": "SPFL",
+      "arm": "Sup",
+      "natural": 41.0,
+      "hand": 88.0,
+      "lnRR": 0.7637647477738987,
+      "paired_sup_endpoints": {
+        "SPFL": {
+          "natural": 41.0,
+          "supplemented": 88.0
+        }
+      }
+    },
+    {
+      "csv_record": 371,
+      "id": "3WVHJ",
+      "name": "Lythrum salicaria",
+      "candidate": true,
+      "source_accepted": "Lythrum salicaria",
+      "source_author_name": "Lythrum salicaria",
+      "study": "10.2307/2265783",
+      "author": "Agren",
+      "publication_year": "1996",
+      "population": "5",
+      "study_year": "1994",
+      "coordinates": [
+        63.78333333,
+        20.61666667
+      ],
+      "group": "1994_s25_short",
+      "level_as_deposited": "flower",
+      "endpoint": "SPFL",
+      "arm": "Sup",
+      "natural": 82.0,
+      "hand": 79.0,
+      "lnRR": -0.037271394797231655,
+      "paired_sup_endpoints": {
+        "SPFL": {
+          "natural": 82.0,
+          "supplemented": 79.0
+        }
+      }
+    },
+    {
+      "csv_record": 372,
+      "id": "3WVHJ",
+      "name": "Lythrum salicaria",
+      "candidate": true,
+      "source_accepted": "Lythrum salicaria",
+      "source_author_name": "Lythrum salicaria",
+      "study": "10.2307/2410787",
+      "author": "Agren_&_Ericson",
+      "publication_year": "1996",
+      "population": "1",
+      "study_year": "1992",
+      "coordinates": [
+        63.78333333,
+        20.61666667
+      ],
+      "group": "pop_52_L",
+      "level_as_deposited": "flower",
+      "endpoint": "SPFL",
+      "arm": "Sup",
+      "natural": 52.4,
+      "hand": 65.4,
+      "lnRR": 0.22161566713615666,
+      "paired_sup_endpoints": {
+        "SPFL": {
+          "natural": 52.4,
+          "supplemented": 65.4
+        }
+      }
+    },
+    {
+      "csv_record": 373,
+      "id": "3WVHJ",
+      "name": "Lythrum salicaria",
+      "candidate": true,
+      "source_accepted": "Lythrum salicaria",
+      "source_author_name": "Lythrum salicaria",
+      "study": "10.2307/2410787",
+      "author": "Agren_&_Ericson",
+      "publication_year": "1996",
+      "population": "1",
+      "study_year": "1992",
+      "coordinates": [
+        63.78333333,
+        20.61666667
+      ],
+      "group": "pop_52_M",
+      "level_as_deposited": "flower",
+      "endpoint": "SPFL",
+      "arm": "Sup",
+      "natural": 43.4,
+      "hand": 51.1,
+      "lnRR": 0.16332505610329962,
+      "paired_sup_endpoints": {
+        "SPFL": {
+          "natural": 43.4,
+          "supplemented": 51.1
+        }
+      }
+    },
+    {
+      "csv_record": 374,
+      "id": "3WVHJ",
+      "name": "Lythrum salicaria",
+      "candidate": true,
+      "source_accepted": "Lythrum salicaria",
+      "source_author_name": "Lythrum salicaria",
+      "study": "10.2307/2410787",
+      "author": "Agren_&_Ericson",
+      "publication_year": "1996",
+      "population": "1",
+      "study_year": "1992",
+      "coordinates": [
+        63.78333333,
+        20.61666667
+      ],
+      "group": "pop_52_S",
+      "level_as_deposited": "flower",
+      "endpoint": "SPFL",
+      "arm": "Sup",
+      "natural": 51.2,
+      "hand": 58.2,
+      "lnRR": 0.12814582269193003,
+      "paired_sup_endpoints": {
+        "SPFL": {
+          "natural": 51.2,
+          "supplemented": 58.2
+        }
+      }
+    },
+    {
+      "csv_record": 375,
+      "id": "3WVHJ",
+      "name": "Lythrum salicaria",
+      "candidate": true,
+      "source_accepted": "Lythrum salicaria",
+      "source_author_name": "Lythrum salicaria",
+      "study": "10.2307/2410787",
+      "author": "Agren_&_Ericson",
+      "publication_year": "1996",
+      "population": "2",
+      "study_year": "1992",
+      "coordinates": [
+        63.78333333,
+        20.61666667
+      ],
+      "group": "pop_53_L",
+      "level_as_deposited": "flower",
+      "endpoint": "SPFL",
+      "arm": "Sup",
+      "natural": 47.9,
+      "hand": 73.1,
+      "lnRR": 0.4227128623388633,
+      "paired_sup_endpoints": {
+        "SPFL": {
+          "natural": 47.9,
+          "supplemented": 73.1
+        }
+      }
+    },
+    {
+      "csv_record": 376,
+      "id": "3WVHJ",
+      "name": "Lythrum salicaria",
+      "candidate": true,
+      "source_accepted": "Lythrum salicaria",
+      "source_author_name": "Lythrum salicaria",
+      "study": "10.2307/2410787",
+      "author": "Agren_&_Ericson",
+      "publication_year": "1996",
+      "population": "2",
+      "study_year": "1992",
+      "coordinates": [
+        63.78333333,
+        20.61666667
+      ],
+      "group": "pop_53_M",
+      "level_as_deposited": "flower",
+      "endpoint": "SPFL",
+      "arm": "Sup",
+      "natural": 69.2,
+      "hand": 69.3,
+      "lnRR": 0.0014440435722336239,
+      "paired_sup_endpoints": {
+        "SPFL": {
+          "natural": 69.2,
+          "supplemented": 69.3
+        }
+      }
+    },
+    {
+      "csv_record": 377,
+      "id": "3WVHJ",
+      "name": "Lythrum salicaria",
+      "candidate": true,
+      "source_accepted": "Lythrum salicaria",
+      "source_author_name": "Lythrum salicaria",
+      "study": "10.2307/2410787",
+      "author": "Agren_&_Ericson",
+      "publication_year": "1996",
+      "population": "2",
+      "study_year": "1992",
+      "coordinates": [
+        63.78333333,
+        20.61666667
+      ],
+      "group": "pop_53_S",
+      "level_as_deposited": "flower",
+      "endpoint": "SPFL",
+      "arm": "Sup",
+      "natural": 67.2,
+      "hand": 79.8,
+      "lnRR": 0.17185025692665923,
+      "paired_sup_endpoints": {
+        "SPFL": {
+          "natural": 67.2,
+          "supplemented": 79.8
+        }
+      }
+    },
+    {
+      "csv_record": 906,
+      "id": "4GTZX",
+      "name": "Phragmites australis",
+      "candidate": false,
+      "source_accepted": "Phragmites australis",
+      "source_author_name": "Phragmites australis",
+      "study": "10.1016/S0304-3770(01)00218-2",
+      "author": "Ishii_&_Kadono",
+      "publication_year": "2002",
+      "population": "1",
+      "study_year": "NA",
+      "coordinates": [
+        34.721284,
+        135.498055
+      ],
+      "group": "Nishinakajima",
+      "level_as_deposited": "inflorescense",
+      "endpoint": "SPFL",
+      "arm": "Sup",
+      "natural": 0.261,
+      "hand": 0.516,
+      "lnRR": 0.6815863581588694,
+      "paired_sup_endpoints": {
+        "SPFL": {
+          "natural": 0.261,
+          "supplemented": 0.516
+        }
+      }
+    },
+    {
+      "csv_record": 907,
+      "id": "4GTZX",
+      "name": "Phragmites australis",
+      "candidate": false,
+      "source_accepted": "Phragmites australis",
+      "source_author_name": "Phragmites australis",
+      "study": "10.1016/S0304-3770(01)00218-2",
+      "author": "Ishii_&_Kadono",
+      "publication_year": "2002",
+      "population": "2",
+      "study_year": "NA",
+      "coordinates": [
+        34.783209,
+        135.590884
+      ],
+      "group": "Torikainaka",
+      "level_as_deposited": "inflorescense",
+      "endpoint": "SPFL",
+      "arm": "Sup",
+      "natural": 0.058,
+      "hand": 0.563,
+      "lnRR": 2.272836617593271,
+      "paired_sup_endpoints": {
+        "SPFL": {
+          "natural": 0.058,
+          "supplemented": 0.563
+        }
+      }
+    },
+    {
+      "csv_record": 400,
+      "id": "7F6W2",
+      "name": "Vaccinium microcarpum",
+      "candidate": true,
+      "source_accepted": "Vaccinium microcarpum",
+      "source_author_name": "Vaccinium oxycoccus",
+      "study": "Froborg 1996",
+      "author": "Froborg",
+      "publication_year": "1996",
+      "population": "1",
+      "study_year": "NA",
+      "coordinates": [
+        58.1,
+        17.06666667
+      ],
+      "group": "NA",
+      "level_as_deposited": "flower",
+      "endpoint": "FS",
+      "arm": "Bagout",
+      "natural": 0.104,
+      "hand": 0.062,
+      "lnRR": -0.5172565140962812,
+      "paired_sup_endpoints": {}
+    }
+  ]
+}

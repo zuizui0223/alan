@@ -1,0 +1,582 @@
+{
+  "article_doi": "10.3390/plants9050640",
+  "source_XML": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7285000/fullTextXML",
+  "table_cell_sha256": {
+    "t001": "a870ad4087e7468281f5ff51c9dcc353f145699f0e147358f9d6c9a065b0ceab",
+    "t004": "f4047e333b98a13b15ec66a3199afaaf752bcbfb6cdb230ef40705730a8658ed"
+  },
+  "macro_commit": "db82976f834cc048e76e69e6f621ba11e3ef33e5",
+  "macro_roster_sha256": "f50c1d28447ab44f13e19269c1521a1ba0feafa69a081e3c2bc448c26640bac9",
+  "taxonomy": {
+    "Lychnis flos-cuculi": {
+      "species_level": "Silene flos-cuculi",
+      "POWO": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:310715-2"
+    },
+    "Potentilla palustris": {
+      "species_level": "Comarum palustre",
+      "POWO": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:30109819-2"
+    },
+    "Bistorta major": {
+      "species_level": "Bistorta officinalis",
+      "POWO": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:693215-1"
+    },
+    "Myosotis palustris": {
+      "species_level": "Myosotis scorpioides",
+      "POWO": "https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:119167-1"
+    }
+  },
+  "field_study": {
+    "locality": "Chobotovský rybník pond, Železné hory, Czech Republic",
+    "latitude_DMS_N": "49°46′57″",
+    "longitude_DMS_E": "15°50′17″",
+    "area_ha": 1.2,
+    "field_period": "Early May to mid-July 2017",
+    "sampling": "22 abundant insect-pollinated species. 51 insect-pollinated species flowered over the growing season.",
+    "original_design": "20–30 selected individuals per species. A flower receiving additional conspecific pollen was compared with a natural control. Both treatments remained open during pollination. Asteraceae treatments used whole heads, and Apiaceae used umbellets. Bistorta and Anemone were paired between neighboring individuals. Bagging after wilting prevented seed loss.",
+    "source_statistics": "Means and SD from table 1. Species-level tests are one-sided permutation ANOVA with authors' positive-significance markers. The orchid endpoint is capsule mass in g. The individual seed weight column is in μg as labelled in table 1. No flower-pair data or species-specific sample sizes are given in table 1; the linked supplement is a trait correlation matrix."
+  },
+  "wet_eligibility": "Unique frozen macro label with EIV > 7, after listed nomenclatural matches. Missing EIV cannot be filled from the wet field-site description.",
+  "excluded_paper_labels_by_reason": {
+    "frozen_EIV_le_7": [
+      "Aegopodium podagraria",
+      "Ajuga reptans",
+      "Bistorta major"
+    ],
+    "unmatched_roster_name": [
+      "Chaerophyllum aromaticum",
+      "Tephroseris crispa"
+    ],
+    "unavailable_frozen_EIV": [
+      "Myosotis palustris",
+      "Cardamine pratensis",
+      "Stellaria graminea",
+      "Hypericum maculatum",
+      "Veronica chamaedrys",
+      "Lysimachia vulgaris",
+      "Anemone nemorosa",
+      "Ranunculus acris",
+      "Ranunculus auricomus",
+      "Potentilla erecta"
+    ]
+  },
+  "all_wet_species": [
+    {
+      "paper_name": "Crepis paludosa",
+      "macro_name": "Crepis paludosa",
+      "id": "6BFH5",
+      "group": "candidate",
+      "EIV": 7.9,
+      "output_unit": "viable seeds per capitulum",
+      "seed_or_capsule_output": {
+        "natural_mean": 30.07,
+        "natural_sd": 13.56,
+        "supplemented_mean": 30.2,
+        "supplemented_sd": 10.77,
+        "pseudo_F": 0.0,
+        "reported_p": 0.487,
+        "author_positive_test_star": false,
+        "ln_supplemented_over_natural": 0.004313927380386296
+      },
+      "individual_seed_weight_table_units": {
+        "natural_mean": 0.37,
+        "natural_sd": 0.21,
+        "supplemented_mean": 0.34,
+        "supplemented_sd": 0.17,
+        "pseudo_F": 0.15,
+        "reported_p": 0.363,
+        "author_positive_test_star": false,
+        "ln_supplemented_over_natural": -0.084557388028063
+      }
+    },
+    {
+      "paper_name": "Cardamine amara",
+      "macro_name": "Cardamine amara",
+      "id": "R497",
+      "group": "reference",
+      "EIV": 8.8,
+      "output_unit": "viable seeds per flower",
+      "seed_or_capsule_output": {
+        "natural_mean": 9.72,
+        "natural_sd": 7.05,
+        "supplemented_mean": 7.94,
+        "supplemented_sd": 7.53,
+        "pseudo_F": 0.68,
+        "reported_p": 0.208,
+        "author_positive_test_star": false,
+        "ln_supplemented_over_natural": -0.20227234321330334
+      },
+      "individual_seed_weight_table_units": {
+        "natural_mean": 0.05,
+        "natural_sd": 0.03,
+        "supplemented_mean": 0.03,
+        "supplemented_sd": 0.03,
+        "pseudo_F": 2.46,
+        "reported_p": 0.065,
+        "author_positive_test_star": false,
+        "ln_supplemented_over_natural": -0.5108256237659907
+      }
+    },
+    {
+      "paper_name": "Lychnis flos-cuculi",
+      "macro_name": "Silene flos-cuculi",
+      "id": "4XC6F",
+      "group": "reference",
+      "EIV": 7.3,
+      "output_unit": "viable seeds per flower",
+      "seed_or_capsule_output": {
+        "natural_mean": 76.32,
+        "natural_sd": 55.12,
+        "supplemented_mean": 100.68,
+        "supplemented_sd": 46.74,
+        "pseudo_F": 5.1,
+        "reported_p": 0.021,
+        "author_positive_test_star": true,
+        "ln_supplemented_over_natural": 0.27701214312708416
+      },
+      "individual_seed_weight_table_units": {
+        "natural_mean": 0.08,
+        "natural_sd": 0.06,
+        "supplemented_mean": 0.12,
+        "supplemented_sd": 0.04,
+        "pseudo_F": 8.43,
+        "reported_p": 0.005,
+        "author_positive_test_star": true,
+        "ln_supplemented_over_natural": 0.4054651081081644
+      }
+    },
+    {
+      "paper_name": "Dactylorhiza majalis",
+      "macro_name": "Dactylorhiza majalis",
+      "id": "33WM7",
+      "group": "reference",
+      "EIV": 8.3,
+      "output_unit": "capsule mass (g)",
+      "seed_or_capsule_output": {
+        "natural_mean": 0.005,
+        "natural_sd": 0.0,
+        "supplemented_mean": 0.01,
+        "supplemented_sd": 0.01,
+        "pseudo_F": 10.15,
+        "reported_p": 0.001,
+        "author_positive_test_star": true,
+        "ln_supplemented_over_natural": 0.6931471805599453
+      },
+      "individual_seed_weight_table_units": null
+    },
+    {
+      "paper_name": "Caltha palustris",
+      "macro_name": "Caltha palustris",
+      "id": "Q4PM",
+      "group": "reference",
+      "EIV": 9.0,
+      "output_unit": "viable seeds per flower",
+      "seed_or_capsule_output": {
+        "natural_mean": 30.82,
+        "natural_sd": 39.43,
+        "supplemented_mean": 32.82,
+        "supplemented_sd": 27.1,
+        "pseudo_F": 0.03,
+        "reported_p": 0.429,
+        "author_positive_test_star": false,
+        "ln_supplemented_over_natural": 0.06287425576997507
+      },
+      "individual_seed_weight_table_units": {
+        "natural_mean": 0.43,
+        "natural_sd": 0.23,
+        "supplemented_mean": 0.47,
+        "supplemented_sd": 0.2,
+        "pseudo_F": 0.31,
+        "reported_p": 0.308,
+        "author_positive_test_star": false,
+        "ln_supplemented_over_natural": 0.08894748601649612
+      }
+    },
+    {
+      "paper_name": "Ranunculus flammula",
+      "macro_name": "Ranunculus flammula",
+      "id": "9KP35",
+      "group": "reference",
+      "EIV": 9.2,
+      "output_unit": "viable seeds per flower",
+      "seed_or_capsule_output": {
+        "natural_mean": 31.89,
+        "natural_sd": 16.94,
+        "supplemented_mean": 37.83,
+        "supplemented_sd": 12.67,
+        "pseudo_F": 2.23,
+        "reported_p": 0.076,
+        "author_positive_test_star": false,
+        "ln_supplemented_over_natural": 0.1708099576229715
+      },
+      "individual_seed_weight_table_units": {
+        "natural_mean": 0.34,
+        "natural_sd": 0.15,
+        "supplemented_mean": 0.38,
+        "supplemented_sd": 0.06,
+        "pseudo_F": 0.75,
+        "reported_p": 0.213,
+        "author_positive_test_star": false,
+        "ln_supplemented_over_natural": 0.1112256351102244
+      }
+    },
+    {
+      "paper_name": "Potentilla palustris",
+      "macro_name": "Comarum palustre",
+      "id": "XDR2",
+      "group": "reference",
+      "EIV": 9.8,
+      "output_unit": "viable seeds per flower",
+      "seed_or_capsule_output": {
+        "natural_mean": 219.11,
+        "natural_sd": 80.41,
+        "supplemented_mean": 253.16,
+        "supplemented_sd": 54.14,
+        "pseudo_F": 4.05,
+        "reported_p": 0.029,
+        "author_positive_test_star": true,
+        "ln_supplemented_over_natural": 0.14444781308751548
+      },
+      "individual_seed_weight_table_units": {
+        "natural_mean": 0.26,
+        "natural_sd": 0.08,
+        "supplemented_mean": 0.28,
+        "supplemented_sd": 0.11,
+        "pseudo_F": 0.37,
+        "reported_p": 0.276,
+        "author_positive_test_star": false,
+        "ln_supplemented_over_natural": 0.07410797215372204
+      }
+    }
+  ],
+  "signed_seed_count_effect": "Natural log of supplemented mean / natural mean on the species' own unit, from rounded table-1 means. Negative values retained. This descriptive quantity differs from the paper's zero-bounded index.",
+  "seed_count_contrast_all_wet": {
+    "candidate": {
+      "species": 1,
+      "mean_ln_ratio": 0.004313927380386296
+    },
+    "reference": {
+      "species": 5,
+      "mean_ln_ratio": 0.09057436527884857
+    },
+    "candidate_minus_reference_mean_ln_ratio": -0.08626043789846227
+  },
+  "seed_count_contrast_exact_names_only": {
+    "candidate": {
+      "species": 1,
+      "mean_ln_ratio": 0.004313927380386296
+    },
+    "reference": {
+      "species": 3,
+      "mean_ln_ratio": 0.010470623393214409
+    },
+    "candidate_minus_reference_mean_ln_ratio": -0.006156696012828113
+  },
+  "all_roster_species_at_this_field_site": {
+    "estimand": "Species with direct seed counts at this actual wet meadow in 2017 and a unique roster label, irrespective of species-level EIV. Includes species with missing EIV. The 22 abundant insect-pollinated species were selected in one meadow and season. This is a descriptive comparison for those species.",
+    "matched_labels": 20,
+    "direct_seed_count_contrast": {
+      "candidate": {
+        "species": 4,
+        "mean_ln_ratio": 0.4234896147709578
+      },
+      "reference": {
+        "species": 15,
+        "mean_ln_ratio": 0.1210260902902156
+      },
+      "candidate_minus_reference_mean_ln_ratio": 0.3024635244807422
+    },
+    "direct_seed_count_contrast_exact_names_only": {
+      "candidate": {
+        "species": 4,
+        "mean_ln_ratio": 0.4234896147709578
+      },
+      "reference": {
+        "species": 11,
+        "mean_ln_ratio": 0.10383326532334819
+      },
+      "candidate_minus_reference_mean_ln_ratio": 0.3196563494476096
+    },
+    "leave_one_candidate_out": {
+      "Crepis paludosa": {
+        "candidate": {
+          "species": 3,
+          "mean_ln_ratio": 0.5632148439011483
+        },
+        "reference": {
+          "species": 15,
+          "mean_ln_ratio": 0.1210260902902156
+        },
+        "candidate_minus_reference_mean_ln_ratio": 0.4421887536109327
+      },
+      "Hypericum maculatum": {
+        "candidate": {
+          "species": 3,
+          "mean_ln_ratio": 0.5406213801290675
+        },
+        "reference": {
+          "species": 15,
+          "mean_ln_ratio": 0.1210260902902156
+        },
+        "candidate_minus_reference_mean_ln_ratio": 0.41959528983885186
+      },
+      "Lysimachia vulgaris": {
+        "candidate": {
+          "species": 3,
+          "mean_ln_ratio": 0.18892426599055523
+        },
+        "reference": {
+          "species": 15,
+          "mean_ln_ratio": 0.1210260902902156
+        },
+        "candidate_minus_reference_mean_ln_ratio": 0.06789817570033962
+      },
+      "Anemone nemorosa": {
+        "candidate": {
+          "species": 3,
+          "mean_ln_ratio": 0.40119796906306027
+        },
+        "reference": {
+          "species": 15,
+          "mean_ln_ratio": 0.1210260902902156
+        },
+        "candidate_minus_reference_mean_ln_ratio": 0.28017187877284466
+      }
+    },
+    "all_direct_seed_species": [
+      {
+        "paper_name": "Aegopodium podagraria",
+        "macro_name": "Aegopodium podagraria",
+        "id": "6594Z",
+        "group": "reference",
+        "EIV": 6.0,
+        "output_unit": "viable seeds per umbellet",
+        "natural_mean": 16.76,
+        "supplemented_mean": 21.0,
+        "reported_p": 0.04,
+        "ln_supplemented_over_natural": 0.22552734266948596
+      },
+      {
+        "paper_name": "Crepis paludosa",
+        "macro_name": "Crepis paludosa",
+        "id": "6BFH5",
+        "group": "candidate",
+        "EIV": 7.9,
+        "output_unit": "viable seeds per capitulum",
+        "natural_mean": 30.07,
+        "supplemented_mean": 30.2,
+        "reported_p": 0.487,
+        "ln_supplemented_over_natural": 0.004313927380386296
+      },
+      {
+        "paper_name": "Myosotis palustris",
+        "macro_name": "Myosotis scorpioides",
+        "id": "4564N",
+        "group": "reference",
+        "EIV": null,
+        "output_unit": "viable seeds per flower",
+        "natural_mean": 1.25,
+        "supplemented_mean": 1.83,
+        "reported_p": 0.063,
+        "ln_supplemented_over_natural": 0.3811724155391198
+      },
+      {
+        "paper_name": "Cardamine amara",
+        "macro_name": "Cardamine amara",
+        "id": "R497",
+        "group": "reference",
+        "EIV": 8.8,
+        "output_unit": "viable seeds per flower",
+        "natural_mean": 9.72,
+        "supplemented_mean": 7.94,
+        "reported_p": 0.208,
+        "ln_supplemented_over_natural": -0.20227234321330334
+      },
+      {
+        "paper_name": "Cardamine pratensis",
+        "macro_name": "Cardamine pratensis",
+        "id": "R4LD",
+        "group": "reference",
+        "EIV": null,
+        "output_unit": "viable seeds per flower",
+        "natural_mean": 5.89,
+        "supplemented_mean": 8.11,
+        "reported_p": 0.066,
+        "ln_supplemented_over_natural": 0.31984187046382623
+      },
+      {
+        "paper_name": "Lychnis flos-cuculi",
+        "macro_name": "Silene flos-cuculi",
+        "id": "4XC6F",
+        "group": "reference",
+        "EIV": 7.3,
+        "output_unit": "viable seeds per flower",
+        "natural_mean": 76.32,
+        "supplemented_mean": 100.68,
+        "reported_p": 0.021,
+        "ln_supplemented_over_natural": 0.27701214312708416
+      },
+      {
+        "paper_name": "Stellaria graminea",
+        "macro_name": "Stellaria graminea",
+        "id": "6ZJ3L",
+        "group": "reference",
+        "EIV": null,
+        "output_unit": "viable seeds per flower",
+        "natural_mean": 7.54,
+        "supplemented_mean": 9.57,
+        "reported_p": 0.045,
+        "ln_supplemented_over_natural": 0.23841102344499815
+      },
+      {
+        "paper_name": "Hypericum maculatum",
+        "macro_name": "Hypericum maculatum",
+        "id": "3NPTQ",
+        "group": "candidate",
+        "EIV": null,
+        "output_unit": "viable seeds per flower",
+        "natural_mean": 339.1,
+        "supplemented_mean": 364.45,
+        "reported_p": 0.165,
+        "ln_supplemented_over_natural": 0.07209431869662884
+      },
+      {
+        "paper_name": "Ajuga reptans",
+        "macro_name": "Ajuga reptans",
+        "id": "65V5Y",
+        "group": "reference",
+        "EIV": 6.2,
+        "output_unit": "viable seeds per flower",
+        "natural_mean": 3.4,
+        "supplemented_mean": 3.13,
+        "reported_p": 0.261,
+        "ln_supplemented_over_natural": -0.08274242707005391
+      },
+      {
+        "paper_name": "Veronica chamaedrys",
+        "macro_name": "Veronica chamaedrys",
+        "id": "5B6L3",
+        "group": "reference",
+        "EIV": null,
+        "output_unit": "viable seeds per flower",
+        "natural_mean": 2.0,
+        "supplemented_mean": 3.0,
+        "reported_p": 0.208,
+        "ln_supplemented_over_natural": 0.4054651081081644
+      },
+      {
+        "paper_name": "Bistorta major",
+        "macro_name": "Bistorta officinalis",
+        "id": "LX6F",
+        "group": "reference",
+        "EIV": 7.0,
+        "output_unit": "viable seeds per inflorescence",
+        "natural_mean": 79.5,
+        "supplemented_mean": 69.85,
+        "reported_p": 0.08,
+        "ln_supplemented_over_natural": -0.12940693595731548
+      },
+      {
+        "paper_name": "Lysimachia vulgaris",
+        "macro_name": "Lysimachia vulgaris",
+        "id": "72QRY",
+        "group": "candidate",
+        "EIV": null,
+        "output_unit": "viable seeds per flower",
+        "natural_mean": 12.65,
+        "supplemented_mean": 39.05,
+        "reported_p": 0.003,
+        "ln_supplemented_over_natural": 1.1271856611121656
+      },
+      {
+        "paper_name": "Anemone nemorosa",
+        "macro_name": "Anemone nemorosa",
+        "id": "67343",
+        "group": "candidate",
+        "EIV": null,
+        "output_unit": "viable seeds per flower",
+        "natural_mean": 7.11,
+        "supplemented_mean": 11.61,
+        "reported_p": 0.002,
+        "ln_supplemented_over_natural": 0.4903645518946505
+      },
+      {
+        "paper_name": "Caltha palustris",
+        "macro_name": "Caltha palustris",
+        "id": "Q4PM",
+        "group": "reference",
+        "EIV": 9.0,
+        "output_unit": "viable seeds per flower",
+        "natural_mean": 30.82,
+        "supplemented_mean": 32.82,
+        "reported_p": 0.429,
+        "ln_supplemented_over_natural": 0.06287425576997507
+      },
+      {
+        "paper_name": "Ranunculus acris",
+        "macro_name": "Ranunculus acris",
+        "id": "4RFJN",
+        "group": "reference",
+        "EIV": null,
+        "output_unit": "viable seeds per flower",
+        "natural_mean": 19.33,
+        "supplemented_mean": 15.44,
+        "reported_p": 0.041,
+        "ln_supplemented_over_natural": -0.22469674862360936
+      },
+      {
+        "paper_name": "Ranunculus auricomus",
+        "macro_name": "Ranunculus auricomus",
+        "id": "4RFR9",
+        "group": "reference",
+        "EIV": null,
+        "output_unit": "viable seeds per flower",
+        "natural_mean": 10.4,
+        "supplemented_mean": 11.8,
+        "reported_p": 0.041,
+        "ln_supplemented_over_natural": 0.12629372532429206
+      },
+      {
+        "paper_name": "Ranunculus flammula",
+        "macro_name": "Ranunculus flammula",
+        "id": "9KP35",
+        "group": "reference",
+        "EIV": 9.2,
+        "output_unit": "viable seeds per flower",
+        "natural_mean": 31.89,
+        "supplemented_mean": 37.83,
+        "reported_p": 0.076,
+        "ln_supplemented_over_natural": 0.1708099576229715
+      },
+      {
+        "paper_name": "Potentilla erecta",
+        "macro_name": "Potentilla erecta",
+        "id": "6VVPW",
+        "group": "reference",
+        "EIV": null,
+        "output_unit": "viable seeds per flower",
+        "natural_mean": 5.55,
+        "supplemented_mean": 6.15,
+        "reported_p": 0.238,
+        "ln_supplemented_over_natural": 0.10265415406008337
+      },
+      {
+        "paper_name": "Potentilla palustris",
+        "macro_name": "Comarum palustre",
+        "id": "XDR2",
+        "group": "reference",
+        "EIV": 9.8,
+        "output_unit": "viable seeds per flower",
+        "natural_mean": 219.11,
+        "supplemented_mean": 253.16,
+        "reported_p": 0.029,
+        "ln_supplemented_over_natural": 0.14444781308751548
+      }
+    ]
+  },
+  "scope": "One candidate species, one meadow and season; the candidate used heads, all eligible seed-count references used flowers. Across-species contrast is descriptive; no light treatment, demography, deposition timing or recruitment.",
+  "crepis_visitors_table4": {
+    "all_recorded_visits": 52,
+    "moth_cell_as_printed": "",
+    "sampling": "72 h per species, equal day and night, across three nearby localities. A visit touched anthers or stigmas. Table totals pool localities and day/night, and are separate from the supplementation experiment."
+  }
+}
