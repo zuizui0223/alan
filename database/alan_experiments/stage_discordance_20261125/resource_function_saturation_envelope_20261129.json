@@ -1,0 +1,844 @@
+{
+  "sources": {
+    "park": {
+      "path": "database/alan_experiments/parkinson_independent/unit_values.csv",
+      "blob": "bcd72974776d1e3f46056bab525aa98eb3813f85"
+    },
+    "robert": {
+      "path": "database/alan_experiments/stage_discordance_20261125/order_and_consumer_stage_20261126.json",
+      "blob": "de98a11fd5ab467456d4593d9c07f9994fee1fa7"
+    },
+    "sand": {
+      "path": "database/alan_experiments/stage_discordance_20261125/aphid_mummy_stage_two_programmes_20261126.json",
+      "blob": "1dbb80748821dd86f69159572444d54ed06ab573"
+    },
+    "core": {
+      "path": "database/alan_experiments/stage_discordance_20261125/cross_system_stage_profiles_summary_20261128.json",
+      "blob": "69100055209248e153545ef943878d3e2e456a49"
+    }
+  },
+  "definition": "Diagnostic of common nonnegative nondecreasing concave relation F=f(U), not a causal functional response. Discrete support envelope of ratios from constant, linear and min(U,k) bases; weighted means across observed arm units. For a common f, ratio is a convex combination with dark-basis mean weights, hence bounds are sharp on sampled support. Aggregate saturation fraction s=(U/F-1)/(U-1) assumes arm means alone; s in [0,1] is compatible with a Michaelis-Menten curve or limits. Ratios from measured proxies, not population production or consumption. Block means are aggregates over lights, so nonlinear averaging can alter actual unit-level bounds. Bootstrap is a descriptive joint resampling diagnostic, not a p-value or identified uncertainty for f. Fish assignment lost for Parkinson; independent within-arm resampling approximate; tiny n for all. No new independent experiment, no formal ALAN adoption.",
+  "seed": 20261129,
+  "results": [
+    {
+      "id": "Parkinson2016",
+      "paired": false,
+      "units": {
+        "lit": [
+          [
+            253,
+            15.333333333333334
+          ],
+          [
+            161,
+            37
+          ],
+          [
+            314,
+            35.666666666666664
+          ],
+          [
+            179,
+            20.333333333333332
+          ],
+          [
+            190,
+            23.333333333333332
+          ],
+          [
+            39,
+            13.333333333333334
+          ],
+          [
+            144,
+            25
+          ],
+          [
+            36,
+            18.333333333333332
+          ],
+          [
+            186,
+            18.333333333333332
+          ],
+          [
+            196,
+            46
+          ]
+        ],
+        "dark": [
+          [
+            22,
+            1
+          ],
+          [
+            17,
+            10.333333333333334
+          ],
+          [
+            27,
+            14
+          ],
+          [
+            27,
+            16
+          ],
+          [
+            14,
+            4.333333333333333
+          ],
+          [
+            46,
+            8.666666666666666
+          ],
+          [
+            34,
+            14
+          ],
+          [
+            36,
+            12
+          ],
+          [
+            21,
+            7.333333333333333
+          ],
+          [
+            50,
+            17.666666666666668
+          ]
+        ],
+        "paired": false
+      },
+      "point": {
+        "U": 5.775510204081633,
+        "F": 2.3987341772151898,
+        "F_over_U": 0.4153285324506865,
+        "means": {
+          "ud": 29.4,
+          "fd": 10.533333333333335,
+          "ul": 169.8,
+          "fl": 25.26666666666667
+        },
+        "aggregate_saturation_s": 0.29478158897683965,
+        "aggregate_compatible": true,
+        "compatible": true,
+        "required_log_shift": 0,
+        "required_ratio_shift": 1,
+        "range": [
+          1,
+          5.775510204081633
+        ],
+        "envelope": {
+          "lo": {
+            "kind": "constant",
+            "k": null,
+            "rr": 1
+          },
+          "hi": {
+            "kind": "linear",
+            "k": null,
+            "rr": 5.775510204081633
+          },
+          "basis": [
+            {
+              "kind": "constant",
+              "k": null,
+              "rr": 1
+            },
+            {
+              "kind": "linear",
+              "k": null,
+              "rr": 5.775510204081633
+            },
+            {
+              "kind": "cap",
+              "k": 14,
+              "rr": 1
+            },
+            {
+              "kind": "cap",
+              "k": 17,
+              "rr": 1.0179640718562875
+            },
+            {
+              "kind": "cap",
+              "k": 21,
+              "rr": 1.0552763819095479
+            },
+            {
+              "kind": "cap",
+              "k": 22,
+              "rr": 1.0679611650485437
+            },
+            {
+              "kind": "cap",
+              "k": 27,
+              "rr": 1.1440677966101693
+            },
+            {
+              "kind": "cap",
+              "k": 34,
+              "rr": 1.2878787878787878
+            },
+            {
+              "kind": "cap",
+              "k": 36,
+              "rr": 1.3333333333333333
+            },
+            {
+              "kind": "cap",
+              "k": 39,
+              "rr": 1.4021739130434783
+            },
+            {
+              "kind": "cap",
+              "k": 46,
+              "rr": 1.5275862068965516
+            },
+            {
+              "kind": "cap",
+              "k": 50,
+              "rr": 1.6156462585034015
+            },
+            {
+              "kind": "cap",
+              "k": 144,
+              "rr": 4.173469387755103
+            },
+            {
+              "kind": "cap",
+              "k": 161,
+              "rr": 4.578231292517007
+            },
+            {
+              "kind": "cap",
+              "k": 179,
+              "rr": 4.945578231292518
+            },
+            {
+              "kind": "cap",
+              "k": 186,
+              "rr": 5.0646258503401365
+            },
+            {
+              "kind": "cap",
+              "k": 190,
+              "rr": 5.1190476190476195
+            },
+            {
+              "kind": "cap",
+              "k": 196,
+              "rr": 5.180272108843538
+            },
+            {
+              "kind": "cap",
+              "k": 253,
+              "rr": 5.568027210884353
+            },
+            {
+              "kind": "cap",
+              "k": 314,
+              "rr": 5.775510204081633
+            }
+          ],
+          "first_order_dominance": true
+        }
+      },
+      "support": {
+        "dark_min": 14,
+        "dark_max": 50,
+        "light_min": 36,
+        "light_max": 314,
+        "lit_within_dark_range": 2,
+        "n_lit": 10
+      },
+      "nominal_delta_intervals": {
+        "U": [
+          3.6403371633606922,
+          9.16302985700834
+        ],
+        "F": [
+          1.499272156617927,
+          3.837812652987565
+        ]
+      },
+      "bootstrap": {
+        "draws": 20000,
+        "valid": 20000,
+        "invalid": 0,
+        "compatibility_fraction": 0.99975,
+        "below_envelope_fraction": 0,
+        "above_envelope_fraction": 0.00025,
+        "upstream_ci": [
+          3.826977339460557,
+          8.310761157052461
+        ],
+        "downstream_ci": [
+          1.6632103736892017,
+          3.641307092665788
+        ],
+        "gap_ratio_ci": [
+          1,
+          1
+        ],
+        "relative_ci": [
+          0.2836141298920884,
+          0.6357144686086014
+        ]
+      }
+    },
+    {
+      "id": "Robert2025",
+      "paired": true,
+      "units": {
+        "lit": [
+          [
+            8.333333333333334,
+            1.888888888888889
+          ],
+          [
+            8.333333333333334,
+            3.444444444444444
+          ],
+          [
+            6,
+            2.6666666666666665
+          ],
+          [
+            15.888888888888891,
+            1.8888888888888886
+          ]
+        ],
+        "dark": [
+          [
+            0,
+            7.333333333333333
+          ],
+          [
+            0.3333333333333333,
+            3.3333333333333335
+          ],
+          [
+            1,
+            0.3333333333333333
+          ],
+          [
+            1,
+            2.3333333333333335
+          ]
+        ],
+        "paired": true
+      },
+      "point": {
+        "U": 16.523809523809526,
+        "F": 0.7416666666666667,
+        "F_over_U": 0.04488472622478386,
+        "means": {
+          "ud": 0.5833333333333333,
+          "fd": 3.3333333333333335,
+          "ul": 9.63888888888889,
+          "fl": 2.4722222222222223
+        },
+        "aggregate_saturation_s": 1.3707520507341282,
+        "aggregate_compatible": false,
+        "compatible": false,
+        "required_log_shift": -0.2988553730499061,
+        "required_ratio_shift": 0.7416666666666667,
+        "range": [
+          1,
+          16.523809523809526
+        ],
+        "envelope": {
+          "lo": {
+            "kind": "constant",
+            "k": null,
+            "rr": 1
+          },
+          "hi": {
+            "kind": "linear",
+            "k": null,
+            "rr": 16.523809523809526
+          },
+          "basis": [
+            {
+              "kind": "constant",
+              "k": null,
+              "rr": 1
+            },
+            {
+              "kind": "linear",
+              "k": null,
+              "rr": 16.523809523809526
+            },
+            {
+              "kind": "cap",
+              "k": 0.3333333333333333,
+              "rr": 1.3333333333333333
+            },
+            {
+              "kind": "cap",
+              "k": 1,
+              "rr": 1.7142857142857144
+            },
+            {
+              "kind": "cap",
+              "k": 6,
+              "rr": 10.285714285714286
+            },
+            {
+              "kind": "cap",
+              "k": 8.333333333333334,
+              "rr": 13.285714285714288
+            },
+            {
+              "kind": "cap",
+              "k": 15.888888888888891,
+              "rr": 16.523809523809526
+            }
+          ],
+          "first_order_dominance": true
+        }
+      },
+      "support": {
+        "dark_min": 0,
+        "dark_max": 1,
+        "light_min": 6,
+        "light_max": 15.888888888888891,
+        "lit_within_dark_range": 0,
+        "n_lit": 4
+      },
+      "nominal_delta_intervals": {
+        "U": [
+          4.463551232185285,
+          61.170190948041196
+        ],
+        "F": [
+          0.14417489947023449,
+          3.8152927206167986
+        ]
+      },
+      "bootstrap": {
+        "draws": 20000,
+        "valid": 19928,
+        "invalid": 72,
+        "compatibility_fraction": 0.2704737053392212,
+        "below_envelope_fraction": 0.7254616619831393,
+        "above_envelope_fraction": 0.004064632677639502,
+        "upstream_ci": [
+          8.472222222222223,
+          50.00000000000001
+        ],
+        "downstream_ci": [
+          0.35964912280701755,
+          2.641025641025641
+        ],
+        "gap_ratio_ci": [
+          0.3596491228070175,
+          1
+        ],
+        "relative_ci": [
+          0.0075938058368076235,
+          0.3343070431678026
+        ]
+      }
+    },
+    {
+      "id": "Sanders2016",
+      "paired": true,
+      "units": {
+        "lit": [
+          [
+            11,
+            5.285714285714286
+          ],
+          [
+            448.85714285714283,
+            19.714285714285715
+          ],
+          [
+            16.714285714285715,
+            2.2857142857142856
+          ],
+          [
+            68.28571428571429,
+            2
+          ],
+          [
+            128.57142857142858,
+            7.285714285714286
+          ],
+          [
+            121.42857142857143,
+            6
+          ]
+        ],
+        "dark": [
+          [
+            0,
+            5
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            261,
+            24
+          ],
+          [
+            23,
+            12
+          ],
+          [
+            20,
+            0
+          ],
+          [
+            30,
+            0
+          ]
+        ],
+        "paired": true
+      },
+      "point": {
+        "U": 2.3378151260504203,
+        "F": 1.038327526132404,
+        "F_over_U": 0.4441444126878364,
+        "means": {
+          "ud": 56.666666666666664,
+          "fd": 6.833333333333333,
+          "ul": 132.47619047619048,
+          "fl": 7.095238095238095
+        },
+        "aggregate_saturation_s": 0.9354954301709892,
+        "aggregate_compatible": true,
+        "compatible": true,
+        "required_log_shift": 0,
+        "required_ratio_shift": 1,
+        "range": [
+          1,
+          2.3378151260504203
+        ],
+        "envelope": {
+          "lo": {
+            "kind": "constant",
+            "k": null,
+            "rr": 1
+          },
+          "hi": {
+            "kind": "linear",
+            "k": null,
+            "rr": 2.3378151260504203
+          },
+          "basis": [
+            {
+              "kind": "constant",
+              "k": null,
+              "rr": 1
+            },
+            {
+              "kind": "linear",
+              "k": null,
+              "rr": 2.3378151260504203
+            },
+            {
+              "kind": "cap",
+              "k": 6,
+              "rr": 1.2
+            },
+            {
+              "kind": "cap",
+              "k": 11,
+              "rr": 1.3199999999999998
+            },
+            {
+              "kind": "cap",
+              "k": 16.714285714285715,
+              "rr": 1.2980392156862746
+            },
+            {
+              "kind": "cap",
+              "k": 20,
+              "rr": 1.2524916943521593
+            },
+            {
+              "kind": "cap",
+              "k": 23,
+              "rr": 1.2601503759398496
+            },
+            {
+              "kind": "cap",
+              "k": 30,
+              "rr": 1.3551769331585846
+            },
+            {
+              "kind": "cap",
+              "k": 68.28571428571429,
+              "rr": 2.042677012609117
+            },
+            {
+              "kind": "cap",
+              "k": 121.42857142857143,
+              "rr": 2.296507483962937
+            },
+            {
+              "kind": "cap",
+              "k": 128.57142857142858,
+              "rr": 2.2863041982105994
+            },
+            {
+              "kind": "cap",
+              "k": 261,
+              "rr": 1.785294117647059
+            },
+            {
+              "kind": "cap",
+              "k": 448.85714285714283,
+              "rr": 2.3378151260504203
+            }
+          ],
+          "first_order_dominance": true
+        }
+      },
+      "support": {
+        "dark_min": 0,
+        "dark_max": 261,
+        "light_min": 11,
+        "light_max": 448.85714285714283,
+        "lit_within_dark_range": 5,
+        "n_lit": 6
+      },
+      "nominal_delta_intervals": {
+        "U": [
+          0.16858490334877654,
+          32.41915174505931
+        ],
+        "F": [
+          0.11582620160724082,
+          9.308118858806122
+        ]
+      },
+      "bootstrap": {
+        "draws": 20000,
+        "valid": 19702,
+        "invalid": 298,
+        "compatibility_fraction": 0.5275098974723378,
+        "below_envelope_fraction": 0.4577200284235103,
+        "above_envelope_fraction": 0.014770074104151864,
+        "upstream_ci": [
+          0.36061684460260973,
+          20.641975308641978
+        ],
+        "downstream_ci": [
+          0.24829931972789113,
+          10.314285714285713
+        ],
+        "gap_ratio_ci": [
+          0.44345238095238093,
+          1
+        ],
+        "relative_ci": [
+          0.11994355964046552,
+          1.0494903235337567
+        ]
+      }
+    },
+    {
+      "id": "Sanders2017",
+      "paired": true,
+      "units": {
+        "lit": [
+          [
+            271.6666666666667,
+            1.6666666666666667
+          ],
+          [
+            68.57142857142857,
+            0.8571428571428571
+          ],
+          [
+            284,
+            5.333333333333333
+          ],
+          [
+            273.42857142857144,
+            2.5714285714285716
+          ],
+          [
+            213.33333333333334,
+            10
+          ],
+          [
+            112.4,
+            5.2
+          ]
+        ],
+        "dark": [
+          [
+            80,
+            0
+          ],
+          [
+            60,
+            2
+          ],
+          [
+            80,
+            6
+          ],
+          [
+            0,
+            0
+          ],
+          [
+            20,
+            0
+          ],
+          [
+            24,
+            0
+          ]
+        ],
+        "paired": true
+      },
+      "point": {
+        "U": 4.634090909090909,
+        "F": 3.2035714285714287,
+        "F_over_U": 0.6913052616828979,
+        "means": {
+          "ud": 44,
+          "fd": 1.3333333333333333,
+          "ul": 203.9,
+          "fl": 4.271428571428571
+        },
+        "aggregate_saturation_s": 0.1228750131597019,
+        "aggregate_compatible": true,
+        "compatible": true,
+        "required_log_shift": 0,
+        "required_ratio_shift": 1,
+        "range": [
+          1,
+          4.634090909090909
+        ],
+        "envelope": {
+          "lo": {
+            "kind": "constant",
+            "k": null,
+            "rr": 1
+          },
+          "hi": {
+            "kind": "linear",
+            "k": null,
+            "rr": 4.634090909090909
+          },
+          "basis": [
+            {
+              "kind": "constant",
+              "k": null,
+              "rr": 1
+            },
+            {
+              "kind": "linear",
+              "k": null,
+              "rr": 4.634090909090909
+            },
+            {
+              "kind": "cap",
+              "k": 20,
+              "rr": 1.2
+            },
+            {
+              "kind": "cap",
+              "k": 24,
+              "rr": 1.2413793103448276
+            },
+            {
+              "kind": "cap",
+              "k": 60,
+              "rr": 1.607142857142857
+            },
+            {
+              "kind": "cap",
+              "k": 68.57142857142857,
+              "rr": 1.7061611374407586
+            },
+            {
+              "kind": "cap",
+              "k": 80,
+              "rr": 1.7748917748917747
+            },
+            {
+              "kind": "cap",
+              "k": 112.4,
+              "rr": 2.3885281385281383
+            },
+            {
+              "kind": "cap",
+              "k": 213.33333333333334,
+              "rr": 3.917821067821068
+            },
+            {
+              "kind": "cap",
+              "k": 271.6666666666667,
+              "rr": 4.580699855699856
+            },
+            {
+              "kind": "cap",
+              "k": 273.42857142857144,
+              "rr": 4.59404761904762
+            },
+            {
+              "kind": "cap",
+              "k": 284,
+              "rr": 4.634090909090909
+            }
+          ],
+          "first_order_dominance": true
+        }
+      },
+      "support": {
+        "dark_min": 0,
+        "dark_max": 80,
+        "light_min": 68.57142857142857,
+        "light_max": 284,
+        "lit_within_dark_range": 1,
+        "n_lit": 6
+      },
+      "nominal_delta_intervals": {
+        "U": [
+          1.89723206213529,
+          11.31901520236255
+        ],
+        "F": [
+          0.39820714178763317,
+          25.772691699820015
+        ]
+      },
+      "bootstrap": {
+        "draws": 20000,
+        "valid": 18147,
+        "invalid": 1853,
+        "compatibility_fraction": 0.7217721937510332,
+        "below_envelope_fraction": 0.015760180746128838,
+        "above_envelope_fraction": 0.2624676255028379,
+        "upstream_ci": [
+          2.6418233082706766,
+          9.513359788359788
+        ],
+        "downstream_ci": [
+          1.0386904761904765,
+          15.82857142857143
+        ],
+        "gap_ratio_ci": [
+          1,
+          3.3722858127596287
+        ],
+        "relative_ci": [
+          0.2734656746482992,
+          3.3722858127596282
+        ]
+      }
+    }
+  ]
+}
