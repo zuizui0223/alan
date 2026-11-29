@@ -1,0 +1,91 @@
+{
+  "source_blobs": [
+    "4f7debd9e8b43c2f1d9dc5de7e9e53413e877da6",
+    "6ede8756c9c0e04ade8ab114d4712e613f2b035a"
+  ],
+  "keys": [
+    "drift|abund|L_vs_CT",
+    "drift|abund|LF_vs_F",
+    "drift|rich|L_vs_CT",
+    "drift|rich|LF_vs_F",
+    "benthos|abund|L_vs_CT",
+    "benthos|abund|LF_vs_F",
+    "benthos|rich|L_vs_CT",
+    "benthos|rich|LF_vs_F"
+  ],
+  "estimand": "(drift RR / benthos RR) under flow reduction divided by same ratio under normal flow; within programme covariance, six header tanks; post hoc, not emergence or mediation",
+  "results": [
+    {
+      "name": "abundance",
+      "c": [
+        -1,
+        1,
+        0,
+        0,
+        1,
+        -1,
+        0,
+        0
+      ],
+      "b": -0.868207290245,
+      "variance": 0.010455624775254005,
+      "se": 0.1022527494752782,
+      "rr": 0.4197032813942969,
+      "ci_t5": [
+        0.32269219476476924,
+        0.545878850715766
+      ],
+      "ci_bonferroni_two_t5": [
+        0.3037131237064722,
+        0.5799908883205978
+      ]
+    },
+    {
+      "name": "richness",
+      "c": [
+        0,
+        0,
+        -1,
+        1,
+        0,
+        0,
+        1,
+        -1
+      ],
+      "b": -0.2663683154355,
+      "variance": 0.013865977715466011,
+      "se": 0.1177538862011187,
+      "rr": 0.7661568881197403,
+      "ci_t5": [
+        0.5660548282707911,
+        1.0369956193227896
+      ],
+      "ci_bonferroni_two_t5": [
+        0.52788927604863,
+        1.111968747702405
+      ]
+    },
+    {
+      "name": "abundance_minus_richness",
+      "c": [
+        -1,
+        1,
+        1,
+        -1,
+        1,
+        -1,
+        -1,
+        1
+      ],
+      "b": -0.6018389748094999,
+      "variance": 0.021368267551789166,
+      "se": 0.1461788888717833,
+      "rr": 0.5478033127448733,
+      "ci_t5": [
+        0.3762114994028621,
+        0.797658949634899
+      ],
+      "ci_bonferroni_two_t5": null
+    }
+  ]
+}
