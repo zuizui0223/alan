@@ -175,7 +175,7 @@ def summary(c):
     d=c[c.difference<-EPS]; wetneg=d.wet<-EPS; refneg=d.reference<-EPS
     return {'coordinates':len(c),'blocks':int(c.block.nunique()),
             'mean_slopes':{k:float(c[k].mean()) for k in OUTCOMES},
-            'relative_decline':len(d),'both_decline_candidate_more':int((wetneg&refneg).sum()),
+            'relative_decline':len(d),'both_decline_wet_more':int((wetneg&refneg).sum()),
             'wet_declines_reference_nonnegative':int((wetneg&~refneg).sum()),
             'wet_nonnegative_lags_reference':int((~wetneg).sum())}
 
