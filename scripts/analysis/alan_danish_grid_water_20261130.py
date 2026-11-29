@@ -12,7 +12,7 @@ import alan_florabank_environment_20261130 as env
 import alan_kastikka_water_replay_20261130 as common
 import alan_florabank_water_interaction_audit_20261130 as audit
 WORK,OUT=old.WORK,old.OUT
-def scalar(db,q):return db.execute(q).fetchone()[0]
+def scalar(db,q):return db.sql(q).fetchall()[0][0]
 def prepare(db):
     db.execute("""CREATE TABLE detections AS SELECT DISTINCT lat,lon,basis,y,m,d,species FROM obs;
     CREATE TABLE days0 AS SELECT lat,lon,basis,y,m,d,count(*) richness FROM detections GROUP BY ALL HAVING count(*)>=5;""")

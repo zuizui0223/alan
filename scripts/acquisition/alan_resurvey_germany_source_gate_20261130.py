@@ -12,10 +12,14 @@ with requests.get(url,stream=True,timeout=(20,90)) as r:
         for chunk in r.iter_content(2**20):
             n+=len(chunk);assert n<300*2**20
             h.update(chunk);f.write(chunk)
-with zipfile.ZipFile(p) as z:
+with zipfile.ZipFile(p) as outer:
+    nested=[k for k in outer.namelist() if Path(k).name.lower()=='resurveygermany.zip']
+    assert len(nested)==1
+    payload=outer.read(nested[0]);inner_sha=hashlib.sha256(payload).hexdigest()
+with zipfile.ZipFile(io.BytesIO(payload)) as z:
     files=z.namelist();print('GERMAN_FILES='+json.dumps(files),flush=True)
     def load(base):
-        matches=[s for s in files if Path(s).name.lower()==base.lower()]
+        matches=[s for s in files if Path(s.replace('\\','/')).name.lower()==base.lower()]
         assert len(matches)==1,(base,matches)
         b=z.read(matches[0])
         for enc in ['utf-8-sig','cp1252','latin1']:
@@ -24,7 +28,7 @@ with zipfile.ZipFile(p) as z:
             except (UnicodeError,ValueError):continue
         raise ValueError('parse '+base)
     a=load('Header_ReSurveyGermany.csv');v=load('ReSurveyGermany.csv')
-    rec={'url':url,'bytes':n,'sha256':h.hexdigest(),'files':files,'header_rows':len(a),'species_rows':len(v),'header_columns':a.columns.tolist(),'species_columns':v.columns.tolist()}
+    rec={'url':url,'bytes':n,'sha256':h.hexdigest(),'inner_sha256':inner_sha,'files':files,'header_rows':len(a),'species_rows':len(v),'header_columns':a.columns.tolist(),'species_columns':v.columns.tolist()}
     for k in ['YEAR','LOC_METHOD','PRECISION','MANIPULATE','SURF_AREA','RS_PROJECT','PROJECT_ID','RS_SITE','RS_PLOT','LONGITUDE','LATITUDE']:
         if k in a:
             rec[k]={'known':int(a[k].notna().sum()),'unique':int(a[k].nunique())}
