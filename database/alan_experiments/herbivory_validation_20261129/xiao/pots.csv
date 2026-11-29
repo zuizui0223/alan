@@ -1,0 +1,289 @@
+ID,ALAN,Compartment,Status,species,Nutrient,Herbivory,Total_biomass
+1,ALAN,compartment_1,Native,Chenopodium acuminatum Willd.,High-nutrient,Herb+,1.9783
+2,ALAN,compartment_1,Native,Artemisia annua L.,High-nutrient,Herb+,0.875
+3,ALAN,compartment_1,Invasive,Cenchrus spinifex Cav.,High-nutrient,Herb+,0.2362
+4,ALAN,compartment_1,Invasive,Amaranthus retroflexus L.,High-nutrient,Herb+,1.6674
+5,ALAN,compartment_1,Native,Solanum septemlobum Bunge,High-nutrient,Herb+,0.3852
+6,ALAN,compartment_1,Native,Hordeum brevisubulatum (Trin.) Link,High-nutrient,Herb+,1.1249
+7,ALAN,compartment_1,Invasive,Datura stramonium L.,High-nutrient,Herb+,3.1911
+8,ALAN,compartment_1,Native,Leymus chinensis (Trin.) Tzvel.,High-nutrient,Herb+,0.499
+9,ALAN,compartment_1,Native,Bidens maximowicziana Oett.,High-nutrient,Herb+,6.2296
+10,ALAN,compartment_1,Invasive,Ambrosia artemisiifolia L.,High-nutrient,Herb+,1.6675
+11,ALAN,compartment_1,Invasive,Bidens pilosa L.,High-nutrient,Herb+,4.1962
+12,ALAN,compartment_1,Invasive,Lolium perenne L.,High-nutrient,Herb+,2.9608000000000003
+13,ALAN,compartment_1,Native,Chenopodium acuminatum Willd.,High-nutrient,Herb-,4.7314
+14,ALAN,compartment_1,Native,Artemisia annua L.,High-nutrient,Herb-,3.2489
+15,ALAN,compartment_1,Invasive,Cenchrus spinifex Cav.,High-nutrient,Herb-,0.422
+16,ALAN,compartment_1,Invasive,Amaranthus retroflexus L.,High-nutrient,Herb-,4.1146
+17,ALAN,compartment_1,Native,Solanum septemlobum Bunge,High-nutrient,Herb-,2.0162
+18,ALAN,compartment_1,Native,Hordeum brevisubulatum (Trin.) Link,High-nutrient,Herb-,1.4879
+19,ALAN,compartment_1,Invasive,Datura stramonium L.,High-nutrient,Herb-,7.024
+20,ALAN,compartment_1,Native,Leymus chinensis (Trin.) Tzvel.,High-nutrient,Herb-,0.715
+21,ALAN,compartment_1,Native,Bidens maximowicziana Oett.,High-nutrient,Herb-,5.4784
+22,ALAN,compartment_1,Invasive,Ambrosia artemisiifolia L.,High-nutrient,Herb-,7.4344
+23,ALAN,compartment_1,Invasive,Bidens pilosa L.,High-nutrient,Herb-,8.4897
+24,ALAN,compartment_1,Invasive,Lolium perenne L.,High-nutrient,Herb-,5.6923
+25,ALAN,compartment_1,Native,Chenopodium acuminatum Willd.,Low-nutrient,Herb+,1.0026
+26,ALAN,compartment_1,Native,Artemisia annua L.,Low-nutrient,Herb+,0.2846
+27,ALAN,compartment_1,Invasive,Cenchrus spinifex Cav.,Low-nutrient,Herb+,0.0674
+28,ALAN,compartment_1,Invasive,Amaranthus retroflexus L.,Low-nutrient,Herb+,0.2025
+29,ALAN,compartment_1,Native,Solanum septemlobum Bunge,Low-nutrient,Herb+,0.1076
+30,ALAN,compartment_1,Native,Hordeum brevisubulatum (Trin.) Link,Low-nutrient,Herb+,0.5598
+31,ALAN,compartment_1,Invasive,Datura stramonium L.,Low-nutrient,Herb+,0.9343999999999999
+32,ALAN,compartment_1,Native,Leymus chinensis (Trin.) Tzvel.,Low-nutrient,Herb+,0.29510000000000003
+33,ALAN,compartment_1,Native,Bidens maximowicziana Oett.,Low-nutrient,Herb+,0.5339999999999999
+34,ALAN,compartment_1,Invasive,Ambrosia artemisiifolia L.,Low-nutrient,Herb+,0.5892999999999999
+35,ALAN,compartment_1,Invasive,Bidens pilosa L.,Low-nutrient,Herb+,0.1563
+36,ALAN,compartment_1,Invasive,Lolium perenne L.,Low-nutrient,Herb+,2.3361
+37,ALAN,compartment_1,Native,Chenopodium acuminatum Willd.,Low-nutrient,Herb-,2.5425
+38,ALAN,compartment_1,Native,Artemisia annua L.,Low-nutrient,Herb-,1.3266
+39,ALAN,compartment_1,Invasive,Cenchrus spinifex Cav.,Low-nutrient,Herb-,0.015799999999999998
+40,ALAN,compartment_1,Invasive,Amaranthus retroflexus L.,Low-nutrient,Herb-,1.9140000000000001
+41,ALAN,compartment_1,Native,Solanum septemlobum Bunge,Low-nutrient,Herb-,0.4433
+42,ALAN,compartment_1,Native,Hordeum brevisubulatum (Trin.) Link,Low-nutrient,Herb-,0.6224999999999999
+43,ALAN,compartment_1,Invasive,Datura stramonium L.,Low-nutrient,Herb-,4.466600000000001
+44,ALAN,compartment_1,Native,Leymus chinensis (Trin.) Tzvel.,Low-nutrient,Herb-,0.4913
+45,ALAN,compartment_1,Native,Bidens maximowicziana Oett.,Low-nutrient,Herb-,3.9631999999999996
+46,ALAN,compartment_1,Invasive,Ambrosia artemisiifolia L.,Low-nutrient,Herb-,2.6209
+47,ALAN,compartment_1,Invasive,Bidens pilosa L.,Low-nutrient,Herb-,2.0404
+48,ALAN,compartment_1,Invasive,Lolium perenne L.,Low-nutrient,Herb-,2.6642
+49,No-ALAN,compartment_3,Native,Chenopodium acuminatum Willd.,High-nutrient,Herb+,0.045
+50,No-ALAN,compartment_3,Native,Artemisia annua L.,High-nutrient,Herb+,0.382
+51,No-ALAN,compartment_3,Invasive,Cenchrus spinifex Cav.,High-nutrient,Herb+,
+52,No-ALAN,compartment_3,Invasive,Amaranthus retroflexus L.,High-nutrient,Herb+,0.0337
+53,No-ALAN,compartment_3,Native,Solanum septemlobum Bunge,High-nutrient,Herb+,0.061200000000000004
+54,No-ALAN,compartment_3,Native,Hordeum brevisubulatum (Trin.) Link,High-nutrient,Herb+,0.1973
+55,No-ALAN,compartment_3,Invasive,Datura stramonium L.,High-nutrient,Herb+,4.8343
+56,No-ALAN,compartment_3,Native,Leymus chinensis (Trin.) Tzvel.,High-nutrient,Herb+,0.19269999999999998
+57,No-ALAN,compartment_3,Native,Bidens maximowicziana Oett.,High-nutrient,Herb+,0.3641
+58,No-ALAN,compartment_3,Invasive,Ambrosia artemisiifolia L.,High-nutrient,Herb+,0.0489
+59,No-ALAN,compartment_3,Invasive,Bidens pilosa L.,High-nutrient,Herb+,7.3023
+60,No-ALAN,compartment_3,Invasive,Lolium perenne L.,High-nutrient,Herb+,3.0536
+61,No-ALAN,compartment_3,Native,Chenopodium acuminatum Willd.,High-nutrient,Herb-,1.0236
+62,No-ALAN,compartment_3,Native,Artemisia annua L.,High-nutrient,Herb-,2.741
+63,No-ALAN,compartment_3,Invasive,Cenchrus spinifex Cav.,High-nutrient,Herb-,0.0868
+64,No-ALAN,compartment_3,Invasive,Amaranthus retroflexus L.,High-nutrient,Herb-,0.6833
+65,No-ALAN,compartment_3,Native,Solanum septemlobum Bunge,High-nutrient,Herb-,0.6463
+66,No-ALAN,compartment_3,Native,Hordeum brevisubulatum (Trin.) Link,High-nutrient,Herb-,1.1175000000000002
+67,No-ALAN,compartment_3,Invasive,Datura stramonium L.,High-nutrient,Herb-,2.782
+68,No-ALAN,compartment_3,Native,Leymus chinensis (Trin.) Tzvel.,High-nutrient,Herb-,1.2287000000000001
+69,No-ALAN,compartment_3,Native,Bidens maximowicziana Oett.,High-nutrient,Herb-,1.0748
+70,No-ALAN,compartment_3,Invasive,Ambrosia artemisiifolia L.,High-nutrient,Herb-,4.945499999999999
+71,No-ALAN,compartment_3,Invasive,Bidens pilosa L.,High-nutrient,Herb-,7.5951
+72,No-ALAN,compartment_3,Invasive,Lolium perenne L.,High-nutrient,Herb-,3.7351
+73,No-ALAN,compartment_3,Native,Chenopodium acuminatum Willd.,Low-nutrient,Herb+,0.4025
+74,No-ALAN,compartment_3,Native,Artemisia annua L.,Low-nutrient,Herb+,0.7016
+75,No-ALAN,compartment_3,Invasive,Cenchrus spinifex Cav.,Low-nutrient,Herb+,0.011899999999999999
+76,No-ALAN,compartment_3,Invasive,Amaranthus retroflexus L.,Low-nutrient,Herb+,0.0871
+77,No-ALAN,compartment_3,Native,Solanum septemlobum Bunge,Low-nutrient,Herb+,0.0624
+78,No-ALAN,compartment_3,Native,Hordeum brevisubulatum (Trin.) Link,Low-nutrient,Herb+,0.2318
+79,No-ALAN,compartment_3,Invasive,Datura stramonium L.,Low-nutrient,Herb+,1.2812
+80,No-ALAN,compartment_3,Native,Leymus chinensis (Trin.) Tzvel.,Low-nutrient,Herb+,0.10010000000000001
+81,No-ALAN,compartment_3,Native,Bidens maximowicziana Oett.,Low-nutrient,Herb+,0.1414
+82,No-ALAN,compartment_3,Invasive,Ambrosia artemisiifolia L.,Low-nutrient,Herb+,0.3611
+83,No-ALAN,compartment_3,Invasive,Bidens pilosa L.,Low-nutrient,Herb+,0.2405
+84,No-ALAN,compartment_3,Invasive,Lolium perenne L.,Low-nutrient,Herb+,2.6888
+85,No-ALAN,compartment_3,Native,Chenopodium acuminatum Willd.,Low-nutrient,Herb-,0.43089999999999995
+86,No-ALAN,compartment_3,Native,Artemisia annua L.,Low-nutrient,Herb-,1.5756999999999999
+87,No-ALAN,compartment_3,Invasive,Cenchrus spinifex Cav.,Low-nutrient,Herb-,0.4181
+88,No-ALAN,compartment_3,Invasive,Amaranthus retroflexus L.,Low-nutrient,Herb-,0.33949999999999997
+89,No-ALAN,compartment_3,Native,Solanum septemlobum Bunge,Low-nutrient,Herb-,1.1357
+90,No-ALAN,compartment_3,Native,Hordeum brevisubulatum (Trin.) Link,Low-nutrient,Herb-,0.7338
+91,No-ALAN,compartment_3,Invasive,Datura stramonium L.,Low-nutrient,Herb-,3.5516
+92,No-ALAN,compartment_3,Native,Leymus chinensis (Trin.) Tzvel.,Low-nutrient,Herb-,0.8064
+93,No-ALAN,compartment_3,Native,Bidens maximowicziana Oett.,Low-nutrient,Herb-,1.2363
+94,No-ALAN,compartment_3,Invasive,Ambrosia artemisiifolia L.,Low-nutrient,Herb-,2.3994999999999997
+95,No-ALAN,compartment_3,Invasive,Bidens pilosa L.,Low-nutrient,Herb-,2.6102999999999996
+96,No-ALAN,compartment_3,Invasive,Lolium perenne L.,Low-nutrient,Herb-,2.8049
+97,ALAN,compartment_5,Native,Chenopodium acuminatum Willd.,High-nutrient,Herb+,1.8847
+98,ALAN,compartment_5,Native,Artemisia annua L.,High-nutrient,Herb+,0.5791
+99,ALAN,compartment_5,Invasive,Cenchrus spinifex Cav.,High-nutrient,Herb+,0.0679
+100,ALAN,compartment_5,Invasive,Amaranthus retroflexus L.,High-nutrient,Herb+,0.6685
+101,ALAN,compartment_5,Native,Solanum septemlobum Bunge,High-nutrient,Herb+,3.3069
+102,ALAN,compartment_5,Native,Hordeum brevisubulatum (Trin.) Link,High-nutrient,Herb+,0.7577999999999999
+103,ALAN,compartment_5,Invasive,Datura stramonium L.,High-nutrient,Herb+,5.8026
+104,ALAN,compartment_5,Native,Leymus chinensis (Trin.) Tzvel.,High-nutrient,Herb+,0.0956
+105,ALAN,compartment_5,Native,Bidens maximowicziana Oett.,High-nutrient,Herb+,8.1139
+106,ALAN,compartment_5,Invasive,Ambrosia artemisiifolia L.,High-nutrient,Herb+,1.2405
+107,ALAN,compartment_5,Invasive,Bidens pilosa L.,High-nutrient,Herb+,5.1373
+108,ALAN,compartment_5,Invasive,Lolium perenne L.,High-nutrient,Herb+,4.2027
+109,ALAN,compartment_5,Native,Chenopodium acuminatum Willd.,High-nutrient,Herb-,3.0391
+110,ALAN,compartment_5,Native,Artemisia annua L.,High-nutrient,Herb-,3.6193
+111,ALAN,compartment_5,Invasive,Cenchrus spinifex Cav.,High-nutrient,Herb-,0.3543
+112,ALAN,compartment_5,Invasive,Amaranthus retroflexus L.,High-nutrient,Herb-,7.5725999999999996
+113,ALAN,compartment_5,Native,Solanum septemlobum Bunge,High-nutrient,Herb-,0.1433
+114,ALAN,compartment_5,Native,Hordeum brevisubulatum (Trin.) Link,High-nutrient,Herb-,1.4298
+115,ALAN,compartment_5,Invasive,Datura stramonium L.,High-nutrient,Herb-,6.9131
+116,ALAN,compartment_5,Native,Leymus chinensis (Trin.) Tzvel.,High-nutrient,Herb-,0.4285
+117,ALAN,compartment_5,Native,Bidens maximowicziana Oett.,High-nutrient,Herb-,8.3039
+118,ALAN,compartment_5,Invasive,Ambrosia artemisiifolia L.,High-nutrient,Herb-,5.3835999999999995
+119,ALAN,compartment_5,Invasive,Bidens pilosa L.,High-nutrient,Herb-,5.954700000000001
+120,ALAN,compartment_5,Invasive,Lolium perenne L.,High-nutrient,Herb-,3.0147
+121,ALAN,compartment_5,Native,Chenopodium acuminatum Willd.,Low-nutrient,Herb+,0.514
+122,ALAN,compartment_5,Native,Artemisia annua L.,Low-nutrient,Herb+,0.9231
+123,ALAN,compartment_5,Invasive,Cenchrus spinifex Cav.,Low-nutrient,Herb+,0.0688
+124,ALAN,compartment_5,Invasive,Amaranthus retroflexus L.,Low-nutrient,Herb+,0.0309
+125,ALAN,compartment_5,Native,Solanum septemlobum Bunge,Low-nutrient,Herb+,0.0455
+126,ALAN,compartment_5,Native,Hordeum brevisubulatum (Trin.) Link,Low-nutrient,Herb+,0.2878
+127,ALAN,compartment_5,Invasive,Datura stramonium L.,Low-nutrient,Herb+,1.7358
+128,ALAN,compartment_5,Native,Leymus chinensis (Trin.) Tzvel.,Low-nutrient,Herb+,0.15889999999999999
+129,ALAN,compartment_5,Native,Bidens maximowicziana Oett.,Low-nutrient,Herb+,0.1119
+130,ALAN,compartment_5,Invasive,Ambrosia artemisiifolia L.,Low-nutrient,Herb+,0.10339999999999999
+131,ALAN,compartment_5,Invasive,Bidens pilosa L.,Low-nutrient,Herb+,0.5436
+132,ALAN,compartment_5,Invasive,Lolium perenne L.,Low-nutrient,Herb+,3.3986
+133,ALAN,compartment_5,Native,Chenopodium acuminatum Willd.,Low-nutrient,Herb-,2.636
+134,ALAN,compartment_5,Native,Artemisia annua L.,Low-nutrient,Herb-,2.2468
+135,ALAN,compartment_5,Invasive,Cenchrus spinifex Cav.,Low-nutrient,Herb-,0.5818
+136,ALAN,compartment_5,Invasive,Amaranthus retroflexus L.,Low-nutrient,Herb-,1.0119
+137,ALAN,compartment_5,Native,Solanum septemlobum Bunge,Low-nutrient,Herb-,0.7528
+138,ALAN,compartment_5,Native,Hordeum brevisubulatum (Trin.) Link,Low-nutrient,Herb-,0.5428000000000001
+139,ALAN,compartment_5,Invasive,Datura stramonium L.,Low-nutrient,Herb-,4.1331
+140,ALAN,compartment_5,Native,Leymus chinensis (Trin.) Tzvel.,Low-nutrient,Herb-,0.5134000000000001
+141,ALAN,compartment_5,Native,Bidens maximowicziana Oett.,Low-nutrient,Herb-,1.0766
+142,ALAN,compartment_5,Invasive,Ambrosia artemisiifolia L.,Low-nutrient,Herb-,1.5012999999999999
+143,ALAN,compartment_5,Invasive,Bidens pilosa L.,Low-nutrient,Herb-,3.5095
+144,ALAN,compartment_5,Invasive,Lolium perenne L.,Low-nutrient,Herb-,3.5109000000000004
+145,No-ALAN,compartment_4,Native,Chenopodium acuminatum Willd.,High-nutrient,Herb+,0.9392
+146,No-ALAN,compartment_4,Native,Artemisia annua L.,High-nutrient,Herb+,0.7968999999999999
+147,No-ALAN,compartment_4,Invasive,Cenchrus spinifex Cav.,High-nutrient,Herb+,0.1315
+148,No-ALAN,compartment_4,Invasive,Amaranthus retroflexus L.,High-nutrient,Herb+,0.083
+149,No-ALAN,compartment_4,Native,Solanum septemlobum Bunge,High-nutrient,Herb+,0.3935
+150,No-ALAN,compartment_4,Native,Hordeum brevisubulatum (Trin.) Link,High-nutrient,Herb+,0.8305
+151,No-ALAN,compartment_4,Invasive,Datura stramonium L.,High-nutrient,Herb+,4.3327
+152,No-ALAN,compartment_4,Native,Leymus chinensis (Trin.) Tzvel.,High-nutrient,Herb+,0.1043
+153,No-ALAN,compartment_4,Native,Bidens maximowicziana Oett.,High-nutrient,Herb+,0.3366
+154,No-ALAN,compartment_4,Invasive,Ambrosia artemisiifolia L.,High-nutrient,Herb+,1.7886
+155,No-ALAN,compartment_4,Invasive,Bidens pilosa L.,High-nutrient,Herb+,6.474399999999999
+156,No-ALAN,compartment_4,Invasive,Lolium perenne L.,High-nutrient,Herb+,4.0264
+157,No-ALAN,compartment_4,Native,Chenopodium acuminatum Willd.,High-nutrient,Herb-,0.34190000000000004
+158,No-ALAN,compartment_4,Native,Artemisia annua L.,High-nutrient,Herb-,2.2998999999999996
+159,No-ALAN,compartment_4,Invasive,Cenchrus spinifex Cav.,High-nutrient,Herb-,0.1139
+160,No-ALAN,compartment_4,Invasive,Amaranthus retroflexus L.,High-nutrient,Herb-,0.0438
+161,No-ALAN,compartment_4,Native,Solanum septemlobum Bunge,High-nutrient,Herb-,1.8998
+162,No-ALAN,compartment_4,Native,Hordeum brevisubulatum (Trin.) Link,High-nutrient,Herb-,1.0891
+163,No-ALAN,compartment_4,Invasive,Datura stramonium L.,High-nutrient,Herb-,7.9582
+164,No-ALAN,compartment_4,Native,Leymus chinensis (Trin.) Tzvel.,High-nutrient,Herb-,0.5145
+165,No-ALAN,compartment_4,Native,Bidens maximowicziana Oett.,High-nutrient,Herb-,0.8513000000000001
+166,No-ALAN,compartment_4,Invasive,Ambrosia artemisiifolia L.,High-nutrient,Herb-,5.7283
+167,No-ALAN,compartment_4,Invasive,Bidens pilosa L.,High-nutrient,Herb-,8.5727
+168,No-ALAN,compartment_4,Invasive,Lolium perenne L.,High-nutrient,Herb-,3.488
+169,No-ALAN,compartment_4,Native,Chenopodium acuminatum Willd.,Low-nutrient,Herb+,0.2705
+170,No-ALAN,compartment_4,Native,Artemisia annua L.,Low-nutrient,Herb+,0.08979999999999999
+171,No-ALAN,compartment_4,Invasive,Cenchrus spinifex Cav.,Low-nutrient,Herb+,0.020399999999999998
+172,No-ALAN,compartment_4,Invasive,Amaranthus retroflexus L.,Low-nutrient,Herb+,0.058300000000000005
+173,No-ALAN,compartment_4,Native,Solanum septemlobum Bunge,Low-nutrient,Herb+,0.1658
+174,No-ALAN,compartment_4,Native,Hordeum brevisubulatum (Trin.) Link,Low-nutrient,Herb+,0.6108
+175,No-ALAN,compartment_4,Invasive,Datura stramonium L.,Low-nutrient,Herb+,1.2927
+176,No-ALAN,compartment_4,Native,Leymus chinensis (Trin.) Tzvel.,Low-nutrient,Herb+,0.082
+177,No-ALAN,compartment_4,Native,Bidens maximowicziana Oett.,Low-nutrient,Herb+,0.1041
+178,No-ALAN,compartment_4,Invasive,Ambrosia artemisiifolia L.,Low-nutrient,Herb+,0.3268
+179,No-ALAN,compartment_4,Invasive,Bidens pilosa L.,Low-nutrient,Herb+,3.1876
+180,No-ALAN,compartment_4,Invasive,Lolium perenne L.,Low-nutrient,Herb+,3.3899
+181,No-ALAN,compartment_4,Native,Chenopodium acuminatum Willd.,Low-nutrient,Herb-,0.3644
+182,No-ALAN,compartment_4,Native,Artemisia annua L.,Low-nutrient,Herb-,2.0993
+183,No-ALAN,compartment_4,Invasive,Cenchrus spinifex Cav.,Low-nutrient,Herb-,0.013600000000000001
+184,No-ALAN,compartment_4,Invasive,Amaranthus retroflexus L.,Low-nutrient,Herb-,
+185,No-ALAN,compartment_4,Native,Solanum septemlobum Bunge,Low-nutrient,Herb-,0.4851
+186,No-ALAN,compartment_4,Native,Hordeum brevisubulatum (Trin.) Link,Low-nutrient,Herb-,0.9882
+187,No-ALAN,compartment_4,Invasive,Datura stramonium L.,Low-nutrient,Herb-,2.979
+188,No-ALAN,compartment_4,Native,Leymus chinensis (Trin.) Tzvel.,Low-nutrient,Herb-,0.4772
+189,No-ALAN,compartment_4,Native,Bidens maximowicziana Oett.,Low-nutrient,Herb-,0.4773
+190,No-ALAN,compartment_4,Invasive,Ambrosia artemisiifolia L.,Low-nutrient,Herb-,0.4353
+191,No-ALAN,compartment_4,Invasive,Bidens pilosa L.,Low-nutrient,Herb-,2.8249
+192,No-ALAN,compartment_4,Invasive,Lolium perenne L.,Low-nutrient,Herb-,3.7462999999999997
+193,ALAN,compartment_2,Native,Chenopodium acuminatum Willd.,High-nutrient,Herb+,1.5786
+194,ALAN,compartment_2,Native,Artemisia annua L.,High-nutrient,Herb+,2.8161
+195,ALAN,compartment_2,Invasive,Cenchrus spinifex Cav.,High-nutrient,Herb+,0.1063
+196,ALAN,compartment_2,Invasive,Amaranthus retroflexus L.,High-nutrient,Herb+,2.2537000000000003
+197,ALAN,compartment_2,Native,Solanum septemlobum Bunge,High-nutrient,Herb+,0.4579
+198,ALAN,compartment_2,Native,Hordeum brevisubulatum (Trin.) Link,High-nutrient,Herb+,0.575
+199,ALAN,compartment_2,Invasive,Datura stramonium L.,High-nutrient,Herb+,2.8236000000000003
+200,ALAN,compartment_2,Native,Leymus chinensis (Trin.) Tzvel.,High-nutrient,Herb+,0.2131
+201,ALAN,compartment_2,Native,Bidens maximowicziana Oett.,High-nutrient,Herb+,0.0174
+202,ALAN,compartment_2,Invasive,Ambrosia artemisiifolia L.,High-nutrient,Herb+,1.3938
+203,ALAN,compartment_2,Invasive,Bidens pilosa L.,High-nutrient,Herb+,2.7352000000000003
+204,ALAN,compartment_2,Invasive,Lolium perenne L.,High-nutrient,Herb+,3.7948
+205,ALAN,compartment_2,Native,Chenopodium acuminatum Willd.,High-nutrient,Herb-,1.9821
+206,ALAN,compartment_2,Native,Artemisia annua L.,High-nutrient,Herb-,2.9097999999999997
+207,ALAN,compartment_2,Invasive,Cenchrus spinifex Cav.,High-nutrient,Herb-,0.0164
+208,ALAN,compartment_2,Invasive,Amaranthus retroflexus L.,High-nutrient,Herb-,
+209,ALAN,compartment_2,Native,Solanum septemlobum Bunge,High-nutrient,Herb-,1.5202
+210,ALAN,compartment_2,Native,Hordeum brevisubulatum (Trin.) Link,High-nutrient,Herb-,1.2158
+211,ALAN,compartment_2,Invasive,Datura stramonium L.,High-nutrient,Herb-,9.8393
+212,ALAN,compartment_2,Native,Leymus chinensis (Trin.) Tzvel.,High-nutrient,Herb-,0.7168000000000001
+213,ALAN,compartment_2,Native,Bidens maximowicziana Oett.,High-nutrient,Herb-,9.004800000000001
+214,ALAN,compartment_2,Invasive,Ambrosia artemisiifolia L.,High-nutrient,Herb-,5.5285
+215,ALAN,compartment_2,Invasive,Bidens pilosa L.,High-nutrient,Herb-,8.3191
+216,ALAN,compartment_2,Invasive,Lolium perenne L.,High-nutrient,Herb-,2.8859
+217,ALAN,compartment_2,Native,Chenopodium acuminatum Willd.,Low-nutrient,Herb+,1.9909999999999999
+218,ALAN,compartment_2,Native,Artemisia annua L.,Low-nutrient,Herb+,0.4902
+219,ALAN,compartment_2,Invasive,Cenchrus spinifex Cav.,Low-nutrient,Herb+,0.0405
+220,ALAN,compartment_2,Invasive,Amaranthus retroflexus L.,Low-nutrient,Herb+,0.7918
+221,ALAN,compartment_2,Native,Solanum septemlobum Bunge,Low-nutrient,Herb+,0.1159
+222,ALAN,compartment_2,Native,Hordeum brevisubulatum (Trin.) Link,Low-nutrient,Herb+,0.5013000000000001
+223,ALAN,compartment_2,Invasive,Datura stramonium L.,Low-nutrient,Herb+,1.907
+224,ALAN,compartment_2,Native,Leymus chinensis (Trin.) Tzvel.,Low-nutrient,Herb+,0.2417
+225,ALAN,compartment_2,Native,Bidens maximowicziana Oett.,Low-nutrient,Herb+,2.3833
+226,ALAN,compartment_2,Invasive,Ambrosia artemisiifolia L.,Low-nutrient,Herb+,0.3049
+227,ALAN,compartment_2,Invasive,Bidens pilosa L.,Low-nutrient,Herb+,1.1437
+228,ALAN,compartment_2,Invasive,Lolium perenne L.,Low-nutrient,Herb+,3.189
+229,ALAN,compartment_2,Native,Chenopodium acuminatum Willd.,Low-nutrient,Herb-,2.3653
+230,ALAN,compartment_2,Native,Artemisia annua L.,Low-nutrient,Herb-,1.822
+231,ALAN,compartment_2,Invasive,Cenchrus spinifex Cav.,Low-nutrient,Herb-,0.4799
+232,ALAN,compartment_2,Invasive,Amaranthus retroflexus L.,Low-nutrient,Herb-,1.9508
+233,ALAN,compartment_2,Native,Solanum septemlobum Bunge,Low-nutrient,Herb-,1.4668999999999999
+234,ALAN,compartment_2,Native,Hordeum brevisubulatum (Trin.) Link,Low-nutrient,Herb-,0.7085
+235,ALAN,compartment_2,Invasive,Datura stramonium L.,Low-nutrient,Herb-,3.4749999999999996
+236,ALAN,compartment_2,Native,Leymus chinensis (Trin.) Tzvel.,Low-nutrient,Herb-,0.5109
+237,ALAN,compartment_2,Native,Bidens maximowicziana Oett.,Low-nutrient,Herb-,2.16
+238,ALAN,compartment_2,Invasive,Ambrosia artemisiifolia L.,Low-nutrient,Herb-,2.0716
+239,ALAN,compartment_2,Invasive,Bidens pilosa L.,Low-nutrient,Herb-,3.2325
+240,ALAN,compartment_2,Invasive,Lolium perenne L.,Low-nutrient,Herb-,3.1645000000000003
+241,No-ALAN,compartment_6,Native,Chenopodium acuminatum Willd.,High-nutrient,Herb+,1.0255
+242,No-ALAN,compartment_6,Native,Artemisia annua L.,High-nutrient,Herb+,0.6871999999999999
+243,No-ALAN,compartment_6,Invasive,Cenchrus spinifex Cav.,High-nutrient,Herb+,0.0048000000000000004
+244,No-ALAN,compartment_6,Invasive,Amaranthus retroflexus L.,High-nutrient,Herb+,
+245,No-ALAN,compartment_6,Native,Solanum septemlobum Bunge,High-nutrient,Herb+,0.251
+246,No-ALAN,compartment_6,Native,Hordeum brevisubulatum (Trin.) Link,High-nutrient,Herb+,0.238
+247,No-ALAN,compartment_6,Invasive,Datura stramonium L.,High-nutrient,Herb+,4.2111
+248,No-ALAN,compartment_6,Native,Leymus chinensis (Trin.) Tzvel.,High-nutrient,Herb+,0.1128
+249,No-ALAN,compartment_6,Native,Bidens maximowicziana Oett.,High-nutrient,Herb+,2.0690999999999997
+250,No-ALAN,compartment_6,Invasive,Ambrosia artemisiifolia L.,High-nutrient,Herb+,1.4306999999999999
+251,No-ALAN,compartment_6,Invasive,Bidens pilosa L.,High-nutrient,Herb+,6.8363000000000005
+252,No-ALAN,compartment_6,Invasive,Lolium perenne L.,High-nutrient,Herb+,6.9607
+253,No-ALAN,compartment_6,Native,Chenopodium acuminatum Willd.,High-nutrient,Herb-,5.1166
+254,No-ALAN,compartment_6,Native,Artemisia annua L.,High-nutrient,Herb-,3.1211
+255,No-ALAN,compartment_6,Invasive,Cenchrus spinifex Cav.,High-nutrient,Herb-,0.0737
+256,No-ALAN,compartment_6,Invasive,Amaranthus retroflexus L.,High-nutrient,Herb-,
+257,No-ALAN,compartment_6,Native,Solanum septemlobum Bunge,High-nutrient,Herb-,1.8939
+258,No-ALAN,compartment_6,Native,Hordeum brevisubulatum (Trin.) Link,High-nutrient,Herb-,1.4715
+259,No-ALAN,compartment_6,Invasive,Datura stramonium L.,High-nutrient,Herb-,9.496699999999999
+260,No-ALAN,compartment_6,Native,Leymus chinensis (Trin.) Tzvel.,High-nutrient,Herb-,1.0941
+261,No-ALAN,compartment_6,Native,Bidens maximowicziana Oett.,High-nutrient,Herb-,2.6174
+262,No-ALAN,compartment_6,Invasive,Ambrosia artemisiifolia L.,High-nutrient,Herb-,5.3719
+263,No-ALAN,compartment_6,Invasive,Bidens pilosa L.,High-nutrient,Herb-,9.3692
+264,No-ALAN,compartment_6,Invasive,Lolium perenne L.,High-nutrient,Herb-,7.3379
+265,No-ALAN,compartment_6,Native,Chenopodium acuminatum Willd.,Low-nutrient,Herb+,1.097
+266,No-ALAN,compartment_6,Native,Artemisia annua L.,Low-nutrient,Herb+,0.5075
+267,No-ALAN,compartment_6,Invasive,Cenchrus spinifex Cav.,Low-nutrient,Herb+,0.017
+268,No-ALAN,compartment_6,Invasive,Amaranthus retroflexus L.,Low-nutrient,Herb+,0.1945
+269,No-ALAN,compartment_6,Native,Solanum septemlobum Bunge,Low-nutrient,Herb+,0.0197
+270,No-ALAN,compartment_6,Native,Hordeum brevisubulatum (Trin.) Link,Low-nutrient,Herb+,0.8150000000000001
+271,No-ALAN,compartment_6,Invasive,Datura stramonium L.,Low-nutrient,Herb+,1.7202
+272,No-ALAN,compartment_6,Native,Leymus chinensis (Trin.) Tzvel.,Low-nutrient,Herb+,0.1861
+273,No-ALAN,compartment_6,Native,Bidens maximowicziana Oett.,Low-nutrient,Herb+,1.2288999999999999
+274,No-ALAN,compartment_6,Invasive,Ambrosia artemisiifolia L.,Low-nutrient,Herb+,0.6154000000000001
+275,No-ALAN,compartment_6,Invasive,Bidens pilosa L.,Low-nutrient,Herb+,1.3569
+276,No-ALAN,compartment_6,Invasive,Lolium perenne L.,Low-nutrient,Herb+,4.619
+277,No-ALAN,compartment_6,Native,Chenopodium acuminatum Willd.,Low-nutrient,Herb-,1.4178000000000002
+278,No-ALAN,compartment_6,Native,Artemisia annua L.,Low-nutrient,Herb-,1.7765
+279,No-ALAN,compartment_6,Invasive,Cenchrus spinifex Cav.,Low-nutrient,Herb-,0.1623
+280,No-ALAN,compartment_6,Invasive,Amaranthus retroflexus L.,Low-nutrient,Herb-,0.5524
+281,No-ALAN,compartment_6,Native,Solanum septemlobum Bunge,Low-nutrient,Herb-,0.19360000000000002
+282,No-ALAN,compartment_6,Native,Hordeum brevisubulatum (Trin.) Link,Low-nutrient,Herb-,1.4295
+283,No-ALAN,compartment_6,Invasive,Datura stramonium L.,Low-nutrient,Herb-,3.0029
+284,No-ALAN,compartment_6,Native,Leymus chinensis (Trin.) Tzvel.,Low-nutrient,Herb-,0.4379
+285,No-ALAN,compartment_6,Native,Bidens maximowicziana Oett.,Low-nutrient,Herb-,1.8505
+286,No-ALAN,compartment_6,Invasive,Ambrosia artemisiifolia L.,Low-nutrient,Herb-,1.1178
+287,No-ALAN,compartment_6,Invasive,Bidens pilosa L.,Low-nutrient,Herb-,2.94
+288,No-ALAN,compartment_6,Invasive,Lolium perenne L.,Low-nutrient,Herb-,4.6015999999999995

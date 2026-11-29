@@ -1,0 +1,25 @@
+Status,species,Nutrient,rooms_herb_present,rooms_herb_absent,common_stratum
+Invasive,Amaranthus retroflexus L.,High-nutrient,5,4,False
+Invasive,Amaranthus retroflexus L.,Low-nutrient,6,5,False
+Invasive,Ambrosia artemisiifolia L.,High-nutrient,6,6,True
+Invasive,Ambrosia artemisiifolia L.,Low-nutrient,6,6,True
+Invasive,Bidens pilosa L.,High-nutrient,6,6,True
+Invasive,Bidens pilosa L.,Low-nutrient,6,6,True
+Invasive,Cenchrus spinifex Cav.,High-nutrient,5,6,False
+Invasive,Cenchrus spinifex Cav.,Low-nutrient,6,6,True
+Invasive,Datura stramonium L.,High-nutrient,6,6,True
+Invasive,Datura stramonium L.,Low-nutrient,6,6,True
+Invasive,Lolium perenne L.,High-nutrient,6,6,True
+Invasive,Lolium perenne L.,Low-nutrient,6,6,True
+Native,Artemisia annua L.,High-nutrient,6,6,True
+Native,Artemisia annua L.,Low-nutrient,6,6,True
+Native,Bidens maximowicziana Oett.,High-nutrient,6,6,True
+Native,Bidens maximowicziana Oett.,Low-nutrient,6,6,True
+Native,Chenopodium acuminatum Willd.,High-nutrient,6,6,True
+Native,Chenopodium acuminatum Willd.,Low-nutrient,6,6,True
+Native,Hordeum brevisubulatum (Trin.) Link,High-nutrient,6,6,True
+Native,Hordeum brevisubulatum (Trin.) Link,Low-nutrient,6,6,True
+Native,Leymus chinensis (Trin.) Tzvel.,High-nutrient,6,6,True
+Native,Leymus chinensis (Trin.) Tzvel.,Low-nutrient,6,6,True
+Native,Solanum septemlobum Bunge,High-nutrient,6,6,True
+Native,Solanum septemlobum Bunge,Low-nutrient,6,6,True

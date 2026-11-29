@@ -18,3 +18,5 @@ Arithmetic executed in JS on rounded frozen summary values; no raw-data replay o
 [Freshwater and other consumer-stage experiments, with the stage-level evidence table, figure and source replays](../database/alan_experiments/waterside_validation_20261129/README.md).
 
 [Daytime and nocturnal pollinator access, plant reproduction and matched macro taxa (M2)](../database/alan_experiments/day_access_validation_20261129/README.md).
+
+[Herbivore additions, native plant biomass, target-flower seed production, and leaf damage (M3)](../database/alan_experiments/herbivory_validation_20261129/README.md). [Integrated Figure 3, Table 3 and Results text (M1–M4)](../database/alan_experiments/mechanism_evidence_map_20261129/README.md).

@@ -1,0 +1,25 @@
+Sampling,Site,lit,unlit,difference_pp,species
+1,KC,8.4644,6.0892,2.3752,Psychotria asiatica
+1,LM,7.08735,3.9632,3.12415,Psychotria asiatica
+1,LT,6.0497,7.6042,-1.5545,Psychotria asiatica
+1,TKO,14.99385,6.7711,8.22275,Psychotria asiatica
+2,KC,7.66045,8.2455,-0.58505,Psychotria asiatica
+2,LM,5.311766667,3.2777,2.034066667,Psychotria asiatica
+2,LT,7.107,7.32,-0.213,Psychotria asiatica
+2,TKO,5.8667,5.34495,0.52175,Psychotria asiatica
+3,KC,5.51245,15.2161,-9.70365,Psychotria asiatica
+3,LM,5.56875,0.84485,4.7239,Psychotria asiatica
+3,LT,1.1462,5.0369,-3.8907,Psychotria asiatica
+3,TKO,5.4326,9.463,-4.0304,Psychotria asiatica
+1,KC,13.75925,1.757472222,12.00177778,Aporosa
+1,LM,2.44865,2.05445,0.3942,Aporosa
+1,LT,4.5041,3.6085,0.8956,Aporosa
+1,TKO,4.1263,3.21015,0.91615,Aporosa
+2,KC,8.43355,3.9158,4.51775,Aporosa
+2,LM,1.0559,2.338,-1.2821,Aporosa
+2,LT,1.9008,7.0375,-5.1367,Aporosa
+2,TKO,7.9203,7.24535,0.67495,Aporosa
+3,KC,4.6562,1.73185,2.92435,Aporosa
+3,LM,1.69845,5.8959,-4.19745,Aporosa
+3,LT,2.1473,2.4266,-0.2793,Aporosa
+3,TKO,2.99655,2.778,0.21855,Aporosa

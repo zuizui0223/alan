@@ -1,0 +1,784 @@
+{
+  "rows": [
+    {
+      "id": "M1.1",
+      "pathway": "水辺の資源と捕食者",
+      "stage": "灯具近傍での水生起源昆虫の捕獲",
+      "grade": "支持",
+      "unit": "異なる研究グループ。Parkinson は20メソコスム（10明・10暗）。Manfrin は明・暗各1地点。Perkin は別の1河跡湖の反復夜。",
+      "estimate": "Parkinson の水生起源パン捕獲 6.63倍。Manfrin の水生双翅目の成虫飛翔捕獲 7.983倍。Perkin の月等重みの水生起源捕獲は灯具直下 18.116倍、75 mで0.921倍。",
+      "limits": "Perkin の6.142（0 m）と0.982（75 m）は水生／陸生の応答比。距離、月、ランプ数を追加系列としない。Manfrin は独立地点分散なし。",
+      "wet": "水生昆虫の発生源に隣接した系。灯具周囲の捕獲から自然個体群の総生産量は決定できない。",
+      "refs": [
+        "S02",
+        "S03",
+        "S04"
+      ]
+    },
+    {
+      "id": "M1.2",
+      "pathway": "水辺の資源と捕食者",
+      "stage": "ユスリカ科の羽化トラップ応答",
+      "grade": "不一致",
+      "unit": "Sullivan は湿地3ブロック・4照明色。Ogbeide はザリガニなしの水路4明・4暗。独立2系列。",
+      "estimate": "明／暗は Sullivan 2.662、Ogbeide 0.832。探索統合 1.406［0.0009–2194.914］。",
+      "limits": "Sullivan の2.587は水生起源全体。比較は同科に合わせた。Ogbeide は処理開始後の第1・4週。",
+      "wet": "水域で直接測定。湿地と水路の違いには照明仕様・期間なども伴う。",
+      "refs": [
+        "S05",
+        "S06"
+      ]
+    },
+    {
+      "id": "M1.3",
+      "pathway": "水辺の資源と捕食者",
+      "stage": "クモ個体数と造網数",
+      "grade": "不一致",
+      "unit": "Parkinson・Sullivan の2系列。クモ個体と網は異なる測定対象。",
+      "estimate": "Parkinson のクモ個体数は2.01倍。Sullivan の網数は0.353倍。",
+      "limits": "捕食者の存在を表す2指標の向きが割れる。共通の個体数効果や捕食率として統合できない。",
+      "wet": "いずれも水辺。訪花昆虫の被食や花粉送達との対応なし。",
+      "refs": [
+        "S02",
+        "S06",
+        "S07"
+      ]
+    },
+    {
+      "id": "M1.4",
+      "pathway": "水辺の資源と捕食者",
+      "stage": "網内獲物の応答は資源捕獲の応答を下回る",
+      "grade": "示唆",
+      "unit": "水辺でこの対比が可能なのは Parkinson の1系列・20メソコスム。",
+      "estimate": "総パン捕獲 U=5.776、3観測日平均の網内獲物 F=2.399。F/U=0.415［0.258–0.669］。水生起源限定の分母で0.362。",
+      "limits": "網に残っていた獲物の数。捕獲は1泊で、観測窓も異なる。水生起源限定・最終日だけなら0.446［0.196–1.014］。",
+      "wet": "水辺で資源と捕食関連指標を同一区画で測った。実際の摂食量と植物への帰結は未測定。",
+      "refs": [
+        "S06",
+        "S07",
+        "S08",
+        "S02"
+      ]
+    },
+    {
+      "id": "M1.5",
+      "pathway": "水辺の資源と捕食者",
+      "stage": "水辺の捕食変化から植物の受粉・繁殖へ",
+      "grade": "空白",
+      "unit": "同じ水辺の照明割付で両段階を接続した系列は今回の資料に0。",
+      "estimate": "対応する花粉・種子の効果量なし。",
+      "limits": "別々に得た捕食・訪花・種子の比を掛けても、経路を介した効果を推定できない。",
+      "wet": "水辺に隣接する植物への帰結が残る。",
+      "refs": [
+        "S01",
+        "S06",
+        "S07"
+      ]
+    },
+    {
+      "id": "M1.6",
+      "pathway": "水辺の資源と捕食者",
+      "stage": "水辺を通過する Myotis の採餌バズ割合",
+      "grade": "支持",
+      "unit": "デヴォン（湖・貯水池5地点）、オランダの運河（昆虫との対応は1地点の2期）、英国の独立8水路。",
+      "estimate": "デヴォンのバズを含む通過は暗17%、点灯3水準をまとめて8%。運河の通過音当たりは暗比0.209、0.324。英国8水路では4時間点灯で50%、終夜で70%減。",
+      "limits": "種・録音指標・観測窓は異なる。運河の別地点Allingawierで明瞭な減少なし。採餌成功や摂食量を直接計数していない。",
+      "wet": "いずれも水域の行動。陸域との湿潤度勾配、生息場所間の増幅は未推定。",
+      "refs": [
+        "S28",
+        "S30",
+        "S31",
+        "S32",
+        "S33"
+      ]
+    },
+    {
+      "id": "M1.7",
+      "pathway": "水辺の資源と捕食者",
+      "stage": "トビケラの羽化に対する採餌バズ通過数の相対応答",
+      "grade": "示唆",
+      "unit": "デヴォンの同一5地点・照明3水準。",
+      "estimate": "12.3、23.4、45.1 lxの順に、羽化数の明／暗は0.705、0.528、0.234。バズを含む通過数は0.328、0.139、0.0545。二つの応答の比は約0.465、0.264、0.233。",
+      "limits": "同じ5地点に対する3処理。対数図の読取り点推定。指標間共分散は復元できない。トビケラは利用可能な餌の一部。",
+      "wet": "水辺で測った羽化から採餌音への応答差。運河の通過当たりの割合は別指標。",
+      "refs": [
+        "S28",
+        "S31"
+      ]
+    },
+    {
+      "id": "M2.1",
+      "pathway": "夜間の訪花と送粉",
+      "stage": "夜間の群集全体の総訪花数",
+      "grade": "支持",
+      "unit": "Knop はスイス7明暗ペア。Lu は中国5明暗ペア。異なる2研究グループ。",
+      "estimate": "Knop は暗105.9回、明40.1回（0.379倍）。Lu の夜は0.646［0.492–0.848］、昼は0.962、夜／昼の明暗応答比は0.672［0.535–0.843］。",
+      "limits": "Lu はブロックの記録数。行数の不揃いがあり努力量補正済みの率ではない。Knop のペア相関を0と仮定した探索統合は0.535［0.021–13.801］。",
+      "wet": "この2系列による湿潤性×照明の検定なし。",
+      "refs": [
+        "S09",
+        "S23"
+      ]
+    },
+    {
+      "id": "M2.2",
+      "pathway": "夜間の訪花と送粉",
+      "stage": "夜間のチョウ目から双翅目への訪花構成変化",
+      "grade": "示唆",
+      "unit": "Lu の1系列、5明暗ペア。2つのギルド、複数植物、昼・夜を独立系列に数えない。",
+      "estimate": "暗→明で夜のチョウ目838→357、双翅目54→151。チョウ目／双翅目の照明応答比0.152［0.106–0.218］。双翅目の夜／昼の照明応答比は1.911［1.784–2.048］。",
+      "limits": "1.911は夜／昼の応答比。植物×ブロックで夜の蛾が減った21組のうち、夜にも昼にもハエが増えなかったのは6組。",
+      "wet": "水生起源・発生場所や湿潤性による違いは測定されていない。",
+      "refs": [
+        "S02",
+        "S09",
+        "S23",
+        "S25"
+      ]
+    },
+    {
+      "id": "M2.3",
+      "pathway": "夜間の訪花と送粉",
+      "stage": "照明下で増加したハエが補った同種花粉量",
+      "grade": "空白",
+      "unit": "同じ植物・照明区で交代とギルド別単回効率を組にした系列0。Lu は5ペア。非照明の Page は別の5研究・5植物。",
+      "estimate": "Lu の7植物で必要なハエ／蛾の単回効率比は0.67–23.5。Page の有限な単回効率比は0.174–3.077。訪花率も掛けた送達率比は計算可能な3種で0.00720–1.009。",
+      "limits": "Lu と Page の比較植物は完全一致0。必要効率と送達率は異なる量。照明下の機能的補償に成功したか、失敗したかは判定できない。",
+      "wet": "Page の5植物はマクロの湿潤361受容学名とも一致0。",
+      "refs": [
+        "S02",
+        "S10"
+      ]
+    },
+    {
+      "id": "M2.4",
+      "pathway": "夜間の訪花と送粉",
+      "stage": "夜間の同種花粉受領",
+      "grade": "示唆",
+      "unit": "Lu JPE の Pedicularis kansuensis。Lu の訪花研究と研究グループが重なる。",
+      "estimate": "夜間のみ訪花を許した区の柱頭上の同種花粉 −53.8%、昼夜開放区 −23.09%。夜間のみの明−暗 −10.16（SE 4.48）。",
+      "limits": "総花粉受領に関する直接証拠。追加の双翅目単独が運んだ量は分離されていない。",
+      "wet": "焦点植物の花粉まで実測。湿潤種の群間差との接続なし。",
+      "refs": [
+        "S09",
+        "S24",
+        "S27",
+        "S29",
+        "S34"
+      ]
+    },
+    {
+      "id": "M2.5",
+      "pathway": "夜間の訪花と送粉",
+      "stage": "種子形成・種子数の応答",
+      "grade": "不一致",
+      "unit": "Lu、Li、Macgregor など異なる系列。種や照明の仕方で測定尺度が異なる。",
+      "estimate": "P. kansuensis の夜間のみ訪花を許した区で、形成果実の全胚珠に占める発達種子の割合 −56.0%。昼夜開放区では明瞭な低下なし（p=0.166）。Li の線状照明／暗の種子数は全配置5.772［2.652–12.566］、全3圃場で種・回が共通する条件で3.661［0.206–65.102］。 英国Sileneの1粒以上の種子をつけた花は、暗36.6%→終夜灯53.3%。別の途中消灯比較は暗32.4%→照明30.6%。",
+      "limits": "Li はプレプリント、3圃場、予定90配置のうち種子観測78。Macgregor は終夜照明で種子形成成功率が上昇。Lu の Euphrasia regelii は明瞭な低下なし。全種の平均効果は推定していない。 英国の値は別モデルで暗区の観測を共有する。",
+      "wet": "Cirsium oleraceum は湿潤候補と同一種。別年の共有地点で種子数効果は明瞭でなく、野外の長期記録率との媒介は未推定。",
+      "refs": [
+        "S09",
+        "S11",
+        "S12",
+        "S14",
+        "S22",
+        "S24",
+        "S27",
+        "S29",
+        "S34",
+        "S36"
+      ]
+    },
+    {
+      "id": "M2.6",
+      "pathway": "夜間の訪花と送粉",
+      "stage": "夜の訪花による損失を昼の開放が緩和するか",
+      "grade": "示唆",
+      "unit": "中国の同じ高山草地。種子形成率は逆正弦平方根変換後の尺度。",
+      "estimate": "P. kansuensisの照明−暗は夜のみ −0.1332、昼夜 −0.0445。対比の差 +0.0887。E. regeliiでは +0.0054。",
+      "limits": "対比間相関の全範囲を許す外側の感度範囲は順に −0.119～+0.296、−0.175～+0.185。スイスC. jaceaでの +9.3粒／頭花は夜のみでも照明側で増えた例。",
+      "wet": "候補種を反復した湿潤性による効果修飾は未推定。",
+      "refs": [
+        "S29",
+        "S34",
+        "S35"
+      ]
+    },
+    {
+      "id": "M2.7",
+      "pathway": "夜間の訪花と送粉",
+      "stage": "湿潤側の減少候補と同じ種の果実形成",
+      "grade": "示唆",
+      "unit": "スイスのCirsium oleraceum。2015年と2016年では野外設備と地点が重複。",
+      "estimate": "2015年の昼夜開放頭花では約87.5→76.6発達果実／頭花（暗→明）。2016年の同種の昼間訪花は対応3地点ペアで明／暗1.15。",
+      "limits": "2016年の1ペア除外で訪花比0.485～1.589。果実の2015年と昼訪花の2016年は別年。同一頭花の訪花→結実→加入の連結なし。",
+      "wet": "同一種がマクロの湿潤側候補に含まれる（湿潤性7.2）。種レベルでの接点。",
+      "refs": [
+        "S01",
+        "S22",
+        "S29",
+        "S35",
+        "S45"
+      ]
+    },
+    {
+      "id": "M3.1",
+      "pathway": "植物の食害",
+      "stage": "採集時に残っていた葉の食害量",
+      "grade": "不一致",
+      "unit": "3研究系列・11の従属対比。光色・種の対比は各系列内で集約。",
+      "estimate": "オランダ1.908、スイス0.680、香港0.720。REML＋修正Knapp–Hartung 統合0.929［0.237–3.633］。",
+      "limits": "Grognuz を仮に追加した4系列感度は0.794［0.324–1.947］、最終日なら0.848［0.376–1.909］。元の3系列の正式な追加採択には含めない。",
+      "wet": "種名が確定した4種とマクロの湿潤群との完全一致は0。不明1分類群は欠測。",
+      "refs": [
+        "S13",
+        "S14"
+      ]
+    },
+    {
+      "id": "M3.2",
+      "pathway": "植物の食害",
+      "stage": "花と葉の食害の照明応答を同じペアで比較",
+      "grade": "示唆",
+      "unit": "Grognuz のスイス野花帯1系列。設計8ペアのうち、同種・同日で対応可能な3ペア、7観測セル。",
+      "estimate": "花の明暗応答／葉の明暗応答は0.695［0.535–0.902］。3ペアとも1未満。",
+      "limits": "符号反転 p=0.25。最終日のみは0.674［0.342–1.328］。花の絶対食害量が葉より小さいかを問う対比とは異なる。",
+      "wet": "陸上の野花帯。湿潤性傾斜は未検定。",
+      "refs": [
+        "S14"
+      ]
+    },
+    {
+      "id": "M3.3",
+      "pathway": "植物の食害",
+      "stage": "ナメクジを入れた区と入れなかった区での種子数応答",
+      "grade": "示唆",
+      "unit": "Grognuz・Knop の1系列、2植物種。鉢・調査日・植物種を照明処理の独立反復に数えない。",
+      "estimate": "種子数の照明応答についてナメクジあり／なしの比は Trifolium pratense 0.792、Centaurea jacea 4.274。",
+      "limits": "割り付けたナメクジの有無による修飾。食害量そのものの媒介は未推定。448鉢記録のうち23で種子数が欠測し、照明設備の再使用・日による変動がある。",
+      "wet": "野花2種の実験。湿潤植物の加入や個体群動態との対応なし。",
+      "refs": [
+        "S12"
+      ]
+    },
+    {
+      "id": "M3.4",
+      "pathway": "植物の食害",
+      "stage": "外来巻貝処理に伴う在来水草の現存量低下",
+      "grade": "示唆",
+      "unit": "Xue の水草混合群集1試験。予定60容器、収量観測57容器。",
+      "estimate": "同一光条件内の無巻貝区を基準に、在来水草の減量は暗48.0%、明87.2%。残存量比の明／暗は0.246。外来水草の残存割合は逆に暗0.817、明0.959。",
+      "limits": "混合群集の原表に照明区IDなし。群平均の記述で、57容器から独立な照明×巻貝の標準誤差は求められない。",
+      "wet": "植物そのものが水草であり、食害者の操作から現存量まで測る。乾性植物との比較なし。",
+      "refs": [
+        "S15",
+        "S37",
+        "S38"
+      ]
+    },
+    {
+      "id": "M3.5",
+      "pathway": "植物の食害",
+      "stage": "照明開始後の観測時期と葉に残る食害痕",
+      "grade": "示唆",
+      "unit": "Guo・香港の4地点。2植物・時期は同一系列内の反復。",
+      "estimate": "15日間の累積食害の明／暗は初期→後期でPsychotria 1.498→0.578、Aporosa 2.336→0.896。",
+      "limits": "時期に対応させた後期／初期の照明応答比はPsychotria 0.386［0.112–1.334］、Aporosa 0.384［0.109–1.354］。観測季節と照明経過時間は重なる。",
+      "wet": "4地点でサイト水分の効果修飾は推定していない。",
+      "refs": [
+        "S13",
+        "S42",
+        "S47"
+      ]
+    },
+    {
+      "id": "M3.6",
+      "pathway": "植物の食害",
+      "stage": "食害葉の割合と被害葉内の食害の程度",
+      "grade": "示唆",
+      "unit": "Ceppi・スイス2地点。樹木・葉は照明設備内の標本。",
+      "estimate": "21 lxでゼロを含む全葉平均食害の明−暗は −0.516ポイント。被害葉の割合の変化に +0.031ポイント、被害葉内の被害の程度に −0.547ポイントを配分。",
+      "limits": "加法的分解は選んだ尺度上の各成分。新しい研究系列や因果的な寄与率には数えない。 21 lxの全葉平均の明−暗は2地点で +0.021、−1.053ポイント。",
+      "wet": "ブナを対象とした陸上実験。湿潤候補の集団成長率は未測定。",
+      "refs": [
+        "S13",
+        "S41",
+        "S46"
+      ]
+    },
+    {
+      "id": "M3.7",
+      "pathway": "植物の食害",
+      "stage": "種子を1粒以上形成した対象花序の割合とナメクジ",
+      "grade": "示唆",
+      "unit": "Grognuz & Knopの赤クローバー。同じ鉢植え植物を再利用した日付等重みの比較。20回・5日・320提示枠、種子数9件欠測。",
+      "estimate": "明−暗はナメクジなしで −10.0～−6.25ポイント、ありで −17.5～−10.0ポイント。 添加×照明の差の差は −11.25～0.00ポイント。",
+      "limits": "範囲は欠測の2値転帰を0・1の両端に割り付けた上下限。標本誤差の区間ではない。ナメクジが低下を増幅する量の符号は境界で0を含む。",
+      "wet": "陸上植物で対象花序の繁殖を直接測定。湿潤度による差は未推定。",
+      "refs": [
+        "S12",
+        "S43",
+        "S44"
+      ]
+    },
+    {
+      "id": "M3.8",
+      "pathway": "植物の食害",
+      "stage": "巻貝と4種を同居させたときの組織の正味損失",
+      "grade": "示唆",
+      "unit": "Xue、4日間の選択試験。20容器のうち4種完全な18容器。外来と在来の巻貝各1種。",
+      "estimate": "完全な18/18容器で在来3種平均の推定組織損失率が外来1種を上回る。ゾーン等重みの在来−外来差は外来巻貝で暗0.722→明0.598、在来巻貝で0.930→0.166。",
+      "limits": "別試料で推定した初期乾物量を使用。全摂食試験157有効値中83で負、巻貝なしの成長対照なし。初期値を種別±1 SEとする16設定で17～18/18。",
+      "wet": "水草の別容器での短期応答。116日間の群集試験の成長や優占の因果媒介を追った測定はない。",
+      "refs": [
+        "S37",
+        "S38"
+      ]
+    },
+    {
+      "id": "M3.9",
+      "pathway": "植物の食害",
+      "stage": "巻貝による在来水草の減量と群集中の外来種比率",
+      "grade": "示唆",
+      "unit": "Xue群集試験の巻貝なし／外来巻貝の4条件、各10容器。",
+      "estimate": "外来種比率の巻貝あり−なしは暗 +14.68、明 +41.22ポイント。差の差 +26.54ポイント。在来乾物量の差の差は −6.13 g、外来は +2.16 g。",
+      "limits": "各群1容器を同時除外した全1万通りの比率の差の差 +19.25～+38.69ポイント。除外感度の範囲。外来乾物量自体は両光条件で巻貝なしより小さい。",
+      "wet": "同一水草群集の現存量と組成。個体群の長期増殖・生残・記録率は未追跡。",
+      "refs": [
+        "S37",
+        "S38"
+      ]
+    },
+    {
+      "id": "M3.10",
+      "pathway": "植物の食害",
+      "stage": "植食性幼虫を加えた陸上植物の現存量",
+      "grade": "示唆",
+      "unit": "Xiao・温室の明暗3区画ペア。288鉢中5点欠測。同じ種・養分・区画の共通層で比較。",
+      "estimate": "在来種で幼虫あり／なしの現存量比は暗0.313、明0.531。明／暗の比の比1.70。外来種0.735。在来／外来の比の比2.311。",
+      "limits": "区画ペアを用いたt感度範囲は在来0.410～7.039、外来0.364～1.486、在来／外来0.752～7.105。3ペアは1研究系列。",
+      "wet": "陸上植物の温室実験。水草の巻貝効果との間に湿潤度・植食者・種・実験条件の違いがある。",
+      "refs": [
+        "S39",
+        "S40"
+      ]
+    },
+    {
+      "id": "M3.11",
+      "pathway": "植物の食害",
+      "stage": "植食者あり／なしの在来植物現存量比に対する照明の作用",
+      "grade": "不一致",
+      "unit": "水草・外来巻貝のXueと陸上植物・植食性幼虫のXiao。実験単位は別、著者Oduor・Liuが共通。",
+      "estimate": "各光条件での植食者あり／なしの在来植物の現存量比を、照明区／暗区で比較。水草0.246、陸上植物1.70。1未満は照明により植食者の負の効果が大きくなる向き。",
+      "limits": "各実験の点推定は逆方向。植物・植食者・時間・照明設備、集計と層別法が異なる。研究間平均や湿潤性の交互作用は未推定。",
+      "wet": "水草で増幅した現存量低下が陸上植物にも共通することは確認できない。",
+      "refs": [
+        "S15",
+        "S37",
+        "S38",
+        "S39",
+        "S40"
+      ]
+    },
+    {
+      "id": "M4.1",
+      "pathway": "植物への光の直接作用",
+      "stage": "植物のみの区画での花序供給",
+      "grade": "示唆",
+      "unit": "Bennie ほかの Penryn 1系列。植物のみの区画（T1）は各照明条件6区画。",
+      "estimate": "4月25日～8月29日の花序数を時間積分。暗区比は琥珀色灯0.589［0.276–1.256］、白色灯0.829［0.366–1.879］。",
+      "limits": "両95%近似区間は1を含む。花序・日は期間内の花資源量の指標で、個々の花の寿命・種子や花粉の量は表さない。",
+      "wet": "1系列で測った植物応答。湿潤性の異なる種の独立反復ではない。",
+      "refs": [
+        "S16"
+      ]
+    },
+    {
+      "id": "M4.2",
+      "pathway": "植物への光の直接作用",
+      "stage": "給水条件と純光合成速度の照明応答",
+      "grade": "示唆",
+      "unit": "中国・延慶の明3区・暗3区に樹木2種と2給水条件を配置。",
+      "estimate": "Euonymus japonicus（マサキ）の純光合成速度は通常給水で15.53%低下、乾燥処理で31.27%低下（光×乾燥は著者報告 p<0.05）。",
+      "limits": "Rosa hybrida で著者は6生理指標の明瞭な光×乾燥を報告していない。鉢・葉は部分試料。区画別分散なし。",
+      "wet": "給水量を操作した実験。湿潤環境に分布する植物種ほど影響が強いかは未検定。",
+      "refs": [
+        "S17"
+      ]
+    },
+    {
+      "id": "M4.3",
+      "pathway": "植物への光の直接作用",
+      "stage": "草食動物を含まない単植水草の成長",
+      "grade": "示唆",
+      "unit": "Xue の単植試験。明3・暗3の6照明区。生残77容器、各照明区に4種。M3の混合群集とは別試験。",
+      "estimate": "50日後の種別乾物量の明／暗は1.057、1.572、0.839、1.084。各種の95%近似区間はいずれも1を含む。",
+      "limits": "同じ系列内の種差。生残個体に条件づけた乾物量で、死亡率や野外個体群増加率を含まない。",
+      "wet": "全種が水草。湿潤・乾性種の対比はなく、群全体に共通する減少方向も定められない。",
+      "refs": [
+        "S15",
+        "S18"
+      ]
+    },
+    {
+      "id": "X.1",
+      "pathway": "複数の生態系",
+      "stage": "資源・宿主に対する相互作用指標の相対応答",
+      "grade": "支持",
+      "unit": "4物理系列・3研究グループ。Parkinson（網内獲物）、Robert（コウモリの採餌バズ）、Sanders 2系列（アブラムシの寄生マミー）。",
+      "estimate": "F/U は0.415、0.045、0.444、0.691。系列等重み幾何平均0.275［0.039–1.946］、参考符号検定 p=0.125。",
+      "limits": "4系列は事後選択。下流指標 F 自体は3系列で増加、1系列で減少。同グループをまとめた幾何平均0.218［0.007–6.635］。",
+      "wet": "支持は記載の条件での点方向。水辺に限った独立反復は1。森林・寄生系の観測を水辺の反復に加算しない。",
+      "refs": [
+        "S07",
+        "S08"
+      ]
+    },
+    {
+      "id": "B.1",
+      "pathway": "マクロとの接続",
+      "stage": "各経路を湿潤種の長期的な記録率に結ぶ寄与",
+      "grade": "空白",
+      "unit": "1992–2024年のマクロ解析。3,901種中の減少候補283種。比較可能な候補158種・参照1,419種。各経路の媒介を直接推定した系列0。",
+      "estimate": "種の平均湿潤性は6.09対5.50。環境変化を同時調整した差は+0.534［+0.158–+0.910］。湿潤性7超は35.4%対22.3%。",
+      "limits": "同一植物・照明単位で各経路の変化から長期の加入・生残・記録率まで追った研究は今回の資料にない。調査地点の約90%は欧州。",
+      "wet": "この差が説明対象。図の空白は効果ゼロを意味せず、各経路の寄与率は不明。",
+      "refs": [
+        "S01",
+        "S20",
+        "S22",
+        "S29"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "S01",
+      "label": "マクロ原稿・湿潤性の群間差と同一種の照合",
+      "path": "manuscript/ALAN_WET_HABITAT_ja.md",
+      "url": "https://github.com/zuizui0223/alan/blob/db82976f834cc048e76e69e6f621ba11e3ef33e5/manuscript/ALAN_WET_HABITAT_ja.md"
+    },
+    {
+      "id": "S02",
+      "label": "Parkinson の捕獲・網内獲物、Lu の同種内の訪花差と必要効率比",
+      "path": "docs/ALAN_BIOTIC_LU2026_DAYNIGHT_FUNCTIONAL_SUBSTITUTION_20261118.md",
+      "url": "https://github.com/zuizui0223/alan/blob/af064edeb27c5bb0920714b0b4d75c47cc96a6aa/docs/ALAN_BIOTIC_LU2026_DAYNIGHT_FUNCTIONAL_SUBSTITUTION_20261118.md"
+    },
+    {
+      "id": "S03",
+      "label": "Perkin の灯具距離別の捕獲と距離・月・実験単位の定義",
+      "path": "database/alan_experiments/unified_meta_intake_20261125/czarnecka2025/AQUATIC_SPATIAL_EMERGENCE_SYNTHESIS_ja.md",
+      "url": "https://github.com/zuizui0223/alan/blob/f6b2e4dcbfe2abbe7dac2f22269972191fe4b184/database/alan_experiments/unified_meta_intake_20261125/czarnecka2025/AQUATIC_SPATIAL_EMERGENCE_SYNTHESIS_ja.md"
+    },
+    {
+      "id": "S04",
+      "label": "Manfrin の飛翔・羽化の同一2地点比較",
+      "path": "database/alan_experiments/arthropod_expansion_20261122/manfrin_crossendpoint/README_ja.md",
+      "url": "https://github.com/zuizui0223/alan/blob/af064edeb27c5bb0920714b0b4d75c47cc96a6aa/database/alan_experiments/arthropod_expansion_20261122/manfrin_crossendpoint/README_ja.md"
+    },
+    {
+      "id": "S05",
+      "label": "Sullivan・Ogbeide のユスリカ科に揃えた羽化比較",
+      "path": "database/alan_experiments/arthropod_expansion_20261122/chironomid_emergence_20261124/README_ja.md",
+      "url": "https://github.com/zuizui0223/alan/blob/af064edeb27c5bb0920714b0b4d75c47cc96a6aa/database/alan_experiments/arthropod_expansion_20261122/chironomid_emergence_20261124/README_ja.md"
+    },
+    {
+      "id": "S06",
+      "label": "Parkinson・Sullivan の水生捕獲、クモ、網、網内獲物",
+      "path": "database/alan_experiments/stage_discordance_20261125/README_ja.md",
+      "url": "https://github.com/zuizui0223/alan/blob/af064edeb27c5bb0920714b0b4d75c47cc96a6aa/database/alan_experiments/stage_discordance_20261125/README_ja.md"
+    },
+    {
+      "id": "S07",
+      "label": "4系列の相対応答、区間、研究グループ依存性と感度",
+      "path": "database/alan_experiments/stage_discordance_20261125/CROSS_SYSTEM_STAGE_PROFILES_ja.md",
+      "url": "https://github.com/zuizui0223/alan/blob/af064edeb27c5bb0920714b0b4d75c47cc96a6aa/database/alan_experiments/stage_discordance_20261125/CROSS_SYSTEM_STAGE_PROFILES_ja.md"
+    },
+    {
+      "id": "S08",
+      "label": "4系列の相対応答と各下流指標そのものの増減を照合",
+      "path": "database/alan_experiments/stage_discordance_20261125/ABSOLUTE_VS_RELATIVE_FUNCTION_YUEN2017_20261128_ja.md",
+      "url": "https://github.com/zuizui0223/alan/blob/af064edeb27c5bb0920714b0b4d75c47cc96a6aa/database/alan_experiments/stage_discordance_20261125/ABSOLUTE_VS_RELATIVE_FUNCTION_YUEN2017_20261128_ja.md"
+    },
+    {
+      "id": "S09",
+      "label": "Knop・Lu の絶対的な訪花応答、昼夜の比、花粉・種子",
+      "path": "database/alan_experiments/stage_discordance_20261125/NOCTURNAL_VISITATION_DIEL_STAGE_ja.md",
+      "url": "https://github.com/zuizui0223/alan/blob/af064edeb27c5bb0920714b0b4d75c47cc96a6aa/database/alan_experiments/stage_discordance_20261125/NOCTURNAL_VISITATION_DIEL_STAGE_ja.md"
+    },
+    {
+      "id": "S10",
+      "label": "Page 原資料を用いた各植物の単回花粉送達と訪花率の照合",
+      "path": "docs/ALAN_BIOTIC_PAGE2021_MOTH_FLY_SVE_FLUX_20261118.md",
+      "url": "https://github.com/zuizui0223/alan/blob/af064edeb27c5bb0920714b0b4d75c47cc96a6aa/docs/ALAN_BIOTIC_PAGE2021_MOTH_FLY_SVE_FLUX_20261118.md"
+    },
+    {
+      "id": "S11",
+      "label": "Li の種・圃場・調査回を揃えた感度と計画配置の欠測",
+      "path": "database/alan_experiments/stage_discordance_20261125/MATCHED_REPRODUCTION_AND_INFESTATION_ja.md",
+      "url": "https://github.com/zuizui0223/alan/blob/af064edeb27c5bb0920714b0b4d75c47cc96a6aa/database/alan_experiments/stage_discordance_20261125/MATCHED_REPRODUCTION_AND_INFESTATION_ja.md"
+    },
+    {
+      "id": "S12",
+      "label": "同じ鉢での訪花・種子・ナメクジ操作と Macgregor の結実結果",
+      "path": "database/alan_experiments/stage_discordance_20261125/GROGNUZ2026_MATCHED_VISIT_SEED_STAGE_ja.md",
+      "url": "https://github.com/zuizui0223/alan/blob/af064edeb27c5bb0920714b0b4d75c47cc96a6aa/database/alan_experiments/stage_discordance_20261125/GROGNUZ2026_MATCHED_VISIT_SEED_STAGE_ja.md"
+    },
+    {
+      "id": "S13",
+      "label": "オランダ・スイス・香港の葉の食害の既存統合",
+      "path": "database/alan_experiments/leaf_damage_synthesis/README.md",
+      "url": "https://github.com/zuizui0223/alan/blob/af064edeb27c5bb0920714b0b4d75c47cc96a6aa/database/alan_experiments/leaf_damage_synthesis/README.md"
+    },
+    {
+      "id": "S14",
+      "label": "花／葉の同一ペア比較、葉の4系列感度、Li 全配置",
+      "path": "database/alan_experiments/unified_meta_intake_20261125/HERBIVORY_REPRODUCTION_CANDIDATES_ja.md",
+      "url": "https://github.com/zuizui0223/alan/blob/f6b2e4dcbfe2abbe7dac2f22269972191fe4b184/database/alan_experiments/unified_meta_intake_20261125/HERBIVORY_REPRODUCTION_CANDIDATES_ja.md"
+    },
+    {
+      "id": "S15",
+      "label": "Xue の巻貝有無×照明、および別の単植実験",
+      "path": "docs/ALAN_XUE2026_ORIGINAL6ZONE_INVADER_NATIVE_BIOTIC_MECHANISM_20261120.md",
+      "url": "https://github.com/zuizui0223/alan/blob/b2d6e047ec5dc0d87bede7ad171dbbf8d124c7aa/docs/ALAN_XUE2026_ORIGINAL6ZONE_INVADER_NATIVE_BIOTIC_MECHANISM_20261120.md"
+    },
+    {
+      "id": "S16",
+      "label": "Penryn の植物のみ区画の花序・日と Li の種別感度",
+      "path": "database/alan_experiments/stage_discordance_20261125/FLOWER_RESOURCE_DURATION_AND_SPECIES_REPRODUCTION_ja.md",
+      "url": "https://github.com/zuizui0223/alan/blob/af064edeb27c5bb0920714b0b4d75c47cc96a6aa/database/alan_experiments/stage_discordance_20261125/FLOWER_RESOURCE_DURATION_AND_SPECIES_REPRODUCTION_ja.md"
+    },
+    {
+      "id": "S17",
+      "label": "北京・延慶における照明×給水と光合成",
+      "path": "database/alan_experiments/drought_physiology2023_sources/README.md",
+      "url": "https://github.com/zuizui0223/alan/blob/af064edeb27c5bb0920714b0b4d75c47cc96a6aa/database/alan_experiments/drought_physiology2023_sources/README.md"
+    },
+    {
+      "id": "S18",
+      "label": "Xue の単植水草4種・生残個体の種別乾物量と区間",
+      "path": "database/alan_experiments/xue_sources/MONOCULTURE_INTERVAL_REVIEW.md",
+      "url": "https://github.com/zuizui0223/alan/blob/af064edeb27c5bb0920714b0b4d75c47cc96a6aa/database/alan_experiments/xue_sources/MONOCULTURE_INTERVAL_REVIEW.md"
+    },
+    {
+      "id": "S19",
+      "label": "Grognuz ほかの開花時期と湿潤性指標のカバー範囲",
+      "path": "docs/ALAN_GROGNUZ2026_ORIGINAL16_PHENOLOGY_MOISTURE_SOURCE_FALSIFICATION_20261120.md",
+      "url": "https://github.com/zuizui0223/alan/blob/948340f52d4b7e2db112a768fa4a3e8c0fd06a18/docs/ALAN_GROGNUZ2026_ORIGINAL16_PHENOLOGY_MOISTURE_SOURCE_FALSIFICATION_20261120.md"
+    },
+    {
+      "id": "S20",
+      "label": "湿潤種群の繁殖形質とマクロの観測範囲",
+      "path": "database/alan_experiments/stage_discordance_20261125/REPRODUCTIVE_ASSURANCE_MACRO_BRIDGE_ja.md",
+      "url": "https://github.com/zuizui0223/alan/blob/af064edeb27c5bb0920714b0b4d75c47cc96a6aa/database/alan_experiments/stage_discordance_20261125/REPRODUCTIVE_ASSURANCE_MACRO_BRIDGE_ja.md"
+    },
+    {
+      "id": "S21",
+      "label": "発芽率・発芽時期と公開資料の範囲",
+      "path": "database/alan_experiments/grognuz_sources/README.md",
+      "url": "https://github.com/zuizui0223/alan/blob/af064edeb27c5bb0920714b0b4d75c47cc96a6aa/database/alan_experiments/grognuz_sources/README.md"
+    },
+    {
+      "id": "S22",
+      "label": "湿潤候補 Cirsium oleraceum の再出現と共有サイトの監査",
+      "path": "database/alan_experiments/stage_discordance_20261125/KUECHLER2017_REPRODUCTION_SOURCE_CROSSWALK_ja.md",
+      "url": "https://github.com/zuizui0223/alan/blob/af064edeb27c5bb0920714b0b4d75c47cc96a6aa/database/alan_experiments/stage_discordance_20261125/KUECHLER2017_REPRODUCTION_SOURCE_CROSSWALK_ja.md"
+    },
+    {
+      "id": "S23",
+      "label": "Lu 昼夜ブロック別の総訪花・分類群別の数値",
+      "path": "database/alan_experiments/stage_discordance_20261125/nocturnal_visitation_diel_stage_20261126.json",
+      "url": "https://github.com/zuizui0223/alan/blob/af064edeb27c5bb0920714b0b4d75c47cc96a6aa/database/alan_experiments/stage_discordance_20261125/nocturnal_visitation_diel_stage_20261126.json"
+    },
+    {
+      "id": "S24",
+      "label": "Lu の夜間・開放・閉鎖アクセス別の種子と花粉",
+      "path": "database/alan_experiments/lu_jpe_sources/reported_contrasts_lit_minus_unlit.csv",
+      "url": "https://github.com/zuizui0223/alan/blob/af064edeb27c5bb0920714b0b4d75c47cc96a6aa/database/alan_experiments/lu_jpe_sources/reported_contrasts_lit_minus_unlit.csv"
+    },
+    {
+      "id": "S25",
+      "label": "Lu 夜間訪花者の原表再集計と水辺の経路",
+      "path": "docs/ALAN_BIOTIC_INTERACTION_POSITIVE_EVIDENCE_INTEGRATION_20261118.md",
+      "url": "https://github.com/zuizui0223/alan/blob/af064edeb27c5bb0920714b0b4d75c47cc96a6aa/docs/ALAN_BIOTIC_INTERACTION_POSITIVE_EVIDENCE_INTEGRATION_20261118.md"
+    },
+    {
+      "id": "S26",
+      "label": "Penryn で植物種が生残していた区画数の原資料照合",
+      "path": "database/alan_experiments/plant_sources/species_survival_reconciliation.csv",
+      "url": "https://github.com/zuizui0223/alan/blob/af064edeb27c5bb0920714b0b4d75c47cc96a6aa/database/alan_experiments/plant_sources/species_survival_reconciliation.csv"
+    },
+    {
+      "id": "S27",
+      "label": "Lu 原著本文の訪花アクセスと形成果実内の胚珠という分母の照合",
+      "path": "docs/ALAN_A_LU2026_IWE_SCOPED_NIGHTONLY_CORRECTION_20261115.md",
+      "url": "https://github.com/zuizui0223/alan/blob/8c0c610ddd3e00879fa20b2220425184d4c0da45/docs/ALAN_A_LU2026_IWE_SCOPED_NIGHTONLY_CORRECTION_20261115.md"
+    },
+    {
+      "id": "S28",
+      "label": "水辺の通過当たりの採餌バズ・昆虫との比較",
+      "path": "database/alan_experiments/waterside_validation_20261129/README.md",
+      "url": "https://github.com/zuizui0223/alan/blob/32bd712f4e7e8573b85e08b2299b2c1a208aface/database/alan_experiments/waterside_validation_20261129/README.md"
+    },
+    {
+      "id": "S29",
+      "label": "昼・夜の開放処理、種子形成、候補種との照合",
+      "path": "database/alan_experiments/day_access_validation_20261129/README.md",
+      "url": "https://github.com/zuizui0223/alan/blob/90fbb9f7c727c98882b306fd1922ca32896afc50/database/alan_experiments/day_access_validation_20261129/README.md"
+    },
+    {
+      "id": "S30",
+      "label": "系列と研究グループの重複・水辺の外部検証基準",
+      "path": "docs/ALAN_EVIDENCE_MAP_LINEAGE_AUDIT_20261129.md",
+      "url": "https://github.com/zuizui0223/alan/blob/cb5405493772029dee34eafc1bf1893a0381dcab/docs/ALAN_EVIDENCE_MAP_LINEAGE_AUDIT_20261129.md"
+    },
+    {
+      "id": "S31",
+      "label": "Mathews & Bunce・デヴォンの湖と貯水池",
+      "path": "Appendix E, Figs. 3, 6",
+      "url": "https://naturalengland.contentdm.oclc.org/digital/api/collection/p21006coll3/id/15617/download"
+    },
+    {
+      "id": "S32",
+      "label": "Kuijper ほか・フリースラントの運河",
+      "path": "Table 2; Fig. 3",
+      "url": "https://www.altwym.nl/wp-content/uploads/2019/04/225Lutra-51-1-Kuijper-et-al-pond-Bats.pdf"
+    },
+    {
+      "id": "S33",
+      "label": "Hooker ほか・河川の点灯時間と採餌行動",
+      "path": "英国の8水路、通過当たり採餌バズ",
+      "url": "https://doi.org/10.1016/j.envpol.2022.119552"
+    },
+    {
+      "id": "S34",
+      "label": "Lu ほか・訪花処理、同種花粉と種子形成",
+      "path": "補足表S2、S4b、対象2種の実験",
+      "url": "https://doi.org/10.1093/jpe/rtag160"
+    },
+    {
+      "id": "S35",
+      "label": "Küchler・スイス草地での2016年実験",
+      "path": "Centaurea、Cirsium、昼夜の開放処理",
+      "url": "https://www.parcs.ch/frg/pdf_public/2022/51204_20220906_150635_2017_MasterThesis_OKuechler_final.pdf"
+    },
+    {
+      "id": "S36",
+      "label": "Macgregor ほか・英国 Silene の種子形成",
+      "path": "終夜・途中消灯、昼夜の開放処理",
+      "url": "https://doi.org/10.1002/ecs2.2550"
+    },
+    {
+      "id": "S37",
+      "label": "Xue ほか・水草と巻貝の原著",
+      "path": "実験2（4日間）・実験3（116日間）",
+      "url": "https://doi.org/10.1002/ecy.70458"
+    },
+    {
+      "id": "S38",
+      "label": "Xue ほか・水草と巻貝の原表",
+      "path": "Feeding_Preferences.xlsx、Community.xlsx",
+      "url": "https://doi.org/10.57760/sciencedb.35715"
+    },
+    {
+      "id": "S39",
+      "label": "Xiao ほか・陸上植物と植食性幼虫の原著",
+      "path": "照明×植食条件の温室実験",
+      "url": "https://doi.org/10.1098/rspb.2024.2811"
+    },
+    {
+      "id": "S40",
+      "label": "Xiao ほか・陸上植物と植食性幼虫の原表",
+      "path": "ALAN_data.xlsx、区画・養分・植物種を対応",
+      "url": "https://doi.org/10.5061/dryad.1rn8pk143"
+    },
+    {
+      "id": "S41",
+      "label": "Ceppi ほか・ブナの葉の食害原表",
+      "path": "raw_data_ceppi.xlsx、被害葉率・被害葉内の食害の程度",
+      "url": "https://doi.org/10.16904/envidat.628"
+    },
+    {
+      "id": "S42",
+      "label": "Guo ほか・香港の2植物の葉の食害原表",
+      "path": "4地点、初期・後期の葉食害",
+      "url": "https://doi.org/10.6084/m9.figshare.27273918.v1"
+    },
+    {
+      "id": "S43",
+      "label": "Grognuz & Knop・ナメクジ添加と種子形成のプレプリント",
+      "path": "公開補足表S3（標識した花序の訪花と種子、全28行）",
+      "url": "https://doi.org/10.13140/RG.2.2.36822.10563"
+    },
+    {
+      "id": "S44",
+      "label": "Grognuz & Knop・対応する著者データセット",
+      "path": "配布ファイル個票との再照合は未実施。数値はS43の公開補足表S3に基づく。",
+      "url": "https://doi.org/10.17632/drhzznh4ps.1"
+    },
+    {
+      "id": "S45",
+      "label": "Knop ほか・スイス2015年夜間送粉",
+      "path": "群集訪花、Cirsium の繁殖",
+      "url": "https://doi.org/10.1038/nature23288"
+    },
+    {
+      "id": "S46",
+      "label": "Ceppi ほか・ブナの食害、栄養・化学応答の原著",
+      "path": "原著・ブナ、2設置地点",
+      "url": "https://doi.org/10.1111/1365-2664.70040"
+    },
+    {
+      "id": "S47",
+      "label": "Guo ほか・香港の実験の原著",
+      "path": "原著・2分類群、4地点・3時期",
+      "url": "https://doi.org/10.1007/s00114-025-02031-w"
+    }
+  ],
+  "notes": [
+    {
+      "label": "この表の範囲",
+      "text": "2026年11月29日時点の既存統合と原報・公開原表の再解析。各数値の分母、実験系列、出典を記録した。新たな研究間の平均は推定していない。"
+    },
+    {
+      "label": "支持",
+      "text": "同じ向きが独立した2系列以上で見られ、複数研究グループにまたがる。研究間平均の区間が1を除くことはこの判定の条件に含めない。"
+    },
+    {
+      "label": "示唆",
+      "text": "直接観測が1系列のみ、または1研究グループに限られる。各行の設計・点推定・不確実性を併読する。"
+    },
+    {
+      "label": "不一致",
+      "text": "同じ段階で独立系列の点推定が逆方向。区間が1をまたぐことだけを理由にこの判定を付けない。クモ個体と網、また種子形成と種子数は異なる指標なので別々の値を残した。"
+    },
+    {
+      "label": "空白・対象外",
+      "text": "空白は対象のつながりを直接測る実験が今回の照合範囲にないことを表す。図の横線は、その経路に当該段階を設定していないことを表す。"
+    },
+    {
+      "label": "独立性と判定時点",
+      "text": "同じ実験の色・距離・調査回・植物種は系列内反復。別年でも同じ設備・研究主体の資料は必要に応じてまとめた。判定規則はこの地図に適用したもので、既存研究の選択前の事前登録ではない。"
+    },
+    {
+      "label": "比と区間",
+      "text": "原則としてRRは照明区／暗区。F/Uは機能のRR／資源のRR。通常の［ ］は出典の95%区間。欠測上下限、初期重量・未知相関・区画ペア・区画除外の感度範囲は各行に由来を明記した。"
+    },
+    {
+      "label": "図と表の対応",
+      "text": "図の列は、左から上流の応答、分類群・組織・条件による差、相互作用、植物応答。各仮説で直接測った段階が異なる。図M1の行動はM1.6、図M2の花粉はM2.4、図M3の組織損失はM3.8、現存量はM3.11を参照。"
+    },
+    {
+      "label": "補足の植物応答",
+      "text": "スイスの野外実験は16種のうち12種で少なくとも1開花時期指標に変化（早期化と遅延の両方）。英国水分指標がある12種に7超は0。別の発芽実験では6種中3種が9–18日早く発芽し、全体の発芽確率には明瞭な差なし。Penrynでは湿潤な参照種 Lotus pedunculatus が54区画すべてで最終時点にも確認された。長期マクロとの空白は、それらの植物応答の不在を意味しない。S19、S21、S26。"
+    },
+    {
+      "label": "結果3の読み方",
+      "text": "水辺での局所捕獲と夜間総訪花は複数グループで方向がそろう。M1は水域の羽化源との空間的つながり、M2は植物の繁殖指標までの実測、M3は水草群集の現存量という異なる根拠を持つ。全経路を一つに順位付けする効果量は未推定。"
+    },
+    {
+      "label": "分類群と研究者の重複",
+      "text": "XueとXiaoは実験・植食者・植物が異なり、Oduor・Liuが両研究の著者である。逆方向の点推定を実験別に示した。中国のLuの花粉・種子・訪花者別集計も同一プログラム。"
+    }
+  ]
+}

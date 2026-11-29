@@ -1,0 +1,116 @@
+{
+  "source_doi": "10.57760/sciencedb.35715",
+  "community": {
+    "snail_minus_no_snail_dark": {
+      "native_g": -7.6619999999999955,
+      "alien_g": -2.7288999999999994,
+      "total_g": -10.390899999999998,
+      "alien_share": 0.1467820240865355
+    },
+    "snail_minus_no_snail_lit": {
+      "native_g": -13.793500000000002,
+      "alien_g": -0.5733999999999995,
+      "total_g": -14.3669,
+      "alien_share": 0.4121807544176895
+    },
+    "difference_in_differences": {
+      "native_g": -6.131500000000006,
+      "alien_g": 2.1555,
+      "total_g": -3.976000000000001,
+      "alien_share": 0.26539873033115396,
+      "native_log_odds_term": 1.4037941460116694,
+      "alien_log_odds_term": 0.16044651958313103,
+      "total_log_odds_change": 1.5642406655948005,
+      "native_fraction_of_log_odds_change": 0.8974284947884784
+    },
+    "omit_one_per_arm_min_max": {
+      "native_g": [
+        -9.467666666666673,
+        -3.5584444444444507
+      ],
+      "alien_g": [
+        -0.37466666666666093,
+        5.57377777777778
+      ],
+      "total_g": [
+        -7.70833333333333,
+        0.854333333333333
+      ],
+      "alien_share": [
+        0.19248894243969195,
+        0.38686682170562303
+      ],
+      "native_log_odds_term": [
+        1.0944201409154404,
+        2.103619503567213
+      ],
+      "alien_log_odds_term": [
+        -0.02697249863859999,
+        0.40677865297026516
+      ],
+      "total_log_odds_change": [
+        1.1664534316803445,
+        2.3331556065321055
+      ],
+      "native_fraction_of_log_odds_change": [
+        0.7558946161126319,
+        1.0200969152782695
+      ]
+    },
+    "deletion_combinations": 10000
+  },
+  "feeding": {
+    "assigned_tissues_with_valid_estimates_all_assays": 157,
+    "negative_estimates_all_assays": 83,
+    "assigned_choice_buckets": 20,
+    "complete_choice_buckets": 18,
+    "complete_positive_native_minus_alien_fraction": 18,
+    "complete_positive_native_minus_alien_g": 18,
+    "excluded_choice_ID": [
+      48,
+      99
+    ],
+    "zone_weighted_light_minus_dark": {
+      "Invasive snail": {
+        "native_loss": 0.06348383902031879,
+        "alien_loss": 0.18832508250825095,
+        "paired_loss": -0.12484124348793213,
+        "paired_g": -0.19930555555555557
+      },
+      "Native snail": {
+        "native_loss": -0.13027385790105073,
+        "alien_loss": 0.6340759075907592,
+        "paired_loss": -0.7643497654918099,
+        "paired_g": -0.8406388888888889
+      }
+    },
+    "all_choice_buckets_available_native_species_light_minus_dark": {
+      "Invasive snail": {
+        "native_loss": -0.008977566172133244,
+        "alien_loss": 0.13684910157682442,
+        "paired_loss": -0.14582666774895758,
+        "paired_g": -0.1741388888888889
+      },
+      "Native snail": {
+        "native_loss": -0.13027385790105073,
+        "alien_loss": 0.6340759075907592,
+        "paired_loss": -0.7643497654918099,
+        "paired_g": -0.8406388888888889
+      }
+    },
+    "scenario_bounds_at_16_baseline_SE_corners": {
+      "n_positive": [
+        17.0,
+        18.0
+      ],
+      "invasive_snail_change": [
+        -0.13683040868294183,
+        -0.11383286458966446
+      ],
+      "native_snail_change": [
+        -0.8099401736616547,
+        -0.7242098283664795
+      ]
+    }
+  }
+}
