@@ -1,0 +1,289 @@
+{
+  "source": {
+    "roster_commit": "db82976f834cc048e76e69e6f621ba11e3ef33e5",
+    "blobs": {
+      "results/all_species_forest/wet_partner_composition/species.csv": "bdca428269614c51e2c592f8757384d60f78438e",
+      "results/all_species_forest/wet_shore/shared_adult_chains.csv": "449a2b9b7af8be7a0d3ba54b2b42758e2212ba6e"
+    },
+    "review": {
+      "doi": "10.1111/jen.13359",
+      "data": "10.5281/zenodo.13935097",
+      "workbook_md5": "e8442a46391f8e2e80794ce08b15d7ad",
+      "named_aquatic_visitor_plants": [
+        "Nymphoides peltata",
+        "Nuphar lutea",
+        "Cirsium palustre"
+      ],
+      "named_aquatic_hoverflies": [
+        "Eristalis tenax",
+        "Eristalis nemorum",
+        "Eristalis arbustorum"
+      ],
+      "records": {
+        "all": 1478,
+        "ETP": 4,
+        "Odonata": 5,
+        "aquaticDiptera": 36
+      },
+      "scope": "Named examples in published Results section 3.1, not the entire workbook; neither full workbook nor supplement could be fetched."
+    },
+    "rieken": {
+      "doi": "10.1007/s11829-026-10288-9",
+      "data": "10.5061/dryad.1c59zw4bt",
+      "year": 2026,
+      "source": "Published article Results, Figs 2–3 and text; EMMs, not raw sample means",
+      "site": "one Hamburg pond, June–August 2025",
+      "blocks": 22,
+      "days": 15,
+      "flowersPerBlock": 9,
+      "flowersPerTreatmentBlock": 3,
+      "rateBlocks": {
+        "Diptera": 22,
+        "Hymenoptera": 16
+      },
+      "groups": {
+        "Diptera": {
+          "visits": {
+            "control": 4.54,
+            "object": 3.06,
+            "dragonfly": 2.29
+          },
+          "duration": {
+            "control": 47.86,
+            "object": 36.31,
+            "dragonfly": 29.51
+          }
+        },
+        "Hymenoptera": {
+          "visits": {
+            "control": 2.74,
+            "object": null,
+            "dragonfly": 1.47
+          },
+          "duration": {
+            "control": 39.8,
+            "object": null,
+            "dragonfly": 23.99
+          }
+        }
+      },
+      "author_tests": {
+        "dragonfly_vs_control_visitation_both": "p<0.01",
+        "dragonfly_vs_control_duration_both": "p<0.01",
+        "dragonfly_vs_object_both_outcomes_both_groups": "non-significant",
+        "object_vs_control_Diptera_visits": "p=0.01",
+        "object_vs_control_Diptera_duration": "p=0.04",
+        "taxon_by_treatment_visits": {
+          "chisq": 0.87,
+          "p": 0.65
+        },
+        "taxon_by_treatment_duration": {
+          "chisq": 1.85,
+          "p": 0.4
+        }
+      },
+      "scope": "No ALAN treatment; no pollen deposition or reproductive outcome; visitation EMM per hour, duration EMM from log10 model; different support across taxa; covariance unavailable. Dryad download file 4965081 returned 403 via web; container DNS failure. No original CSV fit."
+    },
+    "knight": {
+      "doi": "10.1038/nature03962",
+      "source": "Original paper Figs 2–5 and Methods, pp 880–883",
+      "ponds": {
+        "fish": 4,
+        "no_fish": 4,
+        "assignment": "observational"
+      },
+      "cage_pairs": 10,
+      "live_dragonfly_randomized_within_pair": true,
+      "one_pond": true,
+      "t_total_visits": -3.5,
+      "p_total_visits": 0.007,
+      "fish_pond_tests": {
+        "adult_odonate_F": 10.85,
+        "visitor_F": 11.45,
+        "pollen_limitation_F": 7.91,
+        "df": [
+          1,
+          6
+        ]
+      },
+      "pollen_limitation": "Reported more than twice as high near fish-free ponds; figure 4 approximate 14.5 vs 6.2 seeds in supplemented-minus-control, not relative reproductive output.",
+      "scope": "Live predator can eat visitors; separate pond observational comparison and randomized live-predator cage experiment do not identify the full causal pathway. No ALAN treatment."
+    },
+    "graf": {
+      "doi": "10.1098/rsbl.2017.0129",
+      "data": "10.5061/dryad.24r3m",
+      "aquatic_subsidy": 13,
+      "terrestrial_food_web": 13,
+      "plant_only": 6,
+      "plant": "Urtica dioica",
+      "herbivory_RR": 0.45,
+      "biomass_RR": 1.19,
+      "author_p": {
+        "herbivore_type_interaction": 0.009,
+        "leafhopper_survival": 0.006,
+        "weevil": 0.088,
+        "herbivory": 0.064,
+        "biomass": 0.046
+      },
+      "scope": "Aquatic insect subsidy addition with predator numbers maintained. Herbivory and biomass, not pollination or ALAN. Published statistics only."
+    }
+  },
+  "roster": {
+    "n": 363,
+    "candidates": 58,
+    "references": 305,
+    "named": [
+      {
+        "species": "Nymphoides peltata",
+        "sp": "486R7",
+        "candidate": false,
+        "moisture": 11.1,
+        "prior_visitor_species_records": 0,
+        "prior_predator_records": 0
+      },
+      {
+        "species": "Nuphar lutea",
+        "sp": "4846S",
+        "candidate": false,
+        "moisture": 11.1,
+        "prior_visitor_species_records": 0,
+        "prior_predator_records": 0
+      },
+      {
+        "species": "Cirsium palustre",
+        "sp": "VJ9F",
+        "candidate": false,
+        "moisture": 8.1,
+        "prior_visitor_species_records": 178,
+        "prior_predator_records": 292
+      }
+    ],
+    "hoverflies": [
+      {
+        "visitor": "Eristalis tenax",
+        "shared_predator_pair_types": 5,
+        "non_inat_pair_types": 0,
+        "chains": [
+          {
+            "visitor": "Eristalis tenax",
+            "predator": "Holocnemus pluchei",
+            "guild": "spiders",
+            "candidates": "5",
+            "references": "19",
+            "common_source_pairs": "6",
+            "source_pairs_without_inat": "0",
+            "cross_group_disjoint_habitat_pairs": "12"
+          },
+          {
+            "visitor": "Eristalis tenax",
+            "predator": "Misumena vatia",
+            "guild": "spiders",
+            "candidates": "5",
+            "references": "19",
+            "common_source_pairs": "6",
+            "source_pairs_without_inat": "0",
+            "cross_group_disjoint_habitat_pairs": "12"
+          },
+          {
+            "visitor": "Eristalis tenax",
+            "predator": "Rhipidura leucophrys",
+            "guild": "birds",
+            "candidates": "5",
+            "references": "19",
+            "common_source_pairs": "6",
+            "source_pairs_without_inat": "0",
+            "cross_group_disjoint_habitat_pairs": "12"
+          },
+          {
+            "visitor": "Eristalis tenax",
+            "predator": "Socca pustulosa",
+            "guild": "spiders",
+            "candidates": "5",
+            "references": "19",
+            "common_source_pairs": "6",
+            "source_pairs_without_inat": "0",
+            "cross_group_disjoint_habitat_pairs": "12"
+          },
+          {
+            "visitor": "Eristalis tenax",
+            "predator": "Vespa velutina",
+            "guild": "other_insects",
+            "candidates": "5",
+            "references": "19",
+            "common_source_pairs": "6",
+            "source_pairs_without_inat": "0",
+            "cross_group_disjoint_habitat_pairs": "12"
+          }
+        ]
+      },
+      {
+        "visitor": "Eristalis nemorum",
+        "shared_predator_pair_types": 0,
+        "non_inat_pair_types": 0,
+        "chains": []
+      },
+      {
+        "visitor": "Eristalis arbustorum",
+        "shared_predator_pair_types": 2,
+        "non_inat_pair_types": 0,
+        "chains": [
+          {
+            "visitor": "Eristalis arbustorum",
+            "predator": "Misumena vatia",
+            "guild": "spiders",
+            "candidates": "2",
+            "references": "14",
+            "common_source_pairs": "3",
+            "source_pairs_without_inat": "0",
+            "cross_group_disjoint_habitat_pairs": "6"
+          },
+          {
+            "visitor": "Eristalis arbustorum",
+            "predator": "Synema globosum",
+            "guild": "spiders",
+            "candidates": "2",
+            "references": "14",
+            "common_source_pairs": "3",
+            "source_pairs_without_inat": "0",
+            "cross_group_disjoint_habitat_pairs": "6"
+          }
+        ]
+      }
+    ]
+  },
+  "review_occurrence_fraction": 0.030446549391069014,
+  "ratios": [
+    {
+      "group": "Diptera",
+      "endpoints": {
+        "visits": {
+          "dragonfly_over_control": 0.5044052863436124,
+          "object_over_control": 0.6740088105726872,
+          "dragonfly_over_object": 0.7483660130718954
+        },
+        "duration": {
+          "dragonfly_over_control": 0.6165900543251149,
+          "object_over_control": 0.7586711241119933,
+          "dragonfly_over_object": 0.8127237675571468
+        }
+      }
+    },
+    {
+      "group": "Hymenoptera",
+      "endpoints": {
+        "visits": {
+          "dragonfly_over_control": 0.5364963503649635,
+          "object_over_control": null,
+          "dragonfly_over_object": null
+        },
+        "duration": {
+          "dragonfly_over_control": 0.6027638190954774,
+          "object_over_control": null,
+          "dragonfly_over_object": null
+        }
+      }
+    }
+  ],
+  "knight_paired_standardized_total_visits": -1.1067971810589328,
+  "scope": "A new source-level secondary arithmetic analysis and frozen roster crosswalk. No new independent ALAN experiment, no full literature table or individual data acquisition, no synthesized common effect or inference about wet candidate enrichment. Named plants were selected by source authors as high aquatic visitation examples; not a probability sample. Distinguish predator cue vs neutral object, live predator vs cage control, and aquatic subsidy as food. Unrecorded links are not absence."
+}
