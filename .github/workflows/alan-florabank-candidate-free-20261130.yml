@@ -1,0 +1,28 @@
+name: ALAN Florabank candidate-free light-change regional replay
+on:
+  push:
+    branches: [analysis/alan-evidence-map-robustness-20261129]
+    paths:
+      - 'scripts/analysis/alan_florabank_moisture_replay_20261130.py'
+      - '.github/workflows/alan-florabank-candidate-free-20261130.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Install dependencies
+        run: pip install numpy pandas duckdb requests rasterio pyproj scipy
+      - name: Reconstruct source-site years and extract light
+        run: python scripts/analysis/alan_florabank_moisture_replay_20261130.py /tmp/alan-florabank results/florabank_candidate_free
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: alan-florabank-candidate-free-results
+          path: results/florabank_candidate_free
+          if-no-files-found: warn
