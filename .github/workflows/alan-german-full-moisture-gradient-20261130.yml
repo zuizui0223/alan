@@ -1,0 +1,33 @@
+name: ALAN German full European moisture traits and cover gradient
+on:
+  push:
+    branches: [analysis/alan-evidence-map-robustness-20261129]
+    paths:
+      - 'scripts/analysis/alan_resurvey_full_moisture_gradient_20261130.py'
+      - '.github/workflows/alan-german-full-moisture-gradient-20261130.yml'
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 22
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install dependencies
+        run: pip install numpy pandas duckdb requests rasterio pyproj scipy
+      - name: Acquire fixed vegetation archive
+        run: python scripts/acquisition/alan_resurvey_germany_source_gate_20261130.py results/german_full_traits
+      - name: Check full EIV original and reconstruct fixed cover cohorts
+        run: python scripts/analysis/alan_resurvey_full_moisture_gradient_20261130.py /tmp/alan-german-wide results/german_full_traits prepare
+      - name: Match light and test water support
+        run: python scripts/analysis/alan_resurvey_full_moisture_gradient_20261130.py /tmp/alan-german-wide results/german_full_traits analyze
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: alan-german-full-traits-results
+          path: results/german_full_traits
