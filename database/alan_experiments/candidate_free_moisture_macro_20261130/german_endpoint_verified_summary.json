@@ -1,0 +1,476 @@
+{
+  "run_id": 46280984757,
+  "job_id": 141402866779,
+  "head": "3953b0d5b09fd16441d3af0a56085b23e776d8b8",
+  "results": {
+    "LIGHT": {
+      "L6_Fle7_min1": {
+        "original": {
+          "plots": 146,
+          "projects": 7,
+          "published_coordinates": 37,
+          "permanent": 96,
+          "span_median": 11,
+          "mean": {
+            "wet": -1.206066663886917,
+            "ref": -0.4670273317595552,
+            "difference": -0.7390393321273618,
+            "initial_wet": 2.2862741900413135,
+            "initial_ref": 3.568595092686248,
+            "wet_lost": 0.7839611872146118,
+            "ref_lost": 0.3823460059667827
+          },
+          "project_equal": {
+            "wet": -0.77398475730951,
+            "ref": -0.2919507770734288,
+            "difference": -0.48203398023608107
+          }
+        },
+        "complete": {
+          "plots": 146,
+          "projects": 7,
+          "published_coordinates": 37,
+          "permanent": 96,
+          "span_median": 11,
+          "mean": {
+            "wet": -1.206066663886917,
+            "ref": -0.4670273317595552,
+            "difference": -0.7390393321273618,
+            "initial_wet": 2.2862741900413135,
+            "initial_ref": 3.568595092686248,
+            "wet_lost": 0.7839611872146118,
+            "ref_lost": 0.3823460059667827
+          },
+          "project_equal": {
+            "wet": -0.77398475730951,
+            "ref": -0.2919507770734288,
+            "difference": -0.48203398023608107
+          }
+        },
+        "models": {
+          "25": {
+            "survey_light": null
+          },
+          "50": {
+            "survey_light": null
+          },
+          "100": {
+            "survey_light": null
+          }
+        },
+        "permanent_only": {
+          "support": {
+            "plots": 96,
+            "projects": 1,
+            "published_coordinates": 2,
+            "permanent": 96,
+            "span_median": 11,
+            "mean": {
+              "wet": -1.6160629734848484,
+              "ref": -0.5680525387506734,
+              "difference": -1.0480104347341752,
+              "initial_wet": 1.96875,
+              "initial_ref": 3.1449293346125438,
+              "wet_lost": 0.9895833333333334,
+              "ref_lost": 0.38666603779304004
+            },
+            "project_equal": {
+              "wet": -1.6160629734848486,
+              "ref": -0.5680525387506735,
+              "difference": -1.048010434734175
+            }
+          },
+          "model": null
+        }
+      },
+      "L6_Fle7_min3": {
+        "original": {
+          "plots": 5,
+          "projects": 3,
+          "published_coordinates": 5,
+          "permanent": 0,
+          "span_median": 13,
+          "mean": {
+            "wet": -1.0738825988825986,
+            "ref": -1.2116064491064489,
+            "difference": 0.13772385022384998,
+            "initial_wet": 3.5280952380952377,
+            "initial_ref": 5.115833333333333,
+            "wet_lost": 0.6333333333333333,
+            "ref_lost": 0.3466666666666667
+          },
+          "project_equal": {
+            "wet": -0.3763032235254456,
+            "ref": -2.128081023914357,
+            "difference": 1.7517778003889113
+          }
+        },
+        "complete": {
+          "plots": 5,
+          "projects": 3,
+          "published_coordinates": 5,
+          "permanent": 0,
+          "span_median": 13,
+          "mean": {
+            "wet": -1.0738825988825986,
+            "ref": -1.2116064491064489,
+            "difference": 0.13772385022384998,
+            "initial_wet": 3.5280952380952377,
+            "initial_ref": 5.115833333333333,
+            "wet_lost": 0.6333333333333333,
+            "ref_lost": 0.3466666666666667
+          },
+          "project_equal": {
+            "wet": -0.3763032235254456,
+            "ref": -2.128081023914357,
+            "difference": 1.7517778003889113
+          }
+        },
+        "models": {
+          "25": {
+            "survey_light": null
+          },
+          "50": {
+            "survey_light": null
+          },
+          "100": {
+            "survey_light": null
+          }
+        },
+        "permanent_only": {
+          "support": {
+            "plots": 0
+          },
+          "model": null
+        }
+      },
+      "L6_Fle5_min1": {
+        "original": {
+          "plots": 118,
+          "projects": 5,
+          "published_coordinates": 24,
+          "permanent": 96,
+          "span_median": 11,
+          "mean": {
+            "wet": -1.2226194721258872,
+            "ref": -0.5549171425547158,
+            "difference": -0.667702329571171,
+            "initial_wet": 2.0074858757062146,
+            "initial_ref": 3.374243522732595,
+            "wet_lost": 0.8686440677966102,
+            "ref_lost": 0.31735568622604887
+          },
+          "project_equal": {
+            "wet": -0.5262915577016294,
+            "ref": -0.5409072984994422,
+            "difference": 0.01461574079781296
+          }
+        },
+        "complete": {
+          "plots": 118,
+          "projects": 5,
+          "published_coordinates": 24,
+          "permanent": 96,
+          "span_median": 11,
+          "mean": {
+            "wet": -1.2226194721258872,
+            "ref": -0.5549171425547158,
+            "difference": -0.667702329571171,
+            "initial_wet": 2.0074858757062146,
+            "initial_ref": 3.374243522732595,
+            "wet_lost": 0.8686440677966102,
+            "ref_lost": 0.31735568622604887
+          },
+          "project_equal": {
+            "wet": -0.5262915577016294,
+            "ref": -0.5409072984994422,
+            "difference": 0.01461574079781296
+          }
+        },
+        "models": {
+          "25": {
+            "survey_light": null
+          },
+          "50": {
+            "survey_light": null
+          },
+          "100": {
+            "survey_light": null
+          }
+        },
+        "permanent_only": {
+          "support": {
+            "plots": 96,
+            "projects": 1,
+            "published_coordinates": 2,
+            "permanent": 96,
+            "span_median": 11,
+            "mean": {
+              "wet": -1.6160629734848484,
+              "ref": -0.7351427932312209,
+              "difference": -0.8809201802536274,
+              "initial_wet": 1.96875,
+              "initial_ref": 3.709090004628656,
+              "wet_lost": 0.9895833333333334,
+              "ref_lost": 0.2972630905099945
+            },
+            "project_equal": {
+              "wet": -1.6160629734848486,
+              "ref": -0.7351427932312209,
+              "difference": -0.8809201802536273
+            }
+          },
+          "model": null
+        }
+      }
+    },
+    "WATER": {
+      "L6_Fle7_min1": {
+        "original": {
+          "plots": 146,
+          "projects": 7,
+          "published_coordinates": 37,
+          "permanent": 96,
+          "span_median": 11,
+          "mean": {
+            "wet": -1.206066663886917,
+            "ref": -0.4670273317595552,
+            "difference": -0.7390393321273618,
+            "initial_wet": 2.2862741900413135,
+            "initial_ref": 3.568595092686248,
+            "wet_lost": 0.7839611872146118,
+            "ref_lost": 0.3823460059667827
+          },
+          "project_equal": {
+            "wet": -0.77398475730951,
+            "ref": -0.2919507770734288,
+            "difference": -0.48203398023608107
+          }
+        },
+        "complete": {
+          "plots": 146,
+          "projects": 7,
+          "published_coordinates": 37,
+          "permanent": 96,
+          "span_median": 11,
+          "mean": {
+            "wet": -1.206066663886917,
+            "ref": -0.4670273317595552,
+            "difference": -0.7390393321273618,
+            "initial_wet": 2.2862741900413135,
+            "initial_ref": 3.568595092686248,
+            "wet_lost": 0.7839611872146118,
+            "ref_lost": 0.3823460059667827
+          },
+          "project_equal": {
+            "wet": -0.77398475730951,
+            "ref": -0.2919507770734288,
+            "difference": -0.48203398023608107
+          }
+        },
+        "models": {
+          "25": {
+            "survey_light": null,
+            "adjusted": null,
+            "area": null,
+            "freq": null
+          },
+          "50": {
+            "survey_light": null,
+            "adjusted": null,
+            "area": null,
+            "freq": null
+          },
+          "100": {
+            "survey_light": null,
+            "adjusted": null,
+            "area": null,
+            "freq": null
+          }
+        },
+        "permanent_only": {
+          "support": {
+            "plots": 96,
+            "projects": 1,
+            "published_coordinates": 2,
+            "permanent": 96,
+            "span_median": 11,
+            "mean": {
+              "wet": -1.6160629734848484,
+              "ref": -0.5680525387506734,
+              "difference": -1.0480104347341752,
+              "initial_wet": 1.96875,
+              "initial_ref": 3.1449293346125438,
+              "wet_lost": 0.9895833333333334,
+              "ref_lost": 0.38666603779304004
+            },
+            "project_equal": {
+              "wet": -1.6160629734848486,
+              "ref": -0.5680525387506735,
+              "difference": -1.048010434734175
+            }
+          },
+          "model": null
+        }
+      },
+      "L6_Fle7_min3": {
+        "original": {
+          "plots": 5,
+          "projects": 3,
+          "published_coordinates": 5,
+          "permanent": 0,
+          "span_median": 13,
+          "mean": {
+            "wet": -1.0738825988825986,
+            "ref": -1.2116064491064489,
+            "difference": 0.13772385022384998,
+            "initial_wet": 3.5280952380952377,
+            "initial_ref": 5.115833333333333,
+            "wet_lost": 0.6333333333333333,
+            "ref_lost": 0.3466666666666667
+          },
+          "project_equal": {
+            "wet": -0.3763032235254456,
+            "ref": -2.128081023914357,
+            "difference": 1.7517778003889113
+          }
+        },
+        "complete": {
+          "plots": 5,
+          "projects": 3,
+          "published_coordinates": 5,
+          "permanent": 0,
+          "span_median": 13,
+          "mean": {
+            "wet": -1.0738825988825986,
+            "ref": -1.2116064491064489,
+            "difference": 0.13772385022384998,
+            "initial_wet": 3.5280952380952377,
+            "initial_ref": 5.115833333333333,
+            "wet_lost": 0.6333333333333333,
+            "ref_lost": 0.3466666666666667
+          },
+          "project_equal": {
+            "wet": -0.3763032235254456,
+            "ref": -2.128081023914357,
+            "difference": 1.7517778003889113
+          }
+        },
+        "models": {
+          "25": {
+            "survey_light": null,
+            "adjusted": null,
+            "area": null,
+            "freq": null
+          },
+          "50": {
+            "survey_light": null,
+            "adjusted": null,
+            "area": null,
+            "freq": null
+          },
+          "100": {
+            "survey_light": null,
+            "adjusted": null,
+            "area": null,
+            "freq": null
+          }
+        },
+        "permanent_only": {
+          "support": {
+            "plots": 0
+          },
+          "model": null
+        }
+      },
+      "L6_Fle5_min1": {
+        "original": {
+          "plots": 118,
+          "projects": 5,
+          "published_coordinates": 24,
+          "permanent": 96,
+          "span_median": 11,
+          "mean": {
+            "wet": -1.2226194721258872,
+            "ref": -0.5549171425547158,
+            "difference": -0.667702329571171,
+            "initial_wet": 2.0074858757062146,
+            "initial_ref": 3.374243522732595,
+            "wet_lost": 0.8686440677966102,
+            "ref_lost": 0.31735568622604887
+          },
+          "project_equal": {
+            "wet": -0.5262915577016294,
+            "ref": -0.5409072984994422,
+            "difference": 0.01461574079781296
+          }
+        },
+        "complete": {
+          "plots": 118,
+          "projects": 5,
+          "published_coordinates": 24,
+          "permanent": 96,
+          "span_median": 11,
+          "mean": {
+            "wet": -1.2226194721258872,
+            "ref": -0.5549171425547158,
+            "difference": -0.667702329571171,
+            "initial_wet": 2.0074858757062146,
+            "initial_ref": 3.374243522732595,
+            "wet_lost": 0.8686440677966102,
+            "ref_lost": 0.31735568622604887
+          },
+          "project_equal": {
+            "wet": -0.5262915577016294,
+            "ref": -0.5409072984994422,
+            "difference": 0.01461574079781296
+          }
+        },
+        "models": {
+          "25": {
+            "survey_light": null,
+            "adjusted": null,
+            "area": null,
+            "freq": null
+          },
+          "50": {
+            "survey_light": null,
+            "adjusted": null,
+            "area": null,
+            "freq": null
+          },
+          "100": {
+            "survey_light": null,
+            "adjusted": null,
+            "area": null,
+            "freq": null
+          }
+        },
+        "permanent_only": {
+          "support": {
+            "plots": 96,
+            "projects": 1,
+            "published_coordinates": 2,
+            "permanent": 96,
+            "span_median": 11,
+            "mean": {
+              "wet": -1.6160629734848484,
+              "ref": -0.7351427932312209,
+              "difference": -0.8809201802536274,
+              "initial_wet": 1.96875,
+              "initial_ref": 3.709090004628656,
+              "wet_lost": 0.9895833333333334,
+              "ref_lost": 0.2972630905099945
+            },
+            "project_equal": {
+              "wet": -1.6160629734848486,
+              "ref": -0.7351427932312209,
+              "difference": -0.8809201802536273
+            }
+          },
+          "model": null
+        }
+      }
+    }
+  }
+}
