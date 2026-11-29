@@ -128,4 +128,32 @@ def main():
                    'dry':v['contrasts']['Fle5_strata_raw'],'winsor':v['contrasts']['Fle7_strata_winsor'],
                    'negative':v['contrasts']['Fle7_strata_negative']} for k,v in results.items() if 'finite_n' in v}
     print('ALAN_CANDIDATE_FREE_RESULT='+json.dumps(compact,separators=(',',':'),allow_nan=False),flush=True)
+    # Distinguish outcome mismatch from differing species support. All contrasts retain original strata.
+    common_diag={}
+    obs=outcome['rf_observed_at_brightening']
+    for name in ('rf_light_response_per10','year_slope','month_slope','long_slope'):
+        other=outcome[name];ids=sorted(set(obs)&set(other))
+        if not ids:continue
+        a=[obs[i] for i in ids]; b=[other[i] for i in ids]
+        pairs=[(obs[i]['y'],other[i]['y']) for i in ids]
+        am=mean([p[0] for p in pairs]);bm=mean([p[1] for p in pairs])
+        den=math.sqrt(sum((p[0]-am)**2 for p in pairs)*sum((p[1]-bm)**2 for p in pairs))
+        common_diag[name]={'n':len(ids),'wet_n':sum(tr[i]['f']>7 for i in ids),
+             'observed':compare(a),'modeled':compare(b),'modeled_winsor':compare(b,transform='winsor'),
+             'pearson':sum((p[0]-am)*(p[1]-bm) for p in pairs)/den if den else None,
+             'strict_same_sign':sum(x*y>0 for x,y in pairs)/len(pairs)}
+    rf_by={r['sp']:r for r in rf if r['sp'] in tr}
+    extreme=[]
+    for i,v in sorted(outcome['rf_light_response_per10'].items(),key=lambda x:abs(x[1]['y']),reverse=True)[:10]:
+        extreme.append({'sp':i,'species':rf_by[i]['species'],'f':v['f'],'region':v['region'],
+            'response_per10':v['y'],'observed':number(rf_by[i]['observed_at_brightening']),
+            'sites':number(rf_by[i]['sites']),'blocks':number(rf_by[i]['blocks']),
+            'skill':number(rf_by[i]['skill'])})
+    # Outcomes are examined on common finite species; do not use response direction or candidate labels as selection.
+    zz=outcome['rf_light_response_per10'];vv=[x['y'] for x in zz.values()]
+    diagnostics={'common_observed_and_modeled':common_diag,
+       'extreme_rf_responses':extreme,'rf_quantiles':{str(p):quantile(vv,p) for p in (0,.01,.025,.25,.5,.75,.975,.99,1)}}
+    output['diagnostics']=diagnostics
+    out.write_text(json.dumps(output,indent=2,allow_nan=False)+'\n')
+    print('ALAN_COMMON_DIAGNOSTICS='+json.dumps(diagnostics,separators=(',',':'),allow_nan=False),flush=True)
 if __name__=='__main__':main()
