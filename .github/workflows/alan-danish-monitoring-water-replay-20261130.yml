@@ -1,0 +1,30 @@
+name: ALAN Danish monitoring initial roster and water modification
+on:
+  push:
+    branches: [analysis/alan-evidence-map-robustness-20261129]
+    paths:
+      - 'scripts/analysis/alan_danish_monitoring_water_replay_20261130.py'
+      - '.github/workflows/alan-danish-monitoring-water-replay-20261130.yml'
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install dependencies
+        run: pip install numpy pandas duckdb requests rasterio pyproj scipy
+      - name: Reconstruct government monitoring and environmental support
+        run: python scripts/analysis/alan_danish_monitoring_water_replay_20261130.py /tmp/alan-dk results/dk_replay
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: alan-dk-replay-results
+          path: results/dk_replay
+          if-no-files-found: warn
