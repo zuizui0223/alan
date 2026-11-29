@@ -1,0 +1,1326 @@
+{
+  "source": "Teng et al. 2024; 10.1016/j.gecco.2024.e02798; secondary calculation from prior source-audited four-arm means",
+  "source_blob": "2147964d4790fa51627d8bdc42a52889e29c207e",
+  "scope": "One wetland programme; no ALAN treatment. B is bagged baseline, not proven genetic self-fertilization. Interaction contrasts are descriptive on additive scale, not tests of synergy. Species equally weighted in summaries; no site, round or matched covariance available. Author autogamous grouping is derived from the same experiment; exclusion is a sensitivity, not independent validation. Night pollen non-detection is not absence.",
+  "panels": [
+    {
+      "mode": "as_recorded",
+      "rows": [
+        {
+          "name": "Anaphalis aureopunctata",
+          "night_detected": true,
+          "author_autogamous": false,
+          "deposited": {
+            "B": 0.17307692307692307,
+            "D": 0.74,
+            "N": 0.7291666666666666,
+            "O": 1.1,
+            "baseline": 0.15734265734265732,
+            "raw_day_retention": 0.6727272727272726,
+            "adjusted_day_retention": 0.6116182572614107,
+            "night_only_increment": 0.5999308437067773,
+            "night_increment_with_day": 0.3883817427385893,
+            "additive_predicted_over_open": 1.1782634032634032,
+            "interaction_open_scaled": -0.17826340326340312,
+            "interaction_adjusted": -0.21154910096818796
+          },
+          "germinated": {
+            "B": 0.17307692307692307,
+            "D": 0.6,
+            "N": 0.625,
+            "O": 0.98,
+            "baseline": 0.17660910518053374,
+            "raw_day_retention": 0.6122448979591837,
+            "adjusted_day_retention": 0.5290753098188752,
+            "night_only_increment": 0.5600571973307913,
+            "night_increment_with_day": 0.4709246901811249,
+            "additive_predicted_over_open": 1.0733908948194664,
+            "interaction_open_scaled": -0.07339089481946624,
+            "interaction_adjusted": -0.08913250714966636
+          }
+        },
+        {
+          "name": "Clinopodium repens",
+          "night_detected": true,
+          "author_autogamous": false,
+          "deposited": {
+            "B": 1.7,
+            "D": 10.042372881355933,
+            "N": 3,
+            "O": 10.53211009174312,
+            "baseline": 0.16141114982578397,
+            "raw_day_retention": 0.9535005610346661,
+            "adjusted_day_retention": 0.9445503729799487,
+            "night_only_increment": 0.1471901942453516,
+            "night_increment_with_day": 0.055449627020051254,
+            "additive_predicted_over_open": 1.0769326167837951,
+            "interaction_open_scaled": -0.076932616783795,
+            "interaction_adjusted": -0.09174056722530036
+          },
+          "germinated": {
+            "B": 1.55,
+            "D": 7.533898305084746,
+            "N": 2.4939759036144578,
+            "O": 8.577981651376147,
+            "baseline": 0.1806951871657754,
+            "raw_day_retention": 0.8782833318227137,
+            "adjusted_day_retention": 0.8514390904696002,
+            "night_only_increment": 0.13431678545000442,
+            "night_increment_with_day": 0.14856090953039977,
+            "additive_predicted_over_open": 0.9883297205863241,
+            "interaction_open_scaled": 0.01167027941367579,
+            "interaction_adjusted": 0.014244124080395357
+          }
+        },
+        {
+          "name": "Erigeron annuus",
+          "night_detected": true,
+          "author_autogamous": false,
+          "deposited": {
+            "B": 3.977777777777778,
+            "D": 6.042553191489362,
+            "N": 5.2727272727272725,
+            "O": 10.646341463414634,
+            "baseline": 0.3736286114292987,
+            "raw_day_retention": 0.5675708610562745,
+            "adjusted_day_retention": 0.3096282064695308,
+            "night_only_increment": 0.19418716773128114,
+            "night_increment_with_day": 0.6903717935304692,
+            "additive_predicted_over_open": 0.6892041469507288,
+            "interaction_open_scaled": 0.3107958530492712,
+            "interaction_adjusted": 0.49618462579918804
+          },
+          "germinated": {
+            "B": 3.4444444444444446,
+            "D": 5.382978723404255,
+            "N": 4.931818181818182,
+            "O": 8.975609756097562,
+            "baseline": 0.383756038647343,
+            "raw_day_retention": 0.5997340425531914,
+            "adjusted_day_retention": 0.35047484024310144,
+            "night_only_increment": 0.268907843748608,
+            "night_increment_with_day": 0.6495251597568986,
+            "additive_predicted_over_open": 0.7654468774236349,
+            "interaction_open_scaled": 0.23455312257636507,
+            "interaction_adjusted": 0.3806173160082906
+          }
+        },
+        {
+          "name": "Geranium rosthornii",
+          "night_detected": false,
+          "author_autogamous": false,
+          "deposited": {
+            "B": 0.9411764705882353,
+            "D": 9.08695652173913,
+            "N": 1.6956521739130435,
+            "O": 11.533333333333333,
+            "baseline": 0.08160489629377762,
+            "raw_day_retention": 0.7878864036189998,
+            "adjusted_day_retention": 0.7690388422967339,
+            "night_only_increment": 0.07122965729279011,
+            "night_increment_with_day": 0.23096115770326606,
+            "additive_predicted_over_open": 0.8533033721153704,
+            "interaction_open_scaled": 0.14669662788462956,
+            "interaction_adjusted": 0.15973150041047596
+          },
+          "germinated": {
+            "B": 0.8235294117647058,
+            "D": 7.630434782608695,
+            "N": 1.1521739130434783,
+            "O": 9.6,
+            "baseline": 0.0857843137254902,
+            "raw_day_retention": 0.7948369565217391,
+            "adjusted_day_retention": 0.7755857326028676,
+            "night_only_increment": 0.03744608928779579,
+            "night_increment_with_day": 0.22441426739713255,
+            "additive_predicted_over_open": 0.829070758738278,
+            "interaction_open_scaled": 0.17092924126172207,
+            "interaction_adjusted": 0.18696817810933677
+          }
+        },
+        {
+          "name": "Inula hupehensis",
+          "night_detected": true,
+          "author_autogamous": false,
+          "deposited": {
+            "B": 11.22,
+            "D": 17.652173913043477,
+            "N": 15.782608695652174,
+            "O": 21.518072289156628,
+            "baseline": 0.5214221724524076,
+            "raw_day_retention": 0.820341788792054,
+            "adjusted_day_retention": 0.6245998020247192,
+            "night_only_increment": 0.44305463853233773,
+            "night_increment_with_day": 0.3754001979752808,
+            "additive_predicted_over_open": 1.032377915185744,
+            "interaction_open_scaled": -0.03237791518574404,
+            "interaction_adjusted": -0.06765444055705694
+          },
+          "germinated": {
+            "B": 2.54,
+            "D": 6.195652173913044,
+            "N": 7.3478260869565215,
+            "O": 11.048192771084338,
+            "baseline": 0.2299018538713195,
+            "raw_day_retention": 0.5607842207576692,
+            "adjusted_day_retention": 0.4296625937222558,
+            "night_only_increment": 0.5650819411727763,
+            "night_increment_with_day": 0.5703374062777441,
+            "additive_predicted_over_open": 0.9959527760656205,
+            "interaction_open_scaled": 0.004047223934379633,
+            "interaction_adjusted": 0.005255465104967746
+          }
+        },
+        {
+          "name": "Polygonum nepalense",
+          "night_detected": false,
+          "author_autogamous": true,
+          "deposited": {
+            "B": 4.275,
+            "D": 5.957446808510638,
+            "N": 4.688888888888889,
+            "O": 6.155555555555556,
+            "baseline": 0.6944945848375451,
+            "raw_day_retention": 0.967816268530609,
+            "adjusted_day_retention": 0.8946541374650363,
+            "night_only_increment": 0.2200886262924667,
+            "night_increment_with_day": 0.10534586253496371,
+            "additive_predicted_over_open": 1.0350545356786234,
+            "interaction_open_scaled": -0.035054535678623426,
+            "interaction_adjusted": -0.11474276375750297
+          },
+          "germinated": {
+            "B": 4.025,
+            "D": 5.829787234042553,
+            "N": 4.488888888888889,
+            "O": 5.888888888888889,
+            "baseline": 0.6834905660377358,
+            "raw_day_retention": 0.9899638699317542,
+            "adjusted_day_retention": 0.9682912134952592,
+            "night_only_increment": 0.24888226527570773,
+            "night_increment_with_day": 0.03170878650474081,
+            "additive_predicted_over_open": 1.0687374548374147,
+            "interaction_open_scaled": -0.06873745483741453,
+            "interaction_adjusted": -0.2171734787709669
+          }
+        },
+        {
+          "name": "Sanguisorba officinalis",
+          "night_detected": false,
+          "author_autogamous": true,
+          "deposited": {
+            "B": 81.37209302325581,
+            "D": 110.09677419354838,
+            "N": 93.31818181818181,
+            "O": 113.93023255813954,
+            "baseline": 0.7142273933455807,
+            "raw_day_retention": 0.9663525801842376,
+            "adjusted_day_retention": 0.8822580645161289,
+            "night_only_increment": 0.36691558441558425,
+            "night_increment_with_day": 0.1177419354838711,
+            "additive_predicted_over_open": 1.0712070031648089,
+            "interaction_open_scaled": -0.07120700316480881,
+            "interaction_adjusted": -0.24917364893171312
+          },
+          "germinated": {
+            "B": 72.46511627906976,
+            "D": 103.20967741935483,
+            "N": 83.02272727272727,
+            "O": 100.20930232558139,
+            "baseline": 0.7231376189371084,
+            "raw_day_retention": 1.0299410835535525,
+            "adjusted_day_retention": 1.1081442825081793,
+            "night_only_increment": 0.3805341766364398,
+            "night_increment_with_day": -0.1081442825081794,
+            "additive_predicted_over_open": 1.1352966817729242,
+            "interaction_open_scaled": -0.13529668177292428,
+            "interaction_adjusted": -0.4886784591446192
+          }
+        },
+        {
+          "name": "Trifolium pratense",
+          "night_detected": true,
+          "author_autogamous": false,
+          "deposited": {
+            "B": 2.0955414012738856,
+            "D": 11.35483870967742,
+            "N": 2.89,
+            "O": 14.696969696969697,
+            "baseline": 0.14258322936502726,
+            "raw_day_retention": 0.7725972730295976,
+            "adjusted_day_retention": 0.7347815732575468,
+            "night_only_increment": 0.0630451231466732,
+            "night_increment_with_day": 0.2652184267424533,
+            "additive_predicted_over_open": 0.8266532189223024,
+            "interaction_open_scaled": 0.17334678107769766,
+            "interaction_adjusted": 0.20217330359578006
+          },
+          "germinated": {
+            "B": 0.9936305732484076,
+            "D": 10.193548387096774,
+            "N": 1.53,
+            "O": 12.280303030303031,
+            "baseline": 0.08091254513805664,
+            "raw_day_retention": 0.8300730333724702,
+            "adjusted_day_retention": 0.8151133869485199,
+            "night_only_increment": 0.04752237019302708,
+            "night_increment_with_day": 0.1848866130514802,
+            "additive_predicted_over_open": 0.8737502476421863,
+            "interaction_open_scaled": 0.12624975235781352,
+            "interaction_adjusted": 0.1373642428584531
+          }
+        },
+        {
+          "name": "Trifolium repens",
+          "night_detected": true,
+          "author_autogamous": false,
+          "deposited": {
+            "B": 10.309859154929578,
+            "D": 88.22,
+            "N": 17.215686274509803,
+            "O": 82.08208955223881,
+            "baseline": 0.12560424827353062,
+            "raw_day_retention": 1.0747777070642786,
+            "adjusted_day_retention": 1.085519293656942,
+            "night_only_increment": 0.09621865004545167,
+            "night_increment_with_day": -0.08551929365694198,
+            "additive_predicted_over_open": 1.1589108859008772,
+            "interaction_open_scaled": -0.15891088590087726,
+            "interaction_adjusted": -0.18173794370239366
+          },
+          "germinated": {
+            "B": 8.535211267605634,
+            "D": 61.94,
+            "N": 13.333333333333334,
+            "O": 72.35074626865672,
+            "baseline": 0.11796991334287311,
+            "raw_day_retention": 0.8561072717895821,
+            "adjusted_day_retention": 0.8368618821657571,
+            "night_only_increment": 0.07518736723978998,
+            "night_increment_with_day": 0.16313811783424287,
+            "additive_predicted_over_open": 0.9224247918316153,
+            "interaction_open_scaled": 0.07757520816838463,
+            "interaction_adjusted": 0.08795075059445288
+          }
+        }
+      ],
+      "summaries": [
+        {
+          "ep": "deposited",
+          "positive_interaction": 3,
+          "all_night_only_positive": true,
+          "median_interaction": -0.035054535678623426,
+          "groups": [
+            {
+              "exclude_autogamous": false,
+              "night_detected": true,
+              "n": 6,
+              "medians": {
+                "baseline": 0.15937690358422063,
+                "raw_day_retention": 0.7964695309108258,
+                "adjusted_day_retention": 0.679690687641133,
+                "night_only_increment": 0.17068868098831635,
+                "night_increment_with_day": 0.32030931235886706,
+                "interaction_adjusted": -0.07969750389117865
+              }
+            },
+            {
+              "exclude_autogamous": false,
+              "night_detected": false,
+              "n": 3,
+              "medians": {
+                "baseline": 0.6944945848375451,
+                "raw_day_retention": 0.9663525801842376,
+                "adjusted_day_retention": 0.8822580645161289,
+                "night_only_increment": 0.2200886262924667,
+                "night_increment_with_day": 0.1177419354838711,
+                "interaction_adjusted": -0.11474276375750297
+              }
+            },
+            {
+              "exclude_autogamous": true,
+              "night_detected": true,
+              "n": 6,
+              "medians": {
+                "baseline": 0.15937690358422063,
+                "raw_day_retention": 0.7964695309108258,
+                "adjusted_day_retention": 0.679690687641133,
+                "night_only_increment": 0.17068868098831635,
+                "night_increment_with_day": 0.32030931235886706,
+                "interaction_adjusted": -0.07969750389117865
+              }
+            },
+            {
+              "exclude_autogamous": true,
+              "night_detected": false,
+              "n": 1,
+              "medians": {
+                "baseline": 0.08160489629377762,
+                "raw_day_retention": 0.7878864036189998,
+                "adjusted_day_retention": 0.7690388422967339,
+                "night_only_increment": 0.07122965729279011,
+                "night_increment_with_day": 0.23096115770326606,
+                "interaction_adjusted": 0.15973150041047596
+              }
+            }
+          ]
+        },
+        {
+          "ep": "germinated",
+          "positive_interaction": 6,
+          "all_night_only_positive": true,
+          "median_interaction": 0.01167027941367579,
+          "groups": [
+            {
+              "exclude_autogamous": false,
+              "night_detected": true,
+              "n": 6,
+              "medians": {
+                "baseline": 0.17865214617315456,
+                "raw_day_retention": 0.7211589656658269,
+                "adjusted_day_retention": 0.6720943483836975,
+                "night_only_increment": 0.2016123145993062,
+                "night_increment_with_day": 0.3279056516163026,
+                "interaction_adjusted": 0.05109743733742412
+              }
+            },
+            {
+              "exclude_autogamous": false,
+              "night_detected": false,
+              "n": 3,
+              "medians": {
+                "baseline": 0.6834905660377358,
+                "raw_day_retention": 0.9899638699317542,
+                "adjusted_day_retention": 0.9682912134952592,
+                "night_only_increment": 0.24888226527570773,
+                "night_increment_with_day": 0.03170878650474081,
+                "interaction_adjusted": -0.2171734787709669
+              }
+            },
+            {
+              "exclude_autogamous": true,
+              "night_detected": true,
+              "n": 6,
+              "medians": {
+                "baseline": 0.17865214617315456,
+                "raw_day_retention": 0.7211589656658269,
+                "adjusted_day_retention": 0.6720943483836975,
+                "night_only_increment": 0.2016123145993062,
+                "night_increment_with_day": 0.3279056516163026,
+                "interaction_adjusted": 0.05109743733742412
+              }
+            },
+            {
+              "exclude_autogamous": true,
+              "night_detected": false,
+              "n": 1,
+              "medians": {
+                "baseline": 0.0857843137254902,
+                "raw_day_retention": 0.7948369565217391,
+                "adjusted_day_retention": 0.7755857326028676,
+                "night_only_increment": 0.03744608928779579,
+                "night_increment_with_day": 0.22441426739713255,
+                "interaction_adjusted": 0.18696817810933677
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "equal_weight_ids_within_arm",
+      "rows": [
+        {
+          "name": "Anaphalis aureopunctata",
+          "night_detected": true,
+          "author_autogamous": false,
+          "deposited": {
+            "B": 0.1836734693877551,
+            "D": 0.74,
+            "N": 0.7291666666666666,
+            "O": 1.1020408163265305,
+            "baseline": 0.16666666666666669,
+            "raw_day_retention": 0.6714814814814816,
+            "adjusted_day_retention": 0.6057777777777779,
+            "night_only_increment": 0.5939814814814816,
+            "night_increment_with_day": 0.39422222222222214,
+            "additive_predicted_over_open": 1.1664660493827161,
+            "interaction_open_scaled": -0.1664660493827161,
+            "interaction_adjusted": -0.19975925925925933
+          },
+          "germinated": {
+            "B": 0.1836734693877551,
+            "D": 0.6,
+            "N": 0.625,
+            "O": 0.9795918367346939,
+            "baseline": 0.18750000000000003,
+            "raw_day_retention": 0.6125,
+            "adjusted_day_retention": 0.5230769230769231,
+            "night_only_increment": 0.5544871794871795,
+            "night_increment_with_day": 0.47692307692307695,
+            "additive_predicted_over_open": 1.0630208333333335,
+            "interaction_open_scaled": -0.06302083333333333,
+            "interaction_adjusted": -0.07756410256410255
+          }
+        },
+        {
+          "name": "Clinopodium repens",
+          "night_detected": true,
+          "author_autogamous": false,
+          "deposited": {
+            "B": 1.7894736842105263,
+            "D": 10.185344827586206,
+            "N": 2.9695121951219514,
+            "O": 10.542056074766355,
+            "baseline": 0.16974617394550204,
+            "raw_day_retention": 0.9661630288579114,
+            "adjusted_day_retention": 0.9592450283512846,
+            "night_only_increment": 0.1348217541127867,
+            "night_increment_with_day": 0.04075497164871546,
+            "additive_predicted_over_open": 1.0780993060454314,
+            "interaction_open_scaled": -0.07809930604543133,
+            "interaction_adjusted": -0.09406678246407127
+          },
+          "germinated": {
+            "B": 1.631578947368421,
+            "D": 7.637931034482759,
+            "N": 2.4634146341463414,
+            "O": 8.560747663551401,
+            "baseline": 0.19058837048954264,
+            "raw_day_retention": 0.8922037343773529,
+            "adjusted_day_retention": 0.8668214519133562,
+            "night_only_increment": 0.12004840996802103,
+            "night_increment_with_day": 0.13317854808664376,
+            "additive_predicted_over_open": 0.9893723135097082,
+            "interaction_open_scaled": 0.010627686490291784,
+            "interaction_adjusted": 0.013130138118622715
+          }
+        },
+        {
+          "name": "Erigeron annuus",
+          "night_detected": true,
+          "author_autogamous": false,
+          "deposited": {
+            "B": 3.977777777777778,
+            "D": 6.042553191489362,
+            "N": 5.2727272727272725,
+            "O": 10.646341463414634,
+            "baseline": 0.3736286114292987,
+            "raw_day_retention": 0.5675708610562745,
+            "adjusted_day_retention": 0.3096282064695308,
+            "night_only_increment": 0.19418716773128114,
+            "night_increment_with_day": 0.6903717935304692,
+            "additive_predicted_over_open": 0.6892041469507288,
+            "interaction_open_scaled": 0.3107958530492712,
+            "interaction_adjusted": 0.49618462579918804
+          },
+          "germinated": {
+            "B": 3.4444444444444446,
+            "D": 5.382978723404255,
+            "N": 4.931818181818182,
+            "O": 8.975609756097562,
+            "baseline": 0.383756038647343,
+            "raw_day_retention": 0.5997340425531914,
+            "adjusted_day_retention": 0.35047484024310144,
+            "night_only_increment": 0.268907843748608,
+            "night_increment_with_day": 0.6495251597568986,
+            "additive_predicted_over_open": 0.7654468774236349,
+            "interaction_open_scaled": 0.23455312257636507,
+            "interaction_adjusted": 0.3806173160082906
+          }
+        },
+        {
+          "name": "Geranium rosthornii",
+          "night_detected": false,
+          "author_autogamous": false,
+          "deposited": {
+            "B": 0.9411764705882353,
+            "D": 9.08695652173913,
+            "N": 1.6956521739130435,
+            "O": 11.533333333333333,
+            "baseline": 0.08160489629377762,
+            "raw_day_retention": 0.7878864036189998,
+            "adjusted_day_retention": 0.7690388422967339,
+            "night_only_increment": 0.07122965729279011,
+            "night_increment_with_day": 0.23096115770326606,
+            "additive_predicted_over_open": 0.8533033721153704,
+            "interaction_open_scaled": 0.14669662788462956,
+            "interaction_adjusted": 0.15973150041047596
+          },
+          "germinated": {
+            "B": 0.8235294117647058,
+            "D": 7.630434782608695,
+            "N": 1.1521739130434783,
+            "O": 9.6,
+            "baseline": 0.0857843137254902,
+            "raw_day_retention": 0.7948369565217391,
+            "adjusted_day_retention": 0.7755857326028676,
+            "night_only_increment": 0.03744608928779579,
+            "night_increment_with_day": 0.22441426739713255,
+            "additive_predicted_over_open": 0.829070758738278,
+            "interaction_open_scaled": 0.17092924126172207,
+            "interaction_adjusted": 0.18696817810933677
+          }
+        },
+        {
+          "name": "Inula hupehensis",
+          "night_detected": true,
+          "author_autogamous": false,
+          "deposited": {
+            "B": 11.22,
+            "D": 17.227272727272727,
+            "N": 15.409090909090908,
+            "O": 21.771604938271604,
+            "baseline": 0.5153501559398923,
+            "raw_day_retention": 0.7912725210712168,
+            "adjusted_day_retention": 0.5693231278479558,
+            "night_only_increment": 0.3970098324944582,
+            "night_increment_with_day": 0.4306768721520442,
+            "additive_predicted_over_open": 0.9836832744799855,
+            "interaction_open_scaled": 0.016316725520014504,
+            "interaction_adjusted": 0.033667039657585975
+          },
+          "germinated": {
+            "B": 2.54,
+            "D": 5.9772727272727275,
+            "N": 7.488636363636363,
+            "O": 11.141975308641975,
+            "baseline": 0.2279667590027701,
+            "raw_day_retention": 0.5364643666582726,
+            "adjusted_day_retention": 0.39959109436404344,
+            "night_only_increment": 0.5752906961572786,
+            "night_increment_with_day": 0.6004089056359564,
+            "additive_predicted_over_open": 0.980607907328129,
+            "interaction_open_scaled": 0.019392092671871013,
+            "interaction_adjusted": 0.025118209478677864
+          }
+        },
+        {
+          "name": "Polygonum nepalense",
+          "night_detected": false,
+          "author_autogamous": true,
+          "deposited": {
+            "B": 4.394736842105263,
+            "D": 5.9,
+            "N": 4.625,
+            "O": 5.906976744186046,
+            "baseline": 0.7439908827186075,
+            "raw_day_retention": 0.9988188976377954,
+            "adjusted_day_retention": 0.9953864832051804,
+            "night_only_increment": 0.15226628895184155,
+            "night_increment_with_day": 0.004613516794819566,
+            "additive_predicted_over_open": 1.0378004558640697,
+            "interaction_open_scaled": -0.03780045586406977,
+            "interaction_adjusted": -0.147652772157022
+          },
+          "germinated": {
+            "B": 4.131578947368421,
+            "D": 5.788888888888889,
+            "N": 4.420454545454546,
+            "O": 5.627906976744186,
+            "baseline": 0.7341235319704219,
+            "raw_day_retention": 1.0286042240587694,
+            "adjusted_day_retention": 1.1075846398545783,
+            "night_only_increment": 0.19305633017289472,
+            "night_increment_with_day": -0.10758463985457825,
+            "additive_predicted_over_open": 1.0799333592558908,
+            "interaction_open_scaled": -0.07993335925589076,
+            "interaction_adjusted": -0.300640970027473
+          }
+        },
+        {
+          "name": "Sanguisorba officinalis",
+          "night_detected": false,
+          "author_autogamous": true,
+          "deposited": {
+            "B": 80.8780487804878,
+            "D": 111.875,
+            "N": 91.66666666666667,
+            "O": 115.73170731707317,
+            "baseline": 0.698840885142255,
+            "raw_day_retention": 0.9666754478398314,
+            "adjusted_day_retention": 0.8893456962911126,
+            "night_only_increment": 0.3095404711919759,
+            "night_increment_with_day": 0.11065430370888739,
+            "additive_predicted_over_open": 1.0598963821566563,
+            "interaction_open_scaled": -0.05989638215665617,
+            "interaction_adjusted": -0.19888616748308852
+          },
+          "germinated": {
+            "B": 72.8170731707317,
+            "D": 104.8,
+            "N": 82.76190476190476,
+            "O": 101.79268292682927,
+            "baseline": 0.7153468311968372,
+            "raw_day_retention": 1.0295435485803281,
+            "adjusted_day_retention": 1.1037878787878785,
+            "night_only_increment": 0.3432138848805515,
+            "night_increment_with_day": -0.10378787878787853,
+            "additive_predicted_over_open": 1.1272404684888213,
+            "interaction_open_scaled": -0.12724046848882115,
+            "interaction_adjusted": -0.44700176366843003
+          }
+        },
+        {
+          "name": "Trifolium pratense",
+          "night_detected": true,
+          "author_autogamous": false,
+          "deposited": {
+            "B": 1.9966887417218544,
+            "D": 11.3,
+            "N": 2.909090909090909,
+            "O": 14.8515625,
+            "baseline": 0.1344430083852695,
+            "raw_day_retention": 0.7608627038400843,
+            "adjusted_day_retention": 0.7237186014593958,
+            "night_only_increment": 0.07097713945121364,
+            "night_increment_with_day": 0.27628139854060424,
+            "additive_predicted_over_open": 0.822297463136896,
+            "interaction_open_scaled": 0.1777025368631041,
+            "interaction_adjusted": 0.2053042590893906
+          },
+          "germinated": {
+            "B": 0.9834437086092715,
+            "D": 10.2,
+            "N": 1.5454545454545454,
+            "O": 12.4609375,
+            "baseline": 0.07892212833980361,
+            "raw_day_retention": 0.8185579937304075,
+            "adjusted_day_retention": 0.8030112199497829,
+            "night_only_increment": 0.04896633769184335,
+            "night_increment_with_day": 0.1969887800502171,
+            "additive_predicted_over_open": 0.8636598038346049,
+            "interaction_open_scaled": 0.136340196165395,
+            "interaction_adjusted": 0.14802244235837378
+          }
+        },
+        {
+          "name": "Trifolium repens",
+          "night_detected": true,
+          "author_autogamous": false,
+          "deposited": {
+            "B": 10.477611940298507,
+            "D": 86.96875,
+            "N": 17.25,
+            "O": 80.17692307692307,
+            "baseline": 0.1306811428800543,
+            "raw_day_retention": 1.0847104960184208,
+            "adjusted_day_retention": 1.0974446778930653,
+            "night_only_increment": 0.09716578183141954,
+            "night_increment_with_day": -0.09744467789306537,
+            "additive_predicted_over_open": 1.1691785424312766,
+            "interaction_open_scaled": -0.16917854243127645,
+            "interaction_adjusted": -0.1946104597244849
+          },
+          "germinated": {
+            "B": 8.850746268656716,
+            "D": 62.40625,
+            "N": 13.32,
+            "O": 70.59615384615384,
+            "baseline": 0.125371508027826,
+            "raw_day_retention": 0.8839893761917734,
+            "adjusted_day_retention": 0.8673601136104798,
+            "night_only_increment": 0.07238196177964962,
+            "night_increment_with_day": 0.1326398863895202,
+            "additive_predicted_over_open": 0.9472967022690958,
+            "interaction_open_scaled": 0.052703297730904076,
+            "interaction_adjusted": 0.0602579246098706
+          }
+        }
+      ],
+      "summaries": [
+        {
+          "ep": "deposited",
+          "positive_interaction": 4,
+          "all_night_only_positive": true,
+          "median_interaction": -0.03780045586406977,
+          "groups": [
+            {
+              "exclude_autogamous": false,
+              "night_detected": true,
+              "n": 6,
+              "medians": {
+                "baseline": 0.16820642030608435,
+                "raw_day_retention": 0.7760676124556505,
+                "adjusted_day_retention": 0.6647481896185868,
+                "night_only_increment": 0.1645044609220339,
+                "night_increment_with_day": 0.33525181038141316,
+                "interaction_adjusted": -0.030199871403242647
+              }
+            },
+            {
+              "exclude_autogamous": false,
+              "night_detected": false,
+              "n": 3,
+              "medians": {
+                "baseline": 0.698840885142255,
+                "raw_day_retention": 0.9666754478398314,
+                "adjusted_day_retention": 0.8893456962911126,
+                "night_only_increment": 0.15226628895184155,
+                "night_increment_with_day": 0.11065430370888739,
+                "interaction_adjusted": -0.147652772157022
+              }
+            },
+            {
+              "exclude_autogamous": true,
+              "night_detected": true,
+              "n": 6,
+              "medians": {
+                "baseline": 0.16820642030608435,
+                "raw_day_retention": 0.7760676124556505,
+                "adjusted_day_retention": 0.6647481896185868,
+                "night_only_increment": 0.1645044609220339,
+                "night_increment_with_day": 0.33525181038141316,
+                "interaction_adjusted": -0.030199871403242647
+              }
+            },
+            {
+              "exclude_autogamous": true,
+              "night_detected": false,
+              "n": 1,
+              "medians": {
+                "baseline": 0.08160489629377762,
+                "raw_day_retention": 0.7878864036189998,
+                "adjusted_day_retention": 0.7690388422967339,
+                "night_only_increment": 0.07122965729279011,
+                "night_increment_with_day": 0.23096115770326606,
+                "interaction_adjusted": 0.15973150041047596
+              }
+            }
+          ]
+        },
+        {
+          "ep": "germinated",
+          "positive_interaction": 6,
+          "all_night_only_positive": true,
+          "median_interaction": 0.019392092671871013,
+          "groups": [
+            {
+              "exclude_autogamous": false,
+              "night_detected": true,
+              "n": 6,
+              "medians": {
+                "baseline": 0.18904418524477135,
+                "raw_day_retention": 0.7155289968652038,
+                "adjusted_day_retention": 0.663044071513353,
+                "night_only_increment": 0.1944781268583145,
+                "night_increment_with_day": 0.336955928486647,
+                "interaction_adjusted": 0.04268806704427423
+              }
+            },
+            {
+              "exclude_autogamous": false,
+              "night_detected": false,
+              "n": 3,
+              "medians": {
+                "baseline": 0.7153468311968372,
+                "raw_day_retention": 1.0286042240587694,
+                "adjusted_day_retention": 1.1037878787878785,
+                "night_only_increment": 0.19305633017289472,
+                "night_increment_with_day": -0.10378787878787853,
+                "interaction_adjusted": -0.300640970027473
+              }
+            },
+            {
+              "exclude_autogamous": true,
+              "night_detected": true,
+              "n": 6,
+              "medians": {
+                "baseline": 0.18904418524477135,
+                "raw_day_retention": 0.7155289968652038,
+                "adjusted_day_retention": 0.663044071513353,
+                "night_only_increment": 0.1944781268583145,
+                "night_increment_with_day": 0.336955928486647,
+                "interaction_adjusted": 0.04268806704427423
+              }
+            },
+            {
+              "exclude_autogamous": true,
+              "night_detected": false,
+              "n": 1,
+              "medians": {
+                "baseline": 0.0857843137254902,
+                "raw_day_retention": 0.7948369565217391,
+                "adjusted_day_retention": 0.7755857326028676,
+                "night_only_increment": 0.03744608928779579,
+                "night_increment_with_day": 0.22441426739713255,
+                "interaction_adjusted": 0.18696817810933677
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "mode": "exclude_inconsistent_totals",
+      "rows": [
+        {
+          "name": "Anaphalis aureopunctata",
+          "night_detected": true,
+          "author_autogamous": false,
+          "deposited": {
+            "B": 0.17307692307692307,
+            "D": 0.74,
+            "N": 0.7291666666666666,
+            "O": 1.1,
+            "baseline": 0.15734265734265732,
+            "raw_day_retention": 0.6727272727272726,
+            "adjusted_day_retention": 0.6116182572614107,
+            "night_only_increment": 0.5999308437067773,
+            "night_increment_with_day": 0.3883817427385893,
+            "additive_predicted_over_open": 1.1782634032634032,
+            "interaction_open_scaled": -0.17826340326340312,
+            "interaction_adjusted": -0.21154910096818796
+          },
+          "germinated": {
+            "B": 0.17307692307692307,
+            "D": 0.6,
+            "N": 0.625,
+            "O": 0.98,
+            "baseline": 0.17660910518053374,
+            "raw_day_retention": 0.6122448979591837,
+            "adjusted_day_retention": 0.5290753098188752,
+            "night_only_increment": 0.5600571973307913,
+            "night_increment_with_day": 0.4709246901811249,
+            "additive_predicted_over_open": 1.0733908948194664,
+            "interaction_open_scaled": -0.07339089481946624,
+            "interaction_adjusted": -0.08913250714966636
+          }
+        },
+        {
+          "name": "Clinopodium repens",
+          "night_detected": true,
+          "author_autogamous": false,
+          "deposited": {
+            "B": 1.7,
+            "D": 10.042372881355933,
+            "N": 3,
+            "O": 10.53211009174312,
+            "baseline": 0.16141114982578397,
+            "raw_day_retention": 0.9535005610346661,
+            "adjusted_day_retention": 0.9445503729799487,
+            "night_only_increment": 0.1471901942453516,
+            "night_increment_with_day": 0.055449627020051254,
+            "additive_predicted_over_open": 1.0769326167837951,
+            "interaction_open_scaled": -0.076932616783795,
+            "interaction_adjusted": -0.09174056722530036
+          },
+          "germinated": {
+            "B": 1.55,
+            "D": 7.533898305084746,
+            "N": 2.4939759036144578,
+            "O": 8.577981651376147,
+            "baseline": 0.1806951871657754,
+            "raw_day_retention": 0.8782833318227137,
+            "adjusted_day_retention": 0.8514390904696002,
+            "night_only_increment": 0.13431678545000442,
+            "night_increment_with_day": 0.14856090953039977,
+            "additive_predicted_over_open": 0.9883297205863241,
+            "interaction_open_scaled": 0.01167027941367579,
+            "interaction_adjusted": 0.014244124080395357
+          }
+        },
+        {
+          "name": "Erigeron annuus",
+          "night_detected": true,
+          "author_autogamous": false,
+          "deposited": {
+            "B": 3.977777777777778,
+            "D": 6.042553191489362,
+            "N": 5.2727272727272725,
+            "O": 10.646341463414634,
+            "baseline": 0.3736286114292987,
+            "raw_day_retention": 0.5675708610562745,
+            "adjusted_day_retention": 0.3096282064695308,
+            "night_only_increment": 0.19418716773128114,
+            "night_increment_with_day": 0.6903717935304692,
+            "additive_predicted_over_open": 0.6892041469507288,
+            "interaction_open_scaled": 0.3107958530492712,
+            "interaction_adjusted": 0.49618462579918804
+          },
+          "germinated": {
+            "B": 3.4444444444444446,
+            "D": 5.382978723404255,
+            "N": 4.931818181818182,
+            "O": 8.975609756097562,
+            "baseline": 0.383756038647343,
+            "raw_day_retention": 0.5997340425531914,
+            "adjusted_day_retention": 0.35047484024310144,
+            "night_only_increment": 0.268907843748608,
+            "night_increment_with_day": 0.6495251597568986,
+            "additive_predicted_over_open": 0.7654468774236349,
+            "interaction_open_scaled": 0.23455312257636507,
+            "interaction_adjusted": 0.3806173160082906
+          }
+        },
+        {
+          "name": "Geranium rosthornii",
+          "night_detected": false,
+          "author_autogamous": false,
+          "deposited": {
+            "B": 0.96,
+            "D": 9.08695652173913,
+            "N": 1.6956521739130435,
+            "O": 11.533333333333333,
+            "baseline": 0.08323699421965318,
+            "raw_day_retention": 0.7878864036189998,
+            "adjusted_day_retention": 0.7686276659904601,
+            "night_only_increment": 0.06957618290476451,
+            "night_increment_with_day": 0.23137233400953994,
+            "additive_predicted_over_open": 0.851671274189495,
+            "interaction_open_scaled": 0.1483287258105051,
+            "interaction_adjusted": 0.1617961511047754
+          },
+          "germinated": {
+            "B": 0.84,
+            "D": 7.630434782608695,
+            "N": 1.1521739130434783,
+            "O": 9.6,
+            "baseline": 0.0875,
+            "raw_day_retention": 0.7948369565217391,
+            "adjusted_day_retention": 0.7751637879690292,
+            "night_only_increment": 0.035636291443319444,
+            "night_increment_with_day": 0.22483621203097082,
+            "additive_predicted_over_open": 0.8273550724637682,
+            "interaction_open_scaled": 0.1726449275362319,
+            "interaction_adjusted": 0.1891999205876514
+          }
+        },
+        {
+          "name": "Inula hupehensis",
+          "night_detected": true,
+          "author_autogamous": false,
+          "deposited": {
+            "B": 11.22,
+            "D": 17.652173913043477,
+            "N": 15.782608695652174,
+            "O": 21.518072289156628,
+            "baseline": 0.5214221724524076,
+            "raw_day_retention": 0.820341788792054,
+            "adjusted_day_retention": 0.6245998020247192,
+            "night_only_increment": 0.44305463853233773,
+            "night_increment_with_day": 0.3754001979752808,
+            "additive_predicted_over_open": 1.032377915185744,
+            "interaction_open_scaled": -0.03237791518574404,
+            "interaction_adjusted": -0.06765444055705694
+          },
+          "germinated": {
+            "B": 2.54,
+            "D": 6.195652173913044,
+            "N": 7.3478260869565215,
+            "O": 11.048192771084338,
+            "baseline": 0.2299018538713195,
+            "raw_day_retention": 0.5607842207576692,
+            "adjusted_day_retention": 0.4296625937222558,
+            "night_only_increment": 0.5650819411727763,
+            "night_increment_with_day": 0.5703374062777441,
+            "additive_predicted_over_open": 0.9959527760656205,
+            "interaction_open_scaled": 0.004047223934379633,
+            "interaction_adjusted": 0.005255465104967746
+          }
+        },
+        {
+          "name": "Polygonum nepalense",
+          "night_detected": false,
+          "author_autogamous": true,
+          "deposited": {
+            "B": 4.275,
+            "D": 5.957446808510638,
+            "N": 4.688888888888889,
+            "O": 6.155555555555556,
+            "baseline": 0.6944945848375451,
+            "raw_day_retention": 0.967816268530609,
+            "adjusted_day_retention": 0.8946541374650363,
+            "night_only_increment": 0.2200886262924667,
+            "night_increment_with_day": 0.10534586253496371,
+            "additive_predicted_over_open": 1.0350545356786234,
+            "interaction_open_scaled": -0.035054535678623426,
+            "interaction_adjusted": -0.11474276375750297
+          },
+          "germinated": {
+            "B": 4.025,
+            "D": 5.829787234042553,
+            "N": 4.488888888888889,
+            "O": 5.888888888888889,
+            "baseline": 0.6834905660377358,
+            "raw_day_retention": 0.9899638699317542,
+            "adjusted_day_retention": 0.9682912134952592,
+            "night_only_increment": 0.24888226527570773,
+            "night_increment_with_day": 0.03170878650474081,
+            "additive_predicted_over_open": 1.0687374548374147,
+            "interaction_open_scaled": -0.06873745483741453,
+            "interaction_adjusted": -0.2171734787709669
+          }
+        },
+        {
+          "name": "Sanguisorba officinalis",
+          "night_detected": false,
+          "author_autogamous": true,
+          "deposited": {
+            "B": 81.37209302325581,
+            "D": 110.09677419354838,
+            "N": 93.31818181818181,
+            "O": 113.93023255813954,
+            "baseline": 0.7142273933455807,
+            "raw_day_retention": 0.9663525801842376,
+            "adjusted_day_retention": 0.8822580645161289,
+            "night_only_increment": 0.36691558441558425,
+            "night_increment_with_day": 0.1177419354838711,
+            "additive_predicted_over_open": 1.0712070031648089,
+            "interaction_open_scaled": -0.07120700316480881,
+            "interaction_adjusted": -0.24917364893171312
+          },
+          "germinated": {
+            "B": 72.46511627906976,
+            "D": 103.20967741935483,
+            "N": 83.02272727272727,
+            "O": 100.20930232558139,
+            "baseline": 0.7231376189371084,
+            "raw_day_retention": 1.0299410835535525,
+            "adjusted_day_retention": 1.1081442825081793,
+            "night_only_increment": 0.3805341766364398,
+            "night_increment_with_day": -0.1081442825081794,
+            "additive_predicted_over_open": 1.1352966817729242,
+            "interaction_open_scaled": -0.13529668177292428,
+            "interaction_adjusted": -0.4886784591446192
+          }
+        },
+        {
+          "name": "Trifolium pratense",
+          "night_detected": true,
+          "author_autogamous": false,
+          "deposited": {
+            "B": 2.0955414012738856,
+            "D": 11.35483870967742,
+            "N": 2.89,
+            "O": 14.696969696969697,
+            "baseline": 0.14258322936502726,
+            "raw_day_retention": 0.7725972730295976,
+            "adjusted_day_retention": 0.7347815732575468,
+            "night_only_increment": 0.0630451231466732,
+            "night_increment_with_day": 0.2652184267424533,
+            "additive_predicted_over_open": 0.8266532189223024,
+            "interaction_open_scaled": 0.17334678107769766,
+            "interaction_adjusted": 0.20217330359578006
+          },
+          "germinated": {
+            "B": 0.9936305732484076,
+            "D": 10.193548387096774,
+            "N": 1.53,
+            "O": 12.280303030303031,
+            "baseline": 0.08091254513805664,
+            "raw_day_retention": 0.8300730333724702,
+            "adjusted_day_retention": 0.8151133869485199,
+            "night_only_increment": 0.04752237019302708,
+            "night_increment_with_day": 0.1848866130514802,
+            "additive_predicted_over_open": 0.8737502476421863,
+            "interaction_open_scaled": 0.12624975235781352,
+            "interaction_adjusted": 0.1373642428584531
+          }
+        },
+        {
+          "name": "Trifolium repens",
+          "night_detected": true,
+          "author_autogamous": false,
+          "deposited": {
+            "B": 10.309859154929578,
+            "D": 90.0204081632653,
+            "N": 17.215686274509803,
+            "O": 82.08208955223881,
+            "baseline": 0.12560424827353062,
+            "raw_day_retention": 1.0967119459839576,
+            "adjusted_day_retention": 1.1106043182311929,
+            "night_only_increment": 0.09621865004545167,
+            "night_increment_with_day": -0.11060431823119293,
+            "additive_predicted_over_open": 1.1808451248205563,
+            "interaction_open_scaled": -0.18084512482055637,
+            "interaction_adjusted": -0.2068229682766446
+          },
+          "germinated": {
+            "B": 8.535211267605634,
+            "D": 63.204081632653065,
+            "N": 13.333333333333334,
+            "O": 72.35074626865672,
+            "baseline": 0.11796991334287311,
+            "raw_day_retention": 0.8735788487648799,
+            "adjusted_day_retention": 0.8566702506552205,
+            "night_only_increment": 0.07518736723978998,
+            "night_increment_with_day": 0.14332974934477952,
+            "additive_predicted_over_open": 0.9398963688069131,
+            "interaction_open_scaled": 0.06010363119308696,
+            "interaction_adjusted": 0.06814238210498952
+          }
+        }
+      ],
+      "summaries": [
+        {
+          "ep": "deposited",
+          "positive_interaction": 3,
+          "all_night_only_positive": true,
+          "median_interaction": -0.035054535678623426,
+          "groups": [
+            {
+              "exclude_autogamous": false,
+              "night_detected": true,
+              "n": 6,
+              "medians": {
+                "baseline": 0.15937690358422063,
+                "raw_day_retention": 0.7964695309108258,
+                "adjusted_day_retention": 0.679690687641133,
+                "night_only_increment": 0.17068868098831635,
+                "night_increment_with_day": 0.32030931235886706,
+                "interaction_adjusted": -0.07969750389117865
+              }
+            },
+            {
+              "exclude_autogamous": false,
+              "night_detected": false,
+              "n": 3,
+              "medians": {
+                "baseline": 0.6944945848375451,
+                "raw_day_retention": 0.9663525801842376,
+                "adjusted_day_retention": 0.8822580645161289,
+                "night_only_increment": 0.2200886262924667,
+                "night_increment_with_day": 0.1177419354838711,
+                "interaction_adjusted": -0.11474276375750297
+              }
+            },
+            {
+              "exclude_autogamous": true,
+              "night_detected": true,
+              "n": 6,
+              "medians": {
+                "baseline": 0.15937690358422063,
+                "raw_day_retention": 0.7964695309108258,
+                "adjusted_day_retention": 0.679690687641133,
+                "night_only_increment": 0.17068868098831635,
+                "night_increment_with_day": 0.32030931235886706,
+                "interaction_adjusted": -0.07969750389117865
+              }
+            },
+            {
+              "exclude_autogamous": true,
+              "night_detected": false,
+              "n": 1,
+              "medians": {
+                "baseline": 0.08323699421965318,
+                "raw_day_retention": 0.7878864036189998,
+                "adjusted_day_retention": 0.7686276659904601,
+                "night_only_increment": 0.06957618290476451,
+                "night_increment_with_day": 0.23137233400953994,
+                "interaction_adjusted": 0.1617961511047754
+              }
+            }
+          ]
+        },
+        {
+          "ep": "germinated",
+          "positive_interaction": 6,
+          "all_night_only_positive": true,
+          "median_interaction": 0.01167027941367579,
+          "groups": [
+            {
+              "exclude_autogamous": false,
+              "night_detected": true,
+              "n": 6,
+              "medians": {
+                "baseline": 0.17865214617315456,
+                "raw_day_retention": 0.7211589656658269,
+                "adjusted_day_retention": 0.6720943483836975,
+                "night_only_increment": 0.2016123145993062,
+                "night_increment_with_day": 0.3279056516163026,
+                "interaction_adjusted": 0.041193253092692436
+              }
+            },
+            {
+              "exclude_autogamous": false,
+              "night_detected": false,
+              "n": 3,
+              "medians": {
+                "baseline": 0.6834905660377358,
+                "raw_day_retention": 0.9899638699317542,
+                "adjusted_day_retention": 0.9682912134952592,
+                "night_only_increment": 0.24888226527570773,
+                "night_increment_with_day": 0.03170878650474081,
+                "interaction_adjusted": -0.2171734787709669
+              }
+            },
+            {
+              "exclude_autogamous": true,
+              "night_detected": true,
+              "n": 6,
+              "medians": {
+                "baseline": 0.17865214617315456,
+                "raw_day_retention": 0.7211589656658269,
+                "adjusted_day_retention": 0.6720943483836975,
+                "night_only_increment": 0.2016123145993062,
+                "night_increment_with_day": 0.3279056516163026,
+                "interaction_adjusted": 0.041193253092692436
+              }
+            },
+            {
+              "exclude_autogamous": true,
+              "night_detected": false,
+              "n": 1,
+              "medians": {
+                "baseline": 0.0875,
+                "raw_day_retention": 0.7948369565217391,
+                "adjusted_day_retention": 0.7751637879690292,
+                "night_only_increment": 0.035636291443319444,
+                "night_increment_with_day": 0.22483621203097082,
+                "interaction_adjusted": 0.1891999205876514
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "stability": [
+    {
+      "name": "Anaphalis aureopunctata",
+      "deposited": true,
+      "germinated": true
+    },
+    {
+      "name": "Clinopodium repens",
+      "deposited": true,
+      "germinated": true
+    },
+    {
+      "name": "Erigeron annuus",
+      "deposited": true,
+      "germinated": true
+    },
+    {
+      "name": "Geranium rosthornii",
+      "deposited": true,
+      "germinated": true
+    },
+    {
+      "name": "Inula hupehensis",
+      "deposited": false,
+      "germinated": true
+    },
+    {
+      "name": "Polygonum nepalense",
+      "deposited": true,
+      "germinated": true
+    },
+    {
+      "name": "Sanguisorba officinalis",
+      "deposited": true,
+      "germinated": true
+    },
+    {
+      "name": "Trifolium pratense",
+      "deposited": true,
+      "germinated": true
+    },
+    {
+      "name": "Trifolium repens",
+      "deposited": true,
+      "germinated": true
+    }
+  ]
+}
