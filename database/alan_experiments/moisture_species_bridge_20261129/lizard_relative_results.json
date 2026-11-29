@@ -1,0 +1,113 @@
+{
+  "source_blob": "c9309dc248febbfa0502561c5038e06d73457f3b",
+  "results": [
+    {
+      "arm": "A",
+      "metric": "Lotus",
+      "lit_mean": 0,
+      "dark_mean": 0.10833333333333334,
+      "wet_rr": 0,
+      "anthoxanthum_rr": 5.376590330788804,
+      "relative": 0,
+      "reference_ci": null,
+      "lit_positive": 0,
+      "dark_positive": 1
+    },
+    {
+      "arm": "A",
+      "metric": "wet_pool",
+      "lit_mean": 0.075,
+      "dark_mean": 0.22999999999999998,
+      "wet_rr": 0.32608695652173914,
+      "anthoxanthum_rr": 5.376590330788804,
+      "relative": 0.06064939607810861,
+      "reference_ci": [
+        0.002468768041035078,
+        1.4899533627699904
+      ],
+      "lit_positive": 1,
+      "dark_positive": 3
+    },
+    {
+      "arm": "HIW",
+      "metric": "Lotus",
+      "lit_mean": 0.08333333333333333,
+      "dark_mean": 0.10833333333333334,
+      "wet_rr": 0.7692307692307692,
+      "anthoxanthum_rr": 2.524173027989822,
+      "relative": 0.3047456575682382,
+      "reference_ci": [
+        0.006810091116792916,
+        13.637103265430783
+      ],
+      "lit_positive": 1,
+      "dark_positive": 1
+    },
+    {
+      "arm": "HIW",
+      "metric": "wet_pool",
+      "lit_mean": 0.165,
+      "dark_mean": 0.22999999999999998,
+      "wet_rr": 0.7173913043478262,
+      "anthoxanthum_rr": 2.524173027989822,
+      "relative": 0.2842084502103787,
+      "reference_ci": [
+        0.040275830157823586,
+        2.0055314280168814
+      ],
+      "lit_positive": 3,
+      "dark_positive": 3
+    },
+    {
+      "arm": "LIW",
+      "metric": "Lotus",
+      "lit_mean": 0,
+      "dark_mean": 0.10833333333333334,
+      "wet_rr": 0,
+      "anthoxanthum_rr": 6.1704834605597965,
+      "relative": 0,
+      "reference_ci": null,
+      "lit_positive": 0,
+      "dark_positive": 1
+    },
+    {
+      "arm": "LIW",
+      "metric": "wet_pool",
+      "lit_mean": 0.48333333333333334,
+      "dark_mean": 0.22999999999999998,
+      "wet_rr": 2.101449275362319,
+      "anthoxanthum_rr": 6.1704834605597965,
+      "relative": 0.34056476916181083,
+      "reference_ci": [
+        0.0531385821435442,
+        2.182677017631499
+      ],
+      "lit_positive": 4,
+      "dark_positive": 3
+    },
+    {
+      "arm": "LIWT",
+      "metric": "Lotus",
+      "lit_mean": 0,
+      "dark_mean": 0.10833333333333334,
+      "wet_rr": 0,
+      "anthoxanthum_rr": 3.9745547073791343,
+      "relative": 0,
+      "reference_ci": null,
+      "lit_positive": 0,
+      "dark_positive": 1
+    },
+    {
+      "arm": "LIWT",
+      "metric": "wet_pool",
+      "lit_mean": 0,
+      "dark_mean": 0.22999999999999998,
+      "wet_rr": 0,
+      "anthoxanthum_rr": 3.9745547073791343,
+      "relative": 0,
+      "reference_ci": null,
+      "lit_positive": 0,
+      "dark_positive": 3
+    }
+  ]
+}
