@@ -1,0 +1,617 @@
+{
+  "run_id": 46269660141,
+  "job_id": 141367477080,
+  "head": "6b563fa9ab30a39db35971c8696ac7ba6d47a3bd",
+  "schema": {
+    "core": "occurrence.txt",
+    "fields": {
+      "type": 1,
+      "modified": 2,
+      "language": 3,
+      "license": 4,
+      "accessRights": 5,
+      "bibliographicCitation": 6,
+      "datasetID": 7,
+      "institutionCode": 8,
+      "collectionCode": 9,
+      "datasetName": 10,
+      "basisOfRecord": 11,
+      "dataGeneralizations": 12,
+      "occurrenceID": 13,
+      "catalogNumber": 14,
+      "recordedBy": 15,
+      "occurrenceRemarks": 16,
+      "eventDate": 17,
+      "verbatimEventDate": 18,
+      "continent": 19,
+      "country": 20,
+      "countryCode": 21,
+      "verbatimLocality": 22,
+      "decimalLatitude": 23,
+      "decimalLongitude": 24,
+      "geodeticDatum": 25,
+      "coordinateUncertaintyInMeters": 26,
+      "verbatimCoordinates": 27,
+      "verbatimIdentification": 28,
+      "identificationVerificationStatus": 29,
+      "scientificName": 30,
+      "kingdom": 31,
+      "nomenclaturalCode": 32
+    },
+    "attributes": {
+      "encoding": "UTF-8",
+      "fieldsTerminatedBy": "\\t",
+      "linesTerminatedBy": "\\n",
+      "fieldsEnclosedBy": "",
+      "ignoreHeaderLines": "1",
+      "rowType": "http://rs.tdwg.org/dwc/terms/Occurrence"
+    },
+    "manifest": {
+      "url": "https://ipt.inbo.be/archive.do?r=florabank1-occurrences&v=45.48",
+      "bytes": 205380146,
+      "sha256": "0560cb74a39c755c05df45c7e7321cc69cf83325972f720f3cb546b489b64adf"
+    }
+  },
+  "source": {
+    "url": "https://ipt.inbo.be/archive.do?r=florabank1-occurrences&v=45.48",
+    "bytes": 205380146,
+    "sha256": "0560cb74a39c755c05df45c7e7321cc69cf83325972f720f3cb546b489b64adf",
+    "archive_rows": 6136750,
+    "valid_rows": 3773013
+  },
+  "support": {
+    "obs": 3773013,
+    "detections": 2426089,
+    "days": 45950,
+    "years": 30512,
+    "eligible": 331,
+    "initial": 25899,
+    "trait_species_joined": 793
+  },
+  "primary_results": {
+    "Fle7_min1": {
+      "coordinates": 327,
+      "primary": {
+        "groups": {
+          "bright": {
+            "n": 132,
+            "blocks": 21,
+            "wet": -3.0520237870472444,
+            "ref": -2.454562108274186,
+            "difference": -0.5974616787730586,
+            "light0": 47.25252525252526
+          },
+          "dark": {
+            "n": 161,
+            "blocks": 28,
+            "wet": -6.192284166057449,
+            "ref": -8.063494255948022,
+            "difference": 1.8712100898905724,
+            "light0": 36.19875776397515
+          },
+          "stable": {
+            "n": 34,
+            "blocks": 17,
+            "wet": -8.041339822221834,
+            "ref": -3.889753502665632,
+            "difference": -4.151586319556202,
+            "light0": 43.09803921568627
+          }
+        },
+        "block_matched_unadjusted": {
+          "bright": {
+            "blocks": 11,
+            "wet": {
+              "difference": 0.02176499851133119,
+              "ci": [
+                -6.170540749227184,
+                6.214070746249847
+              ]
+            },
+            "ref": {
+              "difference": -0.7960330075648098,
+              "ci": [
+                -8.900596570553889,
+                7.3085305554242685
+              ]
+            },
+            "difference": {
+              "difference": 0.8177980060761411,
+              "ci": [
+                -2.442105036488494,
+                4.077701048640776
+              ]
+            },
+            "light0": {
+              "difference": 0.08305730464821179,
+              "ci": [
+                -5.991195931551167,
+                6.1573105408475906
+              ]
+            }
+          },
+          "dark": {
+            "blocks": 16,
+            "wet": {
+              "difference": 5.763421924185977,
+              "ci": [
+                -3.6991161394952687,
+                15.225959987867222
+              ]
+            },
+            "ref": {
+              "difference": -3.721164325819001,
+              "ci": [
+                -10.877661130602927,
+                3.4353324789649244
+              ]
+            },
+            "difference": {
+              "difference": 9.484586250004977,
+              "ci": [
+                2.774647807901359,
+                16.194524692108594
+              ]
+            },
+            "light0": {
+              "difference": -5.969344795999207,
+              "ci": [
+                -13.163870136215596,
+                1.2251805442171824
+              ]
+            }
+          }
+        },
+        "adjusted_continuous": {
+          "n": 324,
+          "blocks": 30,
+          "estimates": {
+            "wet": {
+              "beta": -0.0781699349122407,
+              "ci": [
+                -3.355228235149437,
+                3.1988883653249554
+              ]
+            },
+            "ref": {
+              "beta": 1.3902096427279498,
+              "ci": [
+                -1.0449709042031683,
+                3.8253901896590676
+              ]
+            },
+            "difference": {
+              "beta": -1.4683795776401913,
+              "ci": [
+                -4.571119547831087,
+                1.6343603925507035
+              ]
+            }
+          }
+        }
+      }
+    },
+    "Fle7_min3": {
+      "coordinates": 307,
+      "primary": {
+        "groups": {
+          "bright": {
+            "n": 124,
+            "blocks": 21,
+            "wet": -2.9081533530311376,
+            "ref": -2.6889378340480876,
+            "difference": -0.2192155189830503,
+            "light0": 47.25268817204301
+          },
+          "dark": {
+            "n": 151,
+            "blocks": 28,
+            "wet": -5.915696873405205,
+            "ref": -7.583049988799839,
+            "difference": 1.6673531153946335,
+            "light0": 35.931567328918334
+          },
+          "stable": {
+            "n": 32,
+            "blocks": 16,
+            "wet": -5.670170795144607,
+            "ref": -1.8137912980924646,
+            "difference": -3.8563794970521403,
+            "light0": 43.39583333333333
+          }
+        },
+        "block_matched_unadjusted": {
+          "bright": {
+            "blocks": 11,
+            "wet": {
+              "difference": -0.013166257782416797,
+              "ci": [
+                -6.111366273875782,
+                6.085033758310948
+              ]
+            },
+            "ref": {
+              "difference": -1.3033328821383023,
+              "ci": [
+                -9.329121229765253,
+                6.722455465488648
+              ]
+            },
+            "difference": {
+              "difference": 1.2901666243558856,
+              "ci": [
+                -1.9671575743827499,
+                4.547490823094521
+              ]
+            },
+            "light0": {
+              "difference": -0.29423783287419525,
+              "ci": [
+                -6.44552631939838,
+                5.857050653649989
+              ]
+            }
+          },
+          "dark": {
+            "blocks": 15,
+            "wet": {
+              "difference": 3.794413487666538,
+              "ci": [
+                -5.242621363690138,
+                12.831448339023215
+              ]
+            },
+            "ref": {
+              "difference": -3.362703241332965,
+              "ci": [
+                -10.838356381074506,
+                4.112949898408576
+              ]
+            },
+            "difference": {
+              "difference": 7.157116728999502,
+              "ci": [
+                2.2820624650499193,
+                12.032170992949084
+              ]
+            },
+            "light0": {
+              "difference": -5.819797979797981,
+              "ci": [
+                -13.60985207702839,
+                1.9702561174324291
+              ]
+            }
+          }
+        },
+        "adjusted_continuous": {
+          "n": 304,
+          "blocks": 30,
+          "estimates": {
+            "wet": {
+              "beta": 0.10415342481778223,
+              "ci": [
+                -3.64315551843862,
+                3.851462368074185
+              ]
+            },
+            "ref": {
+              "beta": 1.1765373224195954,
+              "ci": [
+                -1.2641910043493472,
+                3.617265649188538
+              ]
+            },
+            "difference": {
+              "beta": -1.0723838976018139,
+              "ci": [
+                -4.064033501442824,
+                1.919265706239197
+              ]
+            }
+          }
+        }
+      }
+    },
+    "Fle5_min1": {
+      "coordinates": 318,
+      "primary": {
+        "groups": {
+          "bright": {
+            "n": 128,
+            "blocks": 21,
+            "wet": -3.432171466514681,
+            "ref": -2.6894960718848986,
+            "difference": -0.7426753946297822,
+            "light0": 47.455729166666664
+          },
+          "dark": {
+            "n": 157,
+            "blocks": 28,
+            "wet": -5.9349400445345815,
+            "ref": -6.581212536865446,
+            "difference": 0.6462724923308654,
+            "light0": 36.19320594479831
+          },
+          "stable": {
+            "n": 33,
+            "blocks": 17,
+            "wet": -8.287564201567674,
+            "ref": -0.4955217428761664,
+            "difference": -7.792042458691507,
+            "light0": 43.23232323232323
+          }
+        },
+        "block_matched_unadjusted": {
+          "bright": {
+            "blocks": 11,
+            "wet": {
+              "difference": 0.20893440774885497,
+              "ci": [
+                -6.029465676263729,
+                6.447334491761439
+              ]
+            },
+            "ref": {
+              "difference": -2.3004970342423294,
+              "ci": [
+                -7.384766542788135,
+                2.783772474303476
+              ]
+            },
+            "difference": {
+              "difference": 2.5094314419911856,
+              "ci": [
+                -1.9901087937291408,
+                7.0089716777115125
+              ]
+            },
+            "light0": {
+              "difference": -0.0838618872709799,
+              "ci": [
+                -6.121829355576918,
+                5.954105581034958
+              ]
+            }
+          },
+          "dark": {
+            "blocks": 16,
+            "wet": {
+              "difference": 6.122014036904078,
+              "ci": [
+                -3.2630408636970216,
+                15.507068937505178
+              ]
+            },
+            "ref": {
+              "difference": -5.529571783668055,
+              "ci": [
+                -11.83729819888817,
+                0.7781546315520611
+              ]
+            },
+            "difference": {
+              "difference": 11.651585820572134,
+              "ci": [
+                2.3735849360094186,
+                20.92958670513485
+              ]
+            },
+            "light0": {
+              "difference": -5.849858264012674,
+              "ci": [
+                -13.063607286245261,
+                1.3638907582199122
+              ]
+            }
+          }
+        },
+        "adjusted_continuous": {
+          "n": 314,
+          "blocks": 29,
+          "estimates": {
+            "wet": {
+              "beta": -0.6428488057819407,
+              "ci": [
+                -4.306820832732144,
+                3.0211232211682626
+              ]
+            },
+            "ref": {
+              "beta": 2.22090878035842,
+              "ci": [
+                -0.15909707925102712,
+                4.6009146399678675
+              ]
+            },
+            "difference": {
+              "beta": -2.8637575861403612,
+              "ci": [
+                -6.947967210434868,
+                1.220452038154145
+              ]
+            }
+          }
+        }
+      }
+    },
+    "Fle5_min3": {
+      "coordinates": 292,
+      "primary": {
+        "groups": {
+          "bright": {
+            "n": 117,
+            "blocks": 19,
+            "wet": -3.083667154851271,
+            "ref": -2.582950652732203,
+            "difference": -0.5007165021190678,
+            "light0": 47.78632478632478
+          },
+          "dark": {
+            "n": 145,
+            "blocks": 28,
+            "wet": -5.4732549059279565,
+            "ref": -6.180187782418299,
+            "difference": 0.7069328764903422,
+            "light0": 35.85747126436782
+          },
+          "stable": {
+            "n": 30,
+            "blocks": 16,
+            "wet": -5.4125142096074494,
+            "ref": -0.6426935683376646,
+            "difference": -4.769820641269784,
+            "light0": 43.33333333333334
+          }
+        },
+        "block_matched_unadjusted": {
+          "bright": {
+            "blocks": 10,
+            "wet": {
+              "difference": 0.6287509326056374,
+              "ci": [
+                -6.412824752880005,
+                7.67032661809128
+              ]
+            },
+            "ref": {
+              "difference": -1.5384250467851115,
+              "ci": [
+                -6.970503922613357,
+                3.8936538290431346
+              ]
+            },
+            "difference": {
+              "difference": 2.1671759793907475,
+              "ci": [
+                -2.648185795571252,
+                6.982537754352747
+              ]
+            },
+            "light0": {
+              "difference": 0.581338383838385,
+              "ci": [
+                -6.057202841510532,
+                7.219879609187301
+              ]
+            }
+          },
+          "dark": {
+            "blocks": 15,
+            "wet": {
+              "difference": 3.588918857026207,
+              "ci": [
+                -5.588020440776753,
+                12.765858154829168
+              ]
+            },
+            "ref": {
+              "difference": -3.5998512235558406,
+              "ci": [
+                -9.002190204006912,
+                1.8024877568952302
+              ]
+            },
+            "difference": {
+              "difference": 7.188770080582048,
+              "ci": [
+                1.7687587852262565,
+                12.608781375937838
+              ]
+            },
+            "light0": {
+              "difference": -5.554983164983167,
+              "ci": [
+                -13.412907714936807,
+                2.302941384970473
+              ]
+            }
+          }
+        },
+        "adjusted_continuous": {
+          "n": 289,
+          "blocks": 29,
+          "estimates": {
+            "wet": {
+              "beta": -0.6399219679825741,
+              "ci": [
+                -4.754443166920576,
+                3.4745992309554277
+              ]
+            },
+            "ref": {
+              "beta": 1.7560984932038057,
+              "ci": [
+                -0.8076614069481323,
+                4.3198583933557435
+              ]
+            },
+            "difference": {
+              "beta": -2.3960204611863793,
+              "ci": [
+                -7.216294126338829,
+                2.4242532039660705
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "light_sources": [
+    {
+      "url": "https://ndownloader.figshare.com/files/17626103",
+      "bytes": 34276244,
+      "sha256": "f2d61acbcfdcc82f2a6864333248d93cbf49ee24e0151f17c538bed02aa28e8d",
+      "year": 2006,
+      "figshare_id": 17626103,
+      "name": "Harmonized_DN_NTL_2006_calDMSP.tif",
+      "md5": "2426f9d8ee116ad9166fef43ba3cfd3d"
+    },
+    {
+      "url": "https://ndownloader.figshare.com/files/17626100",
+      "bytes": 34328410,
+      "sha256": "954b51f8907f173e9691cd7c9ee4806420f42b0f32fa6946d128517db36f8277",
+      "year": 2005,
+      "figshare_id": 17626100,
+      "name": "Harmonized_DN_NTL_2005_calDMSP.tif",
+      "md5": "4e764ec4acc3c9e5eddb46c970ac9973"
+    },
+    {
+      "url": "https://ndownloader.figshare.com/files/17626097",
+      "bytes": 34974162,
+      "sha256": "376af27e6a3cd730876db71f0b89826ca2205eb95338ed7c1af2fb768a9ed9d1",
+      "year": 2004,
+      "figshare_id": 17626097,
+      "name": "Harmonized_DN_NTL_2004_calDMSP.tif",
+      "md5": "1197213f73f559256d4c3d82143d3dc0"
+    },
+    {
+      "url": "https://ndownloader.figshare.com/files/57065303",
+      "bytes": 28777699,
+      "sha256": "864f8423b7c192a43e25e9f3fe532fe9ccd4fa099feed3489e9f394781e368dc",
+      "year": 2022,
+      "figshare_id": 57065303,
+      "name": "Harmonized_DN_NTL_2022_simVIIRS.tif",
+      "md5": "5cef65eee189aa08e15cdb6f75526a73"
+    },
+    {
+      "url": "https://ndownloader.figshare.com/files/57065306",
+      "bytes": 31746836,
+      "sha256": "a7fc013c99a2e4cca4fa0472198b2ce53f97a87d070ab499dbb4c2933bc8a31d",
+      "year": 2024,
+      "figshare_id": 57065306,
+      "name": "Harmonized_DN_NTL_2024_simVIIRS.tif",
+      "md5": "47fa4a4b4ec7eac15f6bfc046186a595"
+    },
+    {
+      "url": "https://ndownloader.figshare.com/files/57065300",
+      "bytes": 30977139,
+      "sha256": "0158178834e45b596e7f21f7a8bb0621270e22444ff5520624be6a53bf9d2cf7",
+      "year": 2023,
+      "figshare_id": 57065300,
+      "name": "Harmonized_DN_NTL_2023_simVIIRS.tif",
+      "md5": "40e15eeae3803500050ad35044e1db1a"
+    }
+  ]
+}
