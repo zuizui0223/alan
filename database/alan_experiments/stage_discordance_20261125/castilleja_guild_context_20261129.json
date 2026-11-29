@@ -1,0 +1,1246 @@
+{
+  "source": {
+    "doi": "10.1002/ece3.11443",
+    "repo": "KWenzell/Castilleja_sessiliflora_exclusion",
+    "blobs": {
+      "Cast_pollExclVisitationDataL_submission20240310.csv": "fe36baeb137a3738b49a8cf3f4793d220e38f016",
+      "Cast_pollExclVisitationData_submission20240310.csv": "050f2db829a7ce06c7007d85fbb8c4c1010122d1",
+      "Cast_pollExcl_corL_submission20240310.csv": "85b02109bff6517b7b08033b623615e265976e53",
+      "Cast_SCC_floralCorL_perFlr.csv": "7400eb58703aee3be44a051b12a76088e7bc6cd8",
+      "Cast_pollExclData_submission20240310.csv": "85491786cd9381120bea598b9a9d73ae08acd5ad"
+    }
+  },
+  "counts": {
+    "longRows": 46,
+    "wideRows": 17,
+    "fruitRows": 525,
+    "popYears": 10,
+    "physicalSites": 9
+  },
+  "rows": [
+    {
+      "pop": "CQL",
+      "site": "CQL",
+      "year": 2019,
+      "sp": "C",
+      "long": false,
+      "corolla_mm": 27.15438333333333,
+      "trait_n": 30,
+      "vis": {
+        "narrow": {
+          "moth": 0,
+          "total": 1,
+          "share": 0
+        },
+        "wide": {
+          "moth": 0,
+          "total": 103,
+          "share": 0
+        },
+        "pooled": {
+          "moth": 0,
+          "total": 104,
+          "share": 0
+        }
+      },
+      "outcome": {
+        "day": {
+          "n": 9,
+          "mean": 0.30237411056376573,
+          "pooled": 0.30434782608695654
+        },
+        "night": {
+          "n": 10,
+          "mean": 0.11865079365079365,
+          "pooled": 0.11764705882352941
+        },
+        "open": {
+          "n": 9,
+          "mean": 0.2554829339143065,
+          "pooled": 0.3020833333333333
+        }
+      },
+      "contrasts": {
+        "mean": {
+          "loss": -0.04689117664945924,
+          "nightVsDay": -0.18372331691297208,
+          "nightShare": 0.2818141930870858,
+          "relativeLoss": -0.15507669146023223
+        },
+        "pooled": {
+          "loss": -0.0022644927536232262,
+          "nightVsDay": -0.18670076726342713,
+          "nightShare": 0.27878787878787875,
+          "relativeLoss": -0.007440476190476314
+        }
+      }
+    },
+    {
+      "pop": "LVH",
+      "site": "LVH",
+      "year": 2019,
+      "sp": "L",
+      "long": false,
+      "corolla_mm": 33.73236666666667,
+      "trait_n": 30,
+      "vis": {
+        "narrow": {
+          "moth": 0,
+          "total": 4,
+          "share": 0
+        },
+        "wide": {
+          "moth": 5,
+          "total": 55,
+          "share": 0.09090909090909091
+        },
+        "pooled": {
+          "moth": 5,
+          "total": 59,
+          "share": 0.0847457627118644
+        }
+      },
+      "outcome": {
+        "day": {
+          "n": 10,
+          "mean": 0.6337895437895438,
+          "pooled": 0.6436781609195402
+        },
+        "night": {
+          "n": 8,
+          "mean": 0.10606060606060606,
+          "pooled": 0.1038961038961039
+        },
+        "open": {
+          "n": 9,
+          "mean": 0.5037359983012156,
+          "pooled": 0.4864864864864865
+        }
+      },
+      "contrasts": {
+        "mean": {
+          "loss": -0.13005354548832815,
+          "nightVsDay": -0.5277289377289377,
+          "nightShare": 0.14335417257411884,
+          "relativeLoss": -0.20519989129311628
+        },
+        "pooled": {
+          "loss": -0.1571916744330537,
+          "nightVsDay": -0.5397820570234363,
+          "nightShare": 0.1389776357827476,
+          "relativeLoss": -0.24420849420849416
+        }
+      }
+    },
+    {
+      "pop": "SBL",
+      "site": "SBL",
+      "year": 2019,
+      "sp": "S",
+      "long": true,
+      "corolla_mm": 46.19375,
+      "trait_n": 28,
+      "vis": {
+        "narrow": {
+          "moth": 4,
+          "total": 4,
+          "share": 1
+        },
+        "wide": {
+          "moth": 29,
+          "total": 29,
+          "share": 1
+        },
+        "pooled": {
+          "moth": 33,
+          "total": 33,
+          "share": 1
+        }
+      },
+      "outcome": {
+        "day": {
+          "n": 10,
+          "mean": 0,
+          "pooled": 0
+        },
+        "night": {
+          "n": 10,
+          "mean": 0.41866466866466867,
+          "pooled": 0.43333333333333335
+        },
+        "open": {
+          "n": 10,
+          "mean": 0.39955555555555555,
+          "pooled": 0.35714285714285715
+        }
+      },
+      "contrasts": {
+        "mean": {
+          "loss": 0.39955555555555555,
+          "nightVsDay": 0.41866466866466867,
+          "nightShare": 1,
+          "relativeLoss": 1
+        },
+        "pooled": {
+          "loss": 0.35714285714285715,
+          "nightVsDay": 0.43333333333333335,
+          "nightShare": 1,
+          "relativeLoss": 1
+        }
+      }
+    },
+    {
+      "pop": "SCC",
+      "site": "SCC",
+      "year": 2012,
+      "sp": "S",
+      "long": true,
+      "corolla_mm": 49.13025,
+      "trait_n": 4,
+      "vis": {
+        "narrow": {
+          "moth": 88,
+          "total": 119,
+          "share": 0.7394957983193278
+        },
+        "pooled": {
+          "moth": 88,
+          "total": 119,
+          "share": 0.7394957983193278
+        }
+      },
+      "outcome": {
+        "day": {
+          "n": 25,
+          "mean": 0.12066666666666664,
+          "pooled": 0.12359550561797752
+        },
+        "night": {
+          "n": 22,
+          "mean": 0.4477272727272727,
+          "pooled": 0.4482758620689655
+        },
+        "open": {
+          "n": 24,
+          "mean": 0.7444444444444445,
+          "pooled": 0.7407407407407407
+        }
+      },
+      "contrasts": {
+        "mean": {
+          "loss": 0.6237777777777778,
+          "nightVsDay": 0.32706060606060605,
+          "nightShare": 0.7877059231220345,
+          "relativeLoss": 0.8379104477611939
+        },
+        "pooled": {
+          "loss": 0.6171452351227632,
+          "nightVsDay": 0.32468035645098803,
+          "nightShare": 0.7838753387533876,
+          "relativeLoss": 0.8331460674157304
+        }
+      }
+    },
+    {
+      "pop": "SCL",
+      "site": "SCL",
+      "year": 2019,
+      "sp": "S",
+      "long": true,
+      "corolla_mm": 44.1934,
+      "trait_n": 30,
+      "vis": {
+        "narrow": {
+          "moth": 46,
+          "total": 48,
+          "share": 0.9583333333333334
+        },
+        "wide": {
+          "moth": 16,
+          "total": 18,
+          "share": 0.8888888888888888
+        },
+        "pooled": {
+          "moth": 62,
+          "total": 66,
+          "share": 0.9393939393939394
+        }
+      },
+      "outcome": {
+        "day": {
+          "n": 10,
+          "mean": 0.14062284334023464,
+          "pooled": 0.13245033112582782
+        },
+        "night": {
+          "n": 10,
+          "mean": 0.28688931757897274,
+          "pooled": 0.25773195876288657
+        },
+        "open": {
+          "n": 10,
+          "mean": 0.33580944546337255,
+          "pooled": 0.37117903930131
+        }
+      },
+      "contrasts": {
+        "mean": {
+          "loss": 0.1951866021231379,
+          "nightVsDay": 0.1462664742387381,
+          "nightShare": 0.671067033419875,
+          "relativeLoss": 0.5812421441981962
+        },
+        "pooled": {
+          "loss": 0.2387287081754822,
+          "nightVsDay": 0.12528162763705875,
+          "nightShare": 0.6605424321959754,
+          "relativeLoss": 0.6431632255551226
+        }
+      }
+    },
+    {
+      "pop": "SIC",
+      "site": "SIC",
+      "year": 2019,
+      "sp": "S",
+      "long": false,
+      "corolla_mm": 29.92193333333334,
+      "trait_n": 30,
+      "vis": {
+        "narrow": {
+          "moth": 53,
+          "total": 81,
+          "share": 0.654320987654321
+        },
+        "wide": {
+          "moth": 49,
+          "total": 52,
+          "share": 0.9423076923076923
+        },
+        "pooled": {
+          "moth": 102,
+          "total": 133,
+          "share": 0.7669172932330827
+        }
+      },
+      "outcome": {
+        "day": {
+          "n": 10,
+          "mean": 0.38699134199134194,
+          "pooled": 0.36486486486486486
+        },
+        "night": {
+          "n": 10,
+          "mean": 0.335,
+          "pooled": 0.2807017543859649
+        },
+        "open": {
+          "n": 10,
+          "mean": 0.4820707070707071,
+          "pooled": 0.4166666666666667
+        }
+      },
+      "contrasts": {
+        "mean": {
+          "loss": 0.09507936507936515,
+          "nightVsDay": -0.05199134199134192,
+          "nightShare": 0.46399448375104935,
+          "relativeLoss": 0.19723116066751492
+        },
+        "pooled": {
+          "loss": 0.05180180180180183,
+          "nightVsDay": -0.08416311047889996,
+          "nightShare": 0.4348145427836944,
+          "relativeLoss": 0.12432432432432439
+        }
+      }
+    },
+    {
+      "pop": "SILB12",
+      "site": "SILB",
+      "year": 2012,
+      "sp": "S",
+      "long": true,
+      "corolla_mm": 51.92559999999999,
+      "trait_n": 30,
+      "vis": {
+        "narrow": {
+          "moth": 37,
+          "total": 37,
+          "share": 1
+        },
+        "pooled": {
+          "moth": 37,
+          "total": 37,
+          "share": 1
+        }
+      },
+      "outcome": {
+        "day": {
+          "n": 19,
+          "mean": 0.16416040100250626,
+          "pooled": 0.11494252873563218
+        },
+        "night": {
+          "n": 19,
+          "mean": 0.15275689223057642,
+          "pooled": 0.13636363636363635
+        },
+        "open": {
+          "n": 11,
+          "mean": 0.44101731601731603,
+          "pooled": 0.45161290322580644
+        }
+      },
+      "contrasts": {
+        "mean": {
+          "loss": 0.2768569150148098,
+          "nightVsDay": -0.011403508771929832,
+          "nightShare": 0.48200869909054955,
+          "relativeLoss": 0.6277688085243786
+        },
+        "pooled": {
+          "loss": 0.33667037449017423,
+          "nightVsDay": 0.02142110762800417,
+          "nightShare": 0.5426195426195427,
+          "relativeLoss": 0.7454844006568144
+        }
+      }
+    },
+    {
+      "pop": "SILB13",
+      "site": "SILB",
+      "year": 2013,
+      "sp": "S",
+      "long": true,
+      "corolla_mm": 51.92559999999999,
+      "trait_n": 30,
+      "vis": {
+        "narrow": {
+          "moth": 0,
+          "total": 3,
+          "share": 0
+        },
+        "pooled": {
+          "moth": 0,
+          "total": 3,
+          "share": 0
+        }
+      },
+      "outcome": {
+        "day": {
+          "n": 13,
+          "mean": 0.10545454545454547,
+          "pooled": 0.03587443946188341
+        },
+        "night": {
+          "n": 14,
+          "mean": 0.016948933419521656,
+          "pooled": 0.01773049645390071
+        },
+        "open": {
+          "n": 15,
+          "mean": 0.1403341307814992,
+          "pooled": 0.15555555555555556
+        }
+      },
+      "contrasts": {
+        "mean": {
+          "loss": 0.03487958532695373,
+          "nightVsDay": -0.08850561203502381,
+          "nightShare": 0.13846774270982362,
+          "relativeLoss": 0.24854670159507658
+        },
+        "pooled": {
+          "loss": 0.11968111609367216,
+          "nightVsDay": -0.018143943007982697,
+          "nightShare": 0.3307623850489469,
+          "relativeLoss": 0.769378603459321
+        }
+      }
+    },
+    {
+      "pop": "SMP",
+      "site": "SMP",
+      "year": 2019,
+      "sp": "S",
+      "long": false,
+      "corolla_mm": 30.818049999999992,
+      "trait_n": 30,
+      "vis": {
+        "narrow": {
+          "moth": 1,
+          "total": 1,
+          "share": 1
+        },
+        "wide": {
+          "moth": 0,
+          "total": 105,
+          "share": 0
+        },
+        "pooled": {
+          "moth": 1,
+          "total": 106,
+          "share": 0.009433962264150943
+        }
+      },
+      "outcome": {
+        "day": {
+          "n": 10,
+          "mean": 0.2857514229065953,
+          "pooled": 0.2914285714285714
+        },
+        "night": {
+          "n": 10,
+          "mean": 0.09564050211736237,
+          "pooled": 0.08108108108108109
+        },
+        "open": {
+          "n": 10,
+          "mean": 0.15485805860805862,
+          "pooled": 0.20304568527918782
+        }
+      },
+      "contrasts": {
+        "mean": {
+          "loss": -0.13089336429853665,
+          "nightVsDay": -0.19011092078923292,
+          "nightShare": 0.25076698231446454,
+          "relativeLoss": -0.4580672353863389
+        },
+        "pooled": {
+          "loss": -0.08838288614938361,
+          "nightVsDay": -0.21034749034749034,
+          "nightShare": 0.21766169154228857,
+          "relativeLoss": -0.3032746093361202
+        }
+      }
+    },
+    {
+      "pop": "SNRM",
+      "site": "SNRM",
+      "year": 2019,
+      "sp": "S",
+      "long": true,
+      "corolla_mm": 49.680933333333336,
+      "trait_n": 30,
+      "vis": {
+        "narrow": {
+          "moth": 0,
+          "total": 228,
+          "share": 0
+        },
+        "wide": {
+          "moth": 0,
+          "total": 21,
+          "share": 0
+        },
+        "pooled": {
+          "moth": 0,
+          "total": 249,
+          "share": 0
+        }
+      },
+      "outcome": {
+        "day": {
+          "n": 9,
+          "mean": 0.30068077204300114,
+          "pooled": 0.291044776119403
+        },
+        "night": {
+          "n": 10,
+          "mean": 0.20766386391386393,
+          "pooled": 0.1652892561983471
+        },
+        "open": {
+          "n": 10,
+          "mean": 0.35179824561403505,
+          "pooled": 0.30128205128205127
+        }
+      },
+      "contrasts": {
+        "mean": {
+          "loss": 0.05111747357103391,
+          "nightVsDay": -0.09301690812913721,
+          "nightShare": 0.40850999346727634,
+          "relativeLoss": 0.14530337830938453
+        },
+        "pooled": {
+          "loss": 0.010237275162648274,
+          "nightVsDay": -0.12575551992105588,
+          "nightShare": 0.36221110960940667,
+          "relativeLoss": 0.03397904096538576
+        }
+      }
+    }
+  ],
+  "tests": [
+    {
+      "scenario": "narrow_2019",
+      "method": "narrow",
+      "n": 7,
+      "w": "mean",
+      "response": "loss",
+      "rho": 0.2993924754260479,
+      "exact": {
+        "rho": 0.2993924754260479,
+        "assignments": 5040,
+        "nominal_p": 0.49523809523809526
+      },
+      "loo": [
+        0.030358837035945812,
+        0.9411239481143202
+      ]
+    },
+    {
+      "scenario": "narrow_2019",
+      "method": "narrow",
+      "n": 7,
+      "w": "mean",
+      "response": "nightVsDay",
+      "rho": 0.46780074285319984,
+      "exact": {
+        "rho": 0.46780074285319984,
+        "assignments": 5040,
+        "nominal_p": 0.28095238095238095
+      },
+      "loo": [
+        0.26482044885142486,
+        0.9411239481143202
+      ]
+    },
+    {
+      "scenario": "narrow_2019",
+      "method": "narrow",
+      "n": 7,
+      "w": "mean",
+      "response": "relativeLoss",
+      "rho": 0.2993924754260479,
+      "exact": {
+        "rho": 0.2993924754260479,
+        "assignments": 5040,
+        "nominal_p": 0.49523809523809526
+      },
+      "loo": [
+        0.030358837035945812,
+        0.9411239481143202
+      ]
+    },
+    {
+      "scenario": "narrow_2019",
+      "method": "narrow",
+      "n": 7,
+      "w": "pooled",
+      "response": "loss",
+      "rho": 0.46780074285319984,
+      "exact": {
+        "rho": 0.46780074285319984,
+        "assignments": 5040,
+        "nominal_p": 0.28095238095238095
+      },
+      "loo": [
+        0.26482044885142486,
+        0.9411239481143202
+      ]
+    },
+    {
+      "scenario": "narrow_2019",
+      "method": "narrow",
+      "n": 7,
+      "w": "pooled",
+      "response": "nightVsDay",
+      "rho": 0.46780074285319984,
+      "exact": {
+        "rho": 0.46780074285319984,
+        "assignments": 5040,
+        "nominal_p": 0.28095238095238095
+      },
+      "loo": [
+        0.26482044885142486,
+        0.9411239481143202
+      ]
+    },
+    {
+      "scenario": "narrow_2019",
+      "method": "narrow",
+      "n": 7,
+      "w": "pooled",
+      "response": "relativeLoss",
+      "rho": 0.2993924754260479,
+      "exact": {
+        "rho": 0.2993924754260479,
+        "assignments": 5040,
+        "nominal_p": 0.49523809523809526
+      },
+      "loo": [
+        0.030358837035945812,
+        0.9411239481143202
+      ]
+    },
+    {
+      "scenario": "wide_2019",
+      "method": "wide",
+      "n": 7,
+      "w": "mean",
+      "response": "loss",
+      "rho": 0.7783117824941562,
+      "exact": {
+        "rho": 0.7783117824941562,
+        "assignments": 5040,
+        "nominal_p": 0.05714285714285714
+      },
+      "loo": [
+        0.6375355777548621,
+        0.8804062740424285
+      ]
+    },
+    {
+      "scenario": "wide_2019",
+      "method": "wide",
+      "n": 7,
+      "w": "mean",
+      "response": "nightVsDay",
+      "rho": 0.7041868508280461,
+      "exact": {
+        "rho": 0.7041868508280461,
+        "assignments": 5040,
+        "nominal_p": 0.10476190476190476
+      },
+      "loo": [
+        0.5161002296110788,
+        0.8804062740424285
+      ]
+    },
+    {
+      "scenario": "wide_2019",
+      "method": "wide",
+      "n": 7,
+      "w": "mean",
+      "response": "relativeLoss",
+      "rho": 0.7783117824941562,
+      "exact": {
+        "rho": 0.7783117824941562,
+        "assignments": 5040,
+        "nominal_p": 0.05714285714285714
+      },
+      "loo": [
+        0.6375355777548621,
+        0.8804062740424285
+      ]
+    },
+    {
+      "scenario": "wide_2019",
+      "method": "wide",
+      "n": 7,
+      "w": "pooled",
+      "response": "loss",
+      "rho": 0.7041868508280461,
+      "exact": {
+        "rho": 0.7041868508280461,
+        "assignments": 5040,
+        "nominal_p": 0.10476190476190476
+      },
+      "loo": [
+        0.5161002296110788,
+        0.8804062740424285
+      ]
+    },
+    {
+      "scenario": "wide_2019",
+      "method": "wide",
+      "n": 7,
+      "w": "pooled",
+      "response": "nightVsDay",
+      "rho": 0.7041868508280461,
+      "exact": {
+        "rho": 0.7041868508280461,
+        "assignments": 5040,
+        "nominal_p": 0.10476190476190476
+      },
+      "loo": [
+        0.5161002296110788,
+        0.8804062740424285
+      ]
+    },
+    {
+      "scenario": "wide_2019",
+      "method": "wide",
+      "n": 7,
+      "w": "pooled",
+      "response": "relativeLoss",
+      "rho": 0.7783117824941562,
+      "exact": {
+        "rho": 0.7783117824941562,
+        "assignments": 5040,
+        "nominal_p": 0.05714285714285714
+      },
+      "loo": [
+        0.6375355777548621,
+        0.8804062740424285
+      ]
+    },
+    {
+      "scenario": "pooled_2019",
+      "method": "pooled",
+      "n": 7,
+      "w": "mean",
+      "response": "loss",
+      "rho": 0.702731220902536,
+      "exact": {
+        "rho": 0.702731220902536,
+        "assignments": 5040,
+        "nominal_p": 0.08968253968253968
+      },
+      "loo": [
+        0.5217939320872036,
+        0.8285714285714286
+      ]
+    },
+    {
+      "scenario": "pooled_2019",
+      "method": "pooled",
+      "n": 7,
+      "w": "mean",
+      "response": "nightVsDay",
+      "rho": 0.6666937223947136,
+      "exact": {
+        "rho": 0.6666937223947136,
+        "assignments": 5040,
+        "nominal_p": 0.11984126984126985
+      },
+      "loo": [
+        0.46381682852195877,
+        0.8116794499134278
+      ]
+    },
+    {
+      "scenario": "pooled_2019",
+      "method": "pooled",
+      "n": 7,
+      "w": "mean",
+      "response": "relativeLoss",
+      "rho": 0.702731220902536,
+      "exact": {
+        "rho": 0.702731220902536,
+        "assignments": 5040,
+        "nominal_p": 0.08968253968253968
+      },
+      "loo": [
+        0.5217939320872036,
+        0.8285714285714286
+      ]
+    },
+    {
+      "scenario": "pooled_2019",
+      "method": "pooled",
+      "n": 7,
+      "w": "pooled",
+      "response": "loss",
+      "rho": 0.6666937223947136,
+      "exact": {
+        "rho": 0.6666937223947136,
+        "assignments": 5040,
+        "nominal_p": 0.11984126984126985
+      },
+      "loo": [
+        0.46381682852195877,
+        0.8116794499134278
+      ]
+    },
+    {
+      "scenario": "pooled_2019",
+      "method": "pooled",
+      "n": 7,
+      "w": "pooled",
+      "response": "nightVsDay",
+      "rho": 0.6666937223947136,
+      "exact": {
+        "rho": 0.6666937223947136,
+        "assignments": 5040,
+        "nominal_p": 0.11984126984126985
+      },
+      "loo": [
+        0.46381682852195877,
+        0.8116794499134278
+      ]
+    },
+    {
+      "scenario": "pooled_2019",
+      "method": "pooled",
+      "n": 7,
+      "w": "pooled",
+      "response": "relativeLoss",
+      "rho": 0.702731220902536,
+      "exact": {
+        "rho": 0.702731220902536,
+        "assignments": 5040,
+        "nominal_p": 0.08968253968253968
+      },
+      "loo": [
+        0.5217939320872036,
+        0.8285714285714286
+      ]
+    },
+    {
+      "scenario": "wide_2019_same_species",
+      "method": "wide",
+      "n": 5,
+      "w": "mean",
+      "response": "loss",
+      "rho": 0.872081599272381,
+      "exact": {
+        "rho": 0.872081599272381,
+        "assignments": 120,
+        "nominal_p": 0.1
+      },
+      "loo": [
+        0.7378647873726218,
+        0.9486832980505138
+      ]
+    },
+    {
+      "scenario": "wide_2019_same_species",
+      "method": "wide",
+      "n": 5,
+      "w": "mean",
+      "response": "nightVsDay",
+      "rho": 0.872081599272381,
+      "exact": {
+        "rho": 0.872081599272381,
+        "assignments": 120,
+        "nominal_p": 0.1
+      },
+      "loo": [
+        0.7378647873726218,
+        0.9486832980505138
+      ]
+    },
+    {
+      "scenario": "wide_2019_same_species",
+      "method": "wide",
+      "n": 5,
+      "w": "mean",
+      "response": "relativeLoss",
+      "rho": 0.872081599272381,
+      "exact": {
+        "rho": 0.872081599272381,
+        "assignments": 120,
+        "nominal_p": 0.1
+      },
+      "loo": [
+        0.7378647873726218,
+        0.9486832980505138
+      ]
+    },
+    {
+      "scenario": "wide_2019_same_species",
+      "method": "wide",
+      "n": 5,
+      "w": "pooled",
+      "response": "loss",
+      "rho": 0.872081599272381,
+      "exact": {
+        "rho": 0.872081599272381,
+        "assignments": 120,
+        "nominal_p": 0.1
+      },
+      "loo": [
+        0.7378647873726218,
+        0.9486832980505138
+      ]
+    },
+    {
+      "scenario": "wide_2019_same_species",
+      "method": "wide",
+      "n": 5,
+      "w": "pooled",
+      "response": "nightVsDay",
+      "rho": 0.872081599272381,
+      "exact": {
+        "rho": 0.872081599272381,
+        "assignments": 120,
+        "nominal_p": 0.1
+      },
+      "loo": [
+        0.7378647873726218,
+        0.9486832980505138
+      ]
+    },
+    {
+      "scenario": "wide_2019_same_species",
+      "method": "wide",
+      "n": 5,
+      "w": "pooled",
+      "response": "relativeLoss",
+      "rho": 0.872081599272381,
+      "exact": {
+        "rho": 0.872081599272381,
+        "assignments": 120,
+        "nominal_p": 0.1
+      },
+      "loo": [
+        0.7378647873726218,
+        0.9486832980505138
+      ]
+    },
+    {
+      "scenario": "narrow_2019_same_species",
+      "method": "narrow",
+      "n": 5,
+      "w": "mean",
+      "response": "loss",
+      "rho": 0.20519567041703082,
+      "exact": {
+        "rho": 0.20519567041703082,
+        "assignments": 120,
+        "nominal_p": 0.7333333333333333
+      },
+      "loo": [
+        -0.2,
+        1
+      ]
+    },
+    {
+      "scenario": "narrow_2019_same_species",
+      "method": "narrow",
+      "n": 5,
+      "w": "mean",
+      "response": "nightVsDay",
+      "rho": 0.20519567041703082,
+      "exact": {
+        "rho": 0.20519567041703082,
+        "assignments": 120,
+        "nominal_p": 0.7333333333333333
+      },
+      "loo": [
+        -0.2,
+        1
+      ]
+    },
+    {
+      "scenario": "narrow_2019_same_species",
+      "method": "narrow",
+      "n": 5,
+      "w": "mean",
+      "response": "relativeLoss",
+      "rho": 0.20519567041703082,
+      "exact": {
+        "rho": 0.20519567041703082,
+        "assignments": 120,
+        "nominal_p": 0.7333333333333333
+      },
+      "loo": [
+        -0.2,
+        1
+      ]
+    },
+    {
+      "scenario": "narrow_2019_same_species",
+      "method": "narrow",
+      "n": 5,
+      "w": "pooled",
+      "response": "loss",
+      "rho": 0.20519567041703082,
+      "exact": {
+        "rho": 0.20519567041703082,
+        "assignments": 120,
+        "nominal_p": 0.7333333333333333
+      },
+      "loo": [
+        -0.2,
+        1
+      ]
+    },
+    {
+      "scenario": "narrow_2019_same_species",
+      "method": "narrow",
+      "n": 5,
+      "w": "pooled",
+      "response": "nightVsDay",
+      "rho": 0.20519567041703082,
+      "exact": {
+        "rho": 0.20519567041703082,
+        "assignments": 120,
+        "nominal_p": 0.7333333333333333
+      },
+      "loo": [
+        -0.2,
+        1
+      ]
+    },
+    {
+      "scenario": "narrow_2019_same_species",
+      "method": "narrow",
+      "n": 5,
+      "w": "pooled",
+      "response": "relativeLoss",
+      "rho": 0.20519567041703082,
+      "exact": {
+        "rho": 0.20519567041703082,
+        "assignments": 120,
+        "nominal_p": 0.7333333333333333
+      },
+      "loo": [
+        -0.2,
+        1
+      ]
+    },
+    {
+      "scenario": "narrow_all_no2013",
+      "method": "narrow",
+      "n": 9,
+      "w": "mean",
+      "response": "loss",
+      "rho": 0.37953605763829484,
+      "exact": null,
+      "loo": [
+        0.2753443958769674,
+        0.8224729320348958
+      ]
+    },
+    {
+      "scenario": "narrow_all_no2013",
+      "method": "narrow",
+      "n": 9,
+      "w": "mean",
+      "response": "nightVsDay",
+      "rho": 0.5002975305232068,
+      "exact": null,
+      "loo": [
+        0.3314443158946595,
+        0.8470243628419076
+      ]
+    },
+    {
+      "scenario": "narrow_all_no2013",
+      "method": "narrow",
+      "n": 9,
+      "w": "mean",
+      "response": "relativeLoss",
+      "rho": 0.4312909745889714,
+      "exact": null,
+      "loo": [
+        0.2946171696841418,
+        0.8838515090524254
+      ]
+    },
+    {
+      "scenario": "narrow_all_no2013",
+      "method": "narrow",
+      "n": 9,
+      "w": "pooled",
+      "response": "loss",
+      "rho": 0.48304589153964794,
+      "exact": null,
+      "loo": [
+        0.30689288508764767,
+        0.8224729320348958
+      ]
+    },
+    {
+      "scenario": "narrow_all_no2013",
+      "method": "narrow",
+      "n": 9,
+      "w": "pooled",
+      "response": "nightVsDay",
+      "rho": 0.5002975305232068,
+      "exact": null,
+      "loo": [
+        0.3314443158946595,
+        0.8470243628419076
+      ]
+    },
+    {
+      "scenario": "narrow_all_no2013",
+      "method": "narrow",
+      "n": 9,
+      "w": "pooled",
+      "response": "relativeLoss",
+      "rho": 0.4312909745889714,
+      "exact": null,
+      "loo": [
+        0.2946171696841418,
+        0.8838515090524254
+      ]
+    },
+    {
+      "scenario": "narrow_all_no2012SILB",
+      "method": "narrow",
+      "n": 9,
+      "w": "mean",
+      "response": "loss",
+      "rho": 0.3410049906815511,
+      "exact": null,
+      "loo": [
+        0.2029385157727364,
+        0.8624886920341297
+      ]
+    },
+    {
+      "scenario": "narrow_all_no2012SILB",
+      "method": "narrow",
+      "n": 9,
+      "w": "mean",
+      "response": "nightVsDay",
+      "rho": 0.4896481917478683,
+      "exact": null,
+      "loo": [
+        0.3424587453664927,
+        0.9132233209773137
+      ]
+    },
+    {
+      "scenario": "narrow_all_no2012SILB",
+      "method": "narrow",
+      "n": 9,
+      "w": "mean",
+      "response": "relativeLoss",
+      "rho": 0.3410049906815511,
+      "exact": null,
+      "loo": [
+        0.13952022959375626,
+        0.8498050347983337
+      ]
+    },
+    {
+      "scenario": "narrow_all_no2012SILB",
+      "method": "narrow",
+      "n": 9,
+      "w": "pooled",
+      "response": "loss",
+      "rho": 0.40221101465003467,
+      "exact": null,
+      "loo": [
+        0.24551430807011815,
+        0.7990704058551495
+      ]
+    },
+    {
+      "scenario": "narrow_all_no2012SILB",
+      "method": "narrow",
+      "n": 9,
+      "w": "pooled",
+      "response": "nightVsDay",
+      "rho": 0.4459296031989515,
+      "exact": null,
+      "loo": [
+        0.2790404591875125,
+        0.8498050347983337
+      ]
+    },
+    {
+      "scenario": "narrow_all_no2012SILB",
+      "method": "narrow",
+      "n": 9,
+      "w": "pooled",
+      "response": "relativeLoss",
+      "rho": 0.2623115312935009,
+      "exact": null,
+      "loo": [
+        0.02536731447159205,
+        0.7356521196761694
+      ]
+    }
+  ],
+  "scope": "Functional-group share (hawkmoth plus otherN), not timestamped nocturnal visits. Narrow/wide are simultaneous different observation scopes, not independent. Pooled counts reflect different spatial efforts; sensitivity only. 2019 seven sites, five C. sessiliflora; older site-year cases observational and different designs. Spearman nominal permutation under site exchangeability, not causal or multiplicity-adjusted. No water origin, predator or ALAN manipulation."
+}
