@@ -93,6 +93,8 @@ def roster(db):
     # Exact binomial join, ambiguous source labels withheld.
     f=f.loc[~f.species.duplicated(False)].rename(columns={'indicator':'f'})
     assert f.f.between(1,12).all()
+    assert len(f)>1800
+    assert db.sql('SELECT count(*) FROM obs').fetchall()[0][0]>0
     db.register('traits',f)
     db.execute("""CREATE TABLE detections AS SELECT DISTINCT lat,lon,basis,y,m,d,species FROM obs;
     CREATE TABLE days AS SELECT lat,lon,basis,y,m,d,count(*) richness FROM detections GROUP BY ALL HAVING count(*)>=5;
@@ -108,8 +110,8 @@ def roster(db):
     CREATE TABLE initial AS SELECT DISTINCT h.lat,h.lon,h.basis,h.species,t.f FROM hit h JOIN traits t USING(species)
       SEMI JOIN eligible USING(lat,lon,basis) WHERE y<=2004;
     """)
-    audit={k:db.sql('SELECT count(*) FROM '+k).fetchone()[0] for k in ['obs','detections','days','years','eligible','initial']}
-    audit['trait_species_joined']=db.sql('SELECT count(DISTINCT species) FROM initial').fetchone()[0]
+    audit={k:db.sql('SELECT count(*) FROM '+k).fetchall()[0][0] for k in ['obs','detections','days','years','eligible','initial']}
+    audit['trait_species_joined']=db.sql('SELECT count(DISTINCT species) FROM initial').fetchall()[0][0]
     print('FLORABANK_SUPPORT='+json.dumps(audit),flush=True)
     return audit
 def lights(pts):
