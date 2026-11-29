@@ -1,0 +1,1058 @@
+{
+  "source_blobs": {
+    "macro": "72ee46c92794d4bb70069b043e0afd3f349c09d4",
+    "pen": "dafff18b16c52e4078efd4266793ef25532fbc45",
+    "surv": "fb5a61bb22eeca234fddb31899a45b65ad4b1e97",
+    "lizard": "c9309dc248febbfa0502561c5038e06d73457f3b",
+    "cross": "8f259b86bfc50593b320369017b5b720f585c246",
+    "moist": "ecc8d922731b4ae48f2def50a160579bb02ddfe2",
+    "xiao": "8a76b03a9645dca940c10642d37ab5b94887b695"
+  },
+  "penryn_traits": [
+    {
+      "species": "Achillea millefolium",
+      "F": null,
+      "macro_status": "False",
+      "source": "",
+      "macro_matches": 1,
+      "conflict": false
+    },
+    {
+      "species": "Agrostis tenuis",
+      "F": null,
+      "macro_status": null,
+      "source": "",
+      "macro_matches": 0,
+      "conflict": false
+    },
+    {
+      "species": "Anthoxanthum odoratum",
+      "F": 7,
+      "macro_status": "False",
+      "source": "frozen_macro",
+      "macro_matches": 1,
+      "conflict": false
+    },
+    {
+      "species": "Centaurea nigra",
+      "F": null,
+      "macro_status": "False",
+      "source": "",
+      "macro_matches": 1,
+      "conflict": false
+    },
+    {
+      "species": "Dactylis glomerata",
+      "F": null,
+      "macro_status": "False",
+      "source": "",
+      "macro_matches": 1,
+      "conflict": false
+    },
+    {
+      "species": "Festuca ovina",
+      "F": null,
+      "macro_status": "False",
+      "source": "",
+      "macro_matches": 1,
+      "conflict": false
+    },
+    {
+      "species": "Holcus lanatus",
+      "F": null,
+      "macro_status": "False",
+      "source": "",
+      "macro_matches": 1,
+      "conflict": false
+    },
+    {
+      "species": "Hypochaeris radicata",
+      "F": null,
+      "macro_status": "False",
+      "source": "",
+      "macro_matches": 1,
+      "conflict": false
+    },
+    {
+      "species": "Lotus corniculatus",
+      "F": null,
+      "macro_status": "False",
+      "source": "",
+      "macro_matches": 1,
+      "conflict": false
+    },
+    {
+      "species": "Lotus pedunculatus",
+      "F": 7.9,
+      "macro_status": "False",
+      "source": "frozen_macro+existing_exact_EIV",
+      "macro_matches": 1,
+      "conflict": false
+    },
+    {
+      "species": "Plantago lanceolata",
+      "F": 4.5,
+      "macro_status": "False",
+      "source": "frozen_macro",
+      "macro_matches": 1,
+      "conflict": false
+    },
+    {
+      "species": "Prunella vulgaris",
+      "F": 5.6,
+      "macro_status": "False",
+      "source": "frozen_macro",
+      "macro_matches": 1,
+      "conflict": false
+    },
+    {
+      "species": "Trifolium pratense",
+      "F": null,
+      "macro_status": "False",
+      "source": "",
+      "macro_matches": 1,
+      "conflict": false
+    }
+  ],
+  "lizard_traits": [
+    {
+      "species": "Anthoxanthum odoratum",
+      "F": 7,
+      "macro_status": "False",
+      "source": "frozen_macro",
+      "macro_matches": 1,
+      "conflict": false,
+      "material": "Anthoxanthum"
+    },
+    {
+      "species": "Agrostis tenuis",
+      "F": null,
+      "macro_status": null,
+      "source": "",
+      "macro_matches": 0,
+      "conflict": false,
+      "material": "Agrostis"
+    },
+    {
+      "species": "Holcus lanatus",
+      "F": null,
+      "macro_status": "False",
+      "source": "",
+      "macro_matches": 1,
+      "conflict": false,
+      "material": "Holcus"
+    },
+    {
+      "species": "Cirsium palustre",
+      "F": 8.1,
+      "macro_status": "False",
+      "source": "frozen_macro+existing_exact_EIV",
+      "macro_matches": 1,
+      "conflict": false,
+      "material": "Cirsium"
+    },
+    {
+      "species": "Lotus pedunculatus",
+      "F": 7.9,
+      "macro_status": "False",
+      "source": "frozen_macro+existing_exact_EIV",
+      "macro_matches": 1,
+      "conflict": false,
+      "material": "Lotus"
+    },
+    {
+      "species": "Trifolium repens",
+      "F": null,
+      "macro_status": "False",
+      "source": "",
+      "macro_matches": 1,
+      "conflict": false,
+      "material": "Trifolium repens"
+    },
+    {
+      "species": "Ranunculus acris",
+      "F": null,
+      "macro_status": "False",
+      "source": "",
+      "macro_matches": 1,
+      "conflict": false,
+      "material": "Ranunculus"
+    },
+    {
+      "species": "Leontodon hispidus",
+      "F": 4.5,
+      "macro_status": "False",
+      "source": "existing_exact_EIV",
+      "macro_matches": 1,
+      "conflict": false,
+      "material": "Leontodon"
+    }
+  ],
+  "xiao_traits": [
+    {
+      "species": "Chenopodium acuminatum",
+      "F": null,
+      "macro_status": null,
+      "source": "",
+      "macro_matches": 0,
+      "conflict": false
+    },
+    {
+      "species": "Artemisia annua",
+      "F": 4.1,
+      "macro_status": "False",
+      "source": "frozen_macro",
+      "macro_matches": 1,
+      "conflict": false
+    },
+    {
+      "species": "Cenchrus spinifex",
+      "F": null,
+      "macro_status": null,
+      "source": "",
+      "macro_matches": 0,
+      "conflict": false
+    },
+    {
+      "species": "Amaranthus retroflexus",
+      "F": 4.6,
+      "macro_status": "False",
+      "source": "frozen_macro",
+      "macro_matches": 1,
+      "conflict": false
+    },
+    {
+      "species": "Solanum septemlobum",
+      "F": null,
+      "macro_status": null,
+      "source": "",
+      "macro_matches": 0,
+      "conflict": false
+    },
+    {
+      "species": "Hordeum brevisubulatum",
+      "F": null,
+      "macro_status": null,
+      "source": "",
+      "macro_matches": 0,
+      "conflict": false
+    },
+    {
+      "species": "Datura stramonium",
+      "F": null,
+      "macro_status": "False",
+      "source": "",
+      "macro_matches": 1,
+      "conflict": false
+    },
+    {
+      "species": "Leymus chinensis",
+      "F": null,
+      "macro_status": null,
+      "source": "",
+      "macro_matches": 0,
+      "conflict": false
+    },
+    {
+      "species": "Bidens maximowicziana",
+      "F": null,
+      "macro_status": null,
+      "source": "",
+      "macro_matches": 0,
+      "conflict": false
+    },
+    {
+      "species": "Ambrosia artemisiifolia",
+      "F": 4,
+      "macro_status": "False",
+      "source": "frozen_macro",
+      "macro_matches": 1,
+      "conflict": false
+    },
+    {
+      "species": "Bidens pilosa",
+      "F": null,
+      "macro_status": "False",
+      "source": "",
+      "macro_matches": 1,
+      "conflict": false
+    },
+    {
+      "species": "Lolium perenne",
+      "F": null,
+      "macro_status": "False",
+      "source": "",
+      "macro_matches": 1,
+      "conflict": false
+    }
+  ],
+  "penryn": [
+    {
+      "t": "T1",
+      "l": "L2",
+      "conditional_species": [
+        {
+          "s": "Anthoxanthum odoratum",
+          "F": 7,
+          "n_lit": 6,
+          "n_dark": 6,
+          "rr": 1.0714697614070494,
+          "source_conflict": false
+        },
+        {
+          "s": "Lotus pedunculatus",
+          "F": 7.9,
+          "n_lit": 6,
+          "n_dark": 6,
+          "rr": 0.8092900619898459,
+          "source_conflict": false
+        },
+        {
+          "s": "Plantago lanceolata",
+          "F": 4.5,
+          "n_lit": 5,
+          "n_dark": 6,
+          "rr": 1.1632432432432431,
+          "source_conflict": false
+        },
+        {
+          "s": "Prunella vulgaris",
+          "F": 5.6,
+          "n_lit": 0,
+          "n_dark": 5,
+          "rr": null,
+          "source_conflict": true
+        }
+      ],
+      "all_scored_common_plot_counts": [
+        0,
+        5
+      ],
+      "all_scored_common": null,
+      "complete_arm_species": [
+        "Anthoxanthum odoratum",
+        "Lotus pedunculatus"
+      ],
+      "complete_arm_fit": {
+        "species": [
+          "Anthoxanthum odoratum",
+          "Lotus pedunculatus"
+        ],
+        "n_lit": 6,
+        "n_dark": 6,
+        "beta": -0.3118102189380757,
+        "rr_per_F": 0.7321204576427177,
+        "reference_interval": [
+          0.10919200530117772,
+          4.90878762616883
+        ],
+        "species_rr": [
+          [
+            "Anthoxanthum odoratum",
+            1.0714697614070494
+          ],
+          [
+            "Lotus pedunculatus",
+            0.8092900619898459
+          ]
+        ]
+      }
+    },
+    {
+      "t": "T1",
+      "l": "L3",
+      "conditional_species": [
+        {
+          "s": "Anthoxanthum odoratum",
+          "F": 7,
+          "n_lit": 6,
+          "n_dark": 6,
+          "rr": 1.6698262812657678,
+          "source_conflict": false
+        },
+        {
+          "s": "Lotus pedunculatus",
+          "F": 7.9,
+          "n_lit": 6,
+          "n_dark": 6,
+          "rr": 0.5803483773246192,
+          "source_conflict": false
+        },
+        {
+          "s": "Plantago lanceolata",
+          "F": 4.5,
+          "n_lit": 6,
+          "n_dark": 6,
+          "rr": 2.3465465465465463,
+          "source_conflict": false
+        },
+        {
+          "s": "Prunella vulgaris",
+          "F": 5.6,
+          "n_lit": 3,
+          "n_dark": 5,
+          "rr": 0.28755868544600943,
+          "source_conflict": false
+        }
+      ],
+      "all_scored_common_plot_counts": [
+        3,
+        5
+      ],
+      "all_scored_common": {
+        "species": [
+          "Anthoxanthum odoratum",
+          "Lotus pedunculatus",
+          "Plantago lanceolata",
+          "Prunella vulgaris"
+        ],
+        "n_lit": 3,
+        "n_dark": 5,
+        "beta": -0.30683341728124774,
+        "rr_per_F": 0.7357731577920503,
+        "reference_interval": [
+          0.21805340112600782,
+          2.4827044060388
+        ],
+        "species_rr": [
+          [
+            "Anthoxanthum odoratum",
+            1.8404686966743773
+          ],
+          [
+            "Lotus pedunculatus",
+            0.46291821989046894
+          ],
+          [
+            "Plantago lanceolata",
+            3.271252796420581
+          ],
+          [
+            "Prunella vulgaris",
+            0.28755868544600943
+          ]
+        ]
+      },
+      "complete_arm_species": [
+        "Anthoxanthum odoratum",
+        "Lotus pedunculatus",
+        "Plantago lanceolata"
+      ],
+      "complete_arm_fit": {
+        "species": [
+          "Anthoxanthum odoratum",
+          "Lotus pedunculatus",
+          "Plantago lanceolata"
+        ],
+        "n_lit": 6,
+        "n_dark": 6,
+        "beta": -0.35186719454471316,
+        "rr_per_F": 0.7033735276153861,
+        "reference_interval": [
+          0.409533438082131,
+          1.20804377212025
+        ],
+        "species_rr": [
+          [
+            "Anthoxanthum odoratum",
+            1.6698262812657678
+          ],
+          [
+            "Lotus pedunculatus",
+            0.5803483773246192
+          ],
+          [
+            "Plantago lanceolata",
+            2.3465465465465463
+          ]
+        ]
+      }
+    },
+    {
+      "t": "T2",
+      "l": "L2",
+      "conditional_species": [
+        {
+          "s": "Anthoxanthum odoratum",
+          "F": 7,
+          "n_lit": 6,
+          "n_dark": 6,
+          "rr": 1.0077467052394729,
+          "source_conflict": false
+        },
+        {
+          "s": "Lotus pedunculatus",
+          "F": 7.9,
+          "n_lit": 6,
+          "n_dark": 6,
+          "rr": 0.6384723618090452,
+          "source_conflict": false
+        },
+        {
+          "s": "Plantago lanceolata",
+          "F": 4.5,
+          "n_lit": 6,
+          "n_dark": 5,
+          "rr": 1.0166191832858498,
+          "source_conflict": false
+        },
+        {
+          "s": "Prunella vulgaris",
+          "F": 5.6,
+          "n_lit": 6,
+          "n_dark": 6,
+          "rr": 0.7919708029197079,
+          "source_conflict": false
+        }
+      ],
+      "all_scored_common_plot_counts": [
+        6,
+        5
+      ],
+      "all_scored_common": {
+        "species": [
+          "Anthoxanthum odoratum",
+          "Lotus pedunculatus",
+          "Plantago lanceolata",
+          "Prunella vulgaris"
+        ],
+        "n_lit": 6,
+        "n_dark": 5,
+        "beta": -0.06996664582689163,
+        "rr_per_F": 0.9324249196494728,
+        "reference_interval": [
+          0.6156910435070693,
+          1.4120982267843292
+        ],
+        "species_rr": [
+          [
+            "Anthoxanthum odoratum",
+            0.9589221263840461
+          ],
+          [
+            "Lotus pedunculatus",
+            0.669601072575953
+          ],
+          [
+            "Plantago lanceolata",
+            1.0166191832858498
+          ],
+          [
+            "Prunella vulgaris",
+            0.6823899371069182
+          ]
+        ]
+      },
+      "complete_arm_species": [
+        "Anthoxanthum odoratum",
+        "Lotus pedunculatus",
+        "Prunella vulgaris"
+      ],
+      "complete_arm_fit": {
+        "species": [
+          "Anthoxanthum odoratum",
+          "Lotus pedunculatus",
+          "Prunella vulgaris"
+        ],
+        "n_lit": 6,
+        "n_dark": 6,
+        "beta": -0.07058980614136902,
+        "rr_per_F": 0.9318440504494315,
+        "reference_interval": [
+          0.3815968195486893,
+          2.2755256068039866
+        ],
+        "species_rr": [
+          [
+            "Anthoxanthum odoratum",
+            1.0077467052394729
+          ],
+          [
+            "Lotus pedunculatus",
+            0.6384723618090452
+          ],
+          [
+            "Prunella vulgaris",
+            0.7919708029197079
+          ]
+        ]
+      }
+    },
+    {
+      "t": "T2",
+      "l": "L3",
+      "conditional_species": [
+        {
+          "s": "Anthoxanthum odoratum",
+          "F": 7,
+          "n_lit": 6,
+          "n_dark": 6,
+          "rr": 0.9346833815493409,
+          "source_conflict": false
+        },
+        {
+          "s": "Lotus pedunculatus",
+          "F": 7.9,
+          "n_lit": 6,
+          "n_dark": 6,
+          "rr": 0.7113366834170853,
+          "source_conflict": false
+        },
+        {
+          "s": "Plantago lanceolata",
+          "F": 4.5,
+          "n_lit": 6,
+          "n_dark": 5,
+          "rr": 0.6362773029439694,
+          "source_conflict": false
+        },
+        {
+          "s": "Prunella vulgaris",
+          "F": 5.6,
+          "n_lit": 4,
+          "n_dark": 6,
+          "rr": 0.4817518248175182,
+          "source_conflict": false
+        }
+      ],
+      "all_scored_common_plot_counts": [
+        4,
+        5
+      ],
+      "all_scored_common": {
+        "species": [
+          "Anthoxanthum odoratum",
+          "Lotus pedunculatus",
+          "Plantago lanceolata",
+          "Prunella vulgaris"
+        ],
+        "n_lit": 4,
+        "n_dark": 5,
+        "beta": 0.05932553363271799,
+        "rr_per_F": 1.0611206149701884,
+        "reference_interval": [
+          0.7000921731984148,
+          1.6083267355648538
+        ],
+        "species_rr": [
+          [
+            "Anthoxanthum odoratum",
+            0.6685630390897412
+          ],
+          [
+            "Lotus pedunculatus",
+            0.6866130378690142
+          ],
+          [
+            "Plantago lanceolata",
+            0.6505223171889838
+          ],
+          [
+            "Prunella vulgaris",
+            0.4150943396226415
+          ]
+        ]
+      },
+      "complete_arm_species": [
+        "Anthoxanthum odoratum",
+        "Lotus pedunculatus"
+      ],
+      "complete_arm_fit": {
+        "species": [
+          "Anthoxanthum odoratum",
+          "Lotus pedunculatus"
+        ],
+        "n_lit": 6,
+        "n_dark": 6,
+        "beta": -0.3034022109064386,
+        "rr_per_F": 0.73830208349335,
+        "reference_interval": [
+          0.2707470103167001,
+          2.013281571800239
+        ],
+        "species_rr": [
+          [
+            "Anthoxanthum odoratum",
+            0.9346833815493409
+          ],
+          [
+            "Lotus pedunculatus",
+            0.7113366834170853
+          ]
+        ]
+      }
+    },
+    {
+      "t": "T3",
+      "l": "L2",
+      "conditional_species": [
+        {
+          "s": "Anthoxanthum odoratum",
+          "F": 7,
+          "n_lit": 6,
+          "n_dark": 6,
+          "rr": 1.0136344449134655,
+          "source_conflict": false
+        },
+        {
+          "s": "Lotus pedunculatus",
+          "F": 7.9,
+          "n_lit": 6,
+          "n_dark": 6,
+          "rr": 0.8929865933010177,
+          "source_conflict": false
+        },
+        {
+          "s": "Plantago lanceolata",
+          "F": 4.5,
+          "n_lit": 6,
+          "n_dark": 6,
+          "rr": 1.8694772344013488,
+          "source_conflict": false
+        },
+        {
+          "s": "Prunella vulgaris",
+          "F": 5.6,
+          "n_lit": 3,
+          "n_dark": 6,
+          "rr": 0.4583941605839416,
+          "source_conflict": false
+        }
+      ],
+      "all_scored_common_plot_counts": [
+        3,
+        6
+      ],
+      "all_scored_common": {
+        "species": [
+          "Anthoxanthum odoratum",
+          "Lotus pedunculatus",
+          "Plantago lanceolata",
+          "Prunella vulgaris"
+        ],
+        "n_lit": 3,
+        "n_dark": 6,
+        "beta": -0.14716844589653344,
+        "rr_per_F": 0.8631485713351943,
+        "reference_interval": [
+          0.5876021650729114,
+          1.2679079494295975
+        ],
+        "species_rr": [
+          [
+            "Anthoxanthum odoratum",
+            1.0915154073448712
+          ],
+          [
+            "Lotus pedunculatus",
+            0.8596445259618323
+          ],
+          [
+            "Plantago lanceolata",
+            2.1254637436762223
+          ],
+          [
+            "Prunella vulgaris",
+            0.4583941605839416
+          ]
+        ]
+      },
+      "complete_arm_species": [
+        "Anthoxanthum odoratum",
+        "Lotus pedunculatus",
+        "Plantago lanceolata"
+      ],
+      "complete_arm_fit": {
+        "species": [
+          "Anthoxanthum odoratum",
+          "Lotus pedunculatus",
+          "Plantago lanceolata"
+        ],
+        "n_lit": 6,
+        "n_dark": 6,
+        "beta": -0.22322284485974375,
+        "rr_per_F": 0.7999365676784929,
+        "reference_interval": [
+          0.6091810028408849,
+          1.0504242734509341
+        ],
+        "species_rr": [
+          [
+            "Anthoxanthum odoratum",
+            1.0136344449134655
+          ],
+          [
+            "Lotus pedunculatus",
+            0.8929865933010177
+          ],
+          [
+            "Plantago lanceolata",
+            1.8694772344013488
+          ]
+        ]
+      }
+    },
+    {
+      "t": "T3",
+      "l": "L3",
+      "conditional_species": [
+        {
+          "s": "Anthoxanthum odoratum",
+          "F": 7,
+          "n_lit": 6,
+          "n_dark": 6,
+          "rr": 1.2507387083157449,
+          "source_conflict": false
+        },
+        {
+          "s": "Lotus pedunculatus",
+          "F": 7.9,
+          "n_lit": 6,
+          "n_dark": 6,
+          "rr": 0.6203764356522119,
+          "source_conflict": false
+        },
+        {
+          "s": "Plantago lanceolata",
+          "F": 4.5,
+          "n_lit": 6,
+          "n_dark": 6,
+          "rr": 1.454300168634064,
+          "source_conflict": false
+        },
+        {
+          "s": "Prunella vulgaris",
+          "F": 5.6,
+          "n_lit": 5,
+          "n_dark": 6,
+          "rr": 0.5570802919708029,
+          "source_conflict": false
+        }
+      ],
+      "all_scored_common_plot_counts": [
+        5,
+        6
+      ],
+      "all_scored_common": {
+        "species": [
+          "Anthoxanthum odoratum",
+          "Lotus pedunculatus",
+          "Plantago lanceolata",
+          "Prunella vulgaris"
+        ],
+        "n_lit": 5,
+        "n_dark": 6,
+        "beta": -0.09290793717537356,
+        "rr_per_F": 0.9112773912051169,
+        "reference_interval": [
+          0.731745811656066,
+          1.1348564904556218
+        ],
+        "species_rr": [
+          [
+            "Anthoxanthum odoratum",
+            1.1265006331785563
+          ],
+          [
+            "Lotus pedunculatus",
+            0.7119088169789073
+          ],
+          [
+            "Plantago lanceolata",
+            1.3598650927487348
+          ],
+          [
+            "Prunella vulgaris",
+            0.5570802919708029
+          ]
+        ]
+      },
+      "complete_arm_species": [
+        "Anthoxanthum odoratum",
+        "Lotus pedunculatus",
+        "Plantago lanceolata"
+      ],
+      "complete_arm_fit": {
+        "species": [
+          "Anthoxanthum odoratum",
+          "Lotus pedunculatus",
+          "Plantago lanceolata"
+        ],
+        "n_lit": 6,
+        "n_dark": 6,
+        "beta": -0.20970275780186043,
+        "rr_per_F": 0.8108252216255291,
+        "reference_interval": [
+          0.6287005006039547,
+          1.0457086313634676
+        ],
+        "species_rr": [
+          [
+            "Anthoxanthum odoratum",
+            1.2507387083157449
+          ],
+          [
+            "Lotus pedunculatus",
+            0.6203764356522119
+          ],
+          [
+            "Plantago lanceolata",
+            1.454300168634064
+          ]
+        ]
+      }
+    }
+  ],
+  "lizard": [
+    {
+      "arm": "A",
+      "n": 6,
+      "scored": [
+        {
+          "s": "Anthoxanthum odoratum",
+          "F": 7,
+          "mean": 3.5216666666666665,
+          "positive": 6
+        },
+        {
+          "s": "Cirsium palustre",
+          "F": 8.1,
+          "mean": 0.075,
+          "positive": 1
+        },
+        {
+          "s": "Lotus pedunculatus",
+          "F": 7.9,
+          "mean": 0,
+          "positive": 0
+        },
+        {
+          "s": "Leontodon hispidus",
+          "F": 4.5,
+          "mean": 0,
+          "positive": 0
+        }
+      ]
+    },
+    {
+      "arm": "CON",
+      "n": 6,
+      "scored": [
+        {
+          "s": "Anthoxanthum odoratum",
+          "F": 7,
+          "mean": 0.655,
+          "positive": 5
+        },
+        {
+          "s": "Cirsium palustre",
+          "F": 8.1,
+          "mean": 0.12166666666666666,
+          "positive": 3
+        },
+        {
+          "s": "Lotus pedunculatus",
+          "F": 7.9,
+          "mean": 0.10833333333333334,
+          "positive": 1
+        },
+        {
+          "s": "Leontodon hispidus",
+          "F": 4.5,
+          "mean": 0,
+          "positive": 0
+        }
+      ]
+    },
+    {
+      "arm": "HIW",
+      "n": 6,
+      "scored": [
+        {
+          "s": "Anthoxanthum odoratum",
+          "F": 7,
+          "mean": 1.6533333333333333,
+          "positive": 6
+        },
+        {
+          "s": "Cirsium palustre",
+          "F": 8.1,
+          "mean": 0.08166666666666667,
+          "positive": 2
+        },
+        {
+          "s": "Lotus pedunculatus",
+          "F": 7.9,
+          "mean": 0.08333333333333333,
+          "positive": 1
+        },
+        {
+          "s": "Leontodon hispidus",
+          "F": 4.5,
+          "mean": 0,
+          "positive": 0
+        }
+      ]
+    },
+    {
+      "arm": "LIW",
+      "n": 6,
+      "scored": [
+        {
+          "s": "Anthoxanthum odoratum",
+          "F": 7,
+          "mean": 4.041666666666667,
+          "positive": 6
+        },
+        {
+          "s": "Cirsium palustre",
+          "F": 8.1,
+          "mean": 0.48333333333333334,
+          "positive": 4
+        },
+        {
+          "s": "Lotus pedunculatus",
+          "F": 7.9,
+          "mean": 0,
+          "positive": 0
+        },
+        {
+          "s": "Leontodon hispidus",
+          "F": 4.5,
+          "mean": 0,
+          "positive": 0
+        }
+      ]
+    },
+    {
+      "arm": "LIWT",
+      "n": 6,
+      "scored": [
+        {
+          "s": "Anthoxanthum odoratum",
+          "F": 7,
+          "mean": 2.603333333333333,
+          "positive": 6
+        },
+        {
+          "s": "Cirsium palustre",
+          "F": 8.1,
+          "mean": 0,
+          "positive": 0
+        },
+        {
+          "s": "Lotus pedunculatus",
+          "F": 7.9,
+          "mean": 0,
+          "positive": 0
+        },
+        {
+          "s": "Leontodon hispidus",
+          "F": 4.5,
+          "mean": 0.0033333333333333335,
+          "positive": 1
+        }
+      ]
+    }
+  ]
+}
