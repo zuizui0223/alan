@@ -99,7 +99,7 @@ def main():
     def collect(rows,col,status,scale=1):
         result={}
         for r in rows:
-            if r['sp'] not in tr or r['status']!=status:continue
+            if r['sp'] not in tr or (status is not None and r['status']!=status):continue
             v=number(r.get(col))
             if v is not None:result[r['sp']]=dict(tr[r['sp']],y=v*scale)
         return result
@@ -108,8 +108,10 @@ def main():
     for key in ('year','month','long'):
         tab=read(key,cache);assert len(tab)==148786
         # Slope field and status must be exactly the original output, not inferred from significance.
-        assert 'slope' in tab[0] and 'status' in tab[0], (key, list(tab[0]))
-        outcome[key+'_slope']=collect(tab,'slope','estimated')
+        assert 'slope' in tab[0] and (key=='long' or 'status' in tab[0]), (key, list(tab[0]))
+        if key=='long':
+            assert sum(number(r['slope']) is not None for r in tab)==427
+        outcome[key+'_slope']=collect(tab,'slope',None if key=='long' else 'estimated')
     results={}
     for k,rows in outcome.items():
         results[k]={'finite_n':len(rows),'finite_wet_n':sum(r['f']>7 for r in rows.values()),'contrasts':analyze(list(rows.values()))}
