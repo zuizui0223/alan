@@ -1,0 +1,344 @@
+{
+  "doi": "10.5061/dryad.rfj6q57k5",
+  "dryad_version": 400512,
+  "source_sha256": "496dcfa07436619084dc677317525dc674775e9965a0fdfb482cfa1cb4d8977f",
+  "drift_date_labels": {
+    "T1": "2021-08-01",
+    "T2": "2021-08-08",
+    "T3": "2021-08-15",
+    "T4": "2021-08-21"
+  },
+  "benthos_collection": "day 22 (2021-08-23); terminal samples shared by all windows",
+  "flow_order": [
+    "normal assigned",
+    "flow alteration assigned"
+  ],
+  "design": "Six header tanks; within each header average upstream samples within each arm. Compare ratios of equally weighted header means. Weekly outputs overlap through shared terminal benthos.",
+  "interval": "Exploratory delta method with joint header-level covariance and t(5); nominal, without multiplicity adjustment.",
+  "hydraulics_upstream_during_treatment": {
+    "CT_up": {
+      "n": 54,
+      "n_zero_velocity": 0,
+      "velocity_m_s_mean": 0.2125,
+      "velocity_m_s_range": [
+        0.181,
+        0.245
+      ],
+      "depth_cm_range": [
+        2.3,
+        4.8
+      ],
+      "hydraulic_dates": [
+        "2021-08-06",
+        "2021-08-13",
+        "2021-08-21"
+      ]
+    },
+    "L": {
+      "n": 18,
+      "n_zero_velocity": 0,
+      "velocity_m_s_mean": 0.2232777777777778,
+      "velocity_m_s_range": [
+        0.188,
+        0.247
+      ],
+      "depth_cm_range": [
+        3,
+        4
+      ],
+      "hydraulic_dates": [
+        "2021-08-06",
+        "2021-08-13",
+        "2021-08-21"
+      ]
+    },
+    "F": {
+      "n": 18,
+      "n_zero_velocity": 0,
+      "velocity_m_s_mean": 0.07861111111111112,
+      "velocity_m_s_range": [
+        0.066,
+        0.091
+      ],
+      "depth_cm_range": [
+        2.5,
+        3.8
+      ],
+      "hydraulic_dates": [
+        "2021-08-06",
+        "2021-08-13",
+        "2021-08-21"
+      ]
+    },
+    "L+F": {
+      "n": 18,
+      "n_zero_velocity": 0,
+      "velocity_m_s_mean": 0.07894444444444444,
+      "velocity_m_s_range": [
+        0.051,
+        0.091
+      ],
+      "depth_cm_range": [
+        2.5,
+        4
+      ],
+      "hydraulic_dates": [
+        "2021-08-06",
+        "2021-08-13",
+        "2021-08-21"
+      ]
+    }
+  },
+  "estimates": {
+    "all": {
+      "abundance": {
+        "drift_light_rr_by_flow": [
+          1.2398843930635837,
+          0.8722222222222222
+        ],
+        "terminal_benthos_light_rr_by_flow": [
+          0.7428992215442878,
+          1.245183887915937
+        ],
+        "drift_over_benthos_rr_by_flow": [
+          1.668980606126087,
+          0.7004766369745273
+        ],
+        "interaction_rr": 0.41970328139427654,
+        "se_log_header_delta": 0.10225274947527377,
+        "nominal_t5_95": [
+          0.3226922001881288,
+          0.5458788415413443
+        ],
+        "omit_one_header_range": [
+          0.4019255661206106,
+          0.46110828993464664
+        ]
+      },
+      "sample_taxon_richness": {
+        "drift_light_rr_by_flow": [
+          1.1695652173913043,
+          0.9609375
+        ],
+        "terminal_benthos_light_rr_by_flow": [
+          0.8571428571428571,
+          0.9191919191919191
+        ],
+        "drift_over_benthos_rr_by_flow": [
+          1.3644927536231883,
+          1.0454155219780221
+        ],
+        "interaction_rr": 0.7661568881198463,
+        "se_log_header_delta": 0.11775388620111896,
+        "nominal_t5_95": [
+          0.5660548392265567,
+          1.0369955992524398
+        ],
+        "omit_one_header_range": [
+          0.7254508453846381,
+          0.8448727593890689
+        ]
+      }
+    },
+    "T1": {
+      "abundance": {
+        "drift_light_rr_by_flow": [
+          1.2259414225941423,
+          0.8571428571428571
+        ],
+        "terminal_benthos_light_rr_by_flow": [
+          0.7428992215442878,
+          1.245183887915937
+        ],
+        "drift_over_benthos_rr_by_flow": [
+          1.6502122859218236,
+          0.6883664858348403
+        ],
+        "interaction_rr": 0.41713814138179955,
+        "se_log_header_delta": 0.3451890696353078,
+        "nominal_t5_95": [
+          0.17175700030670868,
+          1.0130837676760809
+        ],
+        "omit_one_header_range": [
+          0.36758388715093815,
+          0.548657221163092
+        ]
+      },
+      "sample_taxon_richness": {
+        "drift_light_rr_by_flow": [
+          1.0632911392405064,
+          1.2142857142857142
+        ],
+        "terminal_benthos_light_rr_by_flow": [
+          0.8571428571428571,
+          0.9191919191919191
+        ],
+        "drift_over_benthos_rr_by_flow": [
+          1.2405063291139242,
+          1.3210361067503924
+        ],
+        "interaction_rr": 1.0649168615640916,
+        "se_log_header_delta": 0.11879859237792371,
+        "nominal_t5_95": [
+          0.7846756966777844,
+          1.4452441012827684
+        ],
+        "omit_one_header_range": [
+          0.9690957036274764,
+          1.1417356099278297
+        ]
+      }
+    },
+    "T2": {
+      "abundance": {
+        "drift_light_rr_by_flow": [
+          1.4826254826254828,
+          1.0
+        ],
+        "terminal_benthos_light_rr_by_flow": [
+          0.7428992215442878,
+          1.245183887915937
+        ],
+        "drift_over_benthos_rr_by_flow": [
+          1.9957289489999774,
+          0.8030942334739803
+        ],
+        "interaction_rr": 0.40240646600651653,
+        "se_log_header_delta": 0.31269077988659544,
+        "nominal_t5_95": [
+          0.18012759273682474,
+          0.8989792259115061
+        ],
+        "omit_one_header_range": [
+          0.2997032094890483,
+          0.4617147653069695
+        ]
+      },
+      "sample_taxon_richness": {
+        "drift_light_rr_by_flow": [
+          1.1851851851851851,
+          1.0625000000000002
+        ],
+        "terminal_benthos_light_rr_by_flow": [
+          0.8571428571428571,
+          0.9191919191919191
+        ],
+        "drift_over_benthos_rr_by_flow": [
+          1.382716049382716,
+          1.1559065934065937
+        ],
+        "interaction_rr": 0.835968161302983,
+        "se_log_header_delta": 0.1455220392413186,
+        "nominal_t5_95": [
+          0.5750829073132344,
+          1.2152035086162745
+        ],
+        "omit_one_header_range": [
+          0.763487643578141,
+          0.9242719573036315
+        ]
+      }
+    },
+    "T3": {
+      "abundance": {
+        "drift_light_rr_by_flow": [
+          1.158699808795411,
+          0.9285714285714286
+        ],
+        "terminal_benthos_light_rr_by_flow": [
+          0.7428992215442878,
+          1.245183887915937
+        ],
+        "drift_over_benthos_rr_by_flow": [
+          1.5596998559061424,
+          0.7457303596544104
+        ],
+        "interaction_rr": 0.4781242729686358,
+        "se_log_header_delta": 0.2263591131520089,
+        "nominal_t5_95": [
+          0.2671996306575462,
+          0.8555506601533185
+        ],
+        "omit_one_header_range": [
+          0.41097664696940944,
+          0.549547832925022
+        ]
+      },
+      "sample_taxon_richness": {
+        "drift_light_rr_by_flow": [
+          1.1813471502590673,
+          0.8285714285714285
+        ],
+        "terminal_benthos_light_rr_by_flow": [
+          0.8571428571428571,
+          0.9191919191919191
+        ],
+        "drift_over_benthos_rr_by_flow": [
+          1.378238341968912,
+          0.9014128728414443
+        ],
+        "interaction_rr": 0.654032648339845,
+        "se_log_header_delta": 0.22004346226938373,
+        "nominal_t5_95": [
+          0.37148836476584296,
+          1.151472685730162
+        ],
+        "omit_one_header_range": [
+          0.5629160502958581,
+          0.7603905782626773
+        ]
+      }
+    },
+    "T4": {
+      "abundance": {
+        "drift_light_rr_by_flow": [
+          1.1380434782608695,
+          0.7032967032967032
+        ],
+        "terminal_benthos_light_rr_by_flow": [
+          0.7428992215442878,
+          1.245183887915937
+        ],
+        "drift_over_benthos_rr_by_flow": [
+          1.53189483210816,
+          0.5648135268388432
+        ],
+        "interaction_rr": 0.3687025473292832,
+        "se_log_header_delta": 0.16503281862548058,
+        "nominal_t5_95": [
+          0.2412321742384556,
+          0.5635300052169883
+        ],
+        "omit_one_header_range": [
+          0.33229866158993887,
+          0.4207358995799137
+        ]
+      },
+      "sample_taxon_richness": {
+        "drift_light_rr_by_flow": [
+          1.2372881355932202,
+          0.7878787878787878
+        ],
+        "terminal_benthos_light_rr_by_flow": [
+          0.8571428571428571,
+          0.9191919191919191
+        ],
+        "drift_over_benthos_rr_by_flow": [
+          1.443502824858757,
+          0.8571428571428572
+        ],
+        "interaction_rr": 0.5937936818563043,
+        "se_log_header_delta": 0.17184593514289068,
+        "nominal_t5_95": [
+          0.381758375144768,
+          0.9235971220769124
+        ],
+        "omit_one_header_range": [
+          0.5522494581530957,
+          0.6943072515293222
+        ]
+      }
+    }
+  }
+}
