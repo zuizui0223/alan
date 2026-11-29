@@ -1,0 +1,24 @@
+name: ALAN full EIV experimental biomass gradient
+on:
+  push:
+    branches: [analysis/alan-evidence-map-robustness-20261129]
+    paths:
+      - 'database/alan_experiments/moisture_species_bridge_20261129/full_eiv_replay.py'
+      - '.github/workflows/alan-full-eiv-experiment-gradient-20261130.yml'
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify EIV and execute experimental comparisons
+        run: pip install pandas numpy scipy requests && python database/alan_experiments/moisture_species_bridge_20261129/full_eiv_replay.py results/full_eiv_experiments
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: alan-full-eiv-experiment-results
+          path: results/full_eiv_experiments
