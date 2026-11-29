@@ -1,0 +1,933 @@
+{
+  "sources": {
+    "community": {
+      "path": "database/alan_experiments/plant_sources/anic2022_community_units.csv",
+      "sha": "c2a0f0e86045402057c717f78ca0337f07d2aec7"
+    },
+    "species": {
+      "path": "database/alan_experiments/plant_sources/species_biomass_source_rows.csv",
+      "sha": "dafff18b16c52e4078efd4266793ef25532fbc45"
+    },
+    "survival": {
+      "path": "database/alan_experiments/plant_sources/species_survival_reconciliation.csv",
+      "sha": "fb5a61bb22eeca234fddb31899a45b65ad4b1e97"
+    }
+  },
+  "n": 54,
+  "common_species": [
+    "Agrostis tenuis",
+    "Anthoxanthum odoratum",
+    "Hypochaeris radicata",
+    "Lotus pedunculatus"
+  ],
+  "unit": "independent mesocosm; dark cells shared between colors; equal-weight average of two log effects, not independent treatments or studies",
+  "keys": [
+    "L1T1",
+    "L2T1",
+    "L3T1",
+    "L1T2",
+    "L2T2",
+    "L3T2",
+    "L1T3",
+    "L2T3",
+    "L3T3"
+  ],
+  "results": {
+    "community": {
+      "effects": {
+        "direct": {
+          "rr": 1.2244765529840835,
+          "log": 0.20251344898999246,
+          "variance": 0.011158042478964807,
+          "ci": [
+            0.9333067862157526,
+            1.6064844389347237
+          ]
+        },
+        "herbivore_modifier": {
+          "rr": 0.8311861057417969,
+          "log": -0.184901555239386,
+          "variance": 0.021551968377161702,
+          "ci": [
+            0.569909272987646,
+            1.2122461857068074
+          ]
+        },
+        "predator_modifier": {
+          "rr": 1.0676805835845342,
+          "log": 0.06548861676424922,
+          "variance": 0.020160777702112154,
+          "ci": [
+            0.7411851375831722,
+            1.537998768135705
+          ]
+        },
+        "total_H": {
+          "rr": 1.0177678976469795,
+          "log": 0.017611893750606455,
+          "variance": 0.01039392589819689,
+          "ci": [
+            0.7831269368694668,
+            1.322712123300913
+          ]
+        },
+        "total_HP": {
+          "rr": 1.0866510229133315,
+          "log": 0.08310051051485567,
+          "variance": 0.009766851803915264,
+          "ci": [
+            0.8428693060490766,
+            1.400941328773261
+          ]
+        },
+        "amber_minus_white_direct": {
+          "rr": 1.172214987365353,
+          "log": 0.15889511065099704,
+          "variance": 0.027332114397781694,
+          "ci": [
+            0.7663743998960939,
+            1.7929721775548024
+          ]
+        },
+        "amber_minus_white_H_modifier": {
+          "rr": 0.8479436597819241,
+          "log": -0.16494108433380816,
+          "variance": 0.05394417173499794,
+          "ci": [
+            0.46674068398841934,
+            1.540488058637295
+          ]
+        },
+        "amber_minus_white_P_modifier": {
+          "rr": 0.9849404661276925,
+          "log": -0.015174080116147515,
+          "variance": 0.050589011925885635,
+          "ci": [
+            0.552473738876693,
+            1.7559345423156034
+          ]
+        },
+        "amber_minus_white_total_HP": {
+          "rr": 0.9790035074232449,
+          "log": -0.021220053798958638,
+          "variance": 0.023976954588669407,
+          "ci": [
+            0.6575321381515878,
+            1.4576441392527866
+          ]
+        }
+      },
+      "covariance": {
+        "direct": {
+          "direct": 0.011158042478964809,
+          "herbivore_modifier": -0.011158042478964809,
+          "predator_modifier": 0,
+          "total_H": 0,
+          "total_HP": 0,
+          "amber_minus_white_direct": 0.0066866814865233475,
+          "amber_minus_white_H_modifier": -0.0066866814865233475,
+          "amber_minus_white_P_modifier": 0,
+          "amber_minus_white_total_HP": 0
+        },
+        "herbivore_modifier": {
+          "direct": -0.011158042478964809,
+          "herbivore_modifier": 0.0215519683771617,
+          "predator_modifier": -0.01039392589819689,
+          "total_H": 0.01039392589819689,
+          "total_HP": 0,
+          "amber_minus_white_direct": -0.0066866814865233475,
+          "amber_minus_white_H_modifier": -0.000027156266760105727,
+          "amber_minus_white_P_modifier": 0.006713837753283453,
+          "amber_minus_white_total_HP": 0
+        },
+        "predator_modifier": {
+          "direct": 0,
+          "herbivore_modifier": -0.01039392589819689,
+          "predator_modifier": 0.020160777702112154,
+          "total_H": -0.01039392589819689,
+          "total_HP": 0.009766851803915264,
+          "amber_minus_white_direct": 0,
+          "amber_minus_white_H_modifier": 0.006713837753283453,
+          "amber_minus_white_P_modifier": -0.006173633183044345,
+          "amber_minus_white_total_HP": 0.0005402045702391084
+        },
+        "total_H": {
+          "direct": 0,
+          "herbivore_modifier": 0.01039392589819689,
+          "predator_modifier": -0.01039392589819689,
+          "total_H": 0.01039392589819689,
+          "total_HP": 0,
+          "amber_minus_white_direct": 0,
+          "amber_minus_white_H_modifier": -0.006713837753283453,
+          "amber_minus_white_P_modifier": 0.006713837753283453,
+          "amber_minus_white_total_HP": 0
+        },
+        "total_HP": {
+          "direct": 0,
+          "herbivore_modifier": 0,
+          "predator_modifier": 0.009766851803915264,
+          "total_H": 0,
+          "total_HP": 0.009766851803915264,
+          "amber_minus_white_direct": 0,
+          "amber_minus_white_H_modifier": 0,
+          "amber_minus_white_P_modifier": 0.0005402045702391084,
+          "amber_minus_white_total_HP": 0.0005402045702391084
+        },
+        "amber_minus_white_direct": {
+          "direct": 0.0066866814865233475,
+          "herbivore_modifier": -0.0066866814865233475,
+          "predator_modifier": 0,
+          "total_H": 0,
+          "total_HP": 0,
+          "amber_minus_white_direct": 0.027332114397781698,
+          "amber_minus_white_H_modifier": -0.027332114397781698,
+          "amber_minus_white_P_modifier": 0,
+          "amber_minus_white_total_HP": 0
+        },
+        "amber_minus_white_H_modifier": {
+          "direct": -0.0066866814865233475,
+          "herbivore_modifier": -0.000027156266760105727,
+          "predator_modifier": 0.006713837753283453,
+          "total_H": -0.006713837753283453,
+          "total_HP": 0,
+          "amber_minus_white_direct": -0.027332114397781698,
+          "amber_minus_white_H_modifier": 0.05394417173499794,
+          "amber_minus_white_P_modifier": -0.026612057337216243,
+          "amber_minus_white_total_HP": 0
+        },
+        "amber_minus_white_P_modifier": {
+          "direct": 0,
+          "herbivore_modifier": 0.006713837753283453,
+          "predator_modifier": -0.006173633183044345,
+          "total_H": 0.006713837753283453,
+          "total_HP": 0.0005402045702391084,
+          "amber_minus_white_direct": 0,
+          "amber_minus_white_H_modifier": -0.026612057337216243,
+          "amber_minus_white_P_modifier": 0.05058901192588564,
+          "amber_minus_white_total_HP": 0.023976954588669403
+        },
+        "amber_minus_white_total_HP": {
+          "direct": 0,
+          "herbivore_modifier": 0,
+          "predator_modifier": 0.0005402045702391084,
+          "total_H": 0,
+          "total_HP": 0.0005402045702391084,
+          "amber_minus_white_direct": 0,
+          "amber_minus_white_H_modifier": 0,
+          "amber_minus_white_P_modifier": 0.023976954588669403,
+          "amber_minus_white_total_HP": 0.023976954588669403
+        }
+      },
+      "leave_one_range": {
+        "direct": [
+          1.1371813084759432,
+          1.2952698213639633
+        ],
+        "herbivore_modifier": [
+          0.78575743899849,
+          0.8949917573047323
+        ],
+        "predator_modifier": [
+          1.0193029135183904,
+          1.1172343040128467
+        ],
+        "total_H": [
+          0.973019119998807,
+          1.053290189999878
+        ],
+        "total_HP": [
+          1.0374137833570531,
+          1.1370852087742414
+        ],
+        "amber_minus_white_direct": [
+          1.0110339712464753,
+          1.238607687730162
+        ],
+        "amber_minus_white_H_modifier": [
+          0.7917141648353058,
+          0.9831244989843009
+        ],
+        "amber_minus_white_P_modifier": [
+          0.8977053679528135,
+          1.0599612574155257
+        ],
+        "amber_minus_white_total_HP": [
+          0.8922942391774364,
+          1.0535720933695696
+        ]
+      }
+    },
+    "lotus": {
+      "effects": {
+        "direct": {
+          "rr": 0.6853248676801007,
+          "log": -0.377862293758342,
+          "variance": 0.11461944200902328,
+          "ci": [
+            0.287036626635234,
+            1.6362726240425205
+          ]
+        },
+        "herbivore_modifier": {
+          "rr": 0.9833591497917231,
+          "log": -0.016780864635530968,
+          "variance": 0.15190480340409426,
+          "ci": [
+            0.3610769156340669,
+            2.678086511792133
+          ]
+        },
+        "predator_modifier": {
+          "rr": 1.104438308110337,
+          "log": 0.0993368872799103,
+          "variance": 0.1298874439055373,
+          "ci": [
+            0.43731642883168437,
+            2.789248004426328
+          ]
+        },
+        "total_H": {
+          "rr": 0.6739204792130293,
+          "log": -0.39464315839387254,
+          "variance": 0.03728536139507097,
+          "ci": [
+            0.41024220749768214,
+            1.1070748060590159
+          ]
+        },
+        "total_HP": {
+          "rr": 0.7443035938629456,
+          "log": -0.29530627111396224,
+          "variance": 0.09260208251046632,
+          "ci": [
+            0.34042872580511,
+            1.627324011882728
+          ]
+        },
+        "amber_minus_white_direct": {
+          "rr": 1.394490091831803,
+          "log": 0.3325288228839747,
+          "variance": 0.11968613045201663,
+          "ci": [
+            0.5730504455650609,
+            3.393423094365767
+          ]
+        },
+        "amber_minus_white_H_modifier": {
+          "rr": 0.6436525048570219,
+          "log": -0.44059628723950484,
+          "variance": 0.20333763159655394,
+          "ci": [
+            0.20194738427519457,
+            2.0514677548096674
+          ]
+        },
+        "amber_minus_white_P_modifier": {
+          "rr": 1.6036985958211476,
+          "log": 0.4723125839452549,
+          "variance": 0.18157629602607617,
+          "ci": [
+            0.5363020015440727,
+            4.7955241241578115
+          ]
+        },
+        "amber_minus_white_total_HP": {
+          "rr": 1.439427002674926,
+          "log": 0.3642451195897247,
+          "variance": 0.09792479488153885,
+          "ci": [
+            0.6439298725779651,
+            3.2176641964670702
+          ]
+        }
+      },
+      "covariance": {
+        "direct": {
+          "direct": 0.11461944200902328,
+          "herbivore_modifier": -0.11461944200902328,
+          "predator_modifier": 0,
+          "total_H": 0,
+          "total_HP": 0,
+          "amber_minus_white_direct": -0.005915160472646678,
+          "amber_minus_white_H_modifier": 0.005915160472646678,
+          "amber_minus_white_P_modifier": 0,
+          "amber_minus_white_total_HP": 0
+        },
+        "herbivore_modifier": {
+          "direct": -0.11461944200902328,
+          "herbivore_modifier": 0.15190480340409426,
+          "predator_modifier": -0.037285361395070965,
+          "total_H": 0.037285361395070965,
+          "total_HP": 0,
+          "amber_minus_white_direct": 0.005915160472646678,
+          "amber_minus_white_H_modifier": 0.006678028749403618,
+          "amber_minus_white_P_modifier": -0.012593189222050296,
+          "amber_minus_white_total_HP": 0
+        },
+        "predator_modifier": {
+          "direct": 0,
+          "herbivore_modifier": -0.037285361395070965,
+          "predator_modifier": 0.1298874439055373,
+          "total_H": -0.037285361395070965,
+          "total_HP": 0.09260208251046632,
+          "amber_minus_white_direct": 0,
+          "amber_minus_white_H_modifier": -0.012593189222050296,
+          "amber_minus_white_P_modifier": -0.0032263803113758115,
+          "amber_minus_white_total_HP": -0.015819569533426107
+        },
+        "total_H": {
+          "direct": 0,
+          "herbivore_modifier": 0.037285361395070965,
+          "predator_modifier": -0.037285361395070965,
+          "total_H": 0.037285361395070965,
+          "total_HP": 0,
+          "amber_minus_white_direct": 0,
+          "amber_minus_white_H_modifier": 0.012593189222050296,
+          "amber_minus_white_P_modifier": -0.012593189222050296,
+          "amber_minus_white_total_HP": 0
+        },
+        "total_HP": {
+          "direct": 0,
+          "herbivore_modifier": 0,
+          "predator_modifier": 0.09260208251046632,
+          "total_H": 0,
+          "total_HP": 0.09260208251046632,
+          "amber_minus_white_direct": 0,
+          "amber_minus_white_H_modifier": 0,
+          "amber_minus_white_P_modifier": -0.015819569533426107,
+          "amber_minus_white_total_HP": -0.015819569533426107
+        },
+        "amber_minus_white_direct": {
+          "direct": -0.005915160472646678,
+          "herbivore_modifier": 0.005915160472646678,
+          "predator_modifier": 0,
+          "total_H": 0,
+          "total_HP": 0,
+          "amber_minus_white_direct": 0.11968613045201662,
+          "amber_minus_white_H_modifier": -0.11968613045201662,
+          "amber_minus_white_P_modifier": 0,
+          "amber_minus_white_total_HP": 0
+        },
+        "amber_minus_white_H_modifier": {
+          "direct": 0.005915160472646678,
+          "herbivore_modifier": 0.006678028749403618,
+          "predator_modifier": -0.012593189222050296,
+          "total_H": 0.012593189222050296,
+          "total_HP": 0,
+          "amber_minus_white_direct": -0.11968613045201662,
+          "amber_minus_white_H_modifier": 0.20333763159655394,
+          "amber_minus_white_P_modifier": -0.08365150114453732,
+          "amber_minus_white_total_HP": 0
+        },
+        "amber_minus_white_P_modifier": {
+          "direct": 0,
+          "herbivore_modifier": -0.012593189222050296,
+          "predator_modifier": -0.0032263803113758115,
+          "total_H": -0.012593189222050296,
+          "total_HP": -0.015819569533426107,
+          "amber_minus_white_direct": 0,
+          "amber_minus_white_H_modifier": -0.08365150114453732,
+          "amber_minus_white_P_modifier": 0.18157629602607617,
+          "amber_minus_white_total_HP": 0.09792479488153887
+        },
+        "amber_minus_white_total_HP": {
+          "direct": 0,
+          "herbivore_modifier": 0,
+          "predator_modifier": -0.015819569533426107,
+          "total_H": 0,
+          "total_HP": -0.015819569533426107,
+          "amber_minus_white_direct": 0,
+          "amber_minus_white_H_modifier": 0,
+          "amber_minus_white_P_modifier": 0.09792479488153887,
+          "amber_minus_white_total_HP": 0.09792479488153887
+        }
+      },
+      "leave_one_range": {
+        "direct": [
+          0.5935812575353312,
+          0.8395707688227041
+        ],
+        "herbivore_modifier": [
+          0.8026964542346331,
+          1.135346628044293
+        ],
+        "predator_modifier": [
+          0.937999600085253,
+          1.313193595520936
+        ],
+        "total_H": [
+          0.6236522291824448,
+          0.7208509453429907
+        ],
+        "total_HP": [
+          0.6321371399910835,
+          0.8849880571929502
+        ],
+        "amber_minus_white_direct": [
+          1.098269695505075,
+          1.8023488255872069
+        ],
+        "amber_minus_white_H_modifier": [
+          0.49799851608270684,
+          0.817255583286456
+        ],
+        "amber_minus_white_P_modifier": [
+          1.3975059656628157,
+          1.9069022241391476
+        ],
+        "amber_minus_white_total_HP": [
+          1.254355293828978,
+          1.7115725860452657
+        ]
+      }
+    },
+    "lotus_relative_other3": {
+      "effects": {
+        "direct": {
+          "rr": 0.49480570384471995,
+          "log": -0.7035901109540135,
+          "variance": 0.2534033899823226,
+          "ci": [
+            0.1356604580528363,
+            1.804746114464044
+          ]
+        },
+        "herbivore_modifier": {
+          "rr": 1.0641025638340464,
+          "log": 0.0621317808546642,
+          "variance": 0.31289460709852734,
+          "ci": [
+            0.25264393718392875,
+            4.481858060713518
+          ]
+        },
+        "predator_modifier": {
+          "rr": 1.2273192328440143,
+          "log": 0.20483230535653152,
+          "variance": 0.21828412223764546,
+          "ci": [
+            0.36929248269093917,
+            4.0789145999742775
+          ]
+        },
+        "total_H": {
+          "rr": 0.5265240180608763,
+          "log": -0.6414583300993493,
+          "variance": 0.05949121711620478,
+          "ci": [
+            0.2812688358097884,
+            0.9856319161588475
+          ]
+        },
+        "total_HP": {
+          "rr": 0.6462130539204227,
+          "log": -0.43662602474281775,
+          "variance": 0.15879290512144068,
+          "ci": [
+            0.23201047776494604,
+            1.7998812600189047
+          ]
+        },
+        "amber_minus_white_direct": {
+          "rr": 1.2300572382717145,
+          "log": 0.2070607034818539,
+          "variance": 0.17418442783189514,
+          "ci": [
+            0.4207223715671292,
+            3.5962927376283367
+          ]
+        },
+        "amber_minus_white_H_modifier": {
+          "rr": 0.8390678587814415,
+          "log": -0.17546369523559635,
+          "variance": 0.24413780236451355,
+          "ci": [
+            0.2356056221984494,
+            2.9881921537808975
+          ]
+        },
+        "amber_minus_white_P_modifier": {
+          "rr": 1.5635460798921872,
+          "log": 0.4469563697502079,
+          "variance": 0.2703960394591877,
+          "ci": [
+            0.4107640177571226,
+            5.951534794344423
+          ]
+        },
+        "amber_minus_white_total_HP": {
+          "rr": 1.6137382435799683,
+          "log": 0.47855337799646547,
+          "variance": 0.20044266492656931,
+          "ci": [
+            0.5105241774742174,
+            5.100935927611531
+          ]
+        }
+      },
+      "covariance": {
+        "direct": {
+          "direct": 0.25340338998232254,
+          "herbivore_modifier": -0.25340338998232254,
+          "predator_modifier": 0,
+          "total_H": 0,
+          "total_HP": 0,
+          "amber_minus_white_direct": -0.052882113642475886,
+          "amber_minus_white_H_modifier": 0.052882113642475886,
+          "amber_minus_white_P_modifier": 0,
+          "amber_minus_white_total_HP": 0
+        },
+        "herbivore_modifier": {
+          "direct": -0.25340338998232254,
+          "herbivore_modifier": 0.31289460709852734,
+          "predator_modifier": -0.05949121711620478,
+          "total_H": 0.05949121711620478,
+          "total_HP": 0,
+          "amber_minus_white_direct": 0.052882113642475886,
+          "amber_minus_white_H_modifier": -0.0572680184096749,
+          "amber_minus_white_P_modifier": 0.004385904767199017,
+          "amber_minus_white_total_HP": 0
+        },
+        "predator_modifier": {
+          "direct": 0,
+          "herbivore_modifier": -0.05949121711620478,
+          "predator_modifier": 0.21828412223764546,
+          "total_H": -0.05949121711620478,
+          "total_HP": 0.15879290512144068,
+          "amber_minus_white_direct": 0,
+          "amber_minus_white_H_modifier": 0.004385904767199017,
+          "amber_minus_white_P_modifier": -0.07074533649456785,
+          "amber_minus_white_total_HP": -0.06635943172736883
+        },
+        "total_H": {
+          "direct": 0,
+          "herbivore_modifier": 0.05949121711620478,
+          "predator_modifier": -0.05949121711620478,
+          "total_H": 0.05949121711620478,
+          "total_HP": 0,
+          "amber_minus_white_direct": 0,
+          "amber_minus_white_H_modifier": -0.004385904767199017,
+          "amber_minus_white_P_modifier": 0.004385904767199017,
+          "amber_minus_white_total_HP": 0
+        },
+        "total_HP": {
+          "direct": 0,
+          "herbivore_modifier": 0,
+          "predator_modifier": 0.15879290512144068,
+          "total_H": 0,
+          "total_HP": 0.15879290512144068,
+          "amber_minus_white_direct": 0,
+          "amber_minus_white_H_modifier": 0,
+          "amber_minus_white_P_modifier": -0.06635943172736883,
+          "amber_minus_white_total_HP": -0.06635943172736883
+        },
+        "amber_minus_white_direct": {
+          "direct": -0.052882113642475886,
+          "herbivore_modifier": 0.052882113642475886,
+          "predator_modifier": 0,
+          "total_H": 0,
+          "total_HP": 0,
+          "amber_minus_white_direct": 0.17418442783189514,
+          "amber_minus_white_H_modifier": -0.17418442783189514,
+          "amber_minus_white_P_modifier": 0,
+          "amber_minus_white_total_HP": 0
+        },
+        "amber_minus_white_H_modifier": {
+          "direct": 0.052882113642475886,
+          "herbivore_modifier": -0.0572680184096749,
+          "predator_modifier": 0.004385904767199017,
+          "total_H": -0.004385904767199017,
+          "total_HP": 0,
+          "amber_minus_white_direct": -0.17418442783189514,
+          "amber_minus_white_H_modifier": 0.24413780236451355,
+          "amber_minus_white_P_modifier": -0.06995337453261842,
+          "amber_minus_white_total_HP": 0
+        },
+        "amber_minus_white_P_modifier": {
+          "direct": 0,
+          "herbivore_modifier": 0.004385904767199017,
+          "predator_modifier": -0.07074533649456785,
+          "total_H": 0.004385904767199017,
+          "total_HP": -0.06635943172736883,
+          "amber_minus_white_direct": 0,
+          "amber_minus_white_H_modifier": -0.06995337453261842,
+          "amber_minus_white_P_modifier": 0.2703960394591877,
+          "amber_minus_white_total_HP": 0.20044266492656931
+        },
+        "amber_minus_white_total_HP": {
+          "direct": 0,
+          "herbivore_modifier": 0,
+          "predator_modifier": -0.06635943172736883,
+          "total_H": 0,
+          "total_HP": -0.06635943172736883,
+          "amber_minus_white_direct": 0,
+          "amber_minus_white_H_modifier": 0,
+          "amber_minus_white_P_modifier": 0.20044266492656931,
+          "amber_minus_white_total_HP": 0.20044266492656931
+        }
+      },
+      "leave_one_range": {
+        "direct": [
+          0.39022839808818066,
+          0.6532520141457545
+        ],
+        "herbivore_modifier": [
+          0.806004431152657,
+          1.3492714026975985
+        ],
+        "predator_modifier": [
+          0.9676311134194799,
+          1.450228275911749
+        ],
+        "total_H": [
+          0.46208534738761303,
+          0.5767205222519738
+        ],
+        "total_HP": [
+          0.5094810218383442,
+          0.7635800189385513
+        ],
+        "amber_minus_white_direct": [
+          1.0708245435862414,
+          1.7445431488514407
+        ],
+        "amber_minus_white_H_modifier": [
+          0.5916170624812394,
+          0.9638380996000566
+        ],
+        "amber_minus_white_P_modifier": [
+          1.2449329677175287,
+          2.076971990860114
+        ],
+        "amber_minus_white_total_HP": [
+          1.2848971747847757,
+          2.14364589288376
+        ]
+      }
+    },
+    "lotus_relative_anthoxanthum": {
+      "effects": {
+        "direct": {
+          "rr": 0.5123548897391801,
+          "log": -0.6687377500341616,
+          "variance": 0.39176554801793695,
+          "ci": [
+            0.10252022474132078,
+            2.5605438702656667
+          ]
+        },
+        "herbivore_modifier": {
+          "rr": 1.3552824503433667,
+          "log": 0.30400988304679943,
+          "variance": 0.4688295560282686,
+          "ci": [
+            0.2331445732535698,
+            7.878332721092389
+          ]
+        },
+        "predator_modifier": {
+          "rr": 0.9519747744848174,
+          "log": -0.049216741931731534,
+          "variance": 0.1868237586609552,
+          "ci": [
+            0.3133914408587586,
+            2.8917700137951647
+          ]
+        },
+        "total_H": {
+          "rr": 0.6943855904111216,
+          "log": -0.36472786698736215,
+          "variance": 0.07706400801033157,
+          "ci": [
+            0.3401625141430748,
+            1.4174734961177915
+          ]
+        },
+        "total_HP": {
+          "rr": 0.6610375658371341,
+          "log": -0.4139446089190937,
+          "variance": 0.10975975065062368,
+          "ci": [
+            0.28207603792391256,
+            1.5491236570961489
+          ]
+        },
+        "amber_minus_white_direct": {
+          "rr": 2.1732355761935898,
+          "log": 0.7762171059797858,
+          "variance": 0.3601185390786112,
+          "ci": [
+            0.46468946988732923,
+            10.163675262059702
+          ]
+        },
+        "amber_minus_white_H_modifier": {
+          "rr": 0.38306566311842954,
+          "log": -0.9595488603229185,
+          "variance": 0.5176899069687616,
+          "ci": [
+            0.06025921683049981,
+            2.435134573240769
+          ]
+        },
+        "amber_minus_white_P_modifier": {
+          "rr": 2.133510798750884,
+          "log": 0.7577688851521538,
+          "variance": 0.4956726974237041,
+          "ci": [
+            0.34923010880032856,
+            13.03400884884514
+          ]
+        },
+        "amber_minus_white_total_HP": {
+          "rr": 1.7761305163560592,
+          "log": 0.574437130809021,
+          "variance": 0.33810132953355376,
+          "ci": [
+            0.39841314582527376,
+            7.918010849257285
+          ]
+        }
+      },
+      "covariance": {
+        "direct": {
+          "direct": 0.3917655480179369,
+          "herbivore_modifier": -0.3917655480179369,
+          "predator_modifier": 0,
+          "total_H": 0,
+          "total_HP": 0,
+          "amber_minus_white_direct": -0.037956224593351115,
+          "amber_minus_white_H_modifier": 0.037956224593351115,
+          "amber_minus_white_P_modifier": 0,
+          "amber_minus_white_total_HP": 0
+        },
+        "herbivore_modifier": {
+          "direct": -0.3917655480179369,
+          "herbivore_modifier": 0.46882955602826853,
+          "predator_modifier": -0.07706400801033159,
+          "total_H": 0.07706400801033159,
+          "total_HP": 0,
+          "amber_minus_white_direct": 0.037956224593351115,
+          "amber_minus_white_H_modifier": -0.044858046028305294,
+          "amber_minus_white_P_modifier": 0.006901821434954179,
+          "amber_minus_white_total_HP": 0
+        },
+        "predator_modifier": {
+          "direct": 0,
+          "herbivore_modifier": -0.07706400801033159,
+          "predator_modifier": 0.18682375866095524,
+          "total_H": -0.07706400801033159,
+          "total_HP": 0.10975975065062367,
+          "amber_minus_white_direct": 0,
+          "amber_minus_white_H_modifier": 0.006901821434954179,
+          "amber_minus_white_P_modifier": -0.12792707107373083,
+          "amber_minus_white_total_HP": -0.12102524963877664
+        },
+        "total_H": {
+          "direct": 0,
+          "herbivore_modifier": 0.07706400801033159,
+          "predator_modifier": -0.07706400801033159,
+          "total_H": 0.07706400801033159,
+          "total_HP": 0,
+          "amber_minus_white_direct": 0,
+          "amber_minus_white_H_modifier": -0.006901821434954179,
+          "amber_minus_white_P_modifier": 0.006901821434954179,
+          "amber_minus_white_total_HP": 0
+        },
+        "total_HP": {
+          "direct": 0,
+          "herbivore_modifier": 0,
+          "predator_modifier": 0.10975975065062367,
+          "total_H": 0,
+          "total_HP": 0.10975975065062367,
+          "amber_minus_white_direct": 0,
+          "amber_minus_white_H_modifier": 0,
+          "amber_minus_white_P_modifier": -0.12102524963877664,
+          "amber_minus_white_total_HP": -0.12102524963877664
+        },
+        "amber_minus_white_direct": {
+          "direct": -0.037956224593351115,
+          "herbivore_modifier": 0.037956224593351115,
+          "predator_modifier": 0,
+          "total_H": 0,
+          "total_HP": 0,
+          "amber_minus_white_direct": 0.36011853907861124,
+          "amber_minus_white_H_modifier": -0.36011853907861124,
+          "amber_minus_white_P_modifier": 0,
+          "amber_minus_white_total_HP": 0
+        },
+        "amber_minus_white_H_modifier": {
+          "direct": 0.037956224593351115,
+          "herbivore_modifier": -0.044858046028305294,
+          "predator_modifier": 0.006901821434954179,
+          "total_H": -0.006901821434954179,
+          "total_HP": 0,
+          "amber_minus_white_direct": -0.36011853907861124,
+          "amber_minus_white_H_modifier": 0.5176899069687616,
+          "amber_minus_white_P_modifier": -0.15757136789015036,
+          "amber_minus_white_total_HP": 0
+        },
+        "amber_minus_white_P_modifier": {
+          "direct": 0,
+          "herbivore_modifier": 0.006901821434954179,
+          "predator_modifier": -0.12792707107373083,
+          "total_H": 0.006901821434954179,
+          "total_HP": -0.12102524963877664,
+          "amber_minus_white_direct": 0,
+          "amber_minus_white_H_modifier": -0.15757136789015036,
+          "amber_minus_white_P_modifier": 0.4956726974237041,
+          "amber_minus_white_total_HP": 0.33810132953355376
+        },
+        "amber_minus_white_total_HP": {
+          "direct": 0,
+          "herbivore_modifier": 0,
+          "predator_modifier": -0.12102524963877664,
+          "total_H": 0,
+          "total_HP": -0.12102524963877664,
+          "amber_minus_white_direct": 0,
+          "amber_minus_white_H_modifier": 0,
+          "amber_minus_white_P_modifier": 0.33810132953355376,
+          "amber_minus_white_total_HP": 0.33810132953355376
+        }
+      },
+      "leave_one_range": {
+        "direct": [
+          0.3604340554117416,
+          0.6828871108396573
+        ],
+        "herbivore_modifier": [
+          1.0168380386581408,
+          1.9265260315590618
+        ],
+        "predator_modifier": [
+          0.8240249539510678,
+          1.1754601229363433
+        ],
+        "total_H": [
+          0.6245380729556896,
+          0.7801838246440085
+        ],
+        "total_HP": [
+          0.5721910541628095,
+          0.8162225714698822
+        ],
+        "amber_minus_white_direct": [
+          1.4691703475186793,
+          3.2737319550567623
+        ],
+        "amber_minus_white_H_modifier": [
+          0.25429446837309116,
+          0.5666408449593184
+        ],
+        "amber_minus_white_P_modifier": [
+          1.3993615143645672,
+          2.8475083038048186
+        ],
+        "amber_minus_white_total_HP": [
+          1.1649571638129521,
+          2.3705276752881135
+        ]
+      }
+    }
+  }
+}
