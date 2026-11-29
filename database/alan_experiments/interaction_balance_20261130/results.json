@@ -1,0 +1,1221 @@
+{
+  "sources": {
+    "boom": {
+      "path": "database/alan_experiments/boom2020_sources/reported_arm_summaries.csv",
+      "sha": "4db43895d1049674a97884056ffb3ec539dc1f15"
+    },
+    "giavi": {
+      "path": "database/alan_experiments/giavi2020_sources/reported_field_coefficients.csv",
+      "sha": "b13dab389266663449afe465531e9491075c428b"
+    },
+    "community": {
+      "path": "database/alan_experiments/plant_sources/anic2022_community_units.csv",
+      "sha": "c2a0f0e86045402057c717f78ca0337f07d2aec7"
+    },
+    "species": {
+      "path": "database/alan_experiments/plant_sources/species_biomass_source_rows.csv",
+      "sha": "dafff18b16c52e4078efd4266793ef25532fbc45"
+    },
+    "survival": {
+      "path": "database/alan_experiments/plant_sources/species_survival_reconciliation.csv",
+      "sha": "fb5a61bb22eeca234fddb31899a45b65ad4b1e97"
+    }
+  },
+  "boom": {
+    "arms": {
+      "Dark": {
+        "flower_fruit_set": 0.73,
+        "fruit_infestation": 0.28,
+        "fertilized_ovules_uninfested_fruit": 0.56,
+        "estimated_seeds_per_flower": 117
+      },
+      "White": {
+        "flower_fruit_set": 0.78,
+        "fruit_infestation": 0.44,
+        "fertilized_ovules_uninfested_fruit": 0.49,
+        "estimated_seeds_per_flower": 86
+      },
+      "Green": {
+        "flower_fruit_set": 0.75,
+        "fruit_infestation": 0.53,
+        "fertilized_ovules_uninfested_fruit": 0.43,
+        "estimated_seeds_per_flower": 61
+      },
+      "Red": {
+        "flower_fruit_set": 0.71,
+        "fruit_infestation": 0.33,
+        "fertilized_ovules_uninfested_fruit": 0.47,
+        "estimated_seeds_per_flower": 90
+      }
+    },
+    "contrasts": {
+      "White": {
+        "factor_rr": {
+          "fruit_set": 1.0684931506849316,
+          "escape_from_infestation": 0.7777777777777779,
+          "fertilized_ovules_given_uninfested_fruit": 0.8749999999999999
+        },
+        "factor_log_rr": {
+          "fruit_set": 0.06624938554120066,
+          "escape_from_infestation": -0.25131442828090594,
+          "fertilized_ovules_given_uninfested_fruit": -0.13353139262452274
+        },
+        "product_rr": 0.7271689497716896,
+        "published_seed_estimate_rr": 0.7350427350427351,
+        "rounding_only_bounds": [
+          0.6928873471878834,
+          0.7631084665567427
+        ],
+        "share_of_negative_log_terms": {
+          "fruit_set": 0,
+          "escape_from_infestation": 0.6530262630620159,
+          "fertilized_ovules_given_uninfested_fruit": 0.34697373693798406
+        },
+        "counterfactual_restore_dark_infestation_rr": 0.934931506849315,
+        "counterfactual_restore_dark_conditional_fertilization_rr": 0.8310502283105025,
+        "product_log_residual": -0.010769796819979693
+      },
+      "Green": {
+        "factor_rr": {
+          "fruit_set": 1.0273972602739727,
+          "escape_from_infestation": 0.6527777777777778,
+          "fertilized_ovules_given_uninfested_fruit": 0.7678571428571428
+        },
+        "factor_log_rr": {
+          "fruit_set": 0.02702867238791942,
+          "escape_from_infestation": -0.4265185173059967,
+          "fertilized_ovules_given_uninfested_fruit": -0.2641515750415869
+        },
+        "product_rr": 0.5149726842791912,
+        "published_seed_estimate_rr": 0.5213675213675214,
+        "rounding_only_bounds": [
+          0.4890174562348588,
+          0.5422415422415423
+        ],
+        "share_of_negative_log_terms": {
+          "fruit_set": 0,
+          "escape_from_infestation": 0.6175430528000174,
+          "fertilized_ovules_given_uninfested_fruit": 0.3824569471999826
+        },
+        "counterfactual_restore_dark_infestation_rr": 0.788894324853229,
+        "counterfactual_restore_dark_conditional_fertilization_rr": 0.6706621004566211,
+        "product_log_residual": -0.012341349335219243
+      },
+      "Red": {
+        "factor_rr": {
+          "fruit_set": 0.9726027397260274,
+          "escape_from_infestation": 0.9305555555555555,
+          "fertilized_ovules_given_uninfested_fruit": 0.8392857142857142
+        },
+        "factor_log_rr": {
+          "fruit_set": -0.027779564107075706,
+          "escape_from_infestation": -0.07197349962508934,
+          "fertilized_ovules_given_uninfested_fruit": -0.17520408902509077
+        },
+        "product_rr": 0.7596046694933679,
+        "published_seed_estimate_rr": 0.7692307692307693,
+        "rounding_only_bounds": [
+          0.7240856183791793,
+          0.7968313140726933
+        ],
+        "share_of_negative_log_terms": {
+          "fruit_set": 0.10103233841529018,
+          "escape_from_infestation": 0.26176260156661824,
+          "fertilized_ovules_given_uninfested_fruit": 0.6372050600180916
+        },
+        "counterfactual_restore_dark_infestation_rr": 0.8162915851272015,
+        "counterfactual_restore_dark_conditional_fertilization_rr": 0.9050608828006087,
+        "product_log_residual": -0.012592888289764903
+      }
+    }
+  },
+  "giavi": {
+    "original_model_coefficients": {
+      "capsule_infection_Illuminated_minus_Adjacent": {
+        "beta": -1.14,
+        "se": 0.363,
+        "p": "0.002"
+      },
+      "capsule_infection_Dark_minus_Adjacent": {
+        "beta": -1.9,
+        "se": 0.576,
+        "p": "< 0.001"
+      },
+      "relative_reproductive_rate_denominator_hold_Illuminated_minus_Adjacent": {
+        "beta": 0.69,
+        "se": 0.371,
+        "p": "0.063"
+      },
+      "relative_reproductive_rate_denominator_hold_Dark_minus_Adjacent": {
+        "beta": 1.04,
+        "se": 0.499,
+        "p": "0.037"
+      },
+      "capsule_infection_Illuminated_minus_Dark": {
+        "beta": 0.76,
+        "se": 0.521,
+        "p": "0.145"
+      }
+    },
+    "hold": "relative reproduction denominator and model link unresolved; no decomposition"
+  },
+  "penryn": {
+    "n": 54,
+    "cell_n": 6,
+    "species_common": [
+      "Agrostis tenuis",
+      "Anthoxanthum odoratum",
+      "Hypochaeris radicata",
+      "Lotus pedunculatus"
+    ],
+    "results": {
+      "community": {
+        "L2": {
+          "effects": {
+            "direct": {
+              "lnRR": 0.281961004315491,
+              "RR": 1.3257270213461172,
+              "reference_ci": [
+                0.885276139988525,
+                1.985315152795183
+              ],
+              "variance": 0.02467775256493358
+            },
+            "herbivore_modifier": {
+              "lnRR": -0.2673720974062901,
+              "RR": 0.7653882195010407,
+              "reference_ci": [
+                0.4731425823602613,
+                1.2381450082734629
+              ],
+              "variance": 0.03501085504415108
+            },
+            "predator_modifier": {
+              "lnRR": 0.05790157670617546,
+              "RR": 1.0596107002025323,
+              "reference_ci": [
+                0.6965479671618976,
+                1.6119131616426583
+              ],
+              "variance": 0.02663439750053922
+            },
+            "total_with_herbivores": {
+              "lnRR": 0.014588906909200894,
+              "RR": 1.0146958444125227,
+              "reference_ci": [
+                0.7813629274807201,
+                1.317707329662691
+              ],
+              "variance": 0.010333102479217498
+            },
+            "total_with_herbivores_predators": {
+              "lnRR": 0.07249048361537636,
+              "RR": 1.0751825741905532,
+              "reference_ci": [
+                0.7743645881028834,
+                1.4928595465285321
+              ],
+              "variance": 0.016301295021321723
+            }
+          },
+          "cells": {
+            "L1T1": [
+              341.7483333333333
+            ],
+            "L1T2": [
+              327.19
+            ],
+            "L1T3": [
+              315.8533333333334
+            ],
+            "L2T1": [
+              453.065
+            ],
+            "L2T2": [
+              331.9983333333333
+            ],
+            "L2T3": [
+              339.6
+            ],
+            "L3T1": [
+              386.50333333333333
+            ],
+            "L3T2": [
+              334.01166666666666
+            ],
+            "L3T3": [
+              346.8833333333334
+            ]
+          },
+          "leave_one_range": {
+            "direct": [
+              1.1434379099629848,
+              1.4023740984925865
+            ],
+            "herbivore_modifier": [
+              0.7177026034239543,
+              0.8874079087034734
+            ],
+            "predator_modifier": [
+              0.965762141189894,
+              1.130013383430899
+            ],
+            "total_with_herbivores": [
+              0.9514777346495925,
+              1.0573183777010302
+            ],
+            "total_with_herbivores_predators": [
+              0.9799548313563256,
+              1.1361792393093844
+            ]
+          }
+        },
+        "L3": {
+          "effects": {
+            "direct": {
+              "lnRR": 0.12306589366449394,
+              "RR": 1.1309589415212946,
+              "reference_ci": [
+                0.860498184544453,
+                1.4864274560719781
+              ],
+              "variance": 0.011304389591886885
+            },
+            "herbivore_modifier": {
+              "lnRR": -0.10243101307248192,
+              "RR": 0.9026404179941446,
+              "reference_ci": [
+                0.5577801766847296,
+                1.4607183228334153
+              ],
+              "variance": 0.03506516757767129
+            },
+            "predator_modifier": {
+              "lnRR": 0.07307565682232298,
+              "RR": 1.0758119263475963,
+              "reference_ci": [
+                0.6476180219059581,
+                1.7871202803553086
+              ],
+              "variance": 0.03898166386662791
+            },
+            "total_with_herbivores": {
+              "lnRR": 0.020634880592012017,
+              "RR": 1.0208492517089967,
+              "reference_ci": [
+                0.6868713519376385,
+                1.5172174407550985
+              ],
+              "variance": 0.023760777985784402
+            },
+            "total_with_herbivores_predators": {
+              "lnRR": 0.093710537414335,
+              "RR": 1.098241799991558,
+              "reference_ci": [
+                0.7997710832405172,
+                1.508100350867491
+              ],
+              "variance": 0.015220885880843506
+            }
+          },
+          "cells": {
+            "L1T1": [
+              341.7483333333333
+            ],
+            "L1T2": [
+              327.19
+            ],
+            "L1T3": [
+              315.8533333333334
+            ],
+            "L2T1": [
+              453.065
+            ],
+            "L2T2": [
+              331.9983333333333
+            ],
+            "L2T3": [
+              339.6
+            ],
+            "L3T1": [
+              386.50333333333333
+            ],
+            "L3T2": [
+              334.01166666666666
+            ],
+            "L3T3": [
+              346.8833333333334
+            ]
+          },
+          "leave_one_range": {
+            "direct": [
+              1.0709342644928772,
+              1.2011528951616444
+            ],
+            "herbivore_modifier": [
+              0.8250115494401706,
+              0.9667481693475303
+            ],
+            "predator_modifier": [
+              0.9996692735601977,
+              1.1770396760389858
+            ],
+            "total_with_herbivores": [
+              0.9330541886976986,
+              1.093352486322932
+            ],
+            "total_with_herbivores_predators": [
+              1.0205116298704042,
+              1.182301912279961
+            ]
+          }
+        }
+      },
+      "lotus": {
+        "L2": {
+          "effects": {
+            "direct": {
+              "lnRR": -0.2115978823163549,
+              "RR": 0.8092900619898459,
+              "reference_ci": [
+                0.3107739597802454,
+                2.1074816078498246
+              ],
+              "variance": 0.13862581414938077
+            },
+            "herbivore_modifier": {
+              "lnRR": -0.23707900825528228,
+              "RR": 0.7889289536550076,
+              "reference_ci": [
+                0.243306826930848,
+                2.558123426976771
+              ],
+              "variance": 0.20941724005263634
+            },
+            "predator_modifier": {
+              "lnRR": 0.33549317925253774,
+              "RR": 1.3986299904522617,
+              "reference_ci": [
+                0.48153706418548115,
+                4.0623370363013365
+              ],
+              "variance": 0.17205513760068053
+            },
+            "total_with_herbivores": {
+              "lnRR": -0.4486768905716376,
+              "RR": 0.638472361809045,
+              "reference_ci": [
+                0.32218711085690926,
+                1.2652491147452063
+              ],
+              "variance": 0.07079142590325559
+            },
+            "total_with_herbivores_predators": {
+              "lnRR": -0.11318371131909988,
+              "RR": 0.8929865933010176,
+              "reference_ci": [
+                0.3940831993030951,
+                2.023494168808871
+              ],
+              "variance": 0.10126371169742494
+            }
+          },
+          "cells": {
+            "L1T1": [
+              59.418333333333344
+            ],
+            "L1T2": [
+              82.91666666666667
+            ],
+            "L1T3": [
+              76.33
+            ],
+            "L2T1": [
+              48.086666666666666
+            ],
+            "L2T2": [
+              52.94
+            ],
+            "L2T3": [
+              68.16166666666668
+            ],
+            "L3T1": [
+              34.483333333333334
+            ],
+            "L3T2": [
+              58.98166666666666
+            ],
+            "L3T3": [
+              47.35333333333333
+            ]
+          },
+          "leave_one_range": {
+            "direct": [
+              0.6373790356511737,
+              0.9914367792393444
+            ],
+            "herbivore_modifier": [
+              0.643986964351774,
+              1.0017153469077542
+            ],
+            "predator_modifier": [
+              1.1878566345241242,
+              1.6629918868967088
+            ],
+            "total_with_herbivores": [
+              0.5534231155778893,
+              0.7304924623115576
+            ],
+            "total_with_herbivores_predators": [
+              0.7584136309351611,
+              1.061774357696222
+            ]
+          }
+        },
+        "L3": {
+          "effects": {
+            "direct": {
+              "lnRR": -0.5441267052003296,
+              "RR": 0.580348377324619,
+              "reference_ci": [
+                0.21411942621839763,
+                1.5729737605395253
+              ],
+              "variance": 0.15045613509467412
+            },
+            "herbivore_modifier": {
+              "lnRR": 0.20351727898422212,
+              "RR": 1.2257063364186804,
+              "reference_ci": [
+                0.39270152947480585,
+                3.825694351499308
+              ],
+              "variance": 0.19606118255382912
+            },
+            "predator_modifier": {
+              "lnRR": -0.1368194046927167,
+              "RR": 0.8721277140834041,
+              "reference_ci": [
+                0.29437663964363214,
+                2.583787730551999
+              ],
+              "variance": 0.17850789822343213
+            },
+            "total_with_herbivores": {
+              "lnRR": -0.34060942621610746,
+              "RR": 0.7113366834170848,
+              "reference_ci": [
+                0.41083406783294757,
+                1.2316405011002314
+              ],
+              "variance": 0.045605047459155
+            },
+            "total_with_herbivores_predators": {
+              "lnRR": -0.4774288309088246,
+              "RR": 0.620376435652212,
+              "reference_ci": [
+                0.2430334682445894,
+                1.5835963856846755
+              ],
+              "variance": 0.13290285076427716
+            }
+          },
+          "cells": {
+            "L1T1": [
+              59.418333333333344
+            ],
+            "L1T2": [
+              82.91666666666667
+            ],
+            "L1T3": [
+              76.33
+            ],
+            "L2T1": [
+              48.086666666666666
+            ],
+            "L2T2": [
+              52.94
+            ],
+            "L2T3": [
+              68.16166666666668
+            ],
+            "L3T1": [
+              34.483333333333334
+            ],
+            "L3T2": [
+              58.98166666666666
+            ],
+            "L3T3": [
+              47.35333333333333
+            ]
+          },
+          "leave_one_range": {
+            "direct": [
+              0.4490196628425568,
+              0.7109672453369621
+            ],
+            "herbivore_modifier": [
+              1.0005196274266441,
+              1.5841994065781173
+            ],
+            "predator_modifier": [
+              0.7334565835349317,
+              1.0369728396782691
+            ],
+            "total_with_herbivores": [
+              0.6244582914572862,
+              0.7813628140703514
+            ],
+            "total_with_herbivores_predators": [
+              0.5217345735621643,
+              0.7376368205703366
+            ]
+          }
+        }
+      },
+      "anthoxanthum": {
+        "L2": {
+          "effects": {
+            "direct": {
+              "lnRR": 0.0690313147279138,
+              "RR": 1.0714697614070499,
+              "reference_ci": [
+                0.34851128324930175,
+                3.294147147564355
+              ],
+              "variance": 0.19089139427718194
+            },
+            "herbivore_modifier": {
+              "lnRR": -0.06131446114062289,
+              "RR": 0.9405274339390632,
+              "reference_ci": [
+                0.21398575025600888,
+                4.133882059593635
+              ],
+              "variance": 0.33172054643041626
+            },
+            "predator_modifier": {
+              "lnRR": 0.00582547860819238,
+              "RR": 1.0058424797058438,
+              "reference_ci": [
+                0.3353305588750164,
+                3.0170799147413416
+              ],
+              "variance": 0.18260335964926716
+            },
+            "total_with_herbivores": {
+              "lnRR": 0.007716853587290906,
+              "RR": 1.007746705239473,
+              "reference_ci": [
+                0.384062184477363,
+                2.644242164333341
+              ],
+              "variance": 0.14082915215323433
+            },
+            "total_with_herbivores_predators": {
+              "lnRR": 0.013542332195483286,
+              "RR": 1.0136344449134655,
+              "reference_ci": [
+                0.5993843736256012,
+                1.7141834741204278
+              ],
+              "variance": 0.04177420749603284
+            }
+          },
+          "cells": {
+            "L1T1": [
+              46.24333333333333
+            ],
+            "L1T2": [
+              51.85
+            ],
+            "L1T3": [
+              39.483333333333334
+            ],
+            "L2T1": [
+              49.548333333333325
+            ],
+            "L2T2": [
+              52.251666666666665
+            ],
+            "L2T3": [
+              40.02166666666667
+            ],
+            "L3T1": [
+              77.21833333333332
+            ],
+            "L3T2": [
+              48.46333333333333
+            ],
+            "L3T3": [
+              49.383333333333326
+            ]
+          },
+          "leave_one_range": {
+            "direct": [
+              0.7473077200317164,
+              1.330442332133971
+            ],
+            "herbivore_modifier": [
+              0.7026460829557962,
+              1.3485030038184314
+            ],
+            "predator_modifier": [
+              0.8446410704673943,
+              1.3463711950190382
+            ],
+            "total_with_herbivores": [
+              0.7528640308582452,
+              1.2000771456123438
+            ],
+            "total_with_herbivores_predators": [
+              0.8812239445716633,
+              1.1092479674796745
+            ]
+          }
+        },
+        "L3": {
+          "effects": {
+            "direct": {
+              "lnRR": 0.5127195978237249,
+              "RR": 1.6698262812657676,
+              "reference_ci": [
+                0.5491029469508435,
+                5.0779545531295005
+              ],
+              "variance": 0.18719501177137915
+            },
+            "herbivore_modifier": {
+              "lnRR": -0.5802670342240366,
+              "RR": 0.5597488745001841,
+              "reference_ci": [
+                0.13527322539057748,
+                2.3161922959962715
+              ],
+              "variance": 0.30523267485970623
+            },
+            "predator_modifier": {
+              "lnRR": 0.2912817798150913,
+              "RR": 1.3381415921212882,
+              "reference_ci": [
+                0.37562577838420746,
+                4.767039494114177
+              ],
+              "variance": 0.24425753295690913
+            },
+            "total_with_herbivores": {
+              "lnRR": -0.06754743640031169,
+              "RR": 0.9346833815493412,
+              "reference_ci": [
+                0.38646568262888453,
+                2.260570764787527
+              ],
+              "variance": 0.11803766308832708
+            },
+            "total_with_herbivores_predators": {
+              "lnRR": 0.2237343434147796,
+              "RR": 1.2507387083157449,
+              "reference_ci": [
+                0.5018131350962626,
+                3.117390134037145
+              ],
+              "variance": 0.12621986986858202
+            }
+          },
+          "cells": {
+            "L1T1": [
+              46.24333333333333
+            ],
+            "L1T2": [
+              51.85
+            ],
+            "L1T3": [
+              39.483333333333334
+            ],
+            "L2T1": [
+              49.548333333333325
+            ],
+            "L2T2": [
+              52.251666666666665
+            ],
+            "L2T3": [
+              40.02166666666667
+            ],
+            "L3T1": [
+              77.21833333333332
+            ],
+            "L3T2": [
+              48.46333333333333
+            ],
+            "L3T3": [
+              49.383333333333326
+            ]
+          },
+          "leave_one_range": {
+            "direct": [
+              1.1647516759172496,
+              2.0734206899020813
+            ],
+            "herbivore_modifier": [
+              0.442131926182001,
+              0.8024743822010577
+            ],
+            "predator_modifier": [
+              0.9922389906236384,
+              1.694117085323181
+            ],
+            "total_with_herbivores": [
+              0.7382835101253616,
+              1.0835101253616202
+            ],
+            "total_with_herbivores_predators": [
+              0.9274292950612073,
+              1.423638666103841
+            ]
+          }
+        }
+      },
+      "lotus_relative_other3": {
+        "L2": {
+          "effects": {
+            "direct": {
+              "lnRR": -0.6000597592130865,
+              "RR": 0.5487788405224493,
+              "reference_ci": [
+                0.154122299897267,
+                1.954021033983442
+              ],
+              "variance": 0.2440673832978204
+            },
+            "herbivore_modifier": {
+              "lnRR": -0.025600066763133977,
+              "RR": 0.9747248365261069,
+              "reference_ci": [
+                0.22943525194631034,
+                4.140987485058199
+              ],
+              "variance": 0.3166610392799808
+            },
+            "predator_modifier": {
+              "lnRR": 0.4283104902316355,
+              "RR": 1.5346625047178641,
+              "reference_ci": [
+                0.4657989521616738,
+                5.056235082661688
+              ],
+              "variance": 0.21513779560787452
+            },
+            "total_with_herbivores": {
+              "lnRR": -0.6256598259762205,
+              "RR": 0.5349083656172309,
+              "reference_ci": [
+                0.2676013018970885,
+                1.0692285784070406
+              ],
+              "variance": 0.07259365598216037
+            },
+            "total_with_herbivores_predators": {
+              "lnRR": -0.19734933574458502,
+              "RR": 0.8209038121726785,
+              "reference_ci": [
+                0.3110278022161478,
+                2.166632899175114
+              ],
+              "variance": 0.14254413962571416
+            }
+          },
+          "cells": {
+            "L1T1": [
+              59.418333333333344,
+              152.7
+            ],
+            "L1T2": [
+              82.91666666666667,
+              123.33166666666665
+            ],
+            "L1T3": [
+              76.33,
+              142.3733333333333
+            ],
+            "L2T1": [
+              48.086666666666666,
+              225.1883333333333
+            ],
+            "L2T2": [
+              52.94,
+              147.21
+            ],
+            "L2T3": [
+              68.16166666666668,
+              154.875
+            ],
+            "L3T1": [
+              34.483333333333334,
+              198.635
+            ],
+            "L3T2": [
+              58.98166666666666,
+              169.275
+            ],
+            "L3T3": [
+              47.35333333333333,
+              173.63
+            ]
+          },
+          "leave_one_range": {
+            "direct": [
+              0.43279429921238105,
+              0.7245083880527851
+            ],
+            "herbivore_modifier": [
+              0.738305276292066,
+              1.2359413388546978
+            ],
+            "predator_modifier": [
+              1.209943711810152,
+              1.813392065213613
+            ],
+            "total_with_herbivores": [
+              0.46944357611090104,
+              0.5885036898014316
+            ],
+            "total_with_herbivores_predators": [
+              0.6472090133732141,
+              0.9699985858266688
+            ]
+          }
+        },
+        "L3": {
+          "effects": {
+            "direct": {
+              "lnRR": -0.8071204626949404,
+              "RR": 0.4461408977142463,
+              "reference_ci": [
+                0.09753623693976063,
+                2.0406948930806483
+              ],
+              "variance": 0.3498316105827722
+            },
+            "herbivore_modifier": {
+              "lnRR": 0.14986362847246237,
+              "RR": 1.1616758124207938,
+              "reference_ci": [
+                0.2147835921217337,
+                6.283025066452262
+              ],
+              "variance": 0.43119707609933056
+            },
+            "predator_modifier": {
+              "lnRR": -0.01864587951857244,
+              "RR": 0.981526879478784,
+              "reference_ci": [
+                0.21145233757320112,
+                4.55608590662115
+              ],
+              "variance": 0.35662846859701025
+            },
+            "total_with_herbivores": {
+              "lnRR": -0.657256834222478,
+              "RR": 0.5182710898063393,
+              "reference_ci": [
+                0.24894934072884028,
+                1.078954142809398
+              ],
+              "variance": 0.0813654655165584
+            },
+            "total_with_herbivores_predators": {
+              "lnRR": -0.6759027137410505,
+              "RR": 0.508697005501685,
+              "reference_ci": [
+                0.13205039418508333,
+                1.959650669756295
+              ],
+              "variance": 0.2752630030804518
+            }
+          },
+          "cells": {
+            "L1T1": [
+              59.418333333333344,
+              152.7
+            ],
+            "L1T2": [
+              82.91666666666667,
+              123.33166666666665
+            ],
+            "L1T3": [
+              76.33,
+              142.3733333333333
+            ],
+            "L2T1": [
+              48.086666666666666,
+              225.1883333333333
+            ],
+            "L2T2": [
+              52.94,
+              147.21
+            ],
+            "L2T3": [
+              68.16166666666668,
+              154.875
+            ],
+            "L3T1": [
+              34.483333333333334,
+              198.635
+            ],
+            "L3T2": [
+              58.98166666666666,
+              169.275
+            ],
+            "L3T3": [
+              47.35333333333333,
+              173.63
+            ]
+          },
+          "leave_one_range": {
+            "direct": [
+              0.31456879750079564,
+              0.5890038004009893
+            ],
+            "herbivore_modifier": [
+              0.8799112831759394,
+              1.6475603871837556
+            ],
+            "predator_modifier": [
+              0.7388941745345016,
+              1.2327270178502285
+            ],
+            "total_with_herbivores": [
+              0.4548424542077204,
+              0.6011294996377627
+            ],
+            "total_with_herbivores_predators": [
+              0.3829474890875516,
+              0.6388867749749566
+            ]
+          }
+        }
+      },
+      "lotus_relative_anthoxanthum": {
+        "L2": {
+          "effects": {
+            "direct": {
+              "lnRR": -0.2806291970442687,
+              "RR": 0.7553083541313282,
+              "reference_ci": [
+                0.1362610586969718,
+                4.186747962154607
+              ],
+              "variance": 0.44383895819423863
+            },
+            "herbivore_modifier": {
+              "lnRR": -0.17576454711465983,
+              "RR": 0.838815461608451,
+              "reference_ci": [
+                0.12393078145785869,
+                5.677454546453046
+              ],
+              "variance": 0.5533939867421536
+            },
+            "predator_modifier": {
+              "lnRR": 0.32966770064434536,
+              "RR": 1.3905059874397905,
+              "reference_ci": [
+                0.463276023974662,
+                4.173552700865987
+              ],
+              "variance": 0.18281486194315047
+            },
+            "total_with_herbivores": {
+              "lnRR": -0.4563937441589285,
+              "RR": 0.6335643257273894,
+              "reference_ci": [
+                0.27056764339142936,
+                1.4835615589617717
+              ],
+              "variance": 0.10955502854791499
+            },
+            "total_with_herbivores_predators": {
+              "lnRR": -0.12672604351458316,
+              "RR": 0.8809749883521887,
+              "reference_ci": [
+                0.4393346047083593,
+                1.7665736360953033
+              ],
+              "variance": 0.07325983339523547
+            }
+          },
+          "cells": {
+            "L1T1": [
+              59.418333333333344,
+              46.24333333333333
+            ],
+            "L1T2": [
+              82.91666666666667,
+              51.85
+            ],
+            "L1T3": [
+              76.33,
+              39.483333333333334
+            ],
+            "L2T1": [
+              48.086666666666666,
+              49.548333333333325
+            ],
+            "L2T2": [
+              52.94,
+              52.251666666666665
+            ],
+            "L2T3": [
+              68.16166666666668,
+              40.02166666666667
+            ],
+            "L3T1": [
+              34.483333333333334,
+              77.21833333333332
+            ],
+            "L3T2": [
+              58.98166666666666,
+              48.46333333333333
+            ],
+            "L3T3": [
+              47.35333333333333,
+              49.383333333333326
+            ]
+          },
+          "leave_one_range": {
+            "direct": [
+              0.531348209254934,
+              1.1377860375228805
+            ],
+            "herbivore_modifier": [
+              0.5568396032585773,
+              1.1923712448674377
+            ],
+            "predator_modifier": [
+              1.1137519220976344,
+              1.6545116759000753
+            ],
+            "total_with_herbivores": [
+              0.5324682812364725,
+              0.7909975021124679
+            ],
+            "total_with_herbivores_predators": [
+              0.7557174052674153,
+              1.0256493566452158
+            ]
+          }
+        },
+        "L3": {
+          "effects": {
+            "direct": {
+              "lnRR": -1.0568463030240545,
+              "RR": 0.3475501516748804,
+              "reference_ci": [
+                0.05447158511457512,
+                2.217506754671472
+              ],
+              "variance": 0.5197514073809408
+            },
+            "herbivore_modifier": {
+              "lnRR": 0.7837843132082587,
+              "RR": 2.189743279989887,
+              "reference_ci": [
+                0.2786853825137247,
+                17.20569478388313
+              ],
+              "variance": 0.6431100787987643
+            },
+            "predator_modifier": {
+              "lnRR": -0.42810118450780843,
+              "RR": 0.651745464918151,
+              "reference_ci": [
+                0.11875991834093691,
+                3.5767299015980916
+              ],
+              "variance": 0.43866900409061205
+            },
+            "total_with_herbivores": {
+              "lnRR": -0.27306198981579577,
+              "RR": 0.7610456090895352,
+              "reference_ci": [
+                0.3085370362036003,
+                1.8772152161734648
+              ],
+              "variance": 0.12335867141782335
+            },
+            "total_with_herbivores_predators": {
+              "lnRR": -0.7011631743236042,
+              "RR": 0.49600802431997654,
+              "reference_ci": [
+                0.11711380136058798,
+                2.100725596228492
+              ],
+              "variance": 0.31531033267278874
+            }
+          },
+          "cells": {
+            "L1T1": [
+              59.418333333333344,
+              46.24333333333333
+            ],
+            "L1T2": [
+              82.91666666666667,
+              51.85
+            ],
+            "L1T3": [
+              76.33,
+              39.483333333333334
+            ],
+            "L2T1": [
+              48.086666666666666,
+              49.548333333333325
+            ],
+            "L2T2": [
+              52.94,
+              52.251666666666665
+            ],
+            "L2T3": [
+              68.16166666666668,
+              40.02166666666667
+            ],
+            "L3T1": [
+              34.483333333333334,
+              77.21833333333332
+            ],
+            "L3T2": [
+              58.98166666666666,
+              48.46333333333333
+            ],
+            "L3T3": [
+              47.35333333333333,
+              49.383333333333326
+            ]
+          },
+          "leave_one_range": {
+            "direct": [
+              0.2435050889160486,
+              0.5141053625313011
+            ],
+            "herbivore_modifier": [
+              1.4803300345718515,
+              3.125378662422596
+            ],
+            "predator_modifier": [
+              0.48832376909377473,
+              0.9936717375503943
+            ],
+            "total_with_herbivores": [
+              0.6187817406720321,
+              0.9341674201729644
+            ],
+            "total_with_herbivores_predators": [
+              0.37163666028286935,
+              0.7562295127390967
+            ]
+          }
+        }
+      }
+    }
+  },
+  "notes": "Boom factor decomposition is arithmetic of published rounded means, not an estimated causal mediated effect or confidence interval. Penryn log contrast decomposition concerns nested assigned trophic packages, not pure mediation; no pollination manipulation. Shared programme and controls."
+}
