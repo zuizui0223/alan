@@ -1,0 +1,898 @@
+{
+  "run_id": 46268940182,
+  "job_id": 141365208867,
+  "head": "f8853770a102964b473ff18a760b5ea5393d04cd",
+  "summary": {
+    "rf_light_response_per10": {
+      "n": 1903,
+      "wet_n": 362,
+      "primary": {
+        "wet_mean": 7.934598476036714,
+        "reference_mean_standardized": -0.22515819121732322,
+        "difference": 8.159756667254037,
+        "within_stratum_beta_per_F": 1.2995465568567748,
+        "wet_n": 350,
+        "reference_n": 1392,
+        "strata": 67,
+        "regions": 14,
+        "difference_region_jackknife_reference_interval": [
+          -10.66939379108673,
+          26.988907125594803
+        ],
+        "difference_omit_one_region_range": [
+          0.6376565356084722,
+          11.737768559842113
+        ],
+        "within_stratum_beta_per_F_region_jackknife_reference_interval": [
+          -1.719063506180813,
+          4.318156619894363
+        ],
+        "within_stratum_beta_per_F_omit_one_region_range": [
+          0.11721381711201552,
+          1.925360117228392
+        ]
+      },
+      "dry": {
+        "wet_mean": 8.445171494812806,
+        "reference_mean_standardized": 0.023036256603945957,
+        "difference": 8.42213523820886,
+        "within_stratum_beta_per_F": 1.5200522655805548,
+        "wet_n": 330,
+        "reference_n": 1025,
+        "strata": 59,
+        "regions": 13,
+        "difference_region_jackknife_reference_interval": [
+          -12.16366554724473,
+          29.00793602366245
+        ],
+        "difference_omit_one_region_range": [
+          0.4394460040375054,
+          12.529921895772047
+        ],
+        "within_stratum_beta_per_F_region_jackknife_reference_interval": [
+          -2.1292004314887585,
+          5.169304962649869
+        ],
+        "within_stratum_beta_per_F_omit_one_region_range": [
+          0.13619358772204027,
+          2.3265657883374993
+        ]
+      },
+      "winsor": {
+        "wet_mean": -0.019253570091238164,
+        "reference_mean_standardized": 0.08270706214067536,
+        "difference": -0.10196063223191353,
+        "within_stratum_beta_per_F": -0.05395708043242695,
+        "wet_n": 350,
+        "reference_n": 1392,
+        "strata": 67,
+        "regions": 14,
+        "difference_region_jackknife_reference_interval": [
+          -0.5720827225905135,
+          0.36816145812668644
+        ],
+        "difference_omit_one_region_range": [
+          -0.260704381382008,
+          0.001491159764371806
+        ],
+        "within_stratum_beta_per_F_region_jackknife_reference_interval": [
+          -0.13495215955864293,
+          0.027037998693789013
+        ],
+        "within_stratum_beta_per_F_omit_one_region_range": [
+          -0.08043605410575895,
+          -0.03070286205163408
+        ]
+      },
+      "negative": {
+        "wet_mean": 0.4857142857142857,
+        "reference_mean_standardized": 0.454082024610375,
+        "difference": 0.03163226110391071,
+        "within_stratum_beta_per_F": 0.009200974895725541,
+        "wet_n": 350,
+        "reference_n": 1392,
+        "strata": 67,
+        "regions": 14,
+        "difference_region_jackknife_reference_interval": [
+          -0.03910284166010554,
+          0.10236736386792696
+        ],
+        "difference_omit_one_region_range": [
+          0.010515549542020053,
+          0.042546429123854757
+        ],
+        "within_stratum_beta_per_F_region_jackknife_reference_interval": [
+          -0.0044483477678285924,
+          0.022850297559279677
+        ],
+        "within_stratum_beta_per_F_omit_one_region_range": [
+          0.004987956222125698,
+          0.013424017420778521
+        ]
+      }
+    },
+    "rf_observed_at_brightening": {
+      "n": 1876,
+      "wet_n": 351,
+      "primary": {
+        "wet_mean": -2.5311802658632705,
+        "reference_mean_standardized": -0.09828557393200489,
+        "difference": -2.4328946919312657,
+        "within_stratum_beta_per_F": -0.3981261001163224,
+        "wet_n": 341,
+        "reference_n": 1360,
+        "strata": 67,
+        "regions": 13,
+        "difference_region_jackknife_reference_interval": [
+          -4.730167196393721,
+          -0.13562218746881127
+        ],
+        "difference_omit_one_region_range": [
+          -3.01368303767015,
+          -1.6380551375570835
+        ],
+        "within_stratum_beta_per_F_region_jackknife_reference_interval": [
+          -0.684805642519368,
+          -0.11144655771327666
+        ],
+        "within_stratum_beta_per_F_omit_one_region_range": [
+          -0.4514115182734038,
+          -0.28857821176294957
+        ]
+      },
+      "dry": {
+        "wet_mean": -2.345026622059903,
+        "reference_mean_standardized": -0.013264378239127695,
+        "difference": -2.3317622438207755,
+        "within_stratum_beta_per_F": -0.40805848388236027,
+        "wet_n": 318,
+        "reference_n": 1001,
+        "strata": 57,
+        "regions": 12,
+        "difference_region_jackknife_reference_interval": [
+          -4.555828506089114,
+          -0.10769598155243676
+        ],
+        "difference_omit_one_region_range": [
+          -2.6898685543281706,
+          -1.4875953133404463
+        ],
+        "within_stratum_beta_per_F_region_jackknife_reference_interval": [
+          -0.7052849799792489,
+          -0.1108319877854716
+        ],
+        "within_stratum_beta_per_F_omit_one_region_range": [
+          -0.45875003165339756,
+          -0.2967817584401165
+        ]
+      },
+      "winsor": {
+        "wet_mean": -2.578772243062415,
+        "reference_mean_standardized": -0.10808274660693806,
+        "difference": -2.470689496455477,
+        "within_stratum_beta_per_F": -0.40827225102277803,
+        "wet_n": 341,
+        "reference_n": 1360,
+        "strata": 67,
+        "regions": 13,
+        "difference_region_jackknife_reference_interval": [
+          -4.358002571071053,
+          -0.5833764218399007
+        ],
+        "difference_omit_one_region_range": [
+          -2.911884191718886,
+          -1.7973487970213453
+        ],
+        "within_stratum_beta_per_F_region_jackknife_reference_interval": [
+          -0.6705698100631439,
+          -0.14597469198241214
+        ],
+        "within_stratum_beta_per_F_omit_one_region_range": [
+          -0.4681169468449066,
+          -0.31074423793352196
+        ]
+      },
+      "negative": {
+        "wet_mean": 0.6451612903225806,
+        "reference_mean_standardized": 0.5277055136394332,
+        "difference": 0.11745577668314744,
+        "within_stratum_beta_per_F": 0.02422682463385624,
+        "wet_n": 341,
+        "reference_n": 1360,
+        "strata": 67,
+        "regions": 13,
+        "difference_region_jackknife_reference_interval": [
+          0.05821351776163279,
+          0.17669803560466207
+        ],
+        "difference_omit_one_region_range": [
+          0.10165503591555847,
+          0.12913834421320092
+        ],
+        "within_stratum_beta_per_F_region_jackknife_reference_interval": [
+          0.0051510139518842896,
+          0.04330263531582819
+        ],
+        "within_stratum_beta_per_F_omit_one_region_range": [
+          0.018206697485622148,
+          0.028638954924077618
+        ]
+      }
+    },
+    "year_slope": {
+      "n": 1157,
+      "wet_n": 294,
+      "primary": {
+        "wet_mean": 0.3766112043962802,
+        "reference_mean_standardized": 0.3610556098404302,
+        "difference": 0.015555594555849983,
+        "within_stratum_beta_per_F": 0.009605191013996215,
+        "wet_n": 282,
+        "reference_n": 798,
+        "strata": 50,
+        "regions": 10,
+        "difference_region_jackknife_reference_interval": [
+          -0.5000043082875729,
+          0.5311154973992729
+        ],
+        "difference_omit_one_region_range": [
+          -0.08250523322235997,
+          0.16104847822881696
+        ],
+        "within_stratum_beta_per_F_region_jackknife_reference_interval": [
+          -0.13838270035853412,
+          0.15759308238652653
+        ],
+        "within_stratum_beta_per_F_omit_one_region_range": [
+          -0.017031286010921045,
+          0.07213618410368232
+        ]
+      },
+      "dry": {
+        "wet_mean": 0.2887691713262702,
+        "reference_mean_standardized": 0.26253418731917844,
+        "difference": 0.02623498400709179,
+        "within_stratum_beta_per_F": 0.0024056774880331535,
+        "wet_n": 266,
+        "reference_n": 534,
+        "strata": 44,
+        "regions": 8,
+        "difference_region_jackknife_reference_interval": [
+          -0.6335661769168079,
+          0.6860361449309915
+        ],
+        "difference_omit_one_region_range": [
+          -0.1345553375601272,
+          0.16282692840215207
+        ],
+        "within_stratum_beta_per_F_region_jackknife_reference_interval": [
+          -0.1400691052728636,
+          0.14488046024892992
+        ],
+        "within_stratum_beta_per_F_omit_one_region_range": [
+          -0.025361918221956735,
+          0.05612053668357698
+        ]
+      },
+      "winsor": {
+        "wet_mean": 0.4089344092657474,
+        "reference_mean_standardized": 0.3008610327096551,
+        "difference": 0.10807337655609234,
+        "within_stratum_beta_per_F": 0.018697093831189386,
+        "wet_n": 282,
+        "reference_n": 798,
+        "strata": 50,
+        "regions": 10,
+        "difference_region_jackknife_reference_interval": [
+          -0.4564367246559898,
+          0.6725834777681745
+        ],
+        "difference_omit_one_region_range": [
+          0.0085628453131813,
+          0.25212383613615547
+        ],
+        "within_stratum_beta_per_F_region_jackknife_reference_interval": [
+          -0.1197569786279025,
+          0.15715116629028128
+        ],
+        "within_stratum_beta_per_F_omit_one_region_range": [
+          -0.006153000994859235,
+          0.07458443877031203
+        ]
+      },
+      "negative": {
+        "wet_mean": 0.44680851063829785,
+        "reference_mean_standardized": 0.46694068774349967,
+        "difference": -0.02013217710520182,
+        "within_stratum_beta_per_F": -0.0050049567510161526,
+        "wet_n": 282,
+        "reference_n": 798,
+        "strata": 50,
+        "regions": 10,
+        "difference_region_jackknife_reference_interval": [
+          -0.08044862809679937,
+          0.040184273886395734
+        ],
+        "difference_omit_one_region_range": [
+          -0.0367521650444676,
+          -0.0066286946243343525
+        ],
+        "within_stratum_beta_per_F_region_jackknife_reference_interval": [
+          -0.02009749387735909,
+          0.010087580375326782
+        ],
+        "within_stratum_beta_per_F_omit_one_region_range": [
+          -0.011242970232643465,
+          -0.0031396838835347266
+        ]
+      }
+    },
+    "month_slope": {
+      "n": 1032,
+      "wet_n": 276,
+      "primary": {
+        "wet_mean": 0.873137465736957,
+        "reference_mean_standardized": 0.031594621700178384,
+        "difference": 0.8415428440367787,
+        "within_stratum_beta_per_F": 0.20947093552469503,
+        "wet_n": 264,
+        "reference_n": 693,
+        "strata": 44,
+        "regions": 10,
+        "difference_region_jackknife_reference_interval": [
+          -0.12605257806253967,
+          1.809138266136097
+        ],
+        "difference_omit_one_region_range": [
+          0.6058551632138788,
+          1.0842027018471805
+        ],
+        "within_stratum_beta_per_F_region_jackknife_reference_interval": [
+          -0.1046712282022157,
+          0.5236130992516057
+        ],
+        "within_stratum_beta_per_F_omit_one_region_range": [
+          0.1616186497431921,
+          0.3361363573149524
+        ]
+      },
+      "dry": {
+        "wet_mean": 0.7122000085309842,
+        "reference_mean_standardized": -0.4861483981056407,
+        "difference": 1.198348406636625,
+        "within_stratum_beta_per_F": 0.19980929685756801,
+        "wet_n": 244,
+        "reference_n": 449,
+        "strata": 36,
+        "regions": 8,
+        "difference_region_jackknife_reference_interval": [
+          0.16840781979349972,
+          2.22828899347975
+        ],
+        "difference_omit_one_region_range": [
+          0.9162289516166242,
+          1.424621116682665
+        ],
+        "within_stratum_beta_per_F_region_jackknife_reference_interval": [
+          -0.07822530637710909,
+          0.4778439000922451
+        ],
+        "within_stratum_beta_per_F_omit_one_region_range": [
+          0.1583670136124981,
+          0.30748459659201294
+        ]
+      },
+      "winsor": {
+        "wet_mean": 0.8957761108611323,
+        "reference_mean_standardized": 0.13605229215993037,
+        "difference": 0.7597238187012019,
+        "within_stratum_beta_per_F": 0.1872378057024654,
+        "wet_n": 264,
+        "reference_n": 693,
+        "strata": 44,
+        "regions": 10,
+        "difference_region_jackknife_reference_interval": [
+          -0.175777953616452,
+          1.6952255910188558
+        ],
+        "difference_omit_one_region_range": [
+          0.5460567068170786,
+          1.0662077679892097
+        ],
+        "within_stratum_beta_per_F_region_jackknife_reference_interval": [
+          -0.1299794110468357,
+          0.5044550224517665
+        ],
+        "within_stratum_beta_per_F_omit_one_region_range": [
+          0.14385856736958352,
+          0.32005618802249364
+        ]
+      },
+      "negative": {
+        "wet_mean": 0.4128787878787879,
+        "reference_mean_standardized": 0.4760724750732985,
+        "difference": -0.06319368719451057,
+        "within_stratum_beta_per_F": -0.016478618148264342,
+        "wet_n": 264,
+        "reference_n": 693,
+        "strata": 44,
+        "regions": 10,
+        "difference_region_jackknife_reference_interval": [
+          -0.1101669645746293,
+          -0.016220409814391858
+        ],
+        "difference_omit_one_region_range": [
+          -0.0739771414235888,
+          -0.04860673428147433
+        ],
+        "within_stratum_beta_per_F_region_jackknife_reference_interval": [
+          -0.03441310140740478,
+          0.0014558651108760971
+        ],
+        "within_stratum_beta_per_F_omit_one_region_range": [
+          -0.02289068099921091,
+          -0.012417927845653737
+        ]
+      }
+    },
+    "long_slope": {
+      "n": 217,
+      "wet_n": 76,
+      "primary": {
+        "wet_mean": -0.4323165170044444,
+        "reference_mean_standardized": -1.0802558852868727,
+        "difference": 0.6479393682824283,
+        "within_stratum_beta_per_F": 0.296247587211196,
+        "wet_n": 69,
+        "reference_n": 141,
+        "strata": 9,
+        "regions": 2
+      },
+      "dry": {
+        "wet_mean": -0.4323165170044444,
+        "reference_mean_standardized": -1.667942855776505,
+        "difference": 1.2356263387720605,
+        "within_stratum_beta_per_F": 0.46444068002813843,
+        "wet_n": 69,
+        "reference_n": 70,
+        "strata": 9,
+        "regions": 2
+      },
+      "winsor": {
+        "wet_mean": -0.17916181547608587,
+        "reference_mean_standardized": -1.3793013923293445,
+        "difference": 1.2001395768532586,
+        "within_stratum_beta_per_F": 0.4143464286058446,
+        "wet_n": 69,
+        "reference_n": 141,
+        "strata": 9,
+        "regions": 2
+      },
+      "negative": {
+        "wet_mean": 0.4782608695652174,
+        "reference_mean_standardized": 0.6109190797621411,
+        "difference": -0.1326582101969237,
+        "within_stratum_beta_per_F": -0.04249227153865338,
+        "wet_n": 69,
+        "reference_n": 141,
+        "strata": 9,
+        "regions": 2
+      }
+    }
+  },
+  "diagnostics": {
+    "common_observed_and_modeled": {
+      "rf_light_response_per10": {
+        "n": 1853,
+        "wet_n": 350,
+        "observed": {
+          "wet_mean": -2.495598073167157,
+          "reference_mean_standardized": -0.11041574527064285,
+          "difference": -2.3851823278965143,
+          "within_stratum_beta_per_F": -0.3769314512073441,
+          "wet_n": 338,
+          "reference_n": 1337,
+          "strata": 65,
+          "regions": 13,
+          "difference_region_jackknife_reference_interval": [
+            -4.506257129231701,
+            -0.2641075265613284
+          ],
+          "difference_omit_one_region_range": [
+            -2.94967283065543,
+            -1.6949888926549619
+          ],
+          "within_stratum_beta_per_F_region_jackknife_reference_interval": [
+            -0.6530596299683841,
+            -0.10080327244630416
+          ],
+          "within_stratum_beta_per_F_omit_one_region_range": [
+            -0.43069917043727346,
+            -0.2762799350248511
+          ]
+        },
+        "modeled": {
+          "wet_mean": 7.942158161866321,
+          "reference_mean_standardized": 0.05073045757648917,
+          "difference": 7.891427704289832,
+          "within_stratum_beta_per_F": 1.2842086947319153,
+          "wet_n": 338,
+          "reference_n": 1337,
+          "strata": 65,
+          "regions": 13,
+          "difference_region_jackknife_reference_interval": [
+            -11.71289285562996,
+            27.495748264209624
+          ],
+          "difference_omit_one_region_range": [
+            0.09423193782574459,
+            11.684695088782377
+          ],
+          "within_stratum_beta_per_F_region_jackknife_reference_interval": [
+            -1.8521476370613217,
+            4.420565026525153
+          ],
+          "within_stratum_beta_per_F_omit_one_region_range": [
+            0.06872043794156174,
+            1.950179426342631
+          ]
+        },
+        "modeled_winsor": {
+          "wet_mean": -0.059519832388985165,
+          "reference_mean_standardized": 0.1372507623781796,
+          "difference": -0.19677059476716477,
+          "within_stratum_beta_per_F": -0.06148880088597305,
+          "wet_n": 338,
+          "reference_n": 1337,
+          "strata": 65,
+          "regions": 13,
+          "difference_region_jackknife_reference_interval": [
+            -0.5801931825679385,
+            0.18665199303360894
+          ],
+          "difference_omit_one_region_range": [
+            -0.3013620052537431,
+            -0.09885804061014947
+          ],
+          "within_stratum_beta_per_F_region_jackknife_reference_interval": [
+            -0.13416123914808864,
+            0.011183637376142537
+          ],
+          "within_stratum_beta_per_F_omit_one_region_range": [
+            -0.08343858943922422,
+            -0.04039164873703721
+          ]
+        },
+        "pearson": 0.02942827978509978,
+        "strict_same_sign": 0.5385860766324878
+      },
+      "year_slope": {
+        "n": 1153,
+        "wet_n": 293,
+        "observed": {
+          "wet_mean": -3.3287074576782207,
+          "reference_mean_standardized": -0.3530189204130967,
+          "difference": -2.975688537265124,
+          "within_stratum_beta_per_F": -0.52996948410846,
+          "wet_n": 282,
+          "reference_n": 797,
+          "strata": 50,
+          "regions": 10,
+          "difference_region_jackknife_reference_interval": [
+            -6.18598289081213,
+            0.23460581628188226
+          ],
+          "difference_omit_one_region_range": [
+            -4.1007462357868505,
+            -2.0242074147737257
+          ],
+          "within_stratum_beta_per_F_region_jackknife_reference_interval": [
+            -0.9202327548929596,
+            -0.13970621332396033
+          ],
+          "within_stratum_beta_per_F_omit_one_region_range": [
+            -0.656846360487289,
+            -0.4049300728260698
+          ]
+        },
+        "modeled": {
+          "wet_mean": 0.3766112043962802,
+          "reference_mean_standardized": 0.3458119453881917,
+          "difference": 0.030799259008088498,
+          "within_stratum_beta_per_F": 0.012597978703899315,
+          "wet_n": 282,
+          "reference_n": 797,
+          "strata": 50,
+          "regions": 10,
+          "difference_region_jackknife_reference_interval": [
+            -0.5093448076799123,
+            0.5709433256960894
+          ],
+          "difference_omit_one_region_range": [
+            -0.06628367331469481,
+            0.1851985533722511
+          ],
+          "within_stratum_beta_per_F_region_jackknife_reference_interval": [
+            -0.14000156550612988,
+            0.1651975229139285
+          ],
+          "within_stratum_beta_per_F_omit_one_region_range": [
+            -0.013899441094178242,
+            0.07741254472646562
+          ]
+        },
+        "modeled_winsor": {
+          "wet_mean": 0.4073033818940959,
+          "reference_mean_standardized": 0.285454753402196,
+          "difference": 0.12184862849189987,
+          "within_stratum_beta_per_F": 0.021415796489280266,
+          "wet_n": 282,
+          "reference_n": 797,
+          "strata": 50,
+          "regions": 10,
+          "difference_region_jackknife_reference_interval": [
+            -0.46274721513575184,
+            0.7064444721195515
+          ],
+          "difference_omit_one_region_range": [
+            0.022698035015564055,
+            0.27267410079583443
+          ],
+          "within_stratum_beta_per_F_region_jackknife_reference_interval": [
+            -0.1210033904604661,
+            0.16383498343902664
+          ],
+          "within_stratum_beta_per_F_omit_one_region_range": [
+            -0.00323685163143147,
+            0.07905804347108435
+          ]
+        },
+        "pearson": 0.025473457784744826,
+        "strict_same_sign": 0.5247181266261925
+      },
+      "month_slope": {
+        "n": 1031,
+        "wet_n": 276,
+        "observed": {
+          "wet_mean": -3.092735170905912,
+          "reference_mean_standardized": -0.4517166111127462,
+          "difference": -2.6410185597931655,
+          "within_stratum_beta_per_F": -0.5036314991043128,
+          "wet_n": 264,
+          "reference_n": 693,
+          "strata": 44,
+          "regions": 10,
+          "difference_region_jackknife_reference_interval": [
+            -5.687681568183564,
+            0.40564444859723325
+          ],
+          "difference_omit_one_region_range": [
+            -3.70215649350299,
+            -1.8165059367065455
+          ],
+          "within_stratum_beta_per_F_region_jackknife_reference_interval": [
+            -0.8528345655839696,
+            -0.154428432624656
+          ],
+          "within_stratum_beta_per_F_omit_one_region_range": [
+            -0.6201507791420522,
+            -0.4001062156724484
+          ]
+        },
+        "modeled": {
+          "wet_mean": 0.873137465736957,
+          "reference_mean_standardized": 0.031594621700178384,
+          "difference": 0.8415428440367787,
+          "within_stratum_beta_per_F": 0.20947093552469503,
+          "wet_n": 264,
+          "reference_n": 693,
+          "strata": 44,
+          "regions": 10,
+          "difference_region_jackknife_reference_interval": [
+            -0.12605257806253967,
+            1.809138266136097
+          ],
+          "difference_omit_one_region_range": [
+            0.6058551632138788,
+            1.0842027018471805
+          ],
+          "within_stratum_beta_per_F_region_jackknife_reference_interval": [
+            -0.1046712282022157,
+            0.5236130992516057
+          ],
+          "within_stratum_beta_per_F_omit_one_region_range": [
+            0.1616186497431921,
+            0.3361363573149524
+          ]
+        },
+        "modeled_winsor": {
+          "wet_mean": 0.8951010246207385,
+          "reference_mean_standardized": 0.13519530742501723,
+          "difference": 0.7599057171957213,
+          "within_stratum_beta_per_F": 0.18729401001494644,
+          "wet_n": 264,
+          "reference_n": 693,
+          "strata": 44,
+          "regions": 10,
+          "difference_region_jackknife_reference_interval": [
+            -0.17580894380631196,
+            1.6956203781977546
+          ],
+          "difference_omit_one_region_range": [
+            0.5464194878511,
+            1.066480383595785
+          ],
+          "within_stratum_beta_per_F_region_jackknife_reference_interval": [
+            -0.12997182264276158,
+            0.5045598426726545
+          ],
+          "within_stratum_beta_per_F_omit_one_region_range": [
+            0.14389572973385595,
+            0.32014395223299436
+          ]
+        },
+        "pearson": 0.01215956904996944,
+        "strict_same_sign": 0.48787584869059164
+      },
+      "long_slope": {
+        "n": 217,
+        "wet_n": 76,
+        "observed": {
+          "wet_mean": -3.6136013426447646,
+          "reference_mean_standardized": -1.5158616542083843,
+          "difference": -2.0977396884363806,
+          "within_stratum_beta_per_F": -0.5147572598602681,
+          "wet_n": 69,
+          "reference_n": 141,
+          "strata": 9,
+          "regions": 2
+        },
+        "modeled": {
+          "wet_mean": -0.4323165170044444,
+          "reference_mean_standardized": -1.0802558852868727,
+          "difference": 0.6479393682824283,
+          "within_stratum_beta_per_F": 0.296247587211196,
+          "wet_n": 69,
+          "reference_n": 141,
+          "strata": 9,
+          "regions": 2
+        },
+        "modeled_winsor": {
+          "wet_mean": -0.17916181547608587,
+          "reference_mean_standardized": -1.3793013923293445,
+          "difference": 1.2001395768532586,
+          "within_stratum_beta_per_F": 0.4143464286058446,
+          "wet_n": 69,
+          "reference_n": 141,
+          "strata": 9,
+          "regions": 2
+        },
+        "pearson": 0.16906956016462812,
+        "strict_same_sign": 0.5622119815668203
+      }
+    },
+    "extreme_rf_responses": [
+      {
+        "sp": "6LC3Q",
+        "species": "Hammarbya paludosa",
+        "f": 8.8,
+        "region": "3829",
+        "response_per10": 2637.8671513487443,
+        "observed": 0.593190624725875,
+        "sites": 13,
+        "blocks": 7,
+        "skill": -0.5506071550807703
+      },
+      {
+        "sp": "4WLQJ",
+        "species": "Senecio lividus",
+        "f": 2,
+        "region": "3525",
+        "response_per10": -462.5526505661673,
+        "observed": -12.141546801198437,
+        "sites": 12,
+        "blocks": 6,
+        "skill": -0.39045957262762143
+      },
+      {
+        "sp": "9CPP8",
+        "species": "Astragalus norvegicus",
+        "f": 6,
+        "region": "4030",
+        "response_per10": -233.76888068660432,
+        "observed": null,
+        "sites": 3,
+        "blocks": 3,
+        "skill": 0.028726224565997382
+      },
+      {
+        "sp": "7C9T9",
+        "species": "Thymelaea pubescens",
+        "f": 2.2,
+        "region": "3525",
+        "response_per10": -226.6799168038202,
+        "observed": -14.72804334614043,
+        "sites": 17,
+        "blocks": 5,
+        "skill": 0.041553662910306266
+      },
+      {
+        "sp": "6NGY2",
+        "species": "Juncus triglumis",
+        "f": 8.6,
+        "region": "3528",
+        "response_per10": 87.9035956281732,
+        "observed": null,
+        "sites": 10,
+        "blocks": 5,
+        "skill": -0.12947567081841704
+      },
+      {
+        "sp": "6DKF9",
+        "species": "Drosera anglica",
+        "f": 9.3,
+        "region": "3429",
+        "response_per10": 75.81196343621397,
+        "observed": -12.148096941526784,
+        "sites": 45,
+        "blocks": 14,
+        "skill": 0.18348554870777822
+      },
+      {
+        "sp": "6G7L5",
+        "species": "Epipactis leptochila",
+        "f": 4.5,
+        "region": "3528",
+        "response_per10": -65.12088218131393,
+        "observed": null,
+        "sites": 3,
+        "blocks": 3,
+        "skill": 0.0062314399676449694
+      },
+      {
+        "sp": "3HXZH",
+        "species": "Gypsophila repens",
+        "f": 4.6,
+        "region": "3827",
+        "response_per10": 59.126265988663185,
+        "observed": 38.43522730744669,
+        "sites": 12,
+        "blocks": 5,
+        "skill": 0.4098338542709371
+      },
+      {
+        "sp": "6DGBQ",
+        "species": "Doronicum grandiflorum",
+        "f": 4.3,
+        "region": "3626",
+        "response_per10": -51.851196525602774,
+        "observed": -4.7280803927359605,
+        "sites": 8,
+        "blocks": 4,
+        "skill": 0.02988308190199429
+      },
+      {
+        "sp": "752PF",
+        "species": "Ophrys bertolonii",
+        "f": 4,
+        "region": "3826",
+        "response_per10": -50.90341282682868,
+        "observed": 11.61253225158273,
+        "sites": 5,
+        "blocks": 3,
+        "skill": 0.03611050014809525
+      }
+    ],
+    "rf_quantiles": {
+      "0": -462.5526505661673,
+      "1": 2637.8671513487443,
+      "0.01": -22.29169934133231,
+      "0.025": -11.597319568214438,
+      "0.25": -0.9529384006110309,
+      "0.5": 0,
+      "0.75": 1.0124366509417846,
+      "0.975": 11.531645646910604,
+      "0.99": 21.35826873566609
+    }
+  }
+}
