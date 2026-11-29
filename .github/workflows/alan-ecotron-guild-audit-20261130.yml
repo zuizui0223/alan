@@ -1,0 +1,24 @@
+name: ALAN Ecotron guild-specific responses
+on:
+  push:
+    branches: [analysis/alan-evidence-map-robustness-20261129]
+    paths:
+      - 'database/alan_experiments/water_moderation_20261130/ecotron_guild_replay.py'
+      - '.github/workflows/alan-ecotron-guild-audit-20261130.yml'
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Recompute functional guild contrasts
+        run: pip install pandas numpy scipy requests && python database/alan_experiments/water_moderation_20261130/ecotron_guild_replay.py results/ecotron_guild_audit
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: alan-ecotron-guild-audit
+          path: results/ecotron_guild_audit
