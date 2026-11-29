@@ -1,0 +1,557 @@
+{
+  "run_id": 46313573564,
+  "job_id": 141505235756,
+  "results": {
+    "PENRYN": {
+      "trait_lookup": {
+        "Achillea millefolium": null,
+        "Agrostis tenuis": null,
+        "Anthoxanthum odoratum": null,
+        "Centaurea nigra": 4.6,
+        "Dactylis glomerata": null,
+        "Festuca ovina": 4.1,
+        "Holcus lanatus": null,
+        "Hypochaeris radicata": null,
+        "Lotus corniculatus": null,
+        "Lotus pedunculatus": 7.9,
+        "Plantago lanceolata": 4.5,
+        "Prunella vulgaris": 5.6,
+        "Trifolium pratense": null
+      },
+      "common_all_conditions": [
+        "Lotus pedunculatus"
+      ],
+      "cases": {
+        "T1_L2": {
+          "complete_arm": null,
+          "common_all_conditions": null
+        },
+        "T1_L3": {
+          "complete_arm": {
+            "species": [
+              "Festuca ovina",
+              "Lotus pedunculatus",
+              "Plantago lanceolata"
+            ],
+            "F": [
+              4.1,
+              7.9,
+              4.5
+            ],
+            "F_range": [
+              4.1,
+              7.9
+            ],
+            "n_species": 3,
+            "lit_units": 6,
+            "dark_units": 6,
+            "beta": -0.4600469716966276,
+            "ci": [
+              -0.9348466596184399,
+              0.014752716225184648
+            ],
+            "species_rr": {
+              "Festuca ovina": 3.7561728395061733,
+              "Lotus pedunculatus": 0.5803483773246192,
+              "Plantago lanceolata": 2.3465465465465463
+            },
+            "rr_per_F": 0.6312539937394456,
+            "rr_ci": [
+              0.3926460694136592,
+              1.0148620746593873
+            ]
+          },
+          "common_all_conditions": null
+        },
+        "T2_L2": {
+          "complete_arm": {
+            "species": [
+              "Centaurea nigra",
+              "Lotus pedunculatus",
+              "Prunella vulgaris"
+            ],
+            "F": [
+              4.6,
+              7.9,
+              5.6
+            ],
+            "F_range": [
+              4.6,
+              7.9
+            ],
+            "n_species": 3,
+            "lit_units": 6,
+            "dark_units": 6,
+            "beta": -0.19378610951960815,
+            "ci": [
+              -0.6481774356400816,
+              0.26060521660086533
+            ],
+            "species_rr": {
+              "Centaurea nigra": 1.2974896224550305,
+              "Lotus pedunculatus": 0.6384723618090452,
+              "Prunella vulgaris": 0.7919708029197079
+            },
+            "rr_per_F": 0.8238340956955621,
+            "rr_ci": [
+              0.5229981063653685,
+              1.2977152478567109
+            ]
+          },
+          "common_all_conditions": null
+        },
+        "T2_L3": {
+          "complete_arm": {
+            "species": [
+              "Centaurea nigra",
+              "Festuca ovina",
+              "Lotus pedunculatus"
+            ],
+            "F": [
+              4.6,
+              4.1,
+              7.9
+            ],
+            "F_range": [
+              4.1,
+              7.9
+            ],
+            "n_species": 3,
+            "lit_units": 6,
+            "dark_units": 6,
+            "beta": 0.19785329253497574,
+            "ci": [
+              -0.23476370817990772,
+              0.6304702932498591
+            ],
+            "species_rr": {
+              "Centaurea nigra": 0.6625815378533307,
+              "Festuca ovina": 0.2296101411145659,
+              "Lotus pedunculatus": 0.7113366834170853
+            },
+            "rr_per_F": 1.2187835760561565,
+            "rr_ci": [
+              0.7907576771257416,
+              1.8784938145191452
+            ]
+          },
+          "common_all_conditions": null
+        },
+        "T3_L2": {
+          "complete_arm": {
+            "species": [
+              "Centaurea nigra",
+              "Festuca ovina",
+              "Lotus pedunculatus",
+              "Plantago lanceolata"
+            ],
+            "F": [
+              4.6,
+              4.1,
+              7.9,
+              4.5
+            ],
+            "F_range": [
+              4.1,
+              7.9
+            ],
+            "n_species": 4,
+            "lit_units": 6,
+            "dark_units": 6,
+            "beta": 0.03306040459771391,
+            "ci": [
+              -0.2951897589715376,
+              0.36131056816696544
+            ],
+            "species_rr": {
+              "Centaurea nigra": 1.2669508729192036,
+              "Festuca ovina": 0.34510869565217395,
+              "Lotus pedunculatus": 0.8929865933010177,
+              "Plantago lanceolata": 1.8694772344013488
+            },
+            "rr_per_F": 1.033612972331449,
+            "rr_ci": [
+              0.7443903193214674,
+              1.4352091219371168
+            ]
+          },
+          "common_all_conditions": null
+        },
+        "T3_L3": {
+          "complete_arm": {
+            "species": [
+              "Festuca ovina",
+              "Lotus pedunculatus",
+              "Plantago lanceolata"
+            ],
+            "F": [
+              4.1,
+              7.9,
+              4.5
+            ],
+            "F_range": [
+              4.1,
+              7.9
+            ],
+            "n_species": 3,
+            "lit_units": 6,
+            "dark_units": 6,
+            "beta": -0.08696356632860498,
+            "ci": [
+              -0.45848299699373257,
+              0.28455586433652263
+            ],
+            "species_rr": {
+              "Festuca ovina": 0.5802429667519181,
+              "Lotus pedunculatus": 0.6203764356522119,
+              "Plantago lanceolata": 1.454300168634064
+            },
+            "rr_per_F": 0.9167104941536416,
+            "rr_ci": [
+              0.6322420314483502,
+              1.3291715645135262
+            ]
+          },
+          "common_all_conditions": null
+        }
+      }
+    },
+    "LIZARD": {
+      "trait_lookup": {
+        "Agrostis tenuis": null,
+        "Anthoxanthum odoratum": null,
+        "Cirsium palustre": 8.1,
+        "Holcus lanatus": null,
+        "Leontodon hispidus": 4.5,
+        "Lotus pedunculatus": 7.9,
+        "Ranunculus acris": null,
+        "Trifolium repens": null
+      },
+      "positive_dark_species": [
+        "Cirsium palustre",
+        "Lotus pedunculatus"
+      ],
+      "all_positive_arm_species": [],
+      "zero_dark_species": [
+        "Leontodon hispidus"
+      ],
+      "cases": {
+        "A": {
+          "ratio_minus_one_gradient": {
+            "species": [
+              "Cirsium palustre",
+              "Lotus pedunculatus"
+            ],
+            "F": [
+              8.1,
+              7.9
+            ],
+            "F_range": [
+              7.9,
+              8.1
+            ],
+            "n_species": 2,
+            "lit_units": 6,
+            "dark_units": 6,
+            "beta": 3.082191780821929,
+            "ci": [
+              -6.43202875385201,
+              12.596412315495868
+            ],
+            "species_rr": {
+              "Cirsium palustre": 0.6164383561643836,
+              "Lotus pedunculatus": 0
+            }
+          },
+          "common_positive_log_gradient": null,
+          "zeros_lit": [
+            "Lotus pedunculatus"
+          ]
+        },
+        "HIW": {
+          "ratio_minus_one_gradient": {
+            "species": [
+              "Cirsium palustre",
+              "Lotus pedunculatus"
+            ],
+            "F": [
+              8.1,
+              7.9
+            ],
+            "F_range": [
+              7.9,
+              8.1
+            ],
+            "n_species": 2,
+            "lit_units": 6,
+            "dark_units": 6,
+            "beta": -0.48998946259220366,
+            "ci": [
+              -18.41030480275382,
+              17.430325877569416
+            ],
+            "species_rr": {
+              "Cirsium palustre": 0.6712328767123288,
+              "Lotus pedunculatus": 0.7692307692307692
+            }
+          },
+          "common_positive_log_gradient": null,
+          "zeros_lit": []
+        },
+        "LIW": {
+          "ratio_minus_one_gradient": {
+            "species": [
+              "Cirsium palustre",
+              "Lotus pedunculatus"
+            ],
+            "F": [
+              8.1,
+              7.9
+            ],
+            "F_range": [
+              7.9,
+              8.1
+            ],
+            "n_species": 2,
+            "lit_units": 6,
+            "dark_units": 6,
+            "beta": 19.86301369863021,
+            "ci": [
+              -26.393279311813014,
+              66.11930670907343
+            ],
+            "species_rr": {
+              "Cirsium palustre": 3.9726027397260277,
+              "Lotus pedunculatus": 0
+            }
+          },
+          "common_positive_log_gradient": null,
+          "zeros_lit": [
+            "Lotus pedunculatus"
+          ]
+        },
+        "LIWT": {
+          "ratio_minus_one_gradient": {
+            "species": [
+              "Cirsium palustre",
+              "Lotus pedunculatus"
+            ],
+            "F": [
+              8.1,
+              7.9
+            ],
+            "F_range": [
+              7.9,
+              8.1
+            ],
+            "n_species": 2,
+            "lit_units": 6,
+            "dark_units": 6,
+            "beta": 0,
+            "ci": [
+              0,
+              0
+            ],
+            "species_rr": {
+              "Cirsium palustre": 0,
+              "Lotus pedunculatus": 0
+            }
+          },
+          "common_positive_log_gradient": null,
+          "zeros_lit": [
+            "Cirsium palustre",
+            "Lotus pedunculatus"
+          ]
+        }
+      }
+    },
+    "XIAO": {
+      "trait_lookup": {
+        "Amaranthus retroflexus": 4.6,
+        "Ambrosia artemisiifolia": 4,
+        "Artemisia annua": 4.1,
+        "Bidens maximowicziana": null,
+        "Bidens pilosa": null,
+        "Cenchrus spinifex": 1.5,
+        "Chenopodium acuminatum": null,
+        "Datura stramonium": null,
+        "Hordeum brevisubulatum": null,
+        "Leymus chinensis": null,
+        "Lolium perenne": null,
+        "Solanum septemlobum": null
+      },
+      "cases": {
+        "Herb+": {
+          "status": "estimated",
+          "species": [
+            "Amaranthus retroflexus",
+            "Ambrosia artemisiifolia",
+            "Artemisia annua",
+            "Cenchrus spinifex"
+          ],
+          "arms": {
+            "ALAN": [
+              "compartment_1",
+              "compartment_2",
+              "compartment_5"
+            ],
+            "No-ALAN": [
+              "compartment_3",
+              "compartment_4",
+              "compartment_6"
+            ]
+          },
+          "gradient": {
+            "species": [
+              "Amaranthus retroflexus",
+              "Ambrosia artemisiifolia",
+              "Artemisia annua",
+              "Cenchrus spinifex"
+            ],
+            "F": [
+              4.6,
+              4,
+              4.1,
+              1.5
+            ],
+            "F_range": [
+              1.5,
+              4.6
+            ],
+            "n_species": 4,
+            "lit_units": 3,
+            "dark_units": 3,
+            "beta": -0.1794068647919394,
+            "ci": [
+              -1.1520019765466594,
+              0.7931882469627805
+            ],
+            "species_rr": {
+              "Amaranthus retroflexus": 3.0161812297734625,
+              "Ambrosia artemisiifolia": 1.15922563709942,
+              "Artemisia annua": 1.8856556082148503,
+              "Cenchrus spinifex": 3.5841784989858017
+            },
+            "rr_per_F": 0.8357657865389034,
+            "rr_ci": [
+              0.31600350409557487,
+              2.2104326088033823
+            ]
+          }
+        },
+        "Herb-": {
+          "status": "estimated",
+          "species": [
+            "Ambrosia artemisiifolia",
+            "Artemisia annua",
+            "Cenchrus spinifex"
+          ],
+          "arms": {
+            "ALAN": [
+              "compartment_1",
+              "compartment_2",
+              "compartment_5"
+            ],
+            "No-ALAN": [
+              "compartment_3",
+              "compartment_4",
+              "compartment_6"
+            ]
+          },
+          "gradient": {
+            "species": [
+              "Ambrosia artemisiifolia",
+              "Artemisia annua",
+              "Cenchrus spinifex"
+            ],
+            "F": [
+              4,
+              4.1,
+              1.5
+            ],
+            "F_range": [
+              1.5,
+              4.1
+            ],
+            "n_species": 3,
+            "lit_units": 3,
+            "dark_units": 3,
+            "beta": -0.2402725121211859,
+            "ci": [
+              -0.9976222083789188,
+              0.5170771841365469
+            ],
+            "species_rr": {
+              "Ambrosia artemisiifolia": 1.227119305140937,
+              "Artemisia annua": 1.1145847871598045,
+              "Cenchrus spinifex": 2.1536158452326113
+            },
+            "rr_per_F": 0.7864135246455131,
+            "rr_ci": [
+              0.3687552226244971,
+              1.677118570263998
+            ]
+          }
+        }
+      }
+    },
+    "XUE": {
+      "trait_lookup": {
+        "Hydrilla verticillata": 12,
+        "Myriophyllum aquaticum": null,
+        "Myriophyllum spicatum": 11.9,
+        "Vallisneria natans": null
+      },
+      "cases": {
+        "status": "estimated",
+        "species": [
+          "Hydrilla verticillata",
+          "Myriophyllum spicatum"
+        ],
+        "arms": {
+          "ALAN": [
+            1,
+            2,
+            3
+          ],
+          "No ALAN": [
+            4,
+            5,
+            6
+          ]
+        },
+        "gradient": {
+          "species": [
+            "Hydrilla verticillata",
+            "Myriophyllum spicatum"
+          ],
+          "F": [
+            12,
+            11.9
+          ],
+          "F_range": [
+            11.9,
+            12
+          ],
+          "n_species": 2,
+          "lit_units": 3,
+          "dark_units": 3,
+          "beta": 2.3097040684596695,
+          "ci": [
+            -4.915826033975193,
+            9.535234170894531
+          ],
+          "species_rr": {
+            "Hydrilla verticillata": 1.0573335149121612,
+            "Myriophyllum spicatum": 0.8392721758908263
+          },
+          "rr_per_F": 10.071443756100242,
+          "rr_ci": [
+            0.007329660842211079,
+            13838.836682338457
+          ]
+        }
+      }
+    }
+  }
+}

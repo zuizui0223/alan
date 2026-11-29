@@ -36,6 +36,20 @@ def get_eiv():
     z={str(k):float(g.iloc[0]) for k,g in f.groupby(level=0) if g.nunique()==1}
     assert len(z)==8032
     return z
+def merge_frozen(F):
+    p=Path('results/all_species_forest/decline_traits/moisture_evidence.csv.gz')
+    b=p.read_bytes()
+    assert hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest()=='72ee46c92794d4bb70069b043e0afd3f349c09d4'
+    d=pd.read_csv(p,usecols=['species','indicator'])
+    assert len(d)==3901
+    d=d.dropna().copy();d=d[~d.species.duplicated(False)]
+    G=dict(F);conflicts={};extra={}
+    for r in d.itertuples():
+        if r.species in F and abs(F[r.species]-r.indicator)>1e-8:
+            conflicts[r.species]=[F[r.species],float(r.indicator)];G.pop(r.species,None)
+        elif r.species not in F:
+            G[r.species]=float(r.indicator);extra[r.species]=float(r.indicator)
+    return G,{'extra_names':len(extra),'conflicts':conflicts,'extra_experimental_traits':{s:extra[s] for s in extra if s in set(read('pen').species)|set(read('cross').source_species.dropna())|set(read('xiao').species.str.split().str[:2].str.join(' '))|set(read('xue').Species.str.replace('_',' ',regex=False))}}
 def read(k):
     p,sha=FILES[k];b=(ROOT/p).read_bytes()
     assert hashlib.sha1(b'blob '+str(len(b)).encode()+b'\0'+b).hexdigest()==sha
@@ -63,7 +77,7 @@ def gradient(a,b,F,mode):
     ci=[est-h,est+h]
     d={'species':list(a.columns),'F':fs.tolist(),'F_range':[float(fs.min()),float(fs.max())],
        'n_species':n,'lit_units':len(A),'dark_units':len(B),'beta':est,'ci':ci,
-       'species_rr':dict(zip(a.columns,rr.tolist()))}
+       'species_rr':dict(zip(a.columns,rr.tolist())), 'delta_method_degenerate':bool(se<=1e-12), 'narrow_F_range':bool(np.ptp(fs)<2)}
     if mode=='log':d.update(rr_per_F=float(np.exp(est)),rr_ci=np.exp(ci).tolist())
     return d
 def penryn(F):
@@ -85,7 +99,9 @@ def penryn(F):
     cases={}
     for tt,ll in contrasts:
         a=w.loc[(ll,tt)];b=w.loc[('L1',tt)];sp=species_gate(tt,ll)
+        paired=sorted(set(species_gate(tt,'L2'))&set(species_gate(tt,'L3')))
         cases[tt+'_'+ll]={'complete_arm':gradient(a[sp],b[sp],F,'log'),
+                         'common_within_trophic':gradient(a[paired],b[paired],F,'log'),
                          'common_all_conditions':gradient(a[common],b[common],F,'log')}
     return {'trait_lookup':lookup,'common_all_conditions':common,'cases':cases}
 def lizard(F):
@@ -139,10 +155,13 @@ def xue(F):
     lookup=traits(p.sp,F);known={s:v for s,v in lookup.items() if v is not None}
     return {'trait_lookup':lookup,'cases':room_matrix(p,'Light','Zone','sp','biomass_g',[],known)}
 def main():
-    F=get_eiv()
-    result={'trait_source':URL,'trait_sha256':SHA,'n_valid_names':len(F),'source_blobs':FILES,
-       'penryn':penryn(F),'lizard':lizard(F),'xiao':xiao(F),'xue':xue(F)}
+    F=get_eiv();G,merge=merge_frozen(F)
+    result={'trait_source':URL,'trait_sha256':SHA,'n_valid_names':len(F),'source_blobs':FILES,'merge':merge,
+       'direct_only':{'penryn':penryn(F),'lizard':lizard(F),'xiao':xiao(F),'xue':xue(F)},
+       'union':{'penryn':penryn(G),'lizard':lizard(G),'xiao':xiao(G),'xue':xue(G)}}
     out=Path(sys.argv[1]);out.mkdir(parents=True,exist_ok=True)
     (out/'results.json').write_text(json.dumps(result,indent=2,allow_nan=False)+'\n')
-    for k in ['penryn','lizard','xiao','xue']:print('EXPERIMENT_'+k.upper()+'='+json.dumps(result[k],separators=(',',':'),allow_nan=False),flush=True)
+    print('TRAIT_UNION='+json.dumps(merge,separators=(',',':'),allow_nan=False),flush=True)
+    for mode in ['direct_only','union']:
+        for k in ['penryn','lizard','xiao','xue']:print('EXPERIMENT_'+mode.upper()+'_'+k.upper()+'='+json.dumps(result[mode][k],separators=(',',':'),allow_nan=False),flush=True)
 if __name__=='__main__':main()
