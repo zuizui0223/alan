@@ -12,3 +12,7 @@ M1 aquatic local aggregation has direction concordance; aquatic consumer-stage a
 Include all independent light/dark programmes with jointly measured resource and interaction proxy, physical allocation unit and common observation support; retain positive and negative directions. Record endpoint family, habitat, source and lineage before effect extraction. Estimate logRR_F-logRR_U with within-unit covariance; zero arm mean stops log ratio, no pseudocount. Report absolute F and U alongside D. Separate aquatic vs terrestrial only if both have independent replicated programmes and comparable endpoint families; otherwise not estimable. No pooling of unlike proxy endpoints as true flux. No new formal k, no change to main or canonical catalogue.
 
 Arithmetic executed in JS on rounded frozen summary values; no raw-data replay or independent CI run in this step.
+
+## Subsequent independent-source checks
+
+[Freshwater and other consumer-stage experiments, with the stage-level evidence table, figure and source replays](../database/alan_experiments/waterside_validation_20261129/README.md).

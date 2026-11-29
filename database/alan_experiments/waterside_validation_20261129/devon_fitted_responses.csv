@@ -1,0 +1,5 @@
+treatment,lux_mean,daubenton_passes_fitted_plot,daubenton_buzzes_fitted_plot,daubenton_buzzes_with_pass_offset_fitted_plot,pygmaeus_passes_fitted_plot,caddisfly_emergence_fitted_plot,daubenton_passes_RR,daubenton_buzzes_RR,daubenton_buzzes_with_pass_offset_RR,pygmaeus_passes_RR,caddisfly_emergence_RR,buzz_RR_over_caddisfly_RR
+dark,,212.523618,40.801686,12.590025,351.977447,2.499098,1.0,1.0,1.0,1.0,1.0,1.0
+low,12.3,100.277215,13.371173,8.217639,413.662571,1.761449,0.47184,0.327711,0.65271,1.175253,0.704834,0.464948
+medium,23.4,57.73794,5.68477,4.790054,341.146578,1.320581,0.271678,0.139327,0.380464,0.969229,0.528423,0.263665
+high,45.1,14.328924,2.222891,5.43353,204.755387,0.583849,0.067423,0.05448,0.431574,0.581729,0.233624,0.233197
