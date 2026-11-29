@@ -1,0 +1,1235 @@
+{
+  "source_blob": "fda921875f7643f066106a2dd2b8ef83b7f10e54",
+  "definition": "Dark-trained descriptive transfer of shared nonnegative nondecreasing response curves with additive nonnegative intercept; ordinary unweighted squared-error loss. Constant benchmark and five fixed candidate shapes; scales calculated from positive dark inputs in each training fold only. For paired data leave a complete matched block out, predict both its dark and lit outcome from remaining dark blocks. Parkinson has no matching; leave each dark out for CV, fit all dark for light predictions. No causal adjustment, no tuning based on light, no pooled model. Nonlinear curves applied to block means, not individual units. No formal tests: tiny sample, poor extrapolation, source proxy/detection confounding, shared exposure, historical study selection. CV performance not new independent evidence or an estimate of intrinsic feeding/interaction efficiency.",
+  "results": [
+    {
+      "id": "Parkinson2016",
+      "paired": false,
+      "n_dark": 10,
+      "n_lit": 10,
+      "dark_spearman": 0.6067073170731707,
+      "light_spearman": 0.3161108827136336,
+      "dark_loo_rho": [
+        0.5756302521008403,
+        0.6428571428571429,
+        0.6166666666666667,
+        0.6276205565667923,
+        0.5084033613445378,
+        0.7436974789915967,
+        0.6276205565667923,
+        0.6428571428571429,
+        0.542016806722689,
+        0.4579831932773109
+      ],
+      "dark_support": [
+        14,
+        50
+      ],
+      "light_within_full_dark_support": 2,
+      "pairedSigns": null,
+      "positive_dark_cv_skill": 5,
+      "models": [
+        {
+          "model": "constant",
+          "parameters": {
+            "intercept": 10.533333333333335,
+            "slope": 0,
+            "scale": null
+          },
+          "dark_cv_rmse": 5.5560493607701265,
+          "light_rmse": 17.921433474412076,
+          "light_pred_mean": 10.533333333333333,
+          "light_obs_mean": 25.26666666666667,
+          "light_obs_pred_ratio": 2.39873417721519,
+          "light_mean_residual": 14.73333333333333,
+          "light_interpolation_n": 2,
+          "light_interpolation_rmse": 5.860034129593442,
+          "darkCV": [
+            11.592592592592593,
+            10.555555555555555,
+            10.148148148148149,
+            9.925925925925927,
+            11.222222222222221,
+            10.74074074074074,
+            10.148148148148149,
+            10.370370370370372,
+            10.888888888888891,
+            9.74074074074074
+          ],
+          "litPred": [
+            10.533333333333335,
+            10.533333333333335,
+            10.533333333333335,
+            10.533333333333335,
+            10.533333333333335,
+            10.533333333333335,
+            10.533333333333335,
+            10.533333333333335,
+            10.533333333333335,
+            10.533333333333335
+          ],
+          "interpolation": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            false,
+            true,
+            false,
+            false
+          ],
+          "dark_cv_skill": 0,
+          "light_skill": 0
+        },
+        {
+          "model": "linear_nonnegative",
+          "parameters": {
+            "intercept": 3.3554627050448813,
+            "slope": 0.24414525946559368,
+            "scale": null
+          },
+          "dark_cv_rmse": 5.184342862258717,
+          "light_rmse": 26.578566639371637,
+          "light_pred_mean": 44.81132776230269,
+          "light_obs_mean": 25.26666666666667,
+          "light_obs_pred_ratio": 0.5638455258610331,
+          "light_mean_residual": -19.54466109563602,
+          "light_interpolation_n": 2,
+          "light_interpolation_rmse": 4.387904081235463,
+          "darkCV": [
+            10.00932274750391,
+            6.713228980912753,
+            9.474684637981683,
+            9.24140314498013,
+            7.7390208783297325,
+            17.285789394622203,
+            11.347752481027438,
+            12.167023937120401,
+            8.692659710781625,
+            13.986193827828911
+          ],
+          "litPred": [
+            65.12421334984008,
+            42.66284947900546,
+            80.0170741772413,
+            47.05746414938615,
+            49.743062003507674,
+            12.877127824203036,
+            38.512380068090366,
+            12.144692045806252,
+            48.7664809656453,
+            51.20793356030124
+          ],
+          "interpolation": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            false,
+            true,
+            false,
+            false
+          ],
+          "dark_cv_skill": 0.1293266727734107,
+          "light_skill": -1.1994678756769086
+        },
+        {
+          "model": "cap_median",
+          "parameters": {
+            "intercept": 0,
+            "slope": 0.4556247118487783,
+            "scale": 27
+          },
+          "dark_cv_rmse": 4.419167893644967,
+          "light_rmse": 16.498263283179437,
+          "light_pred_mean": 12.301867219917014,
+          "light_obs_mean": 25.26666666666667,
+          "light_obs_pred_ratio": 2.053888748348652,
+          "light_mean_residual": 12.964799446749652,
+          "light_interpolation_n": 2,
+          "light_interpolation_rmse": 4.326806317621319,
+          "darkCV": [
+            10.847798742138364,
+            7.609523809523809,
+            12.056973293768547,
+            11.768545994065283,
+            6.45048914340253,
+            12.826112759643918,
+            12.056973293768547,
+            12.34540059347181,
+            9.752573460602658,
+            11.52818991097923
+          ],
+          "litPred": [
+            12.301867219917014,
+            12.301867219917014,
+            12.301867219917014,
+            12.301867219917014,
+            12.301867219917014,
+            12.301867219917014,
+            12.301867219917014,
+            12.301867219917014,
+            12.301867219917014,
+            12.301867219917014
+          ],
+          "interpolation": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            false,
+            true,
+            false,
+            false
+          ],
+          "dark_cv_skill": 0.3673714134442678,
+          "light_skill": 0.15251704758528983
+        },
+        {
+          "model": "cap_max",
+          "parameters": {
+            "intercept": 3.3554627050448813,
+            "slope": 0.24414525946559368,
+            "scale": 50
+          },
+          "dark_cv_rmse": 5.242001728406699,
+          "light_rmse": 14.172481508773515,
+          "light_pred_mean": 14.952362529660581,
+          "light_obs_mean": 25.26666666666667,
+          "light_obs_pred_ratio": 1.6898109992013566,
+          "light_mean_residual": 10.314304137006085,
+          "light_interpolation_n": 2,
+          "light_interpolation_rmse": 4.387904081235463,
+          "darkCV": [
+            10.00932274750391,
+            6.713228980912753,
+            9.474684637981683,
+            9.24140314498013,
+            7.7390208783297325,
+            17.285789394622203,
+            11.347752481027438,
+            12.167023937120401,
+            8.692659710781625,
+            13.2442699873669
+          ],
+          "litPred": [
+            15.562725678324565,
+            15.562725678324565,
+            15.562725678324565,
+            15.562725678324565,
+            15.562725678324565,
+            12.877127824203036,
+            15.562725678324565,
+            12.144692045806252,
+            15.562725678324565,
+            15.562725678324565
+          ],
+          "interpolation": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            false,
+            true,
+            false,
+            false
+          ],
+          "dark_cv_skill": 0.10985218779189843,
+          "light_skill": 0.3746166577704473
+        },
+        {
+          "model": "mm_median",
+          "parameters": {
+            "intercept": 0,
+            "slope": 21.310638908488713,
+            "scale": 27
+          },
+          "dark_cv_rmse": 4.604893181897165,
+          "light_rmse": 12.171240567794051,
+          "light_pred_mean": 17.436129754619028,
+          "light_obs_mean": 25.26666666666667,
+          "light_obs_pred_ratio": 1.4490983390378385,
+          "light_mean_residual": 7.83053691204764,
+          "light_interpolation_n": 2,
+          "light_interpolation_rmse": 4.384221572146525,
+          "darkCV": [
+            10.283756500840672,
+            8.106529047731943,
+            10.30172800309946,
+            10.09029289214777,
+            7.414182975553763,
+            14.281228404094662,
+            11.591956010280747,
+            12.202838002311529,
+            9.480586311342982,
+            13.10198554687729
+          ],
+          "litPred": [
+            19.255684442313015,
+            18.250068426950442,
+            19.623286267640633,
+            18.51749691562854,
+            18.659084758584587,
+            12.592650264106966,
+            17.945801186095757,
+            12.177507947707834,
+            18.60929031445493,
+            18.730427022707566
+          ],
+          "interpolation": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            false,
+            true,
+            false,
+            false
+          ],
+          "dark_cv_skill": 0.31307878390677657,
+          "light_skill": 0.5387629306607482
+        },
+        {
+          "model": "mm_max",
+          "parameters": {
+            "intercept": 0,
+            "slope": 29.639355383675642,
+            "scale": 50
+          },
+          "dark_cv_rmse": 4.662194888628562,
+          "light_rmse": 9.88012451461292,
+          "light_pred_mean": 21.393504706425063,
+          "light_obs_mean": 25.26666666666667,
+          "light_obs_pred_ratio": 1.181043826777872,
+          "light_mean_residual": 3.873161960241603,
+          "light_interpolation_n": 2,
+          "light_interpolation_rmse": 4.197536230748704,
+          "darkCV": [
+            10.036975214662563,
+            7.380406081681879,
+            10.033826129905032,
+            9.834659702233331,
+            6.83299245931215,
+            15.3288790129972,
+            11.721986516647116,
+            12.467513223019944,
+            8.865283866431863,
+            13.813901467112354
+          ],
+          "litPred": [
+            24.748372647095504,
+            22.615811453894686,
+            25.56801535844547,
+            23.167880409073977,
+            23.464489678743217,
+            12.988032134419663,
+            22.00034626417161,
+            12.407172021073526,
+            23.359830937981652,
+            23.615096159351324
+          ],
+          "interpolation": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            true,
+            false,
+            true,
+            false,
+            false
+          ],
+          "dark_cv_skill": 0.2958767952410648,
+          "light_skill": 0.6960659573035712
+        }
+      ]
+    },
+    {
+      "id": "Robert2025",
+      "paired": true,
+      "n_dark": 4,
+      "n_lit": 4,
+      "dark_spearman": -0.9486832980505138,
+      "light_spearman": -0.6324555320336759,
+      "dark_loo_rho": [
+        -0.8660254037844387,
+        -0.8660254037844387,
+        -1,
+        -1
+      ],
+      "dark_support": [
+        0,
+        1
+      ],
+      "light_within_full_dark_support": 0,
+      "pairedSigns": [
+        {
+          "block": 1,
+          "up_delta": 8.333333333333334,
+          "down_delta": -5.444444444444444
+        },
+        {
+          "block": 2,
+          "up_delta": 8,
+          "down_delta": 0.11111111111111072
+        },
+        {
+          "block": 3,
+          "up_delta": 5,
+          "down_delta": 2.333333333333333
+        },
+        {
+          "block": 4,
+          "up_delta": 14.888888888888891,
+          "down_delta": -0.44444444444444486
+        }
+      ],
+      "positive_dark_cv_skill": 0,
+      "models": [
+        {
+          "model": "constant",
+          "parameters": {
+            "intercept": 3.3333333333333335,
+            "slope": 0,
+            "scale": null
+          },
+          "dark_cv_rmse": 3.39934634239519,
+          "light_rmse": 1.220958943101995,
+          "light_pred_mean": 3.3333333333333335,
+          "light_obs_mean": 2.4722222222222223,
+          "light_obs_pred_ratio": 0.7416666666666667,
+          "light_mean_residual": -0.8611111111111112,
+          "light_interpolation_n": 0,
+          "light_interpolation_rmse": null,
+          "darkCV": [
+            2,
+            3.3333333333333335,
+            4.333333333333333,
+            3.6666666666666665
+          ],
+          "litPred": [
+            2,
+            3.3333333333333335,
+            4.333333333333333,
+            3.6666666666666665
+          ],
+          "interpolation": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "dark_cv_skill": 0,
+          "light_skill": 0
+        },
+        {
+          "model": "linear_nonnegative",
+          "parameters": {
+            "intercept": 3.3333333333333335,
+            "slope": 0,
+            "scale": null
+          },
+          "dark_cv_rmse": 3.39934634239519,
+          "light_rmse": 1.220958943101995,
+          "light_pred_mean": 3.3333333333333335,
+          "light_obs_mean": 2.4722222222222223,
+          "light_obs_pred_ratio": 0.7416666666666667,
+          "light_mean_residual": -0.8611111111111112,
+          "light_interpolation_n": 0,
+          "light_interpolation_rmse": null,
+          "darkCV": [
+            2,
+            3.3333333333333335,
+            4.333333333333333,
+            3.6666666666666665
+          ],
+          "litPred": [
+            2,
+            3.3333333333333335,
+            4.333333333333333,
+            3.6666666666666665
+          ],
+          "interpolation": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "dark_cv_skill": 0,
+          "light_skill": 0
+        },
+        {
+          "model": "cap_median",
+          "parameters": {
+            "intercept": 3.3333333333333335,
+            "slope": 0,
+            "scale": 1
+          },
+          "dark_cv_rmse": 3.39934634239519,
+          "light_rmse": 1.220958943101995,
+          "light_pred_mean": 3.3333333333333335,
+          "light_obs_mean": 2.4722222222222223,
+          "light_obs_pred_ratio": 0.7416666666666667,
+          "light_mean_residual": -0.8611111111111112,
+          "light_interpolation_n": 0,
+          "light_interpolation_rmse": null,
+          "darkCV": [
+            2,
+            3.3333333333333335,
+            4.333333333333333,
+            3.6666666666666665
+          ],
+          "litPred": [
+            2,
+            3.3333333333333335,
+            4.333333333333333,
+            3.6666666666666665
+          ],
+          "interpolation": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "dark_cv_skill": 0,
+          "light_skill": 0
+        },
+        {
+          "model": "cap_max",
+          "parameters": {
+            "intercept": 3.3333333333333335,
+            "slope": 0,
+            "scale": 1
+          },
+          "dark_cv_rmse": 3.39934634239519,
+          "light_rmse": 1.220958943101995,
+          "light_pred_mean": 3.3333333333333335,
+          "light_obs_mean": 2.4722222222222223,
+          "light_obs_pred_ratio": 0.7416666666666667,
+          "light_mean_residual": -0.8611111111111112,
+          "light_interpolation_n": 0,
+          "light_interpolation_rmse": null,
+          "darkCV": [
+            2,
+            3.3333333333333335,
+            4.333333333333333,
+            3.6666666666666665
+          ],
+          "litPred": [
+            2,
+            3.3333333333333335,
+            4.333333333333333,
+            3.6666666666666665
+          ],
+          "interpolation": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "dark_cv_skill": 0,
+          "light_skill": 0
+        },
+        {
+          "model": "mm_median",
+          "parameters": {
+            "intercept": 3.3333333333333335,
+            "slope": 0,
+            "scale": 1
+          },
+          "dark_cv_rmse": 3.39934634239519,
+          "light_rmse": 1.220958943101995,
+          "light_pred_mean": 3.3333333333333335,
+          "light_obs_mean": 2.4722222222222223,
+          "light_obs_pred_ratio": 0.7416666666666667,
+          "light_mean_residual": -0.8611111111111112,
+          "light_interpolation_n": 0,
+          "light_interpolation_rmse": null,
+          "darkCV": [
+            2,
+            3.3333333333333335,
+            4.333333333333333,
+            3.6666666666666665
+          ],
+          "litPred": [
+            2,
+            3.3333333333333335,
+            4.333333333333333,
+            3.6666666666666665
+          ],
+          "interpolation": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "dark_cv_skill": 0,
+          "light_skill": 0
+        },
+        {
+          "model": "mm_max",
+          "parameters": {
+            "intercept": 3.3333333333333335,
+            "slope": 0,
+            "scale": 1
+          },
+          "dark_cv_rmse": 3.39934634239519,
+          "light_rmse": 1.220958943101995,
+          "light_pred_mean": 3.3333333333333335,
+          "light_obs_mean": 2.4722222222222223,
+          "light_obs_pred_ratio": 0.7416666666666667,
+          "light_mean_residual": -0.8611111111111112,
+          "light_interpolation_n": 0,
+          "light_interpolation_rmse": null,
+          "darkCV": [
+            2,
+            3.3333333333333335,
+            4.333333333333333,
+            3.6666666666666665
+          ],
+          "litPred": [
+            2,
+            3.3333333333333335,
+            4.333333333333333,
+            3.6666666666666665
+          ],
+          "interpolation": [
+            false,
+            false,
+            false,
+            false
+          ],
+          "dark_cv_skill": 0,
+          "light_skill": 0
+        }
+      ]
+    },
+    {
+      "id": "Sanders2016",
+      "paired": true,
+      "n_dark": 6,
+      "n_lit": 6,
+      "dark_spearman": 0.39466488146729556,
+      "light_spearman": 0.7714285714285715,
+      "dark_loo_rho": [
+        0.6708203932499369,
+        0.41039134083406165,
+        -0.11180339887498948,
+        0.22360679774997896,
+        0.41039134083406165,
+        0.6668859288553503
+      ],
+      "dark_support": [
+        0,
+        261
+      ],
+      "light_within_full_dark_support": 5,
+      "pairedSigns": [
+        {
+          "block": 1,
+          "up_delta": 11,
+          "down_delta": 0.2857142857142856
+        },
+        {
+          "block": 2,
+          "up_delta": 442.85714285714283,
+          "down_delta": 19.714285714285715
+        },
+        {
+          "block": 3,
+          "up_delta": -244.28571428571428,
+          "down_delta": -21.714285714285715
+        },
+        {
+          "block": 4,
+          "up_delta": 45.28571428571429,
+          "down_delta": -10
+        },
+        {
+          "block": 5,
+          "up_delta": 108.57142857142858,
+          "down_delta": 7.285714285714286
+        },
+        {
+          "block": 6,
+          "up_delta": 91.42857142857143,
+          "down_delta": 6
+        }
+      ],
+      "positive_dark_cv_skill": 3,
+      "models": [
+        {
+          "model": "constant",
+          "parameters": {
+            "intercept": 6.833333333333333,
+            "slope": 0,
+            "scale": null
+          },
+          "dark_cv_rmse": 10.562196741208716,
+          "light_rmse": 5.125114898330421,
+          "light_pred_mean": 6.833333333333333,
+          "light_obs_mean": 7.095238095238095,
+          "light_obs_pred_ratio": 1.038327526132404,
+          "light_mean_residual": 0.2619047619047625,
+          "light_interpolation_n": 5,
+          "light_interpolation_rmse": 2.237053455611936,
+          "darkCV": [
+            7.2,
+            8.2,
+            3.4,
+            5.8,
+            8.2,
+            8.2
+          ],
+          "litPred": [
+            7.2,
+            8.2,
+            3.4,
+            5.8,
+            8.2,
+            8.2
+          ],
+          "interpolation": [
+            true,
+            false,
+            true,
+            true,
+            true,
+            true
+          ],
+          "dark_cv_skill": 0,
+          "light_skill": 0
+        },
+        {
+          "model": "linear_nonnegative",
+          "parameters": {
+            "intercept": 2.122221638034148,
+            "slope": 0.08313726521116209,
+            "scale": null
+          },
+          "dark_cv_rmse": 9.011308549280928,
+          "light_rmse": 8.886071503315543,
+          "light_pred_mean": 12.811884093239895,
+          "light_obs_mean": 7.095238095238095,
+          "light_obs_pred_ratio": 0.5538013022598175,
+          "light_mean_residual": -5.716645998001798,
+          "light_interpolation_n": 5,
+          "light_interpolation_rmse": 4.7724247398129895,
+          "darkCV": [
+            1.2627320445525543,
+            3.348640184051654,
+            6.341763942931258,
+            2.177855394738974,
+            4.691182340243554,
+            5.634404203264749
+          ],
+          "litPred": [
+            2.2231724491102294,
+            38.68514260284834,
+            3.410969056883454,
+            6.23803870403086,
+            13.349303838343873,
+            12.964677908222608
+          ],
+          "interpolation": [
+            true,
+            false,
+            true,
+            true,
+            true,
+            true
+          ],
+          "dark_cv_skill": 0.27210754956665884,
+          "light_skill": -2.0061620974768006
+        },
+        {
+          "model": "cap_median",
+          "parameters": {
+            "intercept": 1.37584323803405,
+            "slope": 0.3446835849662705,
+            "scale": 23
+          },
+          "dark_cv_rmse": 10.866953887028274,
+          "light_rmse": 5.793284309880046,
+          "light_pred_mean": 8.51113445362806,
+          "light_obs_mean": 7.095238095238095,
+          "light_obs_pred_ratio": 0.8336418762851987,
+          "light_mean_residual": -1.4158963583899655,
+          "light_interpolation_n": 5,
+          "light_interpolation_rmse": 4.650407950454941,
+          "darkCV": [
+            0,
+            4.840097899245359,
+            3.8412931667891255,
+            8.139412207987943,
+            9.58075876420682,
+            12.126377663482732
+          ],
+          "litPred": [
+            4.502224419179437,
+            10.05812767693249,
+            3.567020048283825,
+            8.739261492087415,
+            12.073795421802465,
+            12.126377663482732
+          ],
+          "interpolation": [
+            true,
+            false,
+            true,
+            true,
+            true,
+            true
+          ],
+          "dark_cv_skill": -0.05853968073502025,
+          "light_skill": -0.2777399461776435
+        },
+        {
+          "model": "cap_max",
+          "parameters": {
+            "intercept": 2.122221638034148,
+            "slope": 0.08313726521116209,
+            "scale": 261
+          },
+          "dark_cv_rmse": 9.93964160316559,
+          "light_rmse": 4.649933009927799,
+          "light_pred_mean": 10.313631368470128,
+          "light_obs_mean": 7.095238095238095,
+          "light_obs_pred_ratio": 0.6879476143513327,
+          "light_mean_residual": -3.218393273232033,
+          "light_interpolation_n": 5,
+          "light_interpolation_rmse": 4.7724247398129895,
+          "darkCV": [
+            1.2627320445525543,
+            3.348640184051654,
+            3.5703631647211416,
+            2.177855394738974,
+            4.691182340243554,
+            5.634404203264749
+          ],
+          "litPred": [
+            2.2231724491102294,
+            23.695626254229744,
+            3.410969056883454,
+            6.23803870403086,
+            13.349303838343873,
+            12.964677908222608
+          ],
+          "interpolation": [
+            true,
+            false,
+            true,
+            true,
+            true,
+            true
+          ],
+          "dark_cv_skill": 0.11440950879006617,
+          "light_skill": 0.17683635780090734
+        },
+        {
+          "model": "mm_median",
+          "parameters": {
+            "intercept": 0,
+            "slope": 16.75880773450568,
+            "scale": 23
+          },
+          "dark_cv_rmse": 10.690166093325155,
+          "light_rmse": 7.277333845841642,
+          "light_pred_mean": 11.946731863856563,
+          "light_obs_mean": 7.095238095238095,
+          "light_obs_pred_ratio": 0.5939061976191083,
+          "light_mean_residual": -4.851493768618469,
+          "light_interpolation_n": 5,
+          "light_interpolation_rmse": 7.888728172359611,
+          "darkCV": [
+            0,
+            3.352249272150117,
+            3.598448422389978,
+            7.686616712201535,
+            8.67902723206409,
+            11.801958972068613
+          ],
+          "litPred": [
+            5.421967208222426,
+            17.14575178690755,
+            3.427264190091504,
+            11.742574994656902,
+            16.730414079312858,
+            17.212418923948146
+          ],
+          "interpolation": [
+            true,
+            false,
+            true,
+            true,
+            true,
+            true
+          ],
+          "dark_cv_skill": -0.024378371305833424,
+          "light_skill": -1.0162175224057024
+        },
+        {
+          "model": "mm_max",
+          "parameters": {
+            "intercept": 1.0609250628875007,
+            "slope": 44.533029324290055,
+            "scale": 261
+          },
+          "dark_cv_rmse": 9.875763507914286,
+          "light_rmse": 7.451873796578409,
+          "light_pred_mean": 12.657036201295199,
+          "light_obs_mean": 7.095238095238095,
+          "light_obs_pred_ratio": 0.56057658225802,
+          "light_mean_residual": -5.561798106057103,
+          "light_interpolation_n": 5,
+          "light_interpolation_rmse": 7.073365719628653,
+          "darkCV": [
+            0,
+            2.6894918316972243,
+            3.7579827759714024,
+            3.650770094305551,
+            5.200623858043785,
+            6.815825191704651
+          ],
+          "litPred": [
+            1.923305048330613,
+            28.82581826719374,
+            3.434595108481439,
+            9.348285237049273,
+            16.270790598892972,
+            16.13942294782315
+          ],
+          "interpolation": [
+            true,
+            false,
+            true,
+            true,
+            true,
+            true
+          ],
+          "dark_cv_skill": 0.12575560358326043,
+          "light_skill": -1.11409145109043
+        }
+      ]
+    },
+    {
+      "id": "Sanders2017",
+      "paired": true,
+      "n_dark": 6,
+      "n_lit": 6,
+      "dark_spearman": 0.5659453309702792,
+      "light_spearman": 0.37142857142857144,
+      "dark_loo_rho": [
+        0.8944271909999159,
+        0.5441071875825088,
+        0.35355339059327373,
+        0.5161854012087639,
+        0.5161854012087639,
+        0.5161854012087639
+      ],
+      "dark_support": [
+        0,
+        80
+      ],
+      "light_within_full_dark_support": 1,
+      "pairedSigns": [
+        {
+          "block": 1,
+          "up_delta": 191.66666666666669,
+          "down_delta": 1.6666666666666667
+        },
+        {
+          "block": 2,
+          "up_delta": 8.57142857142857,
+          "down_delta": -1.1428571428571428
+        },
+        {
+          "block": 3,
+          "up_delta": 204,
+          "down_delta": -0.666666666666667
+        },
+        {
+          "block": 4,
+          "up_delta": 273.42857142857144,
+          "down_delta": 2.5714285714285716
+        },
+        {
+          "block": 5,
+          "up_delta": 193.33333333333334,
+          "down_delta": 10
+        },
+        {
+          "block": 6,
+          "up_delta": 88.4,
+          "down_delta": 5.2
+        }
+      ],
+      "positive_dark_cv_skill": 2,
+      "models": [
+        {
+          "model": "constant",
+          "parameters": {
+            "intercept": 1.3333333333333333,
+            "slope": 0,
+            "scale": null
+          },
+          "dark_cv_rmse": 2.6532998322843198,
+          "light_rmse": 4.260740286069589,
+          "light_pred_mean": 1.3333333333333333,
+          "light_obs_mean": 4.271428571428571,
+          "light_obs_pred_ratio": 3.2035714285714287,
+          "light_mean_residual": 2.9380952380952383,
+          "light_interpolation_n": 1,
+          "light_interpolation_rmse": 0.34285714285714286,
+          "darkCV": [
+            1.6,
+            1.2,
+            0.4,
+            1.6,
+            1.6,
+            1.6
+          ],
+          "litPred": [
+            1.6,
+            1.2,
+            0.4,
+            1.6,
+            1.6,
+            1.6
+          ],
+          "interpolation": [
+            false,
+            true,
+            false,
+            false,
+            false,
+            false
+          ],
+          "dark_cv_skill": 0,
+          "light_skill": 0
+        },
+        {
+          "model": "linear_nonnegative",
+          "parameters": {
+            "intercept": 0,
+            "slope": 0.034530386740331494,
+            "scale": null
+          },
+          "dark_cv_rmse": 2.787968962275557,
+          "light_rmse": 6.268772892545761,
+          "light_pred_mean": 6.890120720479183,
+          "light_obs_mean": 4.271428571428571,
+          "light_obs_pred_ratio": 0.6199352296880379,
+          "light_mean_residual": -2.618692149050611,
+          "light_interpolation_n": 1,
+          "light_interpolation_rmse": 1.5321055251368838,
+          "darkCV": [
+            4.373177842565598,
+            2.090592334494773,
+            0.8746355685131195,
+            0,
+            0.706880301602262,
+            0.8571428571428571
+          ],
+          "litPred": [
+            14.85058309037901,
+            2.389248382279741,
+            3.1049562682215743,
+            9.441594317284926,
+            7.540056550424129,
+            4.014285714285714
+          ],
+          "interpolation": [
+            false,
+            true,
+            false,
+            false,
+            false,
+            false
+          ],
+          "dark_cv_skill": -0.10408678048463704,
+          "light_skill": -1.1646861955561283
+        },
+        {
+          "model": "cap_median",
+          "parameters": {
+            "intercept": 0,
+            "slope": 0.04076086956521739,
+            "scale": 60
+          },
+          "dark_cv_rmse": 2.543066810540048,
+          "light_rmse": 3.7635117752736855,
+          "light_pred_mean": 2.391215193665208,
+          "light_obs_mean": 4.271428571428571,
+          "light_obs_pred_ratio": 1.786300364243424,
+          "light_mean_residual": 1.8802133777633634,
+          "light_interpolation_n": 1,
+          "light_interpolation_rmse": 1.6842105263157894,
+          "darkCV": [
+            3.1332149200710475,
+            2.5413533834586466,
+            0.7833037300177619,
+            0,
+            0.7727532913566114,
+            0.9391304347826088
+          ],
+          "litPred": [
+            3.1332149200710475,
+            2.5413533834586466,
+            0.7833037300177619,
+            2.4456521739130435,
+            2.70463651974814,
+            2.739130434782609
+          ],
+          "interpolation": [
+            false,
+            true,
+            false,
+            false,
+            false,
+            false
+          ],
+          "dark_cv_skill": 0.08136522686500947,
+          "light_skill": 0.21978115951076183
+        },
+        {
+          "model": "cap_max",
+          "parameters": {
+            "intercept": 0,
+            "slope": 0.034530386740331494,
+            "scale": 80
+          },
+          "dark_cv_rmse": 2.787968962275557,
+          "light_rmse": 3.7974212606339104,
+          "light_pred_mean": 2.6806927993561476,
+          "light_obs_mean": 4.271428571428571,
+          "light_obs_pred_ratio": 1.5934047245005056,
+          "light_mean_residual": 1.5907357720724242,
+          "light_interpolation_n": 1,
+          "light_interpolation_rmse": 1.5321055251368838,
+          "darkCV": [
+            4.373177842565598,
+            2.090592334494773,
+            0.8746355685131195,
+            0,
+            0.706880301602262,
+            0.8571428571428571
+          ],
+          "litPred": [
+            4.373177842565598,
+            2.389248382279741,
+            0.8746355685131195,
+            2.7624309392265194,
+            2.827521206409048,
+            2.8571428571428568
+          ],
+          "interpolation": [
+            false,
+            true,
+            false,
+            false,
+            false,
+            false
+          ],
+          "dark_cv_skill": -0.10408678048463704,
+          "light_skill": 0.20565817557130162
+        },
+        {
+          "model": "mm_median",
+          "parameters": {
+            "intercept": 0,
+            "slope": 4.228989037758831,
+            "scale": 60
+          },
+          "dark_cv_rmse": 2.620075049818602,
+          "light_rmse": 3.500463612282833,
+          "light_pred_mean": 2.97387585319022,
+          "light_obs_mean": 4.271428571428571,
+          "light_obs_pred_ratio": 1.4363170429076264,
+          "light_mean_residual": 1.2975527182383517,
+          "light_interpolation_n": 1,
+          "light_interpolation_rmse": 1.4117201777272848,
+          "darkCV": [
+            3.3106785355640955,
+            2.137187948025,
+            0.762080719507207,
+            0,
+            1.0816258485798353,
+            1.2663466491799824
+          ],
+          "litPred": [
+            4.372751949935415,
+            2.268863034870142,
+            1.012445274903593,
+            3.4679884397045426,
+            3.6648028751881476,
+            3.056403544539479
+          ],
+          "interpolation": [
+            false,
+            true,
+            false,
+            false,
+            false,
+            false
+          ],
+          "dark_cv_skill": 0.024887320073586516,
+          "light_skill": 0.32503537828843565
+        },
+        {
+          "model": "mm_max",
+          "parameters": {
+            "intercept": 0,
+            "slope": 4.964608454802338,
+            "scale": 80
+          },
+          "dark_cv_rmse": 2.6750051927822085,
+          "light_rmse": 3.626885193208294,
+          "light_pred_mean": 3.3365234877097483,
+          "light_obs_mean": 4.271428571428571,
+          "light_obs_pred_ratio": 1.280203357525458,
+          "light_mean_residual": 0.9349050837188234,
+          "light_interpolation_n": 1,
+          "light_interpolation_rmse": 1.4767889202359576,
+          "darkCV": [
+            3.6600290134731597,
+            2.1672223647088993,
+            0.8133397807718132,
+            0,
+            1.0468168783285539,
+            1.2299882858258493
+          ],
+          "litPred": [
+            5.6548315563613745,
+            2.333931777378815,
+            1.2691675699955767,
+            3.840849063254517,
+            3.80660683028565,
+            3.1137541289825554
+          ],
+          "interpolation": [
+            false,
+            true,
+            false,
+            false,
+            false,
+            false
+          ],
+          "dark_cv_skill": -0.016427951905082505,
+          "light_skill": 0.2754013978555727
+        }
+      ]
+    }
+  ]
+}
