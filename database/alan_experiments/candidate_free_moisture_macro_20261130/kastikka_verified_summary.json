@@ -1,0 +1,1410 @@
+{
+  "run_id": 46273931965,
+  "job_id": 141380782252,
+  "source": {
+    "url": "https://gbif.laji.fi/archive/HR.3931",
+    "bytes": 302278539,
+    "sha256": "7587708f72811239549926ce6ac3e4256add53c42b641c68b864d8730d99ed31",
+    "archive_rows": 6278899,
+    "quality_rows": 3075492,
+    "evaluated_vascular_name_rows": 2952971,
+    "denominator": ">=5 distinct frozen evaluated vascular species; independent of F and candidate labels"
+  },
+  "support": {
+    "obs": 2952971,
+    "detections": 2913678,
+    "days": 109453,
+    "years": 106359,
+    "eligible": 20,
+    "initial": 1464,
+    "trait_species_joined": 264
+  },
+  "base": {
+    "Fle7_min1": {
+      "n": 20,
+      "base": {
+        "groups": {
+          "bright": {
+            "n": 20,
+            "blocks": 3,
+            "wet": -11.28985897393889,
+            "ref": -11.312429562075355,
+            "difference": 0.02257058813646502,
+            "light0": 46.733333333333334
+          }
+        },
+        "block_matched_unadjusted": {},
+        "adjusted_continuous": null
+      }
+    },
+    "Fle7_min3": {
+      "n": 20,
+      "base": {
+        "groups": {
+          "bright": {
+            "n": 20,
+            "blocks": 3,
+            "wet": -11.28985897393889,
+            "ref": -11.312429562075355,
+            "difference": 0.022570588136464308,
+            "light0": 46.733333333333334
+          }
+        },
+        "block_matched_unadjusted": {},
+        "adjusted_continuous": null
+      }
+    },
+    "Fle5_min1": {
+      "n": 20,
+      "base": {
+        "groups": {
+          "bright": {
+            "n": 20,
+            "blocks": 3,
+            "wet": -11.289858973938887,
+            "ref": -11.134488510846847,
+            "difference": -0.15537046309204347,
+            "light0": 46.733333333333334
+          }
+        },
+        "block_matched_unadjusted": {},
+        "adjusted_continuous": null
+      }
+    },
+    "Fle5_min3": {
+      "n": 20,
+      "base": {
+        "groups": {
+          "bright": {
+            "n": 20,
+            "blocks": 3,
+            "wet": -11.289858973938887,
+            "ref": -11.134488510846847,
+            "difference": -0.1553704630920417,
+            "light0": 46.733333333333334
+          }
+        },
+        "block_matched_unadjusted": {},
+        "adjusted_continuous": null
+      }
+    }
+  },
+  "results": {
+    "Fle7_min1": {
+      "original_coordinates": 20,
+      "complete_coordinates": 20,
+      "results": {
+        "block25000": {
+          "base": null,
+          "built_water": null,
+          "water_area": null,
+          "water_freq": null
+        },
+        "block50000": {
+          "base": null,
+          "built_water": null,
+          "water_area": null,
+          "water_freq": null
+        },
+        "block100000": {
+          "base": null,
+          "built_water": null,
+          "water_area": null,
+          "water_freq": null
+        },
+        "overlap": {
+          "water_area_delta": {
+            "0.5": {
+              "cut_pp": 0.5,
+              "all_nonexpanding": {
+                "n": 18,
+                "blocks": 3,
+                "shrink_n": 5,
+                "stable_n": 13,
+                "light_quantiles_by_group": {
+                  "0": [
+                    6,
+                    7.133333333333333,
+                    11.333333333333329,
+                    26.800000000000004,
+                    29
+                  ],
+                  "1": [
+                    5.333333333333336,
+                    5.333333333333336,
+                    6.333333333333336,
+                    8,
+                    8
+                  ]
+                },
+                "light_classes_by_group": {
+                  "0": {
+                    "dark": 0,
+                    "stable": 0,
+                    "bright": 13
+                  },
+                  "1": {
+                    "dark": 0,
+                    "stable": 0,
+                    "bright": 5
+                  }
+                }
+              },
+              "common_within_block": {
+                "n": 6,
+                "blocks": 1,
+                "shrink_n": 2,
+                "stable_n": 4,
+                "light_quantiles_by_group": {
+                  "0": [
+                    6,
+                    6.3,
+                    7.333333333333332,
+                    7.666666666666664,
+                    7.666666666666664
+                  ],
+                  "1": [
+                    6.333333333333336,
+                    6.500000000000002,
+                    7.166666666666668,
+                    7.833333333333334,
+                    8
+                  ]
+                },
+                "light_classes_by_group": {
+                  "0": {
+                    "dark": 0,
+                    "stable": 0,
+                    "bright": 4
+                  },
+                  "1": {
+                    "dark": 0,
+                    "stable": 0,
+                    "bright": 2
+                  }
+                }
+              },
+              "min_2_per_group_per_block": true
+            },
+            "1.0": {
+              "cut_pp": 1,
+              "all_nonexpanding": {
+                "n": 19,
+                "blocks": 3,
+                "shrink_n": 4,
+                "stable_n": 15,
+                "light_quantiles_by_group": {
+                  "0": [
+                    6,
+                    7,
+                    10,
+                    26.6,
+                    29
+                  ],
+                  "1": [
+                    5.333333333333336,
+                    5.333333333333336,
+                    5.833333333333336,
+                    7.500000000000001,
+                    8
+                  ]
+                },
+                "light_classes_by_group": {
+                  "0": {
+                    "dark": 0,
+                    "stable": 0,
+                    "bright": 15
+                  },
+                  "1": {
+                    "dark": 0,
+                    "stable": 0,
+                    "bright": 4
+                  }
+                }
+              },
+              "common_within_block": {
+                "n": 7,
+                "blocks": 1,
+                "shrink_n": 2,
+                "stable_n": 5,
+                "light_quantiles_by_group": {
+                  "0": [
+                    6,
+                    6.4,
+                    7,
+                    7.666666666666664,
+                    7.666666666666664
+                  ],
+                  "1": [
+                    6.333333333333336,
+                    6.500000000000002,
+                    7.166666666666668,
+                    7.833333333333334,
+                    8
+                  ]
+                },
+                "light_classes_by_group": {
+                  "0": {
+                    "dark": 0,
+                    "stable": 0,
+                    "bright": 5
+                  },
+                  "1": {
+                    "dark": 0,
+                    "stable": 0,
+                    "bright": 2
+                  }
+                }
+              },
+              "min_2_per_group_per_block": true
+            }
+          },
+          "water_freq_delta": {
+            "0.5": {
+              "cut_pp": 0.5,
+              "all_nonexpanding": {
+                "n": 17,
+                "blocks": 3,
+                "shrink_n": 6,
+                "stable_n": 11,
+                "light_quantiles_by_group": {
+                  "0": [
+                    6,
+                    7.666666666666664,
+                    11.333333333333329,
+                    27.000000000000004,
+                    29
+                  ],
+                  "1": [
+                    5.333333333333336,
+                    5.333333333333336,
+                    7.166666666666668,
+                    12.833333333333332,
+                    17.666666666666664
+                  ]
+                },
+                "light_classes_by_group": {
+                  "0": {
+                    "dark": 0,
+                    "stable": 0,
+                    "bright": 11
+                  },
+                  "1": {
+                    "dark": 0,
+                    "stable": 0,
+                    "bright": 6
+                  }
+                }
+              },
+              "common_within_block": {
+                "n": 10,
+                "blocks": 1,
+                "shrink_n": 3,
+                "stable_n": 7,
+                "light_quantiles_by_group": {
+                  "0": [
+                    6,
+                    6.999999999999999,
+                    9,
+                    11.333333333333332,
+                    11.333333333333336
+                  ],
+                  "1": [
+                    6.333333333333336,
+                    6.666666666666669,
+                    8,
+                    15.733333333333333,
+                    17.666666666666664
+                  ]
+                },
+                "light_classes_by_group": {
+                  "0": {
+                    "dark": 0,
+                    "stable": 0,
+                    "bright": 7
+                  },
+                  "1": {
+                    "dark": 0,
+                    "stable": 0,
+                    "bright": 3
+                  }
+                }
+              },
+              "min_2_per_group_per_block": true
+            },
+            "1.0": {
+              "cut_pp": 1,
+              "all_nonexpanding": {
+                "n": 18,
+                "blocks": 3,
+                "shrink_n": 4,
+                "stable_n": 14,
+                "light_quantiles_by_group": {
+                  "0": [
+                    6,
+                    7.199999999999999,
+                    10.666666666666664,
+                    26.700000000000003,
+                    29
+                  ],
+                  "1": [
+                    5.333333333333336,
+                    5.333333333333336,
+                    5.833333333333336,
+                    7.500000000000001,
+                    8
+                  ]
+                },
+                "light_classes_by_group": {
+                  "0": {
+                    "dark": 0,
+                    "stable": 0,
+                    "bright": 14
+                  },
+                  "1": {
+                    "dark": 0,
+                    "stable": 0,
+                    "bright": 4
+                  }
+                }
+              },
+              "common_within_block": {
+                "n": 6,
+                "blocks": 1,
+                "shrink_n": 2,
+                "stable_n": 4,
+                "light_quantiles_by_group": {
+                  "0": [
+                    6,
+                    6.3,
+                    7.333333333333332,
+                    7.666666666666664,
+                    7.666666666666664
+                  ],
+                  "1": [
+                    6.333333333333336,
+                    6.500000000000002,
+                    7.166666666666668,
+                    7.833333333333334,
+                    8
+                  ]
+                },
+                "light_classes_by_group": {
+                  "0": {
+                    "dark": 0,
+                    "stable": 0,
+                    "bright": 4
+                  },
+                  "1": {
+                    "dark": 0,
+                    "stable": 0,
+                    "bright": 2
+                  }
+                }
+              },
+              "min_2_per_group_per_block": true
+            }
+          }
+        }
+      }
+    },
+    "Fle7_min3": {
+      "original_coordinates": 20,
+      "complete_coordinates": 20,
+      "results": {
+        "block25000": {
+          "base": null,
+          "built_water": null,
+          "water_area": null,
+          "water_freq": null
+        },
+        "block50000": {
+          "base": null,
+          "built_water": null,
+          "water_area": null,
+          "water_freq": null
+        },
+        "block100000": {
+          "base": null,
+          "built_water": null,
+          "water_area": null,
+          "water_freq": null
+        },
+        "overlap": {
+          "water_area_delta": {
+            "0.5": {
+              "cut_pp": 0.5,
+              "all_nonexpanding": {
+                "n": 18,
+                "blocks": 3,
+                "shrink_n": 5,
+                "stable_n": 13,
+                "light_quantiles_by_group": {
+                  "0": [
+                    6,
+                    7.133333333333333,
+                    11.333333333333329,
+                    26.800000000000004,
+                    29
+                  ],
+                  "1": [
+                    5.333333333333336,
+                    5.333333333333336,
+                    6.333333333333336,
+                    8,
+                    8
+                  ]
+                },
+                "light_classes_by_group": {
+                  "0": {
+                    "dark": 0,
+                    "stable": 0,
+                    "bright": 13
+                  },
+                  "1": {
+                    "dark": 0,
+                    "stable": 0,
+                    "bright": 5
+                  }
+                }
+              },
+              "common_within_block": {
+                "n": 6,
+                "blocks": 1,
+                "shrink_n": 2,
+                "stable_n": 4,
+                "light_quantiles_by_group": {
+                  "0": [
+                    6,
+                    6.3,
+                    7.333333333333332,
+                    7.666666666666664,
+                    7.666666666666664
+                  ],
+                  "1": [
+                    6.333333333333336,
+                    6.500000000000002,
+                    7.166666666666668,
+                    7.833333333333334,
+                    8
+                  ]
+                },
+                "light_classes_by_group": {
+                  "0": {
+                    "dark": 0,
+                    "stable": 0,
+                    "bright": 4
+                  },
+                  "1": {
+                    "dark": 0,
+                    "stable": 0,
+                    "bright": 2
+                  }
+                }
+              },
+              "min_2_per_group_per_block": true
+            },
+            "1.0": {
+              "cut_pp": 1,
+              "all_nonexpanding": {
+                "n": 19,
+                "blocks": 3,
+                "shrink_n": 4,
+                "stable_n": 15,
+                "light_quantiles_by_group": {
+                  "0": [
+                    6,
+                    7,
+                    10,
+                    26.6,
+                    29
+                  ],
+                  "1": [
+                    5.333333333333336,
+                    5.333333333333336,
+                    5.833333333333336,
+                    7.500000000000001,
+                    8
+                  ]
+                },
+                "light_classes_by_group": {
+                  "0": {
+                    "dark": 0,
+                    "stable": 0,
+                    "bright": 15
+                  },
+                  "1": {
+                    "dark": 0,
+                    "stable": 0,
+                    "bright": 4
+                  }
+                }
+              },
+              "common_within_block": {
+                "n": 7,
+                "blocks": 1,
+                "shrink_n": 2,
+                "stable_n": 5,
+                "light_quantiles_by_group": {
+                  "0": [
+                    6,
+                    6.4,
+                    7,
+                    7.666666666666664,
+                    7.666666666666664
+                  ],
+                  "1": [
+                    6.333333333333336,
+                    6.500000000000002,
+                    7.166666666666668,
+                    7.833333333333334,
+                    8
+                  ]
+                },
+                "light_classes_by_group": {
+                  "0": {
+                    "dark": 0,
+                    "stable": 0,
+                    "bright": 5
+                  },
+                  "1": {
+                    "dark": 0,
+                    "stable": 0,
+                    "bright": 2
+                  }
+                }
+              },
+              "min_2_per_group_per_block": true
+            }
+          },
+          "water_freq_delta": {
+            "0.5": {
+              "cut_pp": 0.5,
+              "all_nonexpanding": {
+                "n": 17,
+                "blocks": 3,
+                "shrink_n": 6,
+                "stable_n": 11,
+                "light_quantiles_by_group": {
+                  "0": [
+                    6,
+                    7.666666666666664,
+                    11.333333333333329,
+                    27.000000000000004,
+                    29
+                  ],
+                  "1": [
+                    5.333333333333336,
+                    5.333333333333336,
+                    7.166666666666668,
+                    12.833333333333332,
+                    17.666666666666664
+                  ]
+                },
+                "light_classes_by_group": {
+                  "0": {
+                    "dark": 0,
+                    "stable": 0,
+                    "bright": 11
+                  },
+                  "1": {
+                    "dark": 0,
+                    "stable": 0,
+                    "bright": 6
+                  }
+                }
+              },
+              "common_within_block": {
+                "n": 10,
+                "blocks": 1,
+                "shrink_n": 3,
+                "stable_n": 7,
+                "light_quantiles_by_group": {
+                  "0": [
+                    6,
+                    6.999999999999999,
+                    9,
+                    11.333333333333332,
+                    11.333333333333336
+                  ],
+                  "1": [
+                    6.333333333333336,
+                    6.666666666666669,
+                    8,
+                    15.733333333333333,
+                    17.666666666666664
+                  ]
+                },
+                "light_classes_by_group": {
+                  "0": {
+                    "dark": 0,
+                    "stable": 0,
+                    "bright": 7
+                  },
+                  "1": {
+                    "dark": 0,
+                    "stable": 0,
+                    "bright": 3
+                  }
+                }
+              },
+              "min_2_per_group_per_block": true
+            },
+            "1.0": {
+              "cut_pp": 1,
+              "all_nonexpanding": {
+                "n": 18,
+                "blocks": 3,
+                "shrink_n": 4,
+                "stable_n": 14,
+                "light_quantiles_by_group": {
+                  "0": [
+                    6,
+                    7.199999999999999,
+                    10.666666666666664,
+                    26.700000000000003,
+                    29
+                  ],
+                  "1": [
+                    5.333333333333336,
+                    5.333333333333336,
+                    5.833333333333336,
+                    7.500000000000001,
+                    8
+                  ]
+                },
+                "light_classes_by_group": {
+                  "0": {
+                    "dark": 0,
+                    "stable": 0,
+                    "bright": 14
+                  },
+                  "1": {
+                    "dark": 0,
+                    "stable": 0,
+                    "bright": 4
+                  }
+                }
+              },
+              "common_within_block": {
+                "n": 6,
+                "blocks": 1,
+                "shrink_n": 2,
+                "stable_n": 4,
+                "light_quantiles_by_group": {
+                  "0": [
+                    6,
+                    6.3,
+                    7.333333333333332,
+                    7.666666666666664,
+                    7.666666666666664
+                  ],
+                  "1": [
+                    6.333333333333336,
+                    6.500000000000002,
+                    7.166666666666668,
+                    7.833333333333334,
+                    8
+                  ]
+                },
+                "light_classes_by_group": {
+                  "0": {
+                    "dark": 0,
+                    "stable": 0,
+                    "bright": 4
+                  },
+                  "1": {
+                    "dark": 0,
+                    "stable": 0,
+                    "bright": 2
+                  }
+                }
+              },
+              "min_2_per_group_per_block": true
+            }
+          }
+        }
+      }
+    },
+    "Fle5_min1": {
+      "original_coordinates": 20,
+      "complete_coordinates": 20,
+      "results": {
+        "block25000": {
+          "base": null,
+          "built_water": null,
+          "water_area": null,
+          "water_freq": null
+        },
+        "block50000": {
+          "base": null,
+          "built_water": null,
+          "water_area": null,
+          "water_freq": null
+        },
+        "block100000": {
+          "base": null,
+          "built_water": null,
+          "water_area": null,
+          "water_freq": null
+        },
+        "overlap": {
+          "water_area_delta": {
+            "0.5": {
+              "cut_pp": 0.5,
+              "all_nonexpanding": {
+                "n": 18,
+                "blocks": 3,
+                "shrink_n": 5,
+                "stable_n": 13,
+                "light_quantiles_by_group": {
+                  "0": [
+                    6,
+                    7.133333333333333,
+                    11.333333333333329,
+                    26.800000000000004,
+                    29
+                  ],
+                  "1": [
+                    5.333333333333336,
+                    5.333333333333336,
+                    6.333333333333336,
+                    8,
+                    8
+                  ]
+                },
+                "light_classes_by_group": {
+                  "0": {
+                    "dark": 0,
+                    "stable": 0,
+                    "bright": 13
+                  },
+                  "1": {
+                    "dark": 0,
+                    "stable": 0,
+                    "bright": 5
+                  }
+                }
+              },
+              "common_within_block": {
+                "n": 6,
+                "blocks": 1,
+                "shrink_n": 2,
+                "stable_n": 4,
+                "light_quantiles_by_group": {
+                  "0": [
+                    6,
+                    6.3,
+                    7.333333333333332,
+                    7.666666666666664,
+                    7.666666666666664
+                  ],
+                  "1": [
+                    6.333333333333336,
+                    6.500000000000002,
+                    7.166666666666668,
+                    7.833333333333334,
+                    8
+                  ]
+                },
+                "light_classes_by_group": {
+                  "0": {
+                    "dark": 0,
+                    "stable": 0,
+                    "bright": 4
+                  },
+                  "1": {
+                    "dark": 0,
+                    "stable": 0,
+                    "bright": 2
+                  }
+                }
+              },
+              "min_2_per_group_per_block": true
+            },
+            "1.0": {
+              "cut_pp": 1,
+              "all_nonexpanding": {
+                "n": 19,
+                "blocks": 3,
+                "shrink_n": 4,
+                "stable_n": 15,
+                "light_quantiles_by_group": {
+                  "0": [
+                    6,
+                    7,
+                    10,
+                    26.6,
+                    29
+                  ],
+                  "1": [
+                    5.333333333333336,
+                    5.333333333333336,
+                    5.833333333333336,
+                    7.500000000000001,
+                    8
+                  ]
+                },
+                "light_classes_by_group": {
+                  "0": {
+                    "dark": 0,
+                    "stable": 0,
+                    "bright": 15
+                  },
+                  "1": {
+                    "dark": 0,
+                    "stable": 0,
+                    "bright": 4
+                  }
+                }
+              },
+              "common_within_block": {
+                "n": 7,
+                "blocks": 1,
+                "shrink_n": 2,
+                "stable_n": 5,
+                "light_quantiles_by_group": {
+                  "0": [
+                    6,
+                    6.4,
+                    7,
+                    7.666666666666664,
+                    7.666666666666664
+                  ],
+                  "1": [
+                    6.333333333333336,
+                    6.500000000000002,
+                    7.166666666666668,
+                    7.833333333333334,
+                    8
+                  ]
+                },
+                "light_classes_by_group": {
+                  "0": {
+                    "dark": 0,
+                    "stable": 0,
+                    "bright": 5
+                  },
+                  "1": {
+                    "dark": 0,
+                    "stable": 0,
+                    "bright": 2
+                  }
+                }
+              },
+              "min_2_per_group_per_block": true
+            }
+          },
+          "water_freq_delta": {
+            "0.5": {
+              "cut_pp": 0.5,
+              "all_nonexpanding": {
+                "n": 17,
+                "blocks": 3,
+                "shrink_n": 6,
+                "stable_n": 11,
+                "light_quantiles_by_group": {
+                  "0": [
+                    6,
+                    7.666666666666664,
+                    11.333333333333329,
+                    27.000000000000004,
+                    29
+                  ],
+                  "1": [
+                    5.333333333333336,
+                    5.333333333333336,
+                    7.166666666666668,
+                    12.833333333333332,
+                    17.666666666666664
+                  ]
+                },
+                "light_classes_by_group": {
+                  "0": {
+                    "dark": 0,
+                    "stable": 0,
+                    "bright": 11
+                  },
+                  "1": {
+                    "dark": 0,
+                    "stable": 0,
+                    "bright": 6
+                  }
+                }
+              },
+              "common_within_block": {
+                "n": 10,
+                "blocks": 1,
+                "shrink_n": 3,
+                "stable_n": 7,
+                "light_quantiles_by_group": {
+                  "0": [
+                    6,
+                    6.999999999999999,
+                    9,
+                    11.333333333333332,
+                    11.333333333333336
+                  ],
+                  "1": [
+                    6.333333333333336,
+                    6.666666666666669,
+                    8,
+                    15.733333333333333,
+                    17.666666666666664
+                  ]
+                },
+                "light_classes_by_group": {
+                  "0": {
+                    "dark": 0,
+                    "stable": 0,
+                    "bright": 7
+                  },
+                  "1": {
+                    "dark": 0,
+                    "stable": 0,
+                    "bright": 3
+                  }
+                }
+              },
+              "min_2_per_group_per_block": true
+            },
+            "1.0": {
+              "cut_pp": 1,
+              "all_nonexpanding": {
+                "n": 18,
+                "blocks": 3,
+                "shrink_n": 4,
+                "stable_n": 14,
+                "light_quantiles_by_group": {
+                  "0": [
+                    6,
+                    7.199999999999999,
+                    10.666666666666664,
+                    26.700000000000003,
+                    29
+                  ],
+                  "1": [
+                    5.333333333333336,
+                    5.333333333333336,
+                    5.833333333333336,
+                    7.500000000000001,
+                    8
+                  ]
+                },
+                "light_classes_by_group": {
+                  "0": {
+                    "dark": 0,
+                    "stable": 0,
+                    "bright": 14
+                  },
+                  "1": {
+                    "dark": 0,
+                    "stable": 0,
+                    "bright": 4
+                  }
+                }
+              },
+              "common_within_block": {
+                "n": 6,
+                "blocks": 1,
+                "shrink_n": 2,
+                "stable_n": 4,
+                "light_quantiles_by_group": {
+                  "0": [
+                    6,
+                    6.3,
+                    7.333333333333332,
+                    7.666666666666664,
+                    7.666666666666664
+                  ],
+                  "1": [
+                    6.333333333333336,
+                    6.500000000000002,
+                    7.166666666666668,
+                    7.833333333333334,
+                    8
+                  ]
+                },
+                "light_classes_by_group": {
+                  "0": {
+                    "dark": 0,
+                    "stable": 0,
+                    "bright": 4
+                  },
+                  "1": {
+                    "dark": 0,
+                    "stable": 0,
+                    "bright": 2
+                  }
+                }
+              },
+              "min_2_per_group_per_block": true
+            }
+          }
+        }
+      }
+    },
+    "Fle5_min3": {
+      "original_coordinates": 20,
+      "complete_coordinates": 20,
+      "results": {
+        "block25000": {
+          "base": null,
+          "built_water": null,
+          "water_area": null,
+          "water_freq": null
+        },
+        "block50000": {
+          "base": null,
+          "built_water": null,
+          "water_area": null,
+          "water_freq": null
+        },
+        "block100000": {
+          "base": null,
+          "built_water": null,
+          "water_area": null,
+          "water_freq": null
+        },
+        "overlap": {
+          "water_area_delta": {
+            "0.5": {
+              "cut_pp": 0.5,
+              "all_nonexpanding": {
+                "n": 18,
+                "blocks": 3,
+                "shrink_n": 5,
+                "stable_n": 13,
+                "light_quantiles_by_group": {
+                  "0": [
+                    6,
+                    7.133333333333333,
+                    11.333333333333329,
+                    26.800000000000004,
+                    29
+                  ],
+                  "1": [
+                    5.333333333333336,
+                    5.333333333333336,
+                    6.333333333333336,
+                    8,
+                    8
+                  ]
+                },
+                "light_classes_by_group": {
+                  "0": {
+                    "dark": 0,
+                    "stable": 0,
+                    "bright": 13
+                  },
+                  "1": {
+                    "dark": 0,
+                    "stable": 0,
+                    "bright": 5
+                  }
+                }
+              },
+              "common_within_block": {
+                "n": 6,
+                "blocks": 1,
+                "shrink_n": 2,
+                "stable_n": 4,
+                "light_quantiles_by_group": {
+                  "0": [
+                    6,
+                    6.3,
+                    7.333333333333332,
+                    7.666666666666664,
+                    7.666666666666664
+                  ],
+                  "1": [
+                    6.333333333333336,
+                    6.500000000000002,
+                    7.166666666666668,
+                    7.833333333333334,
+                    8
+                  ]
+                },
+                "light_classes_by_group": {
+                  "0": {
+                    "dark": 0,
+                    "stable": 0,
+                    "bright": 4
+                  },
+                  "1": {
+                    "dark": 0,
+                    "stable": 0,
+                    "bright": 2
+                  }
+                }
+              },
+              "min_2_per_group_per_block": true
+            },
+            "1.0": {
+              "cut_pp": 1,
+              "all_nonexpanding": {
+                "n": 19,
+                "blocks": 3,
+                "shrink_n": 4,
+                "stable_n": 15,
+                "light_quantiles_by_group": {
+                  "0": [
+                    6,
+                    7,
+                    10,
+                    26.6,
+                    29
+                  ],
+                  "1": [
+                    5.333333333333336,
+                    5.333333333333336,
+                    5.833333333333336,
+                    7.500000000000001,
+                    8
+                  ]
+                },
+                "light_classes_by_group": {
+                  "0": {
+                    "dark": 0,
+                    "stable": 0,
+                    "bright": 15
+                  },
+                  "1": {
+                    "dark": 0,
+                    "stable": 0,
+                    "bright": 4
+                  }
+                }
+              },
+              "common_within_block": {
+                "n": 7,
+                "blocks": 1,
+                "shrink_n": 2,
+                "stable_n": 5,
+                "light_quantiles_by_group": {
+                  "0": [
+                    6,
+                    6.4,
+                    7,
+                    7.666666666666664,
+                    7.666666666666664
+                  ],
+                  "1": [
+                    6.333333333333336,
+                    6.500000000000002,
+                    7.166666666666668,
+                    7.833333333333334,
+                    8
+                  ]
+                },
+                "light_classes_by_group": {
+                  "0": {
+                    "dark": 0,
+                    "stable": 0,
+                    "bright": 5
+                  },
+                  "1": {
+                    "dark": 0,
+                    "stable": 0,
+                    "bright": 2
+                  }
+                }
+              },
+              "min_2_per_group_per_block": true
+            }
+          },
+          "water_freq_delta": {
+            "0.5": {
+              "cut_pp": 0.5,
+              "all_nonexpanding": {
+                "n": 17,
+                "blocks": 3,
+                "shrink_n": 6,
+                "stable_n": 11,
+                "light_quantiles_by_group": {
+                  "0": [
+                    6,
+                    7.666666666666664,
+                    11.333333333333329,
+                    27.000000000000004,
+                    29
+                  ],
+                  "1": [
+                    5.333333333333336,
+                    5.333333333333336,
+                    7.166666666666668,
+                    12.833333333333332,
+                    17.666666666666664
+                  ]
+                },
+                "light_classes_by_group": {
+                  "0": {
+                    "dark": 0,
+                    "stable": 0,
+                    "bright": 11
+                  },
+                  "1": {
+                    "dark": 0,
+                    "stable": 0,
+                    "bright": 6
+                  }
+                }
+              },
+              "common_within_block": {
+                "n": 10,
+                "blocks": 1,
+                "shrink_n": 3,
+                "stable_n": 7,
+                "light_quantiles_by_group": {
+                  "0": [
+                    6,
+                    6.999999999999999,
+                    9,
+                    11.333333333333332,
+                    11.333333333333336
+                  ],
+                  "1": [
+                    6.333333333333336,
+                    6.666666666666669,
+                    8,
+                    15.733333333333333,
+                    17.666666666666664
+                  ]
+                },
+                "light_classes_by_group": {
+                  "0": {
+                    "dark": 0,
+                    "stable": 0,
+                    "bright": 7
+                  },
+                  "1": {
+                    "dark": 0,
+                    "stable": 0,
+                    "bright": 3
+                  }
+                }
+              },
+              "min_2_per_group_per_block": true
+            },
+            "1.0": {
+              "cut_pp": 1,
+              "all_nonexpanding": {
+                "n": 18,
+                "blocks": 3,
+                "shrink_n": 4,
+                "stable_n": 14,
+                "light_quantiles_by_group": {
+                  "0": [
+                    6,
+                    7.199999999999999,
+                    10.666666666666664,
+                    26.700000000000003,
+                    29
+                  ],
+                  "1": [
+                    5.333333333333336,
+                    5.333333333333336,
+                    5.833333333333336,
+                    7.500000000000001,
+                    8
+                  ]
+                },
+                "light_classes_by_group": {
+                  "0": {
+                    "dark": 0,
+                    "stable": 0,
+                    "bright": 14
+                  },
+                  "1": {
+                    "dark": 0,
+                    "stable": 0,
+                    "bright": 4
+                  }
+                }
+              },
+              "common_within_block": {
+                "n": 6,
+                "blocks": 1,
+                "shrink_n": 2,
+                "stable_n": 4,
+                "light_quantiles_by_group": {
+                  "0": [
+                    6,
+                    6.3,
+                    7.333333333333332,
+                    7.666666666666664,
+                    7.666666666666664
+                  ],
+                  "1": [
+                    6.333333333333336,
+                    6.500000000000002,
+                    7.166666666666668,
+                    7.833333333333334,
+                    8
+                  ]
+                },
+                "light_classes_by_group": {
+                  "0": {
+                    "dark": 0,
+                    "stable": 0,
+                    "bright": 4
+                  },
+                  "1": {
+                    "dark": 0,
+                    "stable": 0,
+                    "bright": 2
+                  }
+                }
+              },
+              "min_2_per_group_per_block": true
+            }
+          }
+        }
+      }
+    }
+  },
+  "water_sources": [
+    {
+      "url": "https://storage.googleapis.com/earthenginepartners-hansen/waterC2/70N_020E/2004_percent.tif",
+      "bytes": 38821597,
+      "sha256": "e29f954dceb4322dd7c8aacf3bcaeecd3857df25b2bca70ec39ffa8719db0c85",
+      "year": 2004,
+      "tile": "70N_020E"
+    },
+    {
+      "url": "https://storage.googleapis.com/earthenginepartners-hansen/waterC2/70N_020E/2005_percent.tif",
+      "bytes": 45455008,
+      "sha256": "17bbd9c57186add2b5d53708505a33c2d95371d4a8e6f64f74296a4a6c0c638c",
+      "year": 2005,
+      "tile": "70N_020E"
+    },
+    {
+      "url": "https://storage.googleapis.com/earthenginepartners-hansen/waterC2/70N_020E/2006_percent.tif",
+      "bytes": 45497700,
+      "sha256": "13ffc86a8303a279c3565651f8b08d01c6435e080742b89ca09de3af92372ad7",
+      "year": 2006,
+      "tile": "70N_020E"
+    },
+    {
+      "url": "https://storage.googleapis.com/earthenginepartners-hansen/waterC2/70N_020E/2021_percent.tif",
+      "bytes": 67978253,
+      "sha256": "ec28efdae2920b3f62bba6bd269426830f7b8f8657c3bb678c43fcd2e409713b",
+      "year": 2021,
+      "tile": "70N_020E"
+    },
+    {
+      "url": "https://storage.googleapis.com/earthenginepartners-hansen/waterC2/70N_020E/2022_percent.tif",
+      "bytes": 76360702,
+      "sha256": "4283791ca53a8e055be201370fa702dc9a18cac28ce9e60529f3fb8fe2bc0896",
+      "year": 2022,
+      "tile": "70N_020E"
+    },
+    {
+      "url": "https://storage.googleapis.com/earthenginepartners-hansen/waterC2/70N_020E/2023_percent.tif",
+      "bytes": 79219651,
+      "sha256": "d484d8b92d2d87ff292cee95c2869562917e498e7cf4eec155f83184166ff4cb",
+      "year": 2023,
+      "tile": "70N_020E"
+    }
+  ]
+}

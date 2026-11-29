@@ -1,0 +1,2579 @@
+{
+  "run_id": 46273610804,
+  "sources": {
+    "nils": {
+      "job_id": 141379786213,
+      "key": "nils",
+      "url": "https://www.gbif.se/ipt/archive.do?r=nils-event&v=1.2",
+      "bytes": 27649685,
+      "sha256": "6a3a2a217671baf91edca47aad9e43814bdc0b958a943068ac38fe216f915c68",
+      "tables": [
+        {
+          "file": "event.txt",
+          "rowType": "http://rs.tdwg.org/dwc/terms/Event",
+          "fields": {
+            "0": "_id",
+            "1": "type",
+            "2": "modified",
+            "3": "language",
+            "4": "license",
+            "5": "rightsHolder",
+            "6": "accessRights",
+            "7": "bibliographicCitation",
+            "8": "references",
+            "9": "institutionID",
+            "10": "datasetID",
+            "11": "institutionCode",
+            "12": "datasetName",
+            "13": "ownerInstitutionCode",
+            "14": "informationWithheld",
+            "15": "dataGeneralizations",
+            "16": "dynamicProperties",
+            "17": "eventID",
+            "18": "parentEventID",
+            "19": "fieldNumber",
+            "20": "eventDate",
+            "21": "eventTime",
+            "22": "startDayOfYear",
+            "23": "endDayOfYear",
+            "24": "year",
+            "25": "month",
+            "26": "day",
+            "27": "verbatimEventDate",
+            "28": "habitat",
+            "29": "samplingProtocol",
+            "30": "sampleSizeValue",
+            "31": "sampleSizeUnit",
+            "32": "samplingEffort",
+            "33": "fieldNotes",
+            "34": "eventRemarks",
+            "35": "locationID",
+            "36": "higherGeographyID",
+            "37": "higherGeography",
+            "38": "continent",
+            "39": "waterBody",
+            "40": "islandGroup",
+            "41": "island",
+            "42": "country",
+            "43": "countryCode",
+            "44": "stateProvince",
+            "45": "county",
+            "46": "municipality",
+            "47": "locality",
+            "48": "verbatimLocality",
+            "49": "minimumElevationInMeters",
+            "50": "maximumElevationInMeters",
+            "51": "verbatimElevation",
+            "52": "minimumDepthInMeters",
+            "53": "maximumDepthInMeters",
+            "54": "verbatimDepth",
+            "55": "minimumDistanceAboveSurfaceInMeters",
+            "56": "maximumDistanceAboveSurfaceInMeters",
+            "57": "locationAccordingTo",
+            "58": "locationRemarks",
+            "59": "decimalLatitude",
+            "60": "decimalLongitude",
+            "61": "geodeticDatum",
+            "62": "coordinateUncertaintyInMeters",
+            "63": "coordinatePrecision",
+            "64": "pointRadiusSpatialFit",
+            "65": "verbatimCoordinates",
+            "66": "verbatimLatitude",
+            "67": "verbatimLongitude",
+            "68": "verbatimCoordinateSystem",
+            "69": "verbatimSRS",
+            "70": "footprintWKT",
+            "71": "footprintSRS",
+            "72": "footprintSpatialFit",
+            "73": "georeferencedBy",
+            "74": "georeferencedDate",
+            "75": "georeferenceProtocol",
+            "76": "georeferenceSources",
+            "77": "georeferenceRemarks",
+            "78": "geologicalContextID",
+            "79": "earliestEonOrLowestEonothem",
+            "80": "latestEonOrHighestEonothem",
+            "81": "earliestEraOrLowestErathem",
+            "82": "latestEraOrHighestErathem",
+            "83": "earliestPeriodOrLowestSystem",
+            "84": "latestPeriodOrHighestSystem",
+            "85": "earliestEpochOrLowestSeries",
+            "86": "latestEpochOrHighestSeries",
+            "87": "earliestAgeOrLowestStage",
+            "88": "latestAgeOrHighestStage",
+            "89": "lowestBiostratigraphicZone",
+            "90": "highestBiostratigraphicZone",
+            "91": "lithostratigraphicTerms",
+            "92": "group",
+            "93": "formation",
+            "94": "member",
+            "95": "bed"
+          },
+          "attributes": {
+            "encoding": "UTF-8",
+            "fieldsTerminatedBy": "\\t",
+            "linesTerminatedBy": "\\n",
+            "fieldsEnclosedBy": "",
+            "ignoreHeaderLines": "1",
+            "rowType": "http://rs.tdwg.org/dwc/terms/Event"
+          },
+          "rows": 17990,
+          "nonempty": {
+            "eventID": 17990,
+            "eventDate": 17990,
+            "year": 17990,
+            "month": 17990,
+            "day": 17990,
+            "samplingProtocol": 17990,
+            "decimalLatitude": 17990,
+            "decimalLongitude": 17990,
+            "coordinateUncertaintyInMeters": 17990,
+            "_id": 17990
+          },
+          "counts": {
+            "samplingProtocol": [
+              [
+                "https://www.slu.se/centrumbildningar-och-projekt/nils/publikationer/faltinstruktioner/",
+                17990
+              ]
+            ],
+            "sampleSizeUnit": [
+              [
+                "",
+                17990
+              ]
+            ],
+            "coordinateUncertaintyInMeters": [
+              [
+                "2000",
+                17990
+              ]
+            ]
+          },
+          "years": [
+            [
+              "2003",
+              1190
+            ],
+            [
+              "2004",
+              1164
+            ],
+            [
+              "2005",
+              1135
+            ],
+            [
+              "2006",
+              1156
+            ],
+            [
+              "2007",
+              1146
+            ],
+            [
+              "2008",
+              1192
+            ],
+            [
+              "2009",
+              1168
+            ],
+            [
+              "2010",
+              1140
+            ],
+            [
+              "2011",
+              1156
+            ],
+            [
+              "2012",
+              1128
+            ],
+            [
+              "2014",
+              1185
+            ],
+            [
+              "2015",
+              1142
+            ],
+            [
+              "2016",
+              1176
+            ],
+            [
+              "2017",
+              1143
+            ],
+            [
+              "2018",
+              1214
+            ],
+            [
+              "2019",
+              291
+            ],
+            [
+              "2020",
+              264
+            ]
+          ],
+          "sample": [
+            {
+              "eventID": "28e205d4-9aed-4d91-b1be-f1ea534a4f7b",
+              "parentEventID": "",
+              "eventDate": "2003-01-01/2003-12-31",
+              "year": "2003",
+              "month": "1",
+              "day": "1",
+              "habitat": "",
+              "samplingProtocol": "https://www.slu.se/centrumbildningar-och-projekt/nils/publikationer/faltinstruktioner/",
+              "sampleSizeValue": "",
+              "sampleSizeUnit": "",
+              "samplingEffort": "",
+              "eventRemarks": "",
+              "locationID": "",
+              "coordinateUncertaintyInMeters": "2000",
+              "_id": "28e205d4-9aed-4d91-b1be-f1ea534a4f7b"
+            },
+            {
+              "eventID": "9232f973-1231-4f45-bea9-141a03178805",
+              "parentEventID": "",
+              "eventDate": "2003-01-01/2003-12-31",
+              "year": "2003",
+              "month": "1",
+              "day": "1",
+              "habitat": "",
+              "samplingProtocol": "https://www.slu.se/centrumbildningar-och-projekt/nils/publikationer/faltinstruktioner/",
+              "sampleSizeValue": "",
+              "sampleSizeUnit": "",
+              "samplingEffort": "",
+              "eventRemarks": "",
+              "locationID": "",
+              "coordinateUncertaintyInMeters": "2000",
+              "_id": "9232f973-1231-4f45-bea9-141a03178805"
+            },
+            {
+              "eventID": "5b524d13-840c-428f-95bd-ed6807084952",
+              "parentEventID": "",
+              "eventDate": "2003-01-01/2003-12-31",
+              "year": "2003",
+              "month": "1",
+              "day": "1",
+              "habitat": "",
+              "samplingProtocol": "https://www.slu.se/centrumbildningar-och-projekt/nils/publikationer/faltinstruktioner/",
+              "sampleSizeValue": "",
+              "sampleSizeUnit": "",
+              "samplingEffort": "",
+              "eventRemarks": "",
+              "locationID": "",
+              "coordinateUncertaintyInMeters": "2000",
+              "_id": "5b524d13-840c-428f-95bd-ed6807084952"
+            },
+            {
+              "eventID": "054480c8-fc22-4cb3-abd0-9c432b380bb2",
+              "parentEventID": "",
+              "eventDate": "2003-01-01/2003-12-31",
+              "year": "2003",
+              "month": "1",
+              "day": "1",
+              "habitat": "",
+              "samplingProtocol": "https://www.slu.se/centrumbildningar-och-projekt/nils/publikationer/faltinstruktioner/",
+              "sampleSizeValue": "",
+              "sampleSizeUnit": "",
+              "samplingEffort": "",
+              "eventRemarks": "",
+              "locationID": "",
+              "coordinateUncertaintyInMeters": "2000",
+              "_id": "054480c8-fc22-4cb3-abd0-9c432b380bb2"
+            },
+            {
+              "eventID": "38520b2e-f5b6-43f0-bf9d-ff2605a1f39c",
+              "parentEventID": "",
+              "eventDate": "2003-01-01/2003-12-31",
+              "year": "2003",
+              "month": "1",
+              "day": "1",
+              "habitat": "",
+              "samplingProtocol": "https://www.slu.se/centrumbildningar-och-projekt/nils/publikationer/faltinstruktioner/",
+              "sampleSizeValue": "",
+              "sampleSizeUnit": "",
+              "samplingEffort": "",
+              "eventRemarks": "",
+              "locationID": "",
+              "coordinateUncertaintyInMeters": "2000",
+              "_id": "38520b2e-f5b6-43f0-bf9d-ff2605a1f39c"
+            },
+            {
+              "eventID": "f53b4635-816e-47f0-b400-edf3b93817a0",
+              "parentEventID": "",
+              "eventDate": "2003-01-01/2003-12-31",
+              "year": "2003",
+              "month": "1",
+              "day": "1",
+              "habitat": "",
+              "samplingProtocol": "https://www.slu.se/centrumbildningar-och-projekt/nils/publikationer/faltinstruktioner/",
+              "sampleSizeValue": "",
+              "sampleSizeUnit": "",
+              "samplingEffort": "",
+              "eventRemarks": "",
+              "locationID": "",
+              "coordinateUncertaintyInMeters": "2000",
+              "_id": "f53b4635-816e-47f0-b400-edf3b93817a0"
+            },
+            {
+              "eventID": "251ffc81-347b-4583-b2db-7e41562a2c34",
+              "parentEventID": "",
+              "eventDate": "2003-01-01/2003-12-31",
+              "year": "2003",
+              "month": "1",
+              "day": "1",
+              "habitat": "",
+              "samplingProtocol": "https://www.slu.se/centrumbildningar-och-projekt/nils/publikationer/faltinstruktioner/",
+              "sampleSizeValue": "",
+              "sampleSizeUnit": "",
+              "samplingEffort": "",
+              "eventRemarks": "",
+              "locationID": "",
+              "coordinateUncertaintyInMeters": "2000",
+              "_id": "251ffc81-347b-4583-b2db-7e41562a2c34"
+            },
+            {
+              "eventID": "1c00c5f7-c752-4a29-850f-cef53eab7ffa",
+              "parentEventID": "",
+              "eventDate": "2003-01-01/2003-12-31",
+              "year": "2003",
+              "month": "1",
+              "day": "1",
+              "habitat": "",
+              "samplingProtocol": "https://www.slu.se/centrumbildningar-och-projekt/nils/publikationer/faltinstruktioner/",
+              "sampleSizeValue": "",
+              "sampleSizeUnit": "",
+              "samplingEffort": "",
+              "eventRemarks": "",
+              "locationID": "",
+              "coordinateUncertaintyInMeters": "2000",
+              "_id": "1c00c5f7-c752-4a29-850f-cef53eab7ffa"
+            }
+          ]
+        },
+        {
+          "file": "occurrence.txt",
+          "rowType": "http://rs.tdwg.org/dwc/terms/Occurrence",
+          "fields": {
+            "0": "_coreid",
+            "1": "type",
+            "2": "modified",
+            "3": "license",
+            "4": "rightsHolder",
+            "5": "bibliographicCitation",
+            "6": "references",
+            "7": "institutionID",
+            "8": "collectionID",
+            "9": "datasetID",
+            "10": "collectionCode",
+            "11": "datasetName",
+            "12": "basisOfRecord",
+            "13": "dataGeneralizations",
+            "14": "dynamicProperties",
+            "15": "occurrenceID",
+            "16": "catalogNumber",
+            "17": "recordNumber",
+            "18": "recordedBy",
+            "19": "individualCount",
+            "20": "organismQuantity",
+            "21": "organismQuantityType",
+            "22": "sex",
+            "23": "lifeStage",
+            "24": "reproductiveCondition",
+            "25": "behavior",
+            "26": "establishmentMeans",
+            "27": "occurrenceStatus",
+            "28": "associatedMedia",
+            "29": "associatedReferences",
+            "30": "associatedTaxa",
+            "31": "otherCatalogNumbers",
+            "32": "occurrenceRemarks",
+            "33": "preparations",
+            "34": "disposition",
+            "35": "associatedSequences",
+            "36": "materialSampleID",
+            "37": "eventID",
+            "38": "identificationID",
+            "39": "identificationQualifier",
+            "40": "typeStatus",
+            "41": "identifiedBy",
+            "42": "dateIdentified",
+            "43": "identificationReferences",
+            "44": "identificationVerificationStatus",
+            "45": "identificationRemarks",
+            "46": "taxonID",
+            "47": "scientificNameID",
+            "48": "acceptedNameUsageID",
+            "49": "parentNameUsageID",
+            "50": "originalNameUsageID",
+            "51": "nameAccordingToID",
+            "52": "namePublishedInID",
+            "53": "taxonConceptID",
+            "54": "scientificName",
+            "55": "acceptedNameUsage",
+            "56": "parentNameUsage",
+            "57": "originalNameUsage",
+            "58": "nameAccordingTo",
+            "59": "namePublishedIn",
+            "60": "namePublishedInYear",
+            "61": "higherClassification",
+            "62": "kingdom",
+            "63": "phylum",
+            "64": "class",
+            "65": "order",
+            "66": "family",
+            "67": "genus",
+            "68": "subgenus",
+            "69": "specificEpithet",
+            "70": "infraspecificEpithet",
+            "71": "taxonRank",
+            "72": "verbatimTaxonRank",
+            "73": "scientificNameAuthorship",
+            "74": "vernacularName",
+            "75": "nomenclaturalCode",
+            "76": "taxonomicStatus",
+            "77": "nomenclaturalStatus",
+            "78": "taxonRemarks"
+          },
+          "attributes": {
+            "encoding": "UTF-8",
+            "fieldsTerminatedBy": "\\t",
+            "linesTerminatedBy": "\\n",
+            "fieldsEnclosedBy": "",
+            "ignoreHeaderLines": "1",
+            "rowType": "http://rs.tdwg.org/dwc/terms/Occurrence"
+          },
+          "rows": 401516,
+          "nonempty": {
+            "basisOfRecord": 401516,
+            "occurrenceID": 401516,
+            "occurrenceStatus": 401516,
+            "eventID": 401516,
+            "scientificName": 401516,
+            "kingdom": 401516,
+            "phylum": 401516,
+            "taxonRank": 401516,
+            "_coreid": 401516
+          },
+          "counts": {
+            "occurrenceStatus": [
+              [
+                "present",
+                401516
+              ]
+            ],
+            "basisOfRecord": [
+              [
+                "HumanObservation",
+                401516
+              ]
+            ],
+            "taxonRank": [
+              [
+                "species",
+                315213
+              ],
+              [
+                "speciesAggregate",
+                42850
+              ],
+              [
+                "genus",
+                40453
+              ],
+              [
+                "section (botany)",
+                2345
+              ],
+              [
+                "subspecies",
+                365
+              ],
+              [
+                "family",
+                290
+              ]
+            ],
+            "kingdom": [
+              [
+                "Plantae",
+                372789
+              ],
+              [
+                "Fungi",
+                28727
+              ]
+            ],
+            "phylum": [
+              [
+                "Tracheophyta",
+                300812
+              ],
+              [
+                "Bryophyta",
+                71759
+              ],
+              [
+                "Ascomycota",
+                28727
+              ],
+              [
+                "Marchantiophyta",
+                218
+              ]
+            ],
+            "organismQuantityType": [
+              [
+                "",
+                401516
+              ]
+            ]
+          },
+          "years": [],
+          "sample": [
+            {
+              "basisOfRecord": "HumanObservation",
+              "occurrenceID": "a17dd6c9-5a43-44fe-b7b3-f6bd76f19deb",
+              "individualCount": "",
+              "organismQuantity": "",
+              "organismQuantityType": "",
+              "occurrenceStatus": "present",
+              "eventID": "28e205d4-9aed-4d91-b1be-f1ea534a4f7b",
+              "scientificName": "Vaccinium myrtillus",
+              "kingdom": "Plantae",
+              "phylum": "Tracheophyta",
+              "taxonRank": "species",
+              "_coreid": "28e205d4-9aed-4d91-b1be-f1ea534a4f7b"
+            },
+            {
+              "basisOfRecord": "HumanObservation",
+              "occurrenceID": "32796598-4387-4a8e-bd1c-a042de3d695c",
+              "individualCount": "",
+              "organismQuantity": "",
+              "organismQuantityType": "",
+              "occurrenceStatus": "present",
+              "eventID": "9232f973-1231-4f45-bea9-141a03178805",
+              "scientificName": "Hylocomium splendens",
+              "kingdom": "Plantae",
+              "phylum": "Bryophyta",
+              "taxonRank": "species",
+              "_coreid": "9232f973-1231-4f45-bea9-141a03178805"
+            },
+            {
+              "basisOfRecord": "HumanObservation",
+              "occurrenceID": "89121d6e-d2a1-4bb3-be95-e5c42b97f5b6",
+              "individualCount": "",
+              "organismQuantity": "",
+              "organismQuantityType": "",
+              "occurrenceStatus": "present",
+              "eventID": "5b524d13-840c-428f-95bd-ed6807084952",
+              "scientificName": "Vaccinium myrtillus",
+              "kingdom": "Plantae",
+              "phylum": "Tracheophyta",
+              "taxonRank": "species",
+              "_coreid": "5b524d13-840c-428f-95bd-ed6807084952"
+            },
+            {
+              "basisOfRecord": "HumanObservation",
+              "occurrenceID": "ba27a55d-627c-46ff-824b-654cda48877b",
+              "individualCount": "",
+              "organismQuantity": "",
+              "organismQuantityType": "",
+              "occurrenceStatus": "present",
+              "eventID": "054480c8-fc22-4cb3-abd0-9c432b380bb2",
+              "scientificName": "Carex",
+              "kingdom": "Plantae",
+              "phylum": "Tracheophyta",
+              "taxonRank": "genus",
+              "_coreid": "054480c8-fc22-4cb3-abd0-9c432b380bb2"
+            },
+            {
+              "basisOfRecord": "HumanObservation",
+              "occurrenceID": "34b56774-e7ea-4066-8103-4ba6a30a002d",
+              "individualCount": "",
+              "organismQuantity": "",
+              "organismQuantityType": "",
+              "occurrenceStatus": "present",
+              "eventID": "38520b2e-f5b6-43f0-bf9d-ff2605a1f39c",
+              "scientificName": "Avenella flexuosa",
+              "kingdom": "Plantae",
+              "phylum": "Tracheophyta",
+              "taxonRank": "species",
+              "_coreid": "38520b2e-f5b6-43f0-bf9d-ff2605a1f39c"
+            },
+            {
+              "basisOfRecord": "HumanObservation",
+              "occurrenceID": "171030f6-3ff0-4fc1-843f-7474a4d5454f",
+              "individualCount": "",
+              "organismQuantity": "",
+              "organismQuantityType": "",
+              "occurrenceStatus": "present",
+              "eventID": "f53b4635-816e-47f0-b400-edf3b93817a0",
+              "scientificName": "Rhytidiadelphus squarrosus",
+              "kingdom": "Plantae",
+              "phylum": "Bryophyta",
+              "taxonRank": "species",
+              "_coreid": "f53b4635-816e-47f0-b400-edf3b93817a0"
+            },
+            {
+              "basisOfRecord": "HumanObservation",
+              "occurrenceID": "f2c243e5-0d31-4909-93dc-0dcaee1dc6f9",
+              "individualCount": "",
+              "organismQuantity": "",
+              "organismQuantityType": "",
+              "occurrenceStatus": "present",
+              "eventID": "251ffc81-347b-4583-b2db-7e41562a2c34",
+              "scientificName": "Vaccinium myrtillus",
+              "kingdom": "Plantae",
+              "phylum": "Tracheophyta",
+              "taxonRank": "species",
+              "_coreid": "251ffc81-347b-4583-b2db-7e41562a2c34"
+            },
+            {
+              "basisOfRecord": "HumanObservation",
+              "occurrenceID": "8b22d5aa-bea8-4782-95fd-a60e7ce4b953",
+              "individualCount": "",
+              "organismQuantity": "",
+              "organismQuantityType": "",
+              "occurrenceStatus": "present",
+              "eventID": "1c00c5f7-c752-4a29-850f-cef53eab7ffa",
+              "scientificName": "Picea abies",
+              "kingdom": "Plantae",
+              "phylum": "Tracheophyta",
+              "taxonRank": "species",
+              "_coreid": "1c00c5f7-c752-4a29-850f-cef53eab7ffa"
+            }
+          ]
+        }
+      ]
+    },
+    "dk": {
+      "job_id": 141379785965,
+      "key": "dk",
+      "url": "https://b0401prodmediasto.blob.core.windows.net/gbifoccurrences/dwcarchive.zip",
+      "bytes": 549879674,
+      "sha256": "db9d1a96d25bf366ff16e3d64a59abc5cbf94d5c63e2f80a2be9df612b92ac10",
+      "tables": [
+        {
+          "file": "occurrence.txt",
+          "rowType": "http://rs.tdwg.org/dwc/terms/Occurrence",
+          "fields": {
+            "0": "_id",
+            "1": "modified",
+            "2": "language",
+            "3": "license",
+            "4": "bibliographicCitation",
+            "5": "institutionCode",
+            "6": "basisOfRecord",
+            "7": "dynamicProperties",
+            "8": "occurrenceID",
+            "9": "catalogNumber",
+            "10": "recordedBy",
+            "11": "individualCount",
+            "12": "organismQuantity",
+            "13": "organismQuantityType",
+            "14": "eventDate",
+            "15": "eventTime",
+            "16": "habitat",
+            "17": "country",
+            "18": "countryCode",
+            "19": "verbatimLocality",
+            "20": "decimalLatitude",
+            "21": "decimalLongitude",
+            "22": "geodeticDatum",
+            "23": "coordinateUncertaintyInMeters",
+            "24": "taxonID",
+            "25": "scientificName",
+            "26": "phylum",
+            "27": "class",
+            "28": "order",
+            "29": "family",
+            "30": "genus",
+            "31": "taxonRank",
+            "32": "vernacularName",
+            "33": "eventId"
+          },
+          "attributes": {
+            "encoding": "UTF-8",
+            "fieldsTerminatedBy": "\\t",
+            "linesTerminatedBy": "\\n",
+            "fieldsEnclosedBy": "",
+            "ignoreHeaderLines": "1",
+            "rowType": "http://rs.tdwg.org/dwc/terms/Occurrence"
+          },
+          "rows": 12362473,
+          "nonempty": {
+            "basisOfRecord": 12362473,
+            "occurrenceID": 12362473,
+            "eventDate": 12362473,
+            "decimalLatitude": 12362473,
+            "decimalLongitude": 12362473,
+            "coordinateUncertaintyInMeters": 12362473,
+            "scientificName": 12362473,
+            "phylum": 12360960,
+            "taxonRank": 12362465,
+            "_id": 12362473,
+            "organismQuantity": 486114,
+            "organismQuantityType": 486114,
+            "individualCount": 477561
+          },
+          "counts": {
+            "basisOfRecord": [
+              [
+                "HumanObservation",
+                12362473
+              ]
+            ],
+            "taxonRank": [
+              [
+                "SPECIES",
+                11108950
+              ],
+              [
+                "GENUS",
+                320748
+              ],
+              [
+                "SUBSPECIES",
+                285564
+              ],
+              [
+                "VARIETY",
+                198679
+              ],
+              [
+                "CLASS",
+                162142
+              ],
+              [
+                "SPECIES_AGGREGATE",
+                161294
+              ],
+              [
+                "SECTION",
+                47007
+              ],
+              [
+                "FAMILY",
+                33560
+              ],
+              [
+                "HYBRID",
+                19854
+              ],
+              [
+                "ORDER",
+                11421
+              ],
+              [
+                "SUBORDER",
+                8154
+              ],
+              [
+                "FORM",
+                2112
+              ],
+              [
+                "PHYLUM",
+                1513
+              ],
+              [
+                "SUBCLASS",
+                1218
+              ],
+              [
+                "Cirsium",
+                12
+              ]
+            ],
+            "phylum": [
+              [
+                "Tracheophyta",
+                11088150
+              ],
+              [
+                "Bryophyta",
+                549241
+              ],
+              [
+                "Chordata",
+                441317
+              ],
+              [
+                "Arthropoda",
+                134867
+              ],
+              [
+                "Ascomycota",
+                80898
+              ],
+              [
+                "Mollusca",
+                19097
+              ],
+              [
+                "Marchantiophyta",
+                17990
+              ],
+              [
+                "Basidiomycota",
+                12485
+              ],
+              [
+                "Annelida",
+                5699
+              ],
+              [
+                "Chlorophyta",
+                5516
+              ],
+              [
+                "Charophyta",
+                4912
+              ],
+              [
+                "",
+                1513
+              ],
+              [
+                "Platyhelminthes",
+                348
+              ],
+              [
+                "Ochrophyta",
+                71
+              ],
+              [
+                "Cyanobacteria",
+                58
+              ]
+            ],
+            "organismQuantityType": [
+              [
+                "",
+                11876359
+              ],
+              [
+                "Custom Enum",
+                486114
+              ]
+            ],
+            "coordinateUncertaintyInMeters": [
+              [
+                "3",
+                6724551
+              ],
+              [
+                "113.14",
+                14995
+              ],
+              [
+                "21.21",
+                6715
+              ],
+              [
+                "4602.46",
+                4326
+              ],
+              [
+                "3708.12",
+                3574
+              ],
+              [
+                "8.08",
+                3534
+              ],
+              [
+                "5716.95",
+                3528
+              ],
+              [
+                "4865.41",
+                3431
+              ],
+              [
+                "2924.14",
+                3427
+              ],
+              [
+                "2657.72",
+                3332
+              ],
+              [
+                "4162.82",
+                3294
+              ],
+              [
+                "4554.19",
+                3264
+              ],
+              [
+                "5492.77",
+                3189
+              ],
+              [
+                "2574.19",
+                3084
+              ],
+              [
+                "2553.3",
+                3040
+              ]
+            ]
+          },
+          "years": [
+            [
+              "1857",
+              1
+            ],
+            [
+              "1900",
+              530
+            ],
+            [
+              "1901",
+              1
+            ],
+            [
+              "1903",
+              2
+            ],
+            [
+              "1904",
+              7
+            ],
+            [
+              "1905",
+              3
+            ],
+            [
+              "1906",
+              159
+            ],
+            [
+              "1907",
+              5
+            ],
+            [
+              "1908",
+              4
+            ],
+            [
+              "1909",
+              9
+            ],
+            [
+              "1910",
+              50
+            ],
+            [
+              "1911",
+              7
+            ],
+            [
+              "1912",
+              25
+            ],
+            [
+              "1913",
+              3
+            ],
+            [
+              "1914",
+              8
+            ],
+            [
+              "1915",
+              1
+            ],
+            [
+              "1916",
+              1
+            ],
+            [
+              "1917",
+              23
+            ],
+            [
+              "1918",
+              3
+            ],
+            [
+              "1919",
+              1
+            ],
+            [
+              "1920",
+              20
+            ],
+            [
+              "1921",
+              4
+            ],
+            [
+              "1922",
+              5
+            ],
+            [
+              "1923",
+              1
+            ],
+            [
+              "1924",
+              5
+            ],
+            [
+              "1925",
+              5
+            ],
+            [
+              "1926",
+              21
+            ],
+            [
+              "1927",
+              3
+            ],
+            [
+              "1928",
+              12
+            ],
+            [
+              "1929",
+              2
+            ],
+            [
+              "1930",
+              13
+            ],
+            [
+              "1931",
+              4
+            ],
+            [
+              "1932",
+              14
+            ],
+            [
+              "1933",
+              17
+            ],
+            [
+              "1934",
+              6
+            ],
+            [
+              "1935",
+              9
+            ],
+            [
+              "1936",
+              13
+            ],
+            [
+              "1937",
+              4
+            ],
+            [
+              "1938",
+              4
+            ],
+            [
+              "1939",
+              14
+            ],
+            [
+              "1940",
+              12
+            ],
+            [
+              "1941",
+              11
+            ],
+            [
+              "1942",
+              41
+            ],
+            [
+              "1943",
+              5
+            ],
+            [
+              "1944",
+              14
+            ],
+            [
+              "1945",
+              15
+            ],
+            [
+              "1946",
+              24
+            ],
+            [
+              "1947",
+              7
+            ],
+            [
+              "1948",
+              12
+            ],
+            [
+              "1949",
+              12
+            ],
+            [
+              "1950",
+              37
+            ],
+            [
+              "1951",
+              79
+            ],
+            [
+              "1952",
+              3
+            ],
+            [
+              "1953",
+              8
+            ],
+            [
+              "1954",
+              8
+            ],
+            [
+              "1955",
+              8
+            ],
+            [
+              "1956",
+              3
+            ],
+            [
+              "1957",
+              12
+            ],
+            [
+              "1958",
+              219
+            ],
+            [
+              "1959",
+              23
+            ],
+            [
+              "1960",
+              31
+            ],
+            [
+              "1961",
+              26
+            ],
+            [
+              "1962",
+              10
+            ],
+            [
+              "1963",
+              22
+            ],
+            [
+              "1964",
+              8
+            ],
+            [
+              "1965",
+              3
+            ],
+            [
+              "1966",
+              4
+            ],
+            [
+              "1967",
+              22
+            ],
+            [
+              "1968",
+              5
+            ],
+            [
+              "1969",
+              71
+            ],
+            [
+              "1970",
+              11
+            ],
+            [
+              "1971",
+              54
+            ],
+            [
+              "1972",
+              19
+            ],
+            [
+              "1973",
+              18
+            ],
+            [
+              "1974",
+              173
+            ],
+            [
+              "1975",
+              106
+            ],
+            [
+              "1976",
+              306
+            ],
+            [
+              "1977",
+              21
+            ],
+            [
+              "1978",
+              194
+            ],
+            [
+              "1979",
+              568
+            ],
+            [
+              "1980",
+              13915
+            ],
+            [
+              "1981",
+              21354
+            ],
+            [
+              "1982",
+              14041
+            ],
+            [
+              "1983",
+              14125
+            ],
+            [
+              "1984",
+              13731
+            ],
+            [
+              "1985",
+              18558
+            ],
+            [
+              "1986",
+              32156
+            ],
+            [
+              "1987",
+              33773
+            ],
+            [
+              "1988",
+              32731
+            ],
+            [
+              "1989",
+              52986
+            ],
+            [
+              "1990",
+              41082
+            ],
+            [
+              "1991",
+              38598
+            ],
+            [
+              "1992",
+              33434
+            ],
+            [
+              "1993",
+              69566
+            ],
+            [
+              "1994",
+              61630
+            ],
+            [
+              "1995",
+              63788
+            ],
+            [
+              "1996",
+              22262
+            ],
+            [
+              "1997",
+              52037
+            ],
+            [
+              "1998",
+              33164
+            ],
+            [
+              "1999",
+              43955
+            ],
+            [
+              "2000",
+              81897
+            ],
+            [
+              "2001",
+              68132
+            ],
+            [
+              "2002",
+              65413
+            ],
+            [
+              "2003",
+              36341
+            ],
+            [
+              "2004",
+              277081
+            ],
+            [
+              "2005",
+              365014
+            ],
+            [
+              "2006",
+              536713
+            ],
+            [
+              "2007",
+              425730
+            ],
+            [
+              "2008",
+              532687
+            ],
+            [
+              "2009",
+              716127
+            ],
+            [
+              "2010",
+              574958
+            ],
+            [
+              "2011",
+              767149
+            ],
+            [
+              "2012",
+              644100
+            ],
+            [
+              "2013",
+              627384
+            ],
+            [
+              "2014",
+              434391
+            ],
+            [
+              "2015",
+              315624
+            ],
+            [
+              "2016",
+              435817
+            ],
+            [
+              "2017",
+              524506
+            ],
+            [
+              "2018",
+              547752
+            ],
+            [
+              "2019",
+              560466
+            ],
+            [
+              "2020",
+              465469
+            ],
+            [
+              "2021",
+              454567
+            ],
+            [
+              "2022",
+              419245
+            ],
+            [
+              "2023",
+              558656
+            ],
+            [
+              "2024",
+              549850
+            ],
+            [
+              "2025",
+              445566
+            ],
+            [
+              "2026",
+              221708
+            ]
+          ],
+          "sample": [
+            {
+              "basisOfRecord": "HumanObservation",
+              "occurrenceID": "1",
+              "individualCount": "",
+              "organismQuantity": "",
+              "organismQuantityType": "",
+              "eventDate": "1997-06-18",
+              "habitat": "",
+              "coordinateUncertaintyInMeters": "114.56",
+              "scientificName": "Lissotriton vulgaris (Linnaeus, 1758)",
+              "phylum": "Chordata",
+              "taxonRank": "SPECIES",
+              "_id": "1"
+            },
+            {
+              "basisOfRecord": "HumanObservation",
+              "occurrenceID": "2",
+              "individualCount": "",
+              "organismQuantity": "Min. 6",
+              "organismQuantityType": "Custom Enum",
+              "eventDate": "1997-06-18",
+              "habitat": "",
+              "coordinateUncertaintyInMeters": "114.56",
+              "scientificName": "Rana temporaria Linnaeus, 1758",
+              "phylum": "Chordata",
+              "taxonRank": "SPECIES",
+              "_id": "2"
+            },
+            {
+              "basisOfRecord": "HumanObservation",
+              "occurrenceID": "3",
+              "individualCount": "",
+              "organismQuantity": "Min. 6",
+              "organismQuantityType": "Custom Enum",
+              "eventDate": "1997-06-18",
+              "habitat": "",
+              "coordinateUncertaintyInMeters": "114.56",
+              "scientificName": "Rana arvalis Nilsson, 1842",
+              "phylum": "Chordata",
+              "taxonRank": "SPECIES",
+              "_id": "3"
+            },
+            {
+              "basisOfRecord": "HumanObservation",
+              "occurrenceID": "4",
+              "individualCount": "",
+              "organismQuantity": "Mange",
+              "organismQuantityType": "Custom Enum",
+              "eventDate": "1997-06-18",
+              "habitat": "",
+              "coordinateUncertaintyInMeters": "114.56",
+              "scientificName": "Pelophylax esculentus (Linnaeus, 1758)",
+              "phylum": "Chordata",
+              "taxonRank": "SPECIES",
+              "_id": "4"
+            },
+            {
+              "basisOfRecord": "HumanObservation",
+              "occurrenceID": "6",
+              "individualCount": "",
+              "organismQuantity": "1-10",
+              "organismQuantityType": "Custom Enum",
+              "eventDate": "1997-06-19",
+              "habitat": "",
+              "coordinateUncertaintyInMeters": "14.93",
+              "scientificName": "Pelophylax esculentus (Linnaeus, 1758)",
+              "phylum": "Chordata",
+              "taxonRank": "SPECIES",
+              "_id": "6"
+            },
+            {
+              "basisOfRecord": "HumanObservation",
+              "occurrenceID": "7",
+              "individualCount": "",
+              "organismQuantity": "1-10",
+              "organismQuantityType": "Custom Enum",
+              "eventDate": "1997-06-19",
+              "habitat": "",
+              "coordinateUncertaintyInMeters": "12.45",
+              "scientificName": "Pelophylax esculentus (Linnaeus, 1758)",
+              "phylum": "Chordata",
+              "taxonRank": "SPECIES",
+              "_id": "7"
+            },
+            {
+              "basisOfRecord": "HumanObservation",
+              "occurrenceID": "8",
+              "individualCount": "",
+              "organismQuantity": "20-30",
+              "organismQuantityType": "Custom Enum",
+              "eventDate": "1997-06-19",
+              "habitat": "",
+              "coordinateUncertaintyInMeters": "14.84",
+              "scientificName": "Pelophylax esculentus (Linnaeus, 1758)",
+              "phylum": "Chordata",
+              "taxonRank": "SPECIES",
+              "_id": "8"
+            },
+            {
+              "basisOfRecord": "HumanObservation",
+              "occurrenceID": "9",
+              "individualCount": "",
+              "organismQuantity": "20-30",
+              "organismQuantityType": "Custom Enum",
+              "eventDate": "1997-06-19",
+              "habitat": "",
+              "coordinateUncertaintyInMeters": "16.46",
+              "scientificName": "Pelophylax esculentus (Linnaeus, 1758)",
+              "phylum": "Chordata",
+              "taxonRank": "SPECIES",
+              "_id": "9"
+            }
+          ]
+        },
+        {
+          "file": "images.txt",
+          "rowType": "http://rs.gbif.org/terms/1.0/MultiMedia",
+          "fields": {
+            "0": "_coreid",
+            "1": "type",
+            "2": "format",
+            "3": "identifier",
+            "4": "creator",
+            "5": "rightsHolder",
+            "6": "license"
+          },
+          "attributes": {
+            "encoding": "UTF-8",
+            "fieldsTerminatedBy": "\\t",
+            "linesTerminatedBy": "\\n",
+            "fieldsEnclosedBy": "",
+            "ignoreHeaderLines": "0",
+            "rowType": "http://rs.gbif.org/terms/1.0/MultiMedia"
+          },
+          "rows": 1049,
+          "nonempty": {
+            "_coreid": 1049
+          },
+          "counts": {},
+          "years": [],
+          "sample": [
+            {
+              "_coreid": "27052793"
+            },
+            {
+              "_coreid": "27060854"
+            },
+            {
+              "_coreid": "27060904"
+            },
+            {
+              "_coreid": "27072915"
+            },
+            {
+              "_coreid": "27073055"
+            },
+            {
+              "_coreid": "27079080"
+            },
+            {
+              "_coreid": "27101085"
+            },
+            {
+              "_coreid": "27112585"
+            }
+          ]
+        }
+      ]
+    },
+    "kastikka": {
+      "job_id": 141379786215,
+      "key": "kastikka",
+      "url": "https://gbif.laji.fi/archive/HR.3931",
+      "bytes": 302278539,
+      "sha256": "7587708f72811239549926ce6ac3e4256add53c42b641c68b864d8730d99ed31",
+      "tables": [
+        {
+          "file": "occurrence.txt",
+          "rowType": "http://rs.tdwg.org/dwc/terms/Occurrence",
+          "fields": {
+            "0": "occurrenceID",
+            "1": "catalogNumber",
+            "2": "basisOfRecord",
+            "3": "taxonConceptID",
+            "4": "scientificName",
+            "5": "taxonRank",
+            "6": "kingdom",
+            "7": "verbatimIdentification",
+            "8": "occurrenceStatus",
+            "9": "individualCount",
+            "10": "organismQuantity",
+            "11": "eventID",
+            "12": "eventDate",
+            "13": "year",
+            "14": "month",
+            "15": "day",
+            "16": "startDayOfYear",
+            "17": "endDayOfYear",
+            "18": "decimalLatitude",
+            "19": "decimalLongitude",
+            "20": "geodeticDatum",
+            "21": "coordinateUncertaintyInMeters",
+            "22": "footprintWKT",
+            "23": "footprintSRS",
+            "24": "verbatimElevation",
+            "25": "locality",
+            "26": "municipality",
+            "27": "county",
+            "28": "stateProvince",
+            "29": "country",
+            "30": "countryCode",
+            "31": "continent",
+            "32": "habitat",
+            "33": "recordedBy",
+            "34": "identifiedBy",
+            "35": "bibliographicCitation",
+            "36": "occurrenceRemarks",
+            "37": "eventRemarks",
+            "38": "informationWithheld",
+            "39": "dataGeneralizations",
+            "40": "modified",
+            "41": "license"
+          },
+          "attributes": {
+            "encoding": "UTF-8",
+            "fieldsTerminatedBy": "\\t",
+            "linesTerminatedBy": "\\n",
+            "fieldsEnclosedBy": "",
+            "ignoreHeaderLines": "1",
+            "rowType": "http://rs.tdwg.org/dwc/terms/Occurrence"
+          },
+          "rows": 6278899,
+          "nonempty": {
+            "occurrenceID": 6278899,
+            "basisOfRecord": 6278899,
+            "scientificName": 6278679,
+            "taxonRank": 6278679,
+            "kingdom": 6278673,
+            "occurrenceStatus": 6278899,
+            "eventID": 6278899,
+            "eventDate": 6253485,
+            "year": 5475160,
+            "decimalLatitude": 6239198,
+            "decimalLongitude": 6239198,
+            "coordinateUncertaintyInMeters": 6239198,
+            "eventRemarks": 1319114,
+            "habitat": 739379,
+            "month": 4752468,
+            "day": 4595351,
+            "individualCount": 1134,
+            "organismQuantity": 1134
+          },
+          "counts": {
+            "occurrenceStatus": [
+              [
+                "Present",
+                6277765
+              ],
+              [
+                "Absent",
+                1134
+              ]
+            ],
+            "basisOfRecord": [
+              [
+                "HumanObservation",
+                6278896
+              ],
+              [
+                "PreservedSpecimen",
+                3
+              ]
+            ],
+            "taxonRank": [
+              [
+                "species",
+                5538222
+              ],
+              [
+                "subspecies",
+                432329
+              ],
+              [
+                "aggregate",
+                103391
+              ],
+              [
+                "variety",
+                94660
+              ],
+              [
+                "genus",
+                61914
+              ],
+              [
+                "section",
+                23943
+              ],
+              [
+                "nothospecies",
+                13131
+              ],
+              [
+                "infrageneric hybrid",
+                7812
+              ],
+              [
+                "cultivar",
+                1831
+              ],
+              [
+                "family",
+                804
+              ],
+              [
+                "nothosubspecies",
+                271
+              ],
+              [
+                "",
+                220
+              ],
+              [
+                "Group",
+                198
+              ],
+              [
+                "intergeneric hybrid",
+                65
+              ],
+              [
+                "order",
+                54
+              ]
+            ],
+            "kingdom": [
+              [
+                "Plantae",
+                6274855
+              ],
+              [
+                "Fungi",
+                3614
+              ],
+              [
+                "",
+                226
+              ],
+              [
+                "Chromista",
+                202
+              ],
+              [
+                "Animalia",
+                2
+              ]
+            ],
+            "coordinateUncertaintyInMeters": [
+              [
+                "1000",
+                4904171
+              ],
+              [
+                "10000",
+                553337
+              ],
+              [
+                "1",
+                469591
+              ],
+              [
+                "100",
+                204853
+              ],
+              [
+                "5000",
+                74751
+              ],
+              [
+                "",
+                39701
+              ],
+              [
+                "10",
+                31283
+              ],
+              [
+                "25000",
+                1108
+              ],
+              [
+                "50000",
+                84
+              ],
+              [
+                "100000",
+                20
+              ]
+            ]
+          },
+          "years": [
+            [
+              "1800",
+              106127
+            ],
+            [
+              "1854",
+              10
+            ],
+            [
+              "1855",
+              9
+            ],
+            [
+              "1860",
+              10
+            ],
+            [
+              "1862",
+              11
+            ],
+            [
+              "1872",
+              1
+            ],
+            [
+              "1878",
+              72
+            ],
+            [
+              "1883",
+              1
+            ],
+            [
+              "1886",
+              1
+            ],
+            [
+              "1887",
+              1
+            ],
+            [
+              "1889",
+              1
+            ],
+            [
+              "1890",
+              78
+            ],
+            [
+              "1891",
+              1
+            ],
+            [
+              "1892",
+              3
+            ],
+            [
+              "1893",
+              6
+            ],
+            [
+              "1894",
+              5
+            ],
+            [
+              "1895",
+              9
+            ],
+            [
+              "1896",
+              5
+            ],
+            [
+              "1897",
+              16
+            ],
+            [
+              "1898",
+              6
+            ],
+            [
+              "1899",
+              15
+            ],
+            [
+              "1900",
+              63
+            ],
+            [
+              "1902",
+              2
+            ],
+            [
+              "1904",
+              67
+            ],
+            [
+              "1905",
+              219
+            ],
+            [
+              "1906",
+              2
+            ],
+            [
+              "1907",
+              7
+            ],
+            [
+              "1908",
+              8
+            ],
+            [
+              "1909",
+              840
+            ],
+            [
+              "1910",
+              1201
+            ],
+            [
+              "1911",
+              167
+            ],
+            [
+              "1912",
+              4
+            ],
+            [
+              "1913",
+              7
+            ],
+            [
+              "1914",
+              5
+            ],
+            [
+              "1915",
+              6202
+            ],
+            [
+              "1916",
+              14053
+            ],
+            [
+              "1917",
+              10722
+            ],
+            [
+              "1918",
+              4
+            ],
+            [
+              "1919",
+              1
+            ],
+            [
+              "1920",
+              131
+            ],
+            [
+              "1921",
+              11
+            ],
+            [
+              "1922",
+              27
+            ],
+            [
+              "1923",
+              2
+            ],
+            [
+              "1924",
+              9
+            ],
+            [
+              "1925",
+              14
+            ],
+            [
+              "1926",
+              36
+            ],
+            [
+              "1927",
+              1689
+            ],
+            [
+              "1928",
+              884
+            ],
+            [
+              "1929",
+              1522
+            ],
+            [
+              "1930",
+              2959
+            ],
+            [
+              "1931",
+              23
+            ],
+            [
+              "1932",
+              21
+            ],
+            [
+              "1933",
+              218
+            ],
+            [
+              "1934",
+              33
+            ],
+            [
+              "1935",
+              21
+            ],
+            [
+              "1936",
+              205
+            ],
+            [
+              "1937",
+              832
+            ],
+            [
+              "1938",
+              38
+            ],
+            [
+              "1939",
+              36
+            ],
+            [
+              "1940",
+              10
+            ],
+            [
+              "1941",
+              891
+            ],
+            [
+              "1942",
+              1883
+            ],
+            [
+              "1943",
+              1293
+            ],
+            [
+              "1944",
+              44
+            ],
+            [
+              "1945",
+              47
+            ],
+            [
+              "1946",
+              18
+            ],
+            [
+              "1947",
+              339
+            ],
+            [
+              "1948",
+              316
+            ],
+            [
+              "1949",
+              9
+            ],
+            [
+              "1950",
+              402
+            ],
+            [
+              "1951",
+              171
+            ],
+            [
+              "1952",
+              1286
+            ],
+            [
+              "1953",
+              469
+            ],
+            [
+              "1954",
+              1784
+            ],
+            [
+              "1955",
+              1186
+            ],
+            [
+              "1956",
+              5884
+            ],
+            [
+              "1957",
+              1070
+            ],
+            [
+              "1958",
+              11401
+            ],
+            [
+              "1959",
+              16694
+            ],
+            [
+              "1960",
+              46683
+            ],
+            [
+              "1961",
+              44653
+            ],
+            [
+              "1962",
+              20172
+            ],
+            [
+              "1963",
+              24494
+            ],
+            [
+              "1964",
+              17199
+            ],
+            [
+              "1965",
+              17863
+            ],
+            [
+              "1966",
+              36905
+            ],
+            [
+              "1967",
+              52381
+            ],
+            [
+              "1968",
+              26580
+            ],
+            [
+              "1969",
+              27609
+            ],
+            [
+              "1970",
+              53014
+            ],
+            [
+              "1971",
+              36164
+            ],
+            [
+              "1972",
+              37211
+            ],
+            [
+              "1973",
+              43027
+            ],
+            [
+              "1974",
+              38196
+            ],
+            [
+              "1975",
+              42279
+            ],
+            [
+              "1976",
+              42678
+            ],
+            [
+              "1977",
+              40123
+            ],
+            [
+              "1978",
+              42018
+            ],
+            [
+              "1979",
+              46953
+            ],
+            [
+              "1980",
+              33568
+            ],
+            [
+              "1981",
+              34932
+            ],
+            [
+              "1982",
+              35996
+            ],
+            [
+              "1983",
+              44111
+            ],
+            [
+              "1984",
+              33237
+            ],
+            [
+              "1985",
+              118615
+            ],
+            [
+              "1986",
+              100751
+            ],
+            [
+              "1987",
+              97102
+            ],
+            [
+              "1988",
+              89299
+            ],
+            [
+              "1989",
+              96007
+            ],
+            [
+              "1990",
+              114731
+            ],
+            [
+              "1991",
+              89169
+            ],
+            [
+              "1992",
+              79625
+            ],
+            [
+              "1993",
+              76724
+            ],
+            [
+              "1994",
+              77550
+            ],
+            [
+              "1995",
+              127707
+            ],
+            [
+              "1996",
+              62515
+            ],
+            [
+              "1997",
+              67338
+            ],
+            [
+              "1998",
+              83087
+            ],
+            [
+              "1999",
+              122885
+            ],
+            [
+              "2000",
+              142661
+            ],
+            [
+              "2001",
+              132307
+            ],
+            [
+              "2002",
+              116546
+            ],
+            [
+              "2003",
+              152185
+            ],
+            [
+              "2004",
+              146270
+            ],
+            [
+              "2005",
+              124711
+            ],
+            [
+              "2006",
+              113988
+            ],
+            [
+              "2007",
+              102418
+            ],
+            [
+              "2008",
+              121385
+            ],
+            [
+              "2009",
+              76676
+            ],
+            [
+              "2010",
+              79525
+            ],
+            [
+              "2011",
+              95421
+            ],
+            [
+              "2012",
+              101293
+            ],
+            [
+              "2013",
+              99306
+            ],
+            [
+              "2014",
+              165879
+            ],
+            [
+              "2015",
+              132276
+            ],
+            [
+              "2016",
+              124041
+            ],
+            [
+              "2017",
+              144119
+            ],
+            [
+              "2018",
+              149594
+            ],
+            [
+              "2019",
+              164051
+            ],
+            [
+              "2020",
+              216664
+            ],
+            [
+              "2021",
+              198351
+            ],
+            [
+              "2022",
+              157109
+            ],
+            [
+              "2023",
+              218362
+            ],
+            [
+              "2024",
+              227650
+            ],
+            [
+              "2025",
+              235626
+            ],
+            [
+              "2026",
+              50
+            ]
+          ],
+          "sample": [
+            {
+              "occurrenceID": "http://tun.fi/A.2EADD09F-D728-49C4-8338-9A57BADC6122#U",
+              "basisOfRecord": "HumanObservation",
+              "scientificName": "Carex myosuroides Vill.",
+              "taxonRank": "species",
+              "kingdom": "Plantae",
+              "occurrenceStatus": "Present",
+              "individualCount": "",
+              "organismQuantity": "",
+              "eventID": "http://tun.fi/A.2EADD09F-D728-49C4-8338-9A57BADC6122#G",
+              "eventDate": "1999",
+              "year": "1999",
+              "month": "",
+              "day": "",
+              "coordinateUncertaintyInMeters": "10000",
+              "habitat": "",
+              "eventRemarks": ""
+            },
+            {
+              "occurrenceID": "http://tun.fi/A.A1B38902-B2D9-43E4-A8D3-B4D5B4C93BD8#U",
+              "basisOfRecord": "HumanObservation",
+              "scientificName": "Cypripedium calceolus L.",
+              "taxonRank": "species",
+              "kingdom": "Plantae",
+              "occurrenceStatus": "Present",
+              "individualCount": "",
+              "organismQuantity": "",
+              "eventID": "http://tun.fi/A.A1B38902-B2D9-43E4-A8D3-B4D5B4C93BD8#G",
+              "eventDate": "2023",
+              "year": "2023",
+              "month": "",
+              "day": "",
+              "coordinateUncertaintyInMeters": "",
+              "habitat": "",
+              "eventRemarks": ""
+            },
+            {
+              "occurrenceID": "http://tun.fi/A.B4EAFAEB-479C-4123-87CB-047530B6D813#U",
+              "basisOfRecord": "HumanObservation",
+              "scientificName": "Epipactis palustris (L.) Crantz",
+              "taxonRank": "species",
+              "kingdom": "Plantae",
+              "occurrenceStatus": "Present",
+              "individualCount": "",
+              "organismQuantity": "",
+              "eventID": "http://tun.fi/A.B4EAFAEB-479C-4123-87CB-047530B6D813#G",
+              "eventDate": "1988",
+              "year": "1988",
+              "month": "",
+              "day": "",
+              "coordinateUncertaintyInMeters": "5000",
+              "habitat": "",
+              "eventRemarks": ""
+            },
+            {
+              "occurrenceID": "http://tun.fi/A.BEE3BD55-7DAD-42C4-9ED5-5BAD640A4904#U",
+              "basisOfRecord": "HumanObservation",
+              "scientificName": "Agrimonia pilosa Ledeb.",
+              "taxonRank": "species",
+              "kingdom": "Plantae",
+              "occurrenceStatus": "Present",
+              "individualCount": "",
+              "organismQuantity": "",
+              "eventID": "http://tun.fi/A.BEE3BD55-7DAD-42C4-9ED5-5BAD640A4904#G",
+              "eventDate": "1988",
+              "year": "1988",
+              "month": "",
+              "day": "",
+              "coordinateUncertaintyInMeters": "5000",
+              "habitat": "",
+              "eventRemarks": ""
+            },
+            {
+              "occurrenceID": "http://tun.fi/MKC.10008645",
+              "basisOfRecord": "HumanObservation",
+              "scientificName": "Dryopteris filix-mas (L.) Schott",
+              "taxonRank": "species",
+              "kingdom": "Plantae",
+              "occurrenceStatus": "Present",
+              "individualCount": "",
+              "organismQuantity": "",
+              "eventID": "http://tun.fi/MKB.98038699",
+              "eventDate": "1800/1969",
+              "year": "",
+              "month": "",
+              "day": "",
+              "coordinateUncertaintyInMeters": "10000",
+              "habitat": "",
+              "eventRemarks": "Päiväys:Loppupäivämäärää vanhempi havainto"
+            },
+            {
+              "occurrenceID": "http://tun.fi/MKC.10008725",
+              "basisOfRecord": "HumanObservation",
+              "scientificName": "Dryopteris filix-mas (L.) Schott",
+              "taxonRank": "species",
+              "kingdom": "Plantae",
+              "occurrenceStatus": "Present",
+              "individualCount": "",
+              "organismQuantity": "",
+              "eventID": "http://tun.fi/MKB.98038707",
+              "eventDate": "1800/1975",
+              "year": "",
+              "month": "",
+              "day": "",
+              "coordinateUncertaintyInMeters": "10000",
+              "habitat": "",
+              "eventRemarks": "Kunta:Muutettu alkuperäisestä arvosta Päiväys:Loppupäivämäärää vanhempi havainto"
+            },
+            {
+              "occurrenceID": "http://tun.fi/MKC.10019216",
+              "basisOfRecord": "HumanObservation",
+              "scientificName": "Dryopteris cristata (L.) A. Gray",
+              "taxonRank": "species",
+              "kingdom": "Plantae",
+              "occurrenceStatus": "Present",
+              "individualCount": "",
+              "organismQuantity": "",
+              "eventID": "http://tun.fi/MKB.98039717",
+              "eventDate": "1956",
+              "year": "1956",
+              "month": "",
+              "day": "",
+              "coordinateUncertaintyInMeters": "10000",
+              "habitat": "850 (niitty; suoniitty; -)",
+              "eventRemarks": "YKJ-koordinaatti:Lisätty jälkeenpäin Kunta:Muutettu alkuperäisestä arvosta"
+            },
+            {
+              "occurrenceID": "http://tun.fi/MKC.10033749",
+              "basisOfRecord": "HumanObservation",
+              "scientificName": "Dryopteris carthusiana (Vill.) H. P. Fuchs",
+              "taxonRank": "species",
+              "kingdom": "Plantae",
+              "occurrenceStatus": "Present",
+              "individualCount": "",
+              "organismQuantity": "",
+              "eventID": "http://tun.fi/MKB.98041105",
+              "eventDate": "1972",
+              "year": "1972",
+              "month": "",
+              "day": "",
+              "coordinateUncertaintyInMeters": "10000",
+              "habitat": "",
+              "eventRemarks": "Kunta:Muutettu alkuperäisestä arvosta"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
