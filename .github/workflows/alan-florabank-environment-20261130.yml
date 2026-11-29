@@ -1,0 +1,33 @@
+name: ALAN Florabank built and surface water common support
+on:
+  push:
+    branches: [analysis/alan-evidence-map-robustness-20261129]
+    paths:
+      - 'scripts/analysis/alan_florabank_environment_20261130.py'
+      - '.github/workflows/alan-florabank-environment-20261130.yml'
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install dependencies
+        run: pip install numpy pandas duckdb requests rasterio pyproj scipy
+      - name: Reproduce frozen plant and light cohort
+        run: python scripts/analysis/alan_florabank_environment_20261130.py /tmp/alan-florabank results/florabank_environment prepare
+      - name: Adjust for JRC built surface
+        run: python scripts/analysis/alan_florabank_environment_20261130.py /tmp/alan-florabank results/florabank_environment built
+      - name: Adjust for GLAD surface water
+        run: python scripts/analysis/alan_florabank_environment_20261130.py /tmp/alan-florabank results/florabank_environment water
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: alan-florabank-environment-results
+          path: results/florabank_environment
