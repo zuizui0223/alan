@@ -1,0 +1,24 @@
+name: ALAN Ecotron water and phase reanalysis
+on:
+  push:
+    branches: [analysis/alan-evidence-map-robustness-20261129]
+    paths:
+      - 'database/alan_experiments/water_moderation_20261130/ecotron_phase_replay.py'
+      - '.github/workflows/alan-ecotron-water-phase-20261130.yml'
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify original three-phase archive and calculate
+        run: pip install pandas numpy scipy requests && python database/alan_experiments/water_moderation_20261130/ecotron_phase_replay.py results/ecotron_water_phase
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: alan-ecotron-water-phase
+          path: results/ecotron_water_phase
