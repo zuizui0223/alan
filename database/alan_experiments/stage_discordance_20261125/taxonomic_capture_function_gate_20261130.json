@@ -1,0 +1,2469 @@
+{
+  "inputs": [
+    {
+      "repo": "LizzParkinson/ALAN_Data",
+      "ref": "6985359fd29dfe321c740691bf97ea9d564db769",
+      "path": "Aquatic and Terrestrial Invertebrate Inputs.csv",
+      "sha": "4e2b7065d67e0604ca121ea26c96b5db6d64de94"
+    },
+    {
+      "repo": "zuizui0223/alan",
+      "ref": "c6f1ecb9d5109364156a2b2525ca2df796c2af72",
+      "path": "database/alan_experiments/parkinson2023_sources/trap_units.csv",
+      "sha": "c544c4af5c39677f8d5d4bacbd40ef2a518868fb"
+    },
+    {
+      "repo": "zuizui0223/alan",
+      "ref": "c6f1ecb9d5109364156a2b2525ca2df796c2af72",
+      "path": "database/alan_experiments/parkinson2023_sources/taxon_counts.csv",
+      "sha": "d99b0e97d6608d8420342394ca5e9c65a89011c5"
+    }
+  ],
+  "dimensions": {
+    "old": 20,
+    "newer": 30,
+    "old_family_columns": 36,
+    "new_taxa": 35,
+    "old_reported_total": 1992,
+    "old_family_total": 1990,
+    "new_total": 4699,
+    "oldDiff": [
+      {
+        "id": "5",
+        "reported": 17,
+        "sum": 19
+      },
+      {
+        "id": "7",
+        "reported": 179,
+        "sum": 177
+      },
+      {
+        "id": "8",
+        "reported": 27,
+        "sum": 26
+      },
+      {
+        "id": "18",
+        "reported": 186,
+        "sum": 185
+      }
+    ]
+  },
+  "groups": {
+    "mayfly": [
+      "caenidae",
+      "baetidae"
+    ],
+    "midge_mosquito": [
+      "chironomidae",
+      "culicidae"
+    ],
+    "other_diptera": [
+      "ceratopogonidae",
+      "tabanidae",
+      "sciomyzidae",
+      "ephydridae",
+      "empididae",
+      "tipulidae",
+      "dolichopodidae",
+      "muscidae",
+      "agromyzidae",
+      "simuliidae"
+    ],
+    "moths": [
+      "cosmopterygidae",
+      "cosmopterigidae",
+      "noctuidae",
+      "noctuoidae",
+      "arctiinae",
+      "erebidae",
+      "geometridae"
+    ],
+    "caddisfly": [
+      "hydropsychidae",
+      "limnephilidae",
+      "hydroptilidae",
+      "hydroptillidae",
+      "phryganeidae",
+      "polycentropodidae",
+      "leptoceridae",
+      "rhyacophilidae",
+      "helicopsyche",
+      "psychomiidae"
+    ]
+  },
+  "oldEst": {
+    "L": {
+      "mayfly": 135.4,
+      "midge_mosquito": 23.4,
+      "other_diptera": 5.5,
+      "moths": 0.1,
+      "caddisfly": 0.9,
+      "other": 4.2,
+      "total": 169.5
+    },
+    "D": {
+      "mayfly": 17.2,
+      "midge_mosquito": 5.2,
+      "other_diptera": 4.1,
+      "moths": 0.2,
+      "caddisfly": 0.9,
+      "other": 1.9,
+      "total": 29.5
+    },
+    "total_RR": 5.745762711864407,
+    "total_increment": 140,
+    "rows": [
+      {
+        "group": "mayfly",
+        "dark": 17.2,
+        "lit": 135.4,
+        "delta": 118.2,
+        "RR": 7.872093023255815,
+        "dark_share": 0.5830508474576271,
+        "lit_share": 0.7988200589970502,
+        "share_delta": 0.21576921153942308,
+        "increment_contribution": 0.8442857142857143,
+        "relative_RR": 1.370069287233313
+      },
+      {
+        "group": "midge_mosquito",
+        "dark": 5.2,
+        "lit": 23.4,
+        "delta": 18.2,
+        "RR": 4.5,
+        "dark_share": 0.17627118644067796,
+        "lit_share": 0.13805309734513274,
+        "share_delta": -0.03821808909554522,
+        "increment_contribution": 0.13,
+        "relative_RR": 0.7831858407079646
+      },
+      {
+        "group": "other_diptera",
+        "dark": 4.1,
+        "lit": 5.5,
+        "delta": 1.4000000000000004,
+        "RR": 1.3414634146341464,
+        "dark_share": 0.13898305084745763,
+        "lit_share": 0.032448377581120944,
+        "share_delta": -0.10653467326633669,
+        "increment_contribution": 0.010000000000000002,
+        "relative_RR": 0.23347003381538242
+      },
+      {
+        "group": "moths",
+        "dark": 0.2,
+        "lit": 0.1,
+        "delta": -0.1,
+        "RR": 0.5,
+        "dark_share": 0.006779661016949153,
+        "lit_share": 0.0005899705014749262,
+        "share_delta": -0.006189690515474227,
+        "increment_contribution": -0.0007142857142857143,
+        "relative_RR": 0.08702064896755163
+      },
+      {
+        "group": "caddisfly",
+        "dark": 0.9,
+        "lit": 0.9,
+        "delta": 0,
+        "RR": 1,
+        "dark_share": 0.030508474576271188,
+        "lit_share": 0.005309734513274336,
+        "share_delta": -0.02519874006299685,
+        "increment_contribution": 0,
+        "relative_RR": 0.17404129793510326
+      },
+      {
+        "group": "other",
+        "dark": 1.9,
+        "lit": 4.2,
+        "delta": 2.3000000000000003,
+        "RR": 2.210526315789474,
+        "dark_share": 0.06440677966101695,
+        "lit_share": 0.024778761061946902,
+        "share_delta": -0.039628018599070045,
+        "increment_contribution": 0.01642857142857143,
+        "relative_RR": 0.38472286911970194
+      }
+    ],
+    "mayfly_increment_share": 0.8442857142857143,
+    "midge_share_delta": -0.03821808909554522,
+    "midge_RR": 4.5,
+    "mayfly_RR": 7.872093023255815,
+    "mayfly_vs_midge_RRR": 1.7493540051679588,
+    "moth_RR": 0.5,
+    "remaining_RR": 2.772357723577235
+  },
+  "newCases": [
+    {
+      "habitats": [
+        "littoral",
+        "riparian"
+      ],
+      "menu": [
+        "purple",
+        "green",
+        "red",
+        "white"
+      ],
+      "L": {
+        "mayfly": 118.91666666666667,
+        "midge_mosquito": 18.5,
+        "other_diptera": 0.9583333333333333,
+        "moths": 3.5416666666666665,
+        "caddisfly": 38.833333333333336,
+        "other": 11.75,
+        "total": 192.50000000000003
+      },
+      "D": {
+        "mayfly": 1,
+        "midge_mosquito": 3.833333333333333,
+        "other_diptera": 0.16666666666666666,
+        "moths": 0.5,
+        "caddisfly": 1,
+        "other": 6.666666666666667,
+        "total": 13.166666666666666
+      },
+      "total_RR": 14.620253164556965,
+      "total_increment": 179.33333333333337,
+      "rows": [
+        {
+          "group": "mayfly",
+          "dark": 1,
+          "lit": 118.91666666666667,
+          "delta": 117.91666666666667,
+          "RR": 118.91666666666667,
+          "dark_share": 0.0759493670886076,
+          "lit_share": 0.6177489177489177,
+          "share_delta": 0.5417995506603102,
+          "increment_contribution": 0.6575278810408921,
+          "relative_RR": 8.133694083694083
+        },
+        {
+          "group": "midge_mosquito",
+          "dark": 3.833333333333333,
+          "lit": 18.5,
+          "delta": 14.666666666666668,
+          "RR": 4.826086956521739,
+          "dark_share": 0.2911392405063291,
+          "lit_share": 0.0961038961038961,
+          "share_delta": -0.19503534440243303,
+          "increment_contribution": 0.08178438661710036,
+          "relative_RR": 0.33009599096555614
+        },
+        {
+          "group": "other_diptera",
+          "dark": 0.16666666666666666,
+          "lit": 0.9583333333333333,
+          "delta": 0.7916666666666666,
+          "RR": 5.75,
+          "dark_share": 0.012658227848101266,
+          "lit_share": 0.004978354978354977,
+          "share_delta": -0.007679872869746289,
+          "increment_contribution": 0.004414498141263939,
+          "relative_RR": 0.3932900432900432
+        },
+        {
+          "group": "moths",
+          "dark": 0.5,
+          "lit": 3.5416666666666665,
+          "delta": 3.0416666666666665,
+          "RR": 7.083333333333333,
+          "dark_share": 0.0379746835443038,
+          "lit_share": 0.018398268398268396,
+          "share_delta": -0.019576415146035402,
+          "increment_contribution": 0.016960966542750925,
+          "relative_RR": 0.48448773448773436
+        },
+        {
+          "group": "caddisfly",
+          "dark": 1,
+          "lit": 38.833333333333336,
+          "delta": 37.833333333333336,
+          "RR": 38.833333333333336,
+          "dark_share": 0.0759493670886076,
+          "lit_share": 0.2017316017316017,
+          "share_delta": 0.1257822346429941,
+          "increment_contribution": 0.21096654275092933,
+          "relative_RR": 2.656132756132756
+        },
+        {
+          "group": "other",
+          "dark": 6.666666666666667,
+          "lit": 11.75,
+          "delta": 5.083333333333333,
+          "RR": 1.7625,
+          "dark_share": 0.5063291139240507,
+          "lit_share": 0.06103896103896103,
+          "share_delta": -0.44529015288508966,
+          "increment_contribution": 0.028345724907063188,
+          "relative_RR": 0.12055194805194802
+        }
+      ],
+      "mayfly_increment_share": 0.6575278810408921,
+      "midge_share_delta": -0.19503534440243303,
+      "midge_RR": 4.826086956521739,
+      "mayfly_RR": 118.91666666666667,
+      "mayfly_vs_midge_RRR": 24.64039039039039,
+      "moth_RR": 7.083333333333333,
+      "remaining_RR": 6.047945205479454
+    },
+    {
+      "habitats": [
+        "littoral",
+        "riparian"
+      ],
+      "menu": [
+        "purple"
+      ],
+      "L": {
+        "mayfly": 298.6666666666667,
+        "midge_mosquito": 36.833333333333336,
+        "other_diptera": 1.3333333333333333,
+        "moths": 11.666666666666666,
+        "caddisfly": 148,
+        "other": 9,
+        "total": 505.5
+      },
+      "D": {
+        "mayfly": 1,
+        "midge_mosquito": 3.833333333333333,
+        "other_diptera": 0.16666666666666666,
+        "moths": 0.5,
+        "caddisfly": 1,
+        "other": 6.666666666666667,
+        "total": 13.166666666666666
+      },
+      "total_RR": 38.39240506329114,
+      "total_increment": 492.3333333333333,
+      "rows": [
+        {
+          "group": "mayfly",
+          "dark": 1,
+          "lit": 298.6666666666667,
+          "delta": 297.6666666666667,
+          "RR": 298.6666666666667,
+          "dark_share": 0.0759493670886076,
+          "lit_share": 0.5908341575997362,
+          "share_delta": 0.5148847905111287,
+          "increment_contribution": 0.6046039268788085,
+          "relative_RR": 7.779316408396527
+        },
+        {
+          "group": "midge_mosquito",
+          "dark": 3.833333333333333,
+          "lit": 36.833333333333336,
+          "delta": 33,
+          "RR": 9.608695652173914,
+          "dark_share": 0.2911392405063291,
+          "lit_share": 0.07286515001648533,
+          "share_delta": -0.21827409048984378,
+          "increment_contribution": 0.06702775897088693,
+          "relative_RR": 0.2502759500566235
+        },
+        {
+          "group": "other_diptera",
+          "dark": 0.16666666666666666,
+          "lit": 1.3333333333333333,
+          "delta": 1.1666666666666665,
+          "RR": 8,
+          "dark_share": 0.012658227848101266,
+          "lit_share": 0.002637652489284537,
+          "share_delta": -0.010020575358816728,
+          "increment_contribution": 0.0023696682464454974,
+          "relative_RR": 0.20837454665347838
+        },
+        {
+          "group": "moths",
+          "dark": 0.5,
+          "lit": 11.666666666666666,
+          "delta": 11.166666666666666,
+          "RR": 23.333333333333332,
+          "dark_share": 0.0379746835443038,
+          "lit_share": 0.023079459281239695,
+          "share_delta": -0.014895224263064104,
+          "increment_contribution": 0.022681110358835476,
+          "relative_RR": 0.6077590944059786
+        },
+        {
+          "group": "caddisfly",
+          "dark": 1,
+          "lit": 148,
+          "delta": 147,
+          "RR": 148,
+          "dark_share": 0.0759493670886076,
+          "lit_share": 0.29277942631058357,
+          "share_delta": 0.21683005922197596,
+          "increment_contribution": 0.29857819905213273,
+          "relative_RR": 3.85492911308935
+        },
+        {
+          "group": "other",
+          "dark": 6.666666666666667,
+          "lit": 9,
+          "delta": 2.333333333333333,
+          "RR": 1.3499999999999999,
+          "dark_share": 0.5063291139240507,
+          "lit_share": 0.017804154302670624,
+          "share_delta": -0.48852495962138004,
+          "increment_contribution": 0.004739336492890995,
+          "relative_RR": 0.03516320474777447
+        }
+      ],
+      "mayfly_increment_share": 0.6046039268788085,
+      "midge_share_delta": -0.21827409048984378,
+      "midge_RR": 9.608695652173914,
+      "mayfly_RR": 298.6666666666667,
+      "mayfly_vs_midge_RRR": 31.082956259426847,
+      "moth_RR": 23.333333333333332,
+      "remaining_RR": 17
+    },
+    {
+      "habitats": [
+        "littoral",
+        "riparian"
+      ],
+      "menu": [
+        "green"
+      ],
+      "L": {
+        "mayfly": 86.5,
+        "midge_mosquito": 15.833333333333334,
+        "other_diptera": 0.6666666666666666,
+        "moths": 1,
+        "caddisfly": 3,
+        "other": 7.833333333333333,
+        "total": 114.83333333333334
+      },
+      "D": {
+        "mayfly": 1,
+        "midge_mosquito": 3.833333333333333,
+        "other_diptera": 0.16666666666666666,
+        "moths": 0.5,
+        "caddisfly": 1,
+        "other": 6.666666666666667,
+        "total": 13.166666666666666
+      },
+      "total_RR": 8.721518987341772,
+      "total_increment": 101.66666666666667,
+      "rows": [
+        {
+          "group": "mayfly",
+          "dark": 1,
+          "lit": 86.5,
+          "delta": 85.5,
+          "RR": 86.5,
+          "dark_share": 0.0759493670886076,
+          "lit_share": 0.7532656023222061,
+          "share_delta": 0.6773162352335985,
+          "increment_contribution": 0.840983606557377,
+          "relative_RR": 9.91799709724238
+        },
+        {
+          "group": "midge_mosquito",
+          "dark": 3.833333333333333,
+          "lit": 15.833333333333334,
+          "delta": 12,
+          "RR": 4.130434782608696,
+          "dark_share": 0.2911392405063291,
+          "lit_share": 0.1378809869375907,
+          "share_delta": -0.1532582535687384,
+          "increment_contribution": 0.11803278688524589,
+          "relative_RR": 0.473591216003029
+        },
+        {
+          "group": "other_diptera",
+          "dark": 0.16666666666666666,
+          "lit": 0.6666666666666666,
+          "delta": 0.5,
+          "RR": 4,
+          "dark_share": 0.012658227848101266,
+          "lit_share": 0.005805515239477503,
+          "share_delta": -0.006852712608623763,
+          "increment_contribution": 0.0049180327868852455,
+          "relative_RR": 0.45863570391872277
+        },
+        {
+          "group": "moths",
+          "dark": 0.5,
+          "lit": 1,
+          "delta": 0.5,
+          "RR": 2,
+          "dark_share": 0.0379746835443038,
+          "lit_share": 0.008708272859216255,
+          "share_delta": -0.029266410685087542,
+          "increment_contribution": 0.0049180327868852455,
+          "relative_RR": 0.22931785195936139
+        },
+        {
+          "group": "caddisfly",
+          "dark": 1,
+          "lit": 3,
+          "delta": 2,
+          "RR": 3,
+          "dark_share": 0.0759493670886076,
+          "lit_share": 0.026124818577648763,
+          "share_delta": -0.049824548510958834,
+          "increment_contribution": 0.019672131147540982,
+          "relative_RR": 0.3439767779390421
+        },
+        {
+          "group": "other",
+          "dark": 6.666666666666667,
+          "lit": 7.833333333333333,
+          "delta": 1.166666666666666,
+          "RR": 1.1749999999999998,
+          "dark_share": 0.5063291139240507,
+          "lit_share": 0.06821480406386066,
+          "share_delta": -0.43811430986019,
+          "increment_contribution": 0.011475409836065568,
+          "relative_RR": 0.1347242380261248
+        }
+      ],
+      "mayfly_increment_share": 0.840983606557377,
+      "midge_share_delta": -0.1532582535687384,
+      "midge_RR": 4.130434782608696,
+      "mayfly_RR": 86.5,
+      "mayfly_vs_midge_RRR": 20.94210526315789,
+      "moth_RR": 2,
+      "remaining_RR": 2.328767123287672
+    },
+    {
+      "habitats": [
+        "littoral",
+        "riparian"
+      ],
+      "menu": [
+        "red"
+      ],
+      "L": {
+        "mayfly": 8.166666666666666,
+        "midge_mosquito": 6.666666666666667,
+        "other_diptera": 1,
+        "moths": 0.3333333333333333,
+        "caddisfly": 1.8333333333333333,
+        "other": 13.166666666666666,
+        "total": 31.166666666666668
+      },
+      "D": {
+        "mayfly": 1,
+        "midge_mosquito": 3.833333333333333,
+        "other_diptera": 0.16666666666666666,
+        "moths": 0.5,
+        "caddisfly": 1,
+        "other": 6.666666666666667,
+        "total": 13.166666666666666
+      },
+      "total_RR": 2.367088607594937,
+      "total_increment": 18,
+      "rows": [
+        {
+          "group": "mayfly",
+          "dark": 1,
+          "lit": 8.166666666666666,
+          "delta": 7.166666666666666,
+          "RR": 8.166666666666666,
+          "dark_share": 0.0759493670886076,
+          "lit_share": 0.2620320855614973,
+          "share_delta": 0.1860827184728897,
+          "increment_contribution": 0.39814814814814814,
+          "relative_RR": 3.4500891265597144
+        },
+        {
+          "group": "midge_mosquito",
+          "dark": 3.833333333333333,
+          "lit": 6.666666666666667,
+          "delta": 2.833333333333334,
+          "RR": 1.7391304347826089,
+          "dark_share": 0.2911392405063291,
+          "lit_share": 0.21390374331550802,
+          "share_delta": -0.0772354971908211,
+          "increment_contribution": 0.15740740740740744,
+          "relative_RR": 0.7347128574750058
+        },
+        {
+          "group": "other_diptera",
+          "dark": 0.16666666666666666,
+          "lit": 1,
+          "delta": 0.8333333333333334,
+          "RR": 6,
+          "dark_share": 0.012658227848101266,
+          "lit_share": 0.0320855614973262,
+          "share_delta": 0.019427333649224936,
+          "increment_contribution": 0.0462962962962963,
+          "relative_RR": 2.53475935828877
+        },
+        {
+          "group": "moths",
+          "dark": 0.5,
+          "lit": 0.3333333333333333,
+          "delta": -0.16666666666666669,
+          "RR": 0.6666666666666666,
+          "dark_share": 0.0379746835443038,
+          "lit_share": 0.0106951871657754,
+          "share_delta": -0.027279496378528396,
+          "increment_contribution": -0.00925925925925926,
+          "relative_RR": 0.2816399286987522
+        },
+        {
+          "group": "caddisfly",
+          "dark": 1,
+          "lit": 1.8333333333333333,
+          "delta": 0.8333333333333333,
+          "RR": 1.8333333333333333,
+          "dark_share": 0.0759493670886076,
+          "lit_share": 0.0588235294117647,
+          "share_delta": -0.0171258376768429,
+          "increment_contribution": 0.046296296296296294,
+          "relative_RR": 0.7745098039215685
+        },
+        {
+          "group": "other",
+          "dark": 6.666666666666667,
+          "lit": 13.166666666666666,
+          "delta": 6.499999999999999,
+          "RR": 1.9749999999999999,
+          "dark_share": 0.5063291139240507,
+          "lit_share": 0.4224598930481283,
+          "share_delta": -0.08386922087592236,
+          "increment_contribution": 0.36111111111111105,
+          "relative_RR": 0.8343582887700534
+        }
+      ],
+      "mayfly_increment_share": 0.39814814814814814,
+      "midge_share_delta": -0.0772354971908211,
+      "midge_RR": 1.7391304347826089,
+      "mayfly_RR": 8.166666666666666,
+      "mayfly_vs_midge_RRR": 4.695833333333333,
+      "moth_RR": 0.6666666666666666,
+      "remaining_RR": 1.8904109589041096
+    },
+    {
+      "habitats": [
+        "littoral",
+        "riparian"
+      ],
+      "menu": [
+        "white"
+      ],
+      "L": {
+        "mayfly": 82.33333333333334,
+        "midge_mosquito": 14.666666666666668,
+        "other_diptera": 0.8333333333333333,
+        "moths": 1.1666666666666667,
+        "caddisfly": 2.5,
+        "other": 17,
+        "total": 118.5
+      },
+      "D": {
+        "mayfly": 1,
+        "midge_mosquito": 3.833333333333333,
+        "other_diptera": 0.16666666666666666,
+        "moths": 0.5,
+        "caddisfly": 1,
+        "other": 6.666666666666667,
+        "total": 13.166666666666666
+      },
+      "total_RR": 9,
+      "total_increment": 105.33333333333333,
+      "rows": [
+        {
+          "group": "mayfly",
+          "dark": 1,
+          "lit": 82.33333333333334,
+          "delta": 81.33333333333334,
+          "RR": 82.33333333333334,
+          "dark_share": 0.0759493670886076,
+          "lit_share": 0.6947960618846696,
+          "share_delta": 0.618846694796062,
+          "increment_contribution": 0.7721518987341773,
+          "relative_RR": 9.148148148148149
+        },
+        {
+          "group": "midge_mosquito",
+          "dark": 3.833333333333333,
+          "lit": 14.666666666666668,
+          "delta": 10.833333333333336,
+          "RR": 3.8260869565217397,
+          "dark_share": 0.2911392405063291,
+          "lit_share": 0.12376933895921238,
+          "share_delta": -0.16736990154711673,
+          "increment_contribution": 0.1028481012658228,
+          "relative_RR": 0.42512077294685996
+        },
+        {
+          "group": "other_diptera",
+          "dark": 0.16666666666666666,
+          "lit": 0.8333333333333333,
+          "delta": 0.6666666666666666,
+          "RR": 5,
+          "dark_share": 0.012658227848101266,
+          "lit_share": 0.007032348804500703,
+          "share_delta": -0.005625879043600563,
+          "increment_contribution": 0.006329113924050633,
+          "relative_RR": 0.5555555555555556
+        },
+        {
+          "group": "moths",
+          "dark": 0.5,
+          "lit": 1.1666666666666667,
+          "delta": 0.6666666666666667,
+          "RR": 2.3333333333333335,
+          "dark_share": 0.0379746835443038,
+          "lit_share": 0.009845288326300985,
+          "share_delta": -0.02812939521800281,
+          "increment_contribution": 0.006329113924050634,
+          "relative_RR": 0.2592592592592593
+        },
+        {
+          "group": "caddisfly",
+          "dark": 1,
+          "lit": 2.5,
+          "delta": 1.5,
+          "RR": 2.5,
+          "dark_share": 0.0759493670886076,
+          "lit_share": 0.02109704641350211,
+          "share_delta": -0.05485232067510549,
+          "increment_contribution": 0.014240506329113925,
+          "relative_RR": 0.2777777777777778
+        },
+        {
+          "group": "other",
+          "dark": 6.666666666666667,
+          "lit": 17,
+          "delta": 10.333333333333332,
+          "RR": 2.55,
+          "dark_share": 0.5063291139240507,
+          "lit_share": 0.14345991561181434,
+          "share_delta": -0.3628691983122363,
+          "increment_contribution": 0.0981012658227848,
+          "relative_RR": 0.2833333333333333
+        }
+      ],
+      "mayfly_increment_share": 0.7721518987341773,
+      "midge_share_delta": -0.16736990154711673,
+      "midge_RR": 3.8260869565217397,
+      "mayfly_RR": 82.33333333333334,
+      "mayfly_vs_midge_RRR": 21.518939393939394,
+      "moth_RR": 2.3333333333333335,
+      "remaining_RR": 2.972602739726027
+    },
+    {
+      "habitats": [
+        "littoral",
+        "riparian"
+      ],
+      "menu": [
+        "green",
+        "red",
+        "white"
+      ],
+      "L": {
+        "mayfly": 59,
+        "midge_mosquito": 12.388888888888891,
+        "other_diptera": 0.8333333333333334,
+        "moths": 0.8333333333333335,
+        "caddisfly": 2.444444444444444,
+        "other": 12.666666666666666,
+        "total": 88.16666666666667
+      },
+      "D": {
+        "mayfly": 1,
+        "midge_mosquito": 3.833333333333333,
+        "other_diptera": 0.16666666666666666,
+        "moths": 0.5,
+        "caddisfly": 1,
+        "other": 6.666666666666667,
+        "total": 13.166666666666666
+      },
+      "total_RR": 6.696202531645571,
+      "total_increment": 75,
+      "rows": [
+        {
+          "group": "mayfly",
+          "dark": 1,
+          "lit": 59,
+          "delta": 58,
+          "RR": 59,
+          "dark_share": 0.0759493670886076,
+          "lit_share": 0.6691871455576559,
+          "share_delta": 0.5932377784690483,
+          "increment_contribution": 0.7733333333333333,
+          "relative_RR": 8.810964083175802
+        },
+        {
+          "group": "midge_mosquito",
+          "dark": 3.833333333333333,
+          "lit": 12.388888888888891,
+          "delta": 8.555555555555557,
+          "RR": 3.2318840579710155,
+          "dark_share": 0.2911392405063291,
+          "lit_share": 0.14051669817265283,
+          "share_delta": -0.15062254233367628,
+          "increment_contribution": 0.11407407407407409,
+          "relative_RR": 0.4826443111147641
+        },
+        {
+          "group": "other_diptera",
+          "dark": 0.16666666666666666,
+          "lit": 0.8333333333333334,
+          "delta": 0.6666666666666667,
+          "RR": 5.000000000000001,
+          "dark_share": 0.012658227848101266,
+          "lit_share": 0.00945179584120983,
+          "share_delta": -0.0032064320068914357,
+          "increment_contribution": 0.00888888888888889,
+          "relative_RR": 0.7466918714555766
+        },
+        {
+          "group": "moths",
+          "dark": 0.5,
+          "lit": 0.8333333333333335,
+          "delta": 0.3333333333333335,
+          "RR": 1.666666666666667,
+          "dark_share": 0.0379746835443038,
+          "lit_share": 0.009451795841209832,
+          "share_delta": -0.02852288770309397,
+          "increment_contribution": 0.004444444444444446,
+          "relative_RR": 0.24889729048519219
+        },
+        {
+          "group": "caddisfly",
+          "dark": 1,
+          "lit": 2.444444444444444,
+          "delta": 1.4444444444444442,
+          "RR": 2.444444444444444,
+          "dark_share": 0.0759493670886076,
+          "lit_share": 0.027725267800882164,
+          "share_delta": -0.04822409928772543,
+          "increment_contribution": 0.019259259259259257,
+          "relative_RR": 0.36504935937828176
+        },
+        {
+          "group": "other",
+          "dark": 6.666666666666667,
+          "lit": 12.666666666666666,
+          "delta": 5.999999999999999,
+          "RR": 1.9,
+          "dark_share": 0.5063291139240507,
+          "lit_share": 0.1436672967863894,
+          "share_delta": -0.36266181713766127,
+          "increment_contribution": 0.07999999999999999,
+          "relative_RR": 0.28374291115311906
+        }
+      ],
+      "mayfly_increment_share": 0.7733333333333333,
+      "midge_share_delta": -0.15062254233367628,
+      "midge_RR": 3.2318840579710155,
+      "mayfly_RR": 59,
+      "mayfly_vs_midge_RRR": 18.255605381165914,
+      "moth_RR": 1.666666666666667,
+      "remaining_RR": 2.3972602739726034
+    },
+    {
+      "habitats": [
+        "littoral"
+      ],
+      "menu": [
+        "purple",
+        "green",
+        "red",
+        "white"
+      ],
+      "L": {
+        "mayfly": 164.25000000000003,
+        "midge_mosquito": 31.083333333333336,
+        "other_diptera": 1.3333333333333333,
+        "moths": 4.25,
+        "caddisfly": 68.83333333333333,
+        "other": 1.0833333333333335,
+        "total": 270.83333333333337
+      },
+      "D": {
+        "mayfly": 0.6666666666666666,
+        "midge_mosquito": 4.333333333333333,
+        "other_diptera": 0,
+        "moths": 1,
+        "caddisfly": 1,
+        "other": 1,
+        "total": 8
+      },
+      "total_RR": 33.85416666666667,
+      "total_increment": 262.83333333333337,
+      "rows": [
+        {
+          "group": "mayfly",
+          "dark": 0.6666666666666666,
+          "lit": 164.25000000000003,
+          "delta": 163.58333333333337,
+          "RR": 246.37500000000006,
+          "dark_share": 0.08333333333333333,
+          "lit_share": 0.6064615384615385,
+          "share_delta": 0.5231282051282051,
+          "increment_contribution": 0.6223842739378568,
+          "relative_RR": 7.277538461538462
+        },
+        {
+          "group": "midge_mosquito",
+          "dark": 4.333333333333333,
+          "lit": 31.083333333333336,
+          "delta": 26.750000000000004,
+          "RR": 7.173076923076924,
+          "dark_share": 0.5416666666666666,
+          "lit_share": 0.11476923076923076,
+          "share_delta": -0.4268974358974359,
+          "increment_contribution": 0.10177552314521243,
+          "relative_RR": 0.21188165680473373
+        },
+        {
+          "group": "other_diptera",
+          "dark": 0,
+          "lit": 1.3333333333333333,
+          "delta": 1.3333333333333333,
+          "RR": null,
+          "dark_share": 0,
+          "lit_share": 0.004923076923076922,
+          "share_delta": 0.004923076923076922,
+          "increment_contribution": 0.00507292327203551,
+          "relative_RR": null
+        },
+        {
+          "group": "moths",
+          "dark": 1,
+          "lit": 4.25,
+          "delta": 3.25,
+          "RR": 4.25,
+          "dark_share": 0.125,
+          "lit_share": 0.01569230769230769,
+          "share_delta": -0.10930769230769231,
+          "increment_contribution": 0.012365250475586556,
+          "relative_RR": 0.12553846153846152
+        },
+        {
+          "group": "caddisfly",
+          "dark": 1,
+          "lit": 68.83333333333333,
+          "delta": 67.83333333333333,
+          "RR": 68.83333333333333,
+          "dark_share": 0.125,
+          "lit_share": 0.2541538461538461,
+          "share_delta": 0.12915384615384612,
+          "increment_contribution": 0.2580849714648065,
+          "relative_RR": 2.033230769230769
+        },
+        {
+          "group": "other",
+          "dark": 1,
+          "lit": 1.0833333333333335,
+          "delta": 0.08333333333333348,
+          "RR": 1.0833333333333335,
+          "dark_share": 0.125,
+          "lit_share": 0.004,
+          "share_delta": -0.121,
+          "increment_contribution": 0.00031705770450221995,
+          "relative_RR": 0.032
+        }
+      ],
+      "mayfly_increment_share": 0.6223842739378568,
+      "midge_share_delta": -0.4268974358974359,
+      "midge_RR": 7.173076923076924,
+      "mayfly_RR": 246.37500000000006,
+      "mayfly_vs_midge_RRR": 34.347184986595174,
+      "moth_RR": 4.25,
+      "remaining_RR": 14.534090909090912
+    },
+    {
+      "habitats": [
+        "littoral"
+      ],
+      "menu": [
+        "purple"
+      ],
+      "L": {
+        "mayfly": 479.6666666666667,
+        "midge_mosquito": 67.66666666666667,
+        "other_diptera": 1.3333333333333333,
+        "moths": 13.666666666666666,
+        "caddisfly": 269,
+        "other": 2,
+        "total": 833.3333333333334
+      },
+      "D": {
+        "mayfly": 0.6666666666666666,
+        "midge_mosquito": 4.333333333333333,
+        "other_diptera": 0,
+        "moths": 1,
+        "caddisfly": 1,
+        "other": 1,
+        "total": 8
+      },
+      "total_RR": 104.16666666666667,
+      "total_increment": 825.3333333333334,
+      "rows": [
+        {
+          "group": "mayfly",
+          "dark": 0.6666666666666666,
+          "lit": 479.6666666666667,
+          "delta": 479,
+          "RR": 719.5000000000001,
+          "dark_share": 0.08333333333333333,
+          "lit_share": 0.5756,
+          "share_delta": 0.4922666666666667,
+          "increment_contribution": 0.5803715670436187,
+          "relative_RR": 6.9072000000000005
+        },
+        {
+          "group": "midge_mosquito",
+          "dark": 4.333333333333333,
+          "lit": 67.66666666666667,
+          "delta": 63.333333333333336,
+          "RR": 15.615384615384617,
+          "dark_share": 0.5416666666666666,
+          "lit_share": 0.08120000000000001,
+          "share_delta": -0.46046666666666664,
+          "increment_contribution": 0.07673667205169628,
+          "relative_RR": 0.14990769230769233
+        },
+        {
+          "group": "other_diptera",
+          "dark": 0,
+          "lit": 1.3333333333333333,
+          "delta": 1.3333333333333333,
+          "RR": null,
+          "dark_share": 0,
+          "lit_share": 0.0015999999999999999,
+          "share_delta": 0.0015999999999999999,
+          "increment_contribution": 0.001615508885298869,
+          "relative_RR": null
+        },
+        {
+          "group": "moths",
+          "dark": 1,
+          "lit": 13.666666666666666,
+          "delta": 12.666666666666666,
+          "RR": 13.666666666666666,
+          "dark_share": 0.125,
+          "lit_share": 0.016399999999999998,
+          "share_delta": -0.1086,
+          "increment_contribution": 0.015347334410339256,
+          "relative_RR": 0.13119999999999998
+        },
+        {
+          "group": "caddisfly",
+          "dark": 1,
+          "lit": 269,
+          "delta": 268,
+          "RR": 269,
+          "dark_share": 0.125,
+          "lit_share": 0.3228,
+          "share_delta": 0.19779999999999998,
+          "increment_contribution": 0.3247172859450727,
+          "relative_RR": 2.5824
+        },
+        {
+          "group": "other",
+          "dark": 1,
+          "lit": 2,
+          "delta": 1,
+          "RR": 2,
+          "dark_share": 0.125,
+          "lit_share": 0.0024,
+          "share_delta": -0.1226,
+          "increment_contribution": 0.0012116316639741518,
+          "relative_RR": 0.0192
+        }
+      ],
+      "mayfly_increment_share": 0.5803715670436187,
+      "midge_share_delta": -0.46046666666666664,
+      "midge_RR": 15.615384615384617,
+      "mayfly_RR": 719.5000000000001,
+      "mayfly_vs_midge_RRR": 46.07635467980296,
+      "moth_RR": 13.666666666666666,
+      "remaining_RR": 48.227272727272734
+    },
+    {
+      "habitats": [
+        "littoral"
+      ],
+      "menu": [
+        "green"
+      ],
+      "L": {
+        "mayfly": 79,
+        "midge_mosquito": 24.666666666666668,
+        "other_diptera": 1,
+        "moths": 1,
+        "caddisfly": 2.3333333333333335,
+        "other": 1,
+        "total": 109
+      },
+      "D": {
+        "mayfly": 0.6666666666666666,
+        "midge_mosquito": 4.333333333333333,
+        "other_diptera": 0,
+        "moths": 1,
+        "caddisfly": 1,
+        "other": 1,
+        "total": 8
+      },
+      "total_RR": 13.625,
+      "total_increment": 101,
+      "rows": [
+        {
+          "group": "mayfly",
+          "dark": 0.6666666666666666,
+          "lit": 79,
+          "delta": 78.33333333333333,
+          "RR": 118.5,
+          "dark_share": 0.08333333333333333,
+          "lit_share": 0.7247706422018348,
+          "share_delta": 0.6414373088685015,
+          "increment_contribution": 0.7755775577557755,
+          "relative_RR": 8.697247706422019
+        },
+        {
+          "group": "midge_mosquito",
+          "dark": 4.333333333333333,
+          "lit": 24.666666666666668,
+          "delta": 20.333333333333336,
+          "RR": 5.692307692307693,
+          "dark_share": 0.5416666666666666,
+          "lit_share": 0.22629969418960247,
+          "share_delta": -0.31536697247706413,
+          "increment_contribution": 0.20132013201320134,
+          "relative_RR": 0.4177840508115738
+        },
+        {
+          "group": "other_diptera",
+          "dark": 0,
+          "lit": 1,
+          "delta": 1,
+          "RR": null,
+          "dark_share": 0,
+          "lit_share": 0.009174311926605505,
+          "share_delta": 0.009174311926605505,
+          "increment_contribution": 0.009900990099009901,
+          "relative_RR": null
+        },
+        {
+          "group": "moths",
+          "dark": 1,
+          "lit": 1,
+          "delta": 0,
+          "RR": 1,
+          "dark_share": 0.125,
+          "lit_share": 0.009174311926605505,
+          "share_delta": -0.1158256880733945,
+          "increment_contribution": 0,
+          "relative_RR": 0.07339449541284404
+        },
+        {
+          "group": "caddisfly",
+          "dark": 1,
+          "lit": 2.3333333333333335,
+          "delta": 1.3333333333333335,
+          "RR": 2.3333333333333335,
+          "dark_share": 0.125,
+          "lit_share": 0.02140672782874618,
+          "share_delta": -0.10359327217125382,
+          "increment_contribution": 0.013201320132013203,
+          "relative_RR": 0.17125382262996944
+        },
+        {
+          "group": "other",
+          "dark": 1,
+          "lit": 1,
+          "delta": 0,
+          "RR": 1,
+          "dark_share": 0.125,
+          "lit_share": 0.009174311926605505,
+          "share_delta": -0.1158256880733945,
+          "increment_contribution": 0,
+          "relative_RR": 0.07339449541284404
+        }
+      ],
+      "mayfly_increment_share": 0.7755775577557755,
+      "midge_share_delta": -0.31536697247706413,
+      "midge_RR": 5.692307692307693,
+      "mayfly_RR": 118.5,
+      "mayfly_vs_midge_RRR": 20.817567567567565,
+      "moth_RR": 1,
+      "remaining_RR": 4.090909090909091
+    },
+    {
+      "habitats": [
+        "littoral"
+      ],
+      "menu": [
+        "red"
+      ],
+      "L": {
+        "mayfly": 4.333333333333333,
+        "midge_mosquito": 9.333333333333334,
+        "other_diptera": 2,
+        "moths": 0,
+        "caddisfly": 0,
+        "other": 0.3333333333333333,
+        "total": 16
+      },
+      "D": {
+        "mayfly": 0.6666666666666666,
+        "midge_mosquito": 4.333333333333333,
+        "other_diptera": 0,
+        "moths": 1,
+        "caddisfly": 1,
+        "other": 1,
+        "total": 8
+      },
+      "total_RR": 2,
+      "total_increment": 8,
+      "rows": [
+        {
+          "group": "mayfly",
+          "dark": 0.6666666666666666,
+          "lit": 4.333333333333333,
+          "delta": 3.6666666666666665,
+          "RR": 6.5,
+          "dark_share": 0.08333333333333333,
+          "lit_share": 0.2708333333333333,
+          "share_delta": 0.1875,
+          "increment_contribution": 0.4583333333333333,
+          "relative_RR": 3.25
+        },
+        {
+          "group": "midge_mosquito",
+          "dark": 4.333333333333333,
+          "lit": 9.333333333333334,
+          "delta": 5.000000000000001,
+          "RR": 2.153846153846154,
+          "dark_share": 0.5416666666666666,
+          "lit_share": 0.5833333333333334,
+          "share_delta": 0.04166666666666674,
+          "increment_contribution": 0.6250000000000001,
+          "relative_RR": 1.076923076923077
+        },
+        {
+          "group": "other_diptera",
+          "dark": 0,
+          "lit": 2,
+          "delta": 2,
+          "RR": null,
+          "dark_share": 0,
+          "lit_share": 0.125,
+          "share_delta": 0.125,
+          "increment_contribution": 0.25,
+          "relative_RR": null
+        },
+        {
+          "group": "moths",
+          "dark": 1,
+          "lit": 0,
+          "delta": -1,
+          "RR": 0,
+          "dark_share": 0.125,
+          "lit_share": 0,
+          "share_delta": -0.125,
+          "increment_contribution": -0.125,
+          "relative_RR": 0
+        },
+        {
+          "group": "caddisfly",
+          "dark": 1,
+          "lit": 0,
+          "delta": -1,
+          "RR": 0,
+          "dark_share": 0.125,
+          "lit_share": 0,
+          "share_delta": -0.125,
+          "increment_contribution": -0.125,
+          "relative_RR": 0
+        },
+        {
+          "group": "other",
+          "dark": 1,
+          "lit": 0.3333333333333333,
+          "delta": -0.6666666666666667,
+          "RR": 0.3333333333333333,
+          "dark_share": 0.125,
+          "lit_share": 0.020833333333333332,
+          "share_delta": -0.10416666666666667,
+          "increment_contribution": -0.08333333333333334,
+          "relative_RR": 0.16666666666666666
+        }
+      ],
+      "mayfly_increment_share": 0.4583333333333333,
+      "midge_share_delta": 0.04166666666666674,
+      "midge_RR": 2.153846153846154,
+      "mayfly_RR": 6.5,
+      "mayfly_vs_midge_RRR": 3.0178571428571423,
+      "moth_RR": 0,
+      "remaining_RR": 1.590909090909091
+    },
+    {
+      "habitats": [
+        "littoral"
+      ],
+      "menu": [
+        "white"
+      ],
+      "L": {
+        "mayfly": 94,
+        "midge_mosquito": 22.666666666666668,
+        "other_diptera": 1,
+        "moths": 2.3333333333333335,
+        "caddisfly": 4,
+        "other": 1,
+        "total": 125
+      },
+      "D": {
+        "mayfly": 0.6666666666666666,
+        "midge_mosquito": 4.333333333333333,
+        "other_diptera": 0,
+        "moths": 1,
+        "caddisfly": 1,
+        "other": 1,
+        "total": 8
+      },
+      "total_RR": 15.625,
+      "total_increment": 117,
+      "rows": [
+        {
+          "group": "mayfly",
+          "dark": 0.6666666666666666,
+          "lit": 94,
+          "delta": 93.33333333333333,
+          "RR": 141,
+          "dark_share": 0.08333333333333333,
+          "lit_share": 0.752,
+          "share_delta": 0.6686666666666666,
+          "increment_contribution": 0.7977207977207976,
+          "relative_RR": 9.024
+        },
+        {
+          "group": "midge_mosquito",
+          "dark": 4.333333333333333,
+          "lit": 22.666666666666668,
+          "delta": 18.333333333333336,
+          "RR": 5.230769230769232,
+          "dark_share": 0.5416666666666666,
+          "lit_share": 0.18133333333333335,
+          "share_delta": -0.3603333333333333,
+          "increment_contribution": 0.1566951566951567,
+          "relative_RR": 0.3347692307692308
+        },
+        {
+          "group": "other_diptera",
+          "dark": 0,
+          "lit": 1,
+          "delta": 1,
+          "RR": null,
+          "dark_share": 0,
+          "lit_share": 0.008,
+          "share_delta": 0.008,
+          "increment_contribution": 0.008547008547008548,
+          "relative_RR": null
+        },
+        {
+          "group": "moths",
+          "dark": 1,
+          "lit": 2.3333333333333335,
+          "delta": 1.3333333333333335,
+          "RR": 2.3333333333333335,
+          "dark_share": 0.125,
+          "lit_share": 0.018666666666666668,
+          "share_delta": -0.10633333333333334,
+          "increment_contribution": 0.011396011396011397,
+          "relative_RR": 0.14933333333333335
+        },
+        {
+          "group": "caddisfly",
+          "dark": 1,
+          "lit": 4,
+          "delta": 3,
+          "RR": 4,
+          "dark_share": 0.125,
+          "lit_share": 0.032,
+          "share_delta": -0.093,
+          "increment_contribution": 0.02564102564102564,
+          "relative_RR": 0.256
+        },
+        {
+          "group": "other",
+          "dark": 1,
+          "lit": 1,
+          "delta": 0,
+          "RR": 1,
+          "dark_share": 0.125,
+          "lit_share": 0.008,
+          "share_delta": -0.11699999999999999,
+          "increment_contribution": 0,
+          "relative_RR": 0.064
+        }
+      ],
+      "mayfly_increment_share": 0.7977207977207976,
+      "midge_share_delta": -0.3603333333333333,
+      "midge_RR": 5.230769230769232,
+      "mayfly_RR": 141,
+      "mayfly_vs_midge_RRR": 26.95588235294117,
+      "moth_RR": 2.3333333333333335,
+      "remaining_RR": 4.2272727272727275
+    },
+    {
+      "habitats": [
+        "littoral"
+      ],
+      "menu": [
+        "green",
+        "red",
+        "white"
+      ],
+      "L": {
+        "mayfly": 59.11111111111111,
+        "midge_mosquito": 18.88888888888889,
+        "other_diptera": 1.3333333333333333,
+        "moths": 1.1111111111111112,
+        "caddisfly": 2.111111111111111,
+        "other": 0.7777777777777777,
+        "total": 83.33333333333333
+      },
+      "D": {
+        "mayfly": 0.6666666666666666,
+        "midge_mosquito": 4.333333333333333,
+        "other_diptera": 0,
+        "moths": 1,
+        "caddisfly": 1,
+        "other": 1,
+        "total": 8
+      },
+      "total_RR": 10.416666666666666,
+      "total_increment": 75.33333333333333,
+      "rows": [
+        {
+          "group": "mayfly",
+          "dark": 0.6666666666666666,
+          "lit": 59.11111111111111,
+          "delta": 58.44444444444444,
+          "RR": 88.66666666666667,
+          "dark_share": 0.08333333333333333,
+          "lit_share": 0.7093333333333334,
+          "share_delta": 0.626,
+          "increment_contribution": 0.7758112094395281,
+          "relative_RR": 8.512
+        },
+        {
+          "group": "midge_mosquito",
+          "dark": 4.333333333333333,
+          "lit": 18.88888888888889,
+          "delta": 14.555555555555557,
+          "RR": 4.3589743589743595,
+          "dark_share": 0.5416666666666666,
+          "lit_share": 0.22666666666666668,
+          "share_delta": -0.31499999999999995,
+          "increment_contribution": 0.19321533923303838,
+          "relative_RR": 0.41846153846153855
+        },
+        {
+          "group": "other_diptera",
+          "dark": 0,
+          "lit": 1.3333333333333333,
+          "delta": 1.3333333333333333,
+          "RR": null,
+          "dark_share": 0,
+          "lit_share": 0.016,
+          "share_delta": 0.016,
+          "increment_contribution": 0.017699115044247787,
+          "relative_RR": null
+        },
+        {
+          "group": "moths",
+          "dark": 1,
+          "lit": 1.1111111111111112,
+          "delta": 0.11111111111111116,
+          "RR": 1.1111111111111112,
+          "dark_share": 0.125,
+          "lit_share": 0.013333333333333334,
+          "share_delta": -0.11166666666666666,
+          "increment_contribution": 0.0014749262536873165,
+          "relative_RR": 0.10666666666666667
+        },
+        {
+          "group": "caddisfly",
+          "dark": 1,
+          "lit": 2.111111111111111,
+          "delta": 1.1111111111111112,
+          "RR": 2.111111111111111,
+          "dark_share": 0.125,
+          "lit_share": 0.025333333333333336,
+          "share_delta": -0.09966666666666667,
+          "increment_contribution": 0.014749262536873158,
+          "relative_RR": 0.2026666666666667
+        },
+        {
+          "group": "other",
+          "dark": 1,
+          "lit": 0.7777777777777777,
+          "delta": -0.22222222222222232,
+          "RR": 0.7777777777777777,
+          "dark_share": 0.125,
+          "lit_share": 0.009333333333333332,
+          "share_delta": -0.11566666666666667,
+          "increment_contribution": -0.002949852507374633,
+          "relative_RR": 0.07466666666666666
+        }
+      ],
+      "mayfly_increment_share": 0.7758112094395281,
+      "midge_share_delta": -0.31499999999999995,
+      "midge_RR": 4.3589743589743595,
+      "mayfly_RR": 88.66666666666667,
+      "mayfly_vs_midge_RRR": 20.341176470588234,
+      "moth_RR": 1.1111111111111112,
+      "remaining_RR": 3.303030303030303
+    },
+    {
+      "habitats": [
+        "riparian"
+      ],
+      "menu": [
+        "purple",
+        "green",
+        "red",
+        "white"
+      ],
+      "L": {
+        "mayfly": 73.58333333333334,
+        "midge_mosquito": 5.916666666666667,
+        "other_diptera": 0.5833333333333333,
+        "moths": 2.833333333333333,
+        "caddisfly": 8.833333333333334,
+        "other": 22.416666666666664,
+        "total": 114.16666666666666
+      },
+      "D": {
+        "mayfly": 1.3333333333333333,
+        "midge_mosquito": 3.3333333333333335,
+        "other_diptera": 0.3333333333333333,
+        "moths": 0,
+        "caddisfly": 1,
+        "other": 12.333333333333334,
+        "total": 18.333333333333332
+      },
+      "total_RR": 6.2272727272727275,
+      "total_increment": 95.83333333333333,
+      "rows": [
+        {
+          "group": "mayfly",
+          "dark": 1.3333333333333333,
+          "lit": 73.58333333333334,
+          "delta": 72.25000000000001,
+          "RR": 55.18750000000001,
+          "dark_share": 0.07272727272727272,
+          "lit_share": 0.6445255474452556,
+          "share_delta": 0.5717982747179828,
+          "increment_contribution": 0.753913043478261,
+          "relative_RR": 8.862226277372264
+        },
+        {
+          "group": "midge_mosquito",
+          "dark": 3.3333333333333335,
+          "lit": 5.916666666666667,
+          "delta": 2.5833333333333335,
+          "RR": 1.775,
+          "dark_share": 0.18181818181818185,
+          "lit_share": 0.05182481751824818,
+          "share_delta": -0.12999336429993366,
+          "increment_contribution": 0.026956521739130438,
+          "relative_RR": 0.28503649635036493
+        },
+        {
+          "group": "other_diptera",
+          "dark": 0.3333333333333333,
+          "lit": 0.5833333333333333,
+          "delta": 0.24999999999999994,
+          "RR": 1.7499999999999998,
+          "dark_share": 0.01818181818181818,
+          "lit_share": 0.0051094890510948905,
+          "share_delta": -0.01307232913072329,
+          "increment_contribution": 0.0026086956521739124,
+          "relative_RR": 0.2810218978102189
+        },
+        {
+          "group": "moths",
+          "dark": 0,
+          "lit": 2.833333333333333,
+          "delta": 2.833333333333333,
+          "RR": null,
+          "dark_share": 0,
+          "lit_share": 0.024817518248175182,
+          "share_delta": 0.024817518248175182,
+          "increment_contribution": 0.029565217391304348,
+          "relative_RR": null
+        },
+        {
+          "group": "caddisfly",
+          "dark": 1,
+          "lit": 8.833333333333334,
+          "delta": 7.833333333333334,
+          "RR": 8.833333333333334,
+          "dark_share": 0.05454545454545455,
+          "lit_share": 0.07737226277372264,
+          "share_delta": 0.02282680822826809,
+          "increment_contribution": 0.08173913043478262,
+          "relative_RR": 1.4184914841849148
+        },
+        {
+          "group": "other",
+          "dark": 12.333333333333334,
+          "lit": 22.416666666666664,
+          "delta": 10.08333333333333,
+          "RR": 1.8175675675675673,
+          "dark_share": 0.6727272727272728,
+          "lit_share": 0.19635036496350364,
+          "share_delta": -0.4763769077637692,
+          "increment_contribution": 0.1052173913043478,
+          "relative_RR": 0.29187216413493783
+        }
+      ],
+      "mayfly_increment_share": 0.753913043478261,
+      "midge_share_delta": -0.12999336429993366,
+      "midge_RR": 1.775,
+      "mayfly_RR": 55.18750000000001,
+      "mayfly_vs_midge_RRR": 31.091549295774655,
+      "moth_RR": null,
+      "remaining_RR": 2.3872549019607834
+    },
+    {
+      "habitats": [
+        "riparian"
+      ],
+      "menu": [
+        "purple"
+      ],
+      "L": {
+        "mayfly": 117.66666666666667,
+        "midge_mosquito": 6,
+        "other_diptera": 1.3333333333333333,
+        "moths": 9.666666666666666,
+        "caddisfly": 27,
+        "other": 16,
+        "total": 177.66666666666666
+      },
+      "D": {
+        "mayfly": 1.3333333333333333,
+        "midge_mosquito": 3.3333333333333335,
+        "other_diptera": 0.3333333333333333,
+        "moths": 0,
+        "caddisfly": 1,
+        "other": 12.333333333333334,
+        "total": 18.333333333333332
+      },
+      "total_RR": 9.690909090909091,
+      "total_increment": 159.33333333333331,
+      "rows": [
+        {
+          "group": "mayfly",
+          "dark": 1.3333333333333333,
+          "lit": 117.66666666666667,
+          "delta": 116.33333333333334,
+          "RR": 88.25000000000001,
+          "dark_share": 0.07272727272727272,
+          "lit_share": 0.6622889305816135,
+          "share_delta": 0.5895616578543408,
+          "increment_contribution": 0.7301255230125524,
+          "relative_RR": 9.106472795497186
+        },
+        {
+          "group": "midge_mosquito",
+          "dark": 3.3333333333333335,
+          "lit": 6,
+          "delta": 2.6666666666666665,
+          "RR": 1.7999999999999998,
+          "dark_share": 0.18181818181818185,
+          "lit_share": 0.03377110694183865,
+          "share_delta": -0.1480470748763432,
+          "increment_contribution": 0.01673640167364017,
+          "relative_RR": 0.18574108818011253
+        },
+        {
+          "group": "other_diptera",
+          "dark": 0.3333333333333333,
+          "lit": 1.3333333333333333,
+          "delta": 1,
+          "RR": 4,
+          "dark_share": 0.01818181818181818,
+          "lit_share": 0.0075046904315197,
+          "share_delta": -0.010677127750298481,
+          "increment_contribution": 0.0062761506276150635,
+          "relative_RR": 0.41275797373358347
+        },
+        {
+          "group": "moths",
+          "dark": 0,
+          "lit": 9.666666666666666,
+          "delta": 9.666666666666666,
+          "RR": null,
+          "dark_share": 0,
+          "lit_share": 0.054409005628517824,
+          "share_delta": 0.054409005628517824,
+          "increment_contribution": 0.06066945606694561,
+          "relative_RR": null
+        },
+        {
+          "group": "caddisfly",
+          "dark": 1,
+          "lit": 27,
+          "delta": 26,
+          "RR": 27,
+          "dark_share": 0.05454545454545455,
+          "lit_share": 0.15196998123827393,
+          "share_delta": 0.09742452669281938,
+          "increment_contribution": 0.16317991631799164,
+          "relative_RR": 2.7861163227016883
+        },
+        {
+          "group": "other",
+          "dark": 12.333333333333334,
+          "lit": 16,
+          "delta": 3.666666666666666,
+          "RR": 1.2972972972972971,
+          "dark_share": 0.6727272727272728,
+          "lit_share": 0.0900562851782364,
+          "share_delta": -0.5826709875490365,
+          "increment_contribution": 0.023012552301255228,
+          "relative_RR": 0.13386745094062166
+        }
+      ],
+      "mayfly_increment_share": 0.7301255230125524,
+      "midge_share_delta": -0.1480470748763432,
+      "midge_RR": 1.7999999999999998,
+      "mayfly_RR": 88.25000000000001,
+      "mayfly_vs_midge_RRR": 49.02777777777779,
+      "moth_RR": null,
+      "remaining_RR": 3.5294117647058814
+    },
+    {
+      "habitats": [
+        "riparian"
+      ],
+      "menu": [
+        "green"
+      ],
+      "L": {
+        "mayfly": 94,
+        "midge_mosquito": 7,
+        "other_diptera": 0.3333333333333333,
+        "moths": 1,
+        "caddisfly": 3.6666666666666665,
+        "other": 14.666666666666666,
+        "total": 120.66666666666667
+      },
+      "D": {
+        "mayfly": 1.3333333333333333,
+        "midge_mosquito": 3.3333333333333335,
+        "other_diptera": 0.3333333333333333,
+        "moths": 0,
+        "caddisfly": 1,
+        "other": 12.333333333333334,
+        "total": 18.333333333333332
+      },
+      "total_RR": 6.581818181818183,
+      "total_increment": 102.33333333333334,
+      "rows": [
+        {
+          "group": "mayfly",
+          "dark": 1.3333333333333333,
+          "lit": 94,
+          "delta": 92.66666666666667,
+          "RR": 70.5,
+          "dark_share": 0.07272727272727272,
+          "lit_share": 0.7790055248618785,
+          "share_delta": 0.7062782521346057,
+          "increment_contribution": 0.9055374592833876,
+          "relative_RR": 10.711325966850827
+        },
+        {
+          "group": "midge_mosquito",
+          "dark": 3.3333333333333335,
+          "lit": 7,
+          "delta": 3.6666666666666665,
+          "RR": 2.1,
+          "dark_share": 0.18181818181818185,
+          "lit_share": 0.058011049723756904,
+          "share_delta": -0.12380713209442495,
+          "increment_contribution": 0.03583061889250814,
+          "relative_RR": 0.3190607734806629
+        },
+        {
+          "group": "other_diptera",
+          "dark": 0.3333333333333333,
+          "lit": 0.3333333333333333,
+          "delta": 0,
+          "RR": 1,
+          "dark_share": 0.01818181818181818,
+          "lit_share": 0.0027624309392265192,
+          "share_delta": -0.015419387242591662,
+          "increment_contribution": 0,
+          "relative_RR": 0.15193370165745854
+        },
+        {
+          "group": "moths",
+          "dark": 0,
+          "lit": 1,
+          "delta": 1,
+          "RR": null,
+          "dark_share": 0,
+          "lit_share": 0.008287292817679558,
+          "share_delta": 0.008287292817679558,
+          "increment_contribution": 0.009771986970684038,
+          "relative_RR": null
+        },
+        {
+          "group": "caddisfly",
+          "dark": 1,
+          "lit": 3.6666666666666665,
+          "delta": 2.6666666666666665,
+          "RR": 3.6666666666666665,
+          "dark_share": 0.05454545454545455,
+          "lit_share": 0.03038674033149171,
+          "share_delta": -0.02415871421396284,
+          "increment_contribution": 0.026058631921824102,
+          "relative_RR": 0.5570902394106813
+        },
+        {
+          "group": "other",
+          "dark": 12.333333333333334,
+          "lit": 14.666666666666666,
+          "delta": 2.333333333333332,
+          "RR": 1.189189189189189,
+          "dark_share": 0.6727272727272728,
+          "lit_share": 0.12154696132596685,
+          "share_delta": -0.551180311401306,
+          "increment_contribution": 0.022801302931596077,
+          "relative_RR": 0.18067791548454526
+        }
+      ],
+      "mayfly_increment_share": 0.9055374592833876,
+      "midge_share_delta": -0.12380713209442495,
+      "midge_RR": 2.1,
+      "mayfly_RR": 70.5,
+      "mayfly_vs_midge_RRR": 33.57142857142857,
+      "moth_RR": null,
+      "remaining_RR": 1.5686274509803924
+    },
+    {
+      "habitats": [
+        "riparian"
+      ],
+      "menu": [
+        "red"
+      ],
+      "L": {
+        "mayfly": 12,
+        "midge_mosquito": 4,
+        "other_diptera": 0,
+        "moths": 0.6666666666666666,
+        "caddisfly": 3.6666666666666665,
+        "other": 26,
+        "total": 46.333333333333336
+      },
+      "D": {
+        "mayfly": 1.3333333333333333,
+        "midge_mosquito": 3.3333333333333335,
+        "other_diptera": 0.3333333333333333,
+        "moths": 0,
+        "caddisfly": 1,
+        "other": 12.333333333333334,
+        "total": 18.333333333333332
+      },
+      "total_RR": 2.527272727272728,
+      "total_increment": 28.000000000000004,
+      "rows": [
+        {
+          "group": "mayfly",
+          "dark": 1.3333333333333333,
+          "lit": 12,
+          "delta": 10.666666666666666,
+          "RR": 9,
+          "dark_share": 0.07272727272727272,
+          "lit_share": 0.2589928057553957,
+          "share_delta": 0.18626553302812296,
+          "increment_contribution": 0.3809523809523809,
+          "relative_RR": 3.56115107913669
+        },
+        {
+          "group": "midge_mosquito",
+          "dark": 3.3333333333333335,
+          "lit": 4,
+          "delta": 0.6666666666666665,
+          "RR": 1.2,
+          "dark_share": 0.18181818181818185,
+          "lit_share": 0.08633093525179855,
+          "share_delta": -0.0954872465663833,
+          "increment_contribution": 0.0238095238095238,
+          "relative_RR": 0.47482014388489197
+        },
+        {
+          "group": "other_diptera",
+          "dark": 0.3333333333333333,
+          "lit": 0,
+          "delta": -0.3333333333333333,
+          "RR": 0,
+          "dark_share": 0.01818181818181818,
+          "lit_share": 0,
+          "share_delta": -0.01818181818181818,
+          "increment_contribution": -0.011904761904761902,
+          "relative_RR": 0
+        },
+        {
+          "group": "moths",
+          "dark": 0,
+          "lit": 0.6666666666666666,
+          "delta": 0.6666666666666666,
+          "RR": null,
+          "dark_share": 0,
+          "lit_share": 0.014388489208633093,
+          "share_delta": 0.014388489208633093,
+          "increment_contribution": 0.023809523809523805,
+          "relative_RR": null
+        },
+        {
+          "group": "caddisfly",
+          "dark": 1,
+          "lit": 3.6666666666666665,
+          "delta": 2.6666666666666665,
+          "RR": 3.6666666666666665,
+          "dark_share": 0.05454545454545455,
+          "lit_share": 0.07913669064748201,
+          "share_delta": 0.02459123610202746,
+          "increment_contribution": 0.09523809523809522,
+          "relative_RR": 1.45083932853717
+        },
+        {
+          "group": "other",
+          "dark": 12.333333333333334,
+          "lit": 26,
+          "delta": 13.666666666666666,
+          "RR": 2.108108108108108,
+          "dark_share": 0.6727272727272728,
+          "lit_share": 0.5611510791366906,
+          "share_delta": -0.11157619359058224,
+          "increment_contribution": 0.488095238095238,
+          "relative_RR": 0.8341434960139994
+        }
+      ],
+      "mayfly_increment_share": 0.3809523809523809,
+      "midge_share_delta": -0.0954872465663833,
+      "midge_RR": 1.2,
+      "mayfly_RR": 9,
+      "mayfly_vs_midge_RRR": 7.5,
+      "moth_RR": null,
+      "remaining_RR": 2.019607843137255
+    },
+    {
+      "habitats": [
+        "riparian"
+      ],
+      "menu": [
+        "white"
+      ],
+      "L": {
+        "mayfly": 70.66666666666667,
+        "midge_mosquito": 6.666666666666667,
+        "other_diptera": 0.6666666666666666,
+        "moths": 0,
+        "caddisfly": 1,
+        "other": 33,
+        "total": 112
+      },
+      "D": {
+        "mayfly": 1.3333333333333333,
+        "midge_mosquito": 3.3333333333333335,
+        "other_diptera": 0.3333333333333333,
+        "moths": 0,
+        "caddisfly": 1,
+        "other": 12.333333333333334,
+        "total": 18.333333333333332
+      },
+      "total_RR": 6.109090909090909,
+      "total_increment": 93.66666666666667,
+      "rows": [
+        {
+          "group": "mayfly",
+          "dark": 1.3333333333333333,
+          "lit": 70.66666666666667,
+          "delta": 69.33333333333334,
+          "RR": 53.00000000000001,
+          "dark_share": 0.07272727272727272,
+          "lit_share": 0.630952380952381,
+          "share_delta": 0.5582251082251083,
+          "increment_contribution": 0.7402135231316727,
+          "relative_RR": 8.675595238095239
+        },
+        {
+          "group": "midge_mosquito",
+          "dark": 3.3333333333333335,
+          "lit": 6.666666666666667,
+          "delta": 3.3333333333333335,
+          "RR": 2,
+          "dark_share": 0.18181818181818185,
+          "lit_share": 0.05952380952380953,
+          "share_delta": -0.12229437229437232,
+          "increment_contribution": 0.03558718861209964,
+          "relative_RR": 0.3273809523809524
+        },
+        {
+          "group": "other_diptera",
+          "dark": 0.3333333333333333,
+          "lit": 0.6666666666666666,
+          "delta": 0.3333333333333333,
+          "RR": 2,
+          "dark_share": 0.01818181818181818,
+          "lit_share": 0.005952380952380952,
+          "share_delta": -0.012229437229437229,
+          "increment_contribution": 0.0035587188612099642,
+          "relative_RR": 0.3273809523809524
+        },
+        {
+          "group": "moths",
+          "dark": 0,
+          "lit": 0,
+          "delta": 0,
+          "RR": null,
+          "dark_share": 0,
+          "lit_share": 0,
+          "share_delta": 0,
+          "increment_contribution": 0,
+          "relative_RR": null
+        },
+        {
+          "group": "caddisfly",
+          "dark": 1,
+          "lit": 1,
+          "delta": 0,
+          "RR": 1,
+          "dark_share": 0.05454545454545455,
+          "lit_share": 0.008928571428571428,
+          "share_delta": -0.045616883116883125,
+          "increment_contribution": 0,
+          "relative_RR": 0.1636904761904762
+        },
+        {
+          "group": "other",
+          "dark": 12.333333333333334,
+          "lit": 33,
+          "delta": 20.666666666666664,
+          "RR": 2.6756756756756754,
+          "dark_share": 0.6727272727272728,
+          "lit_share": 0.29464285714285715,
+          "share_delta": -0.3780844155844157,
+          "increment_contribution": 0.22064056939501775,
+          "relative_RR": 0.4379826254826254
+        }
+      ],
+      "mayfly_increment_share": 0.7402135231316727,
+      "midge_share_delta": -0.12229437229437232,
+      "midge_RR": 2,
+      "mayfly_RR": 53.00000000000001,
+      "mayfly_vs_midge_RRR": 26.500000000000004,
+      "moth_RR": null,
+      "remaining_RR": 2.4313725490196076
+    },
+    {
+      "habitats": [
+        "riparian"
+      ],
+      "menu": [
+        "green",
+        "red",
+        "white"
+      ],
+      "L": {
+        "mayfly": 58.88888888888889,
+        "midge_mosquito": 5.888888888888889,
+        "other_diptera": 0.3333333333333333,
+        "moths": 0.5555555555555555,
+        "caddisfly": 2.7777777777777772,
+        "other": 24.555555555555554,
+        "total": 93
+      },
+      "D": {
+        "mayfly": 1.3333333333333333,
+        "midge_mosquito": 3.3333333333333335,
+        "other_diptera": 0.3333333333333333,
+        "moths": 0,
+        "caddisfly": 1,
+        "other": 12.333333333333334,
+        "total": 18.333333333333332
+      },
+      "total_RR": 5.072727272727273,
+      "total_increment": 74.66666666666667,
+      "rows": [
+        {
+          "group": "mayfly",
+          "dark": 1.3333333333333333,
+          "lit": 58.88888888888889,
+          "delta": 57.55555555555556,
+          "RR": 44.16666666666667,
+          "dark_share": 0.07272727272727272,
+          "lit_share": 0.6332138590203107,
+          "share_delta": 0.5604865862930379,
+          "increment_contribution": 0.7708333333333333,
+          "relative_RR": 8.706690561529271
+        },
+        {
+          "group": "midge_mosquito",
+          "dark": 3.3333333333333335,
+          "lit": 5.888888888888889,
+          "delta": 2.555555555555556,
+          "RR": 1.7666666666666666,
+          "dark_share": 0.18181818181818185,
+          "lit_share": 0.06332138590203107,
+          "share_delta": -0.11849679591615078,
+          "increment_contribution": 0.03422619047619048,
+          "relative_RR": 0.3482676224611708
+        },
+        {
+          "group": "other_diptera",
+          "dark": 0.3333333333333333,
+          "lit": 0.3333333333333333,
+          "delta": 0,
+          "RR": 1,
+          "dark_share": 0.01818181818181818,
+          "lit_share": 0.0035842293906810036,
+          "share_delta": -0.014597588791137178,
+          "increment_contribution": 0,
+          "relative_RR": 0.19713261648745517
+        },
+        {
+          "group": "moths",
+          "dark": 0,
+          "lit": 0.5555555555555555,
+          "delta": 0.5555555555555555,
+          "RR": null,
+          "dark_share": 0,
+          "lit_share": 0.005973715651135005,
+          "share_delta": 0.005973715651135005,
+          "increment_contribution": 0.007440476190476189,
+          "relative_RR": null
+        },
+        {
+          "group": "caddisfly",
+          "dark": 1,
+          "lit": 2.7777777777777772,
+          "delta": 1.7777777777777772,
+          "RR": 2.7777777777777772,
+          "dark_share": 0.05454545454545455,
+          "lit_share": 0.029868578255675023,
+          "share_delta": -0.024676876289779527,
+          "increment_contribution": 0.0238095238095238,
+          "relative_RR": 0.547590601354042
+        },
+        {
+          "group": "other",
+          "dark": 12.333333333333334,
+          "lit": 24.555555555555554,
+          "delta": 12.22222222222222,
+          "RR": 1.9909909909909906,
+          "dark_share": 0.6727272727272728,
+          "lit_share": 0.2640382317801672,
+          "share_delta": -0.4086890409471056,
+          "increment_contribution": 0.16369047619047614,
+          "relative_RR": 0.3924892634570053
+        }
+      ],
+      "mayfly_increment_share": 0.7708333333333333,
+      "midge_share_delta": -0.11849679591615078,
+      "midge_RR": 1.7666666666666666,
+      "mayfly_RR": 44.16666666666667,
+      "mayfly_vs_midge_RRR": 25.000000000000004,
+      "moth_RR": null,
+      "remaining_RR": 2.0065359477124183
+    }
+  ],
+  "spatial": [
+    {
+      "group": "mayfly",
+      "dark_littoral_share": 0.3333333333333333,
+      "light_littoral_share": 0.6906096706377015,
+      "shore_increment": 163.58333333333337,
+      "riparian_increment": 72.25000000000001,
+      "spatial_increment": 91.33333333333336
+    },
+    {
+      "group": "midge_mosquito",
+      "dark_littoral_share": 0.5652173913043478,
+      "light_littoral_share": 0.8400900900900902,
+      "shore_increment": 26.750000000000004,
+      "riparian_increment": 2.5833333333333335,
+      "spatial_increment": 24.16666666666667
+    },
+    {
+      "group": "other_diptera",
+      "dark_littoral_share": 0,
+      "light_littoral_share": 0.6956521739130435,
+      "shore_increment": 1.3333333333333333,
+      "riparian_increment": 0.24999999999999994,
+      "spatial_increment": 1.0833333333333333
+    },
+    {
+      "group": "moths",
+      "dark_littoral_share": 1,
+      "light_littoral_share": 0.6,
+      "shore_increment": 3.25,
+      "riparian_increment": 2.833333333333333,
+      "spatial_increment": 0.41666666666666696
+    },
+    {
+      "group": "caddisfly",
+      "dark_littoral_share": 0.5,
+      "light_littoral_share": 0.8862660944206009,
+      "shore_increment": 67.83333333333333,
+      "riparian_increment": 7.833333333333334,
+      "spatial_increment": 59.99999999999999
+    },
+    {
+      "group": "other",
+      "dark_littoral_share": 0.075,
+      "light_littoral_share": 0.046099290780141855,
+      "shore_increment": 0.08333333333333348,
+      "riparian_increment": 10.08333333333333,
+      "spatial_increment": -9.999999999999996
+    }
+  ],
+  "intervals": {
+    "old": {
+      "mayfly_increment_share": {
+        "valid": 15000,
+        "interval": [
+          0.8145917062217549,
+          0.8808297357471799
+        ]
+      },
+      "midge_share_delta": {
+        "valid": 15000,
+        "interval": [
+          -0.08382091685011395,
+          0.00504380119924654
+        ]
+      },
+      "mayfly_vs_midge_RRR": {
+        "valid": 15000,
+        "interval": [
+          1.2564586912384823,
+          2.474624631289793
+        ]
+      },
+      "mayfly_RR": {
+        "valid": 15000,
+        "interval": [
+          4.921293445539135,
+          12.480587077350622
+        ]
+      },
+      "midge_RR": {
+        "valid": 15000,
+        "interval": [
+          2.65751380085872,
+          7.558156634746922
+        ]
+      },
+      "moth_RR": {
+        "valid": 13378,
+        "interval": [
+          0,
+          2
+        ]
+      },
+      "remaining_RR": {
+        "valid": 15000,
+        "interval": [
+          1.9062288851351357,
+          3.8396497745867433
+        ]
+      },
+      "total_RR": {
+        "valid": 15000,
+        "interval": [
+          3.7828741808650066,
+          8.287885208012328
+        ]
+      }
+    },
+    "newer": {
+      "mayfly_increment_share": {
+        "valid": 15000,
+        "interval": [
+          0.5918159750297598,
+          0.7209213096950244
+        ]
+      },
+      "midge_share_delta": {
+        "valid": 15000,
+        "interval": [
+          -0.358158659086207,
+          -0.09495435342070069
+        ]
+      },
+      "mayfly_vs_midge_RRR": {
+        "valid": 15000,
+        "interval": [
+          12.232689598230515,
+          51.34748924197285
+        ]
+      },
+      "mayfly_RR": {
+        "valid": 15000,
+        "interval": [
+          65.60706845238096,
+          260.25
+        ]
+      },
+      "midge_RR": {
+        "valid": 15000,
+        "interval": [
+          2.9568965517241383,
+          8.818262987012984
+        ]
+      },
+      "moth_RR": {
+        "valid": 14451,
+        "interval": [
+          3.5,
+          23.000000000000004
+        ]
+      },
+      "remaining_RR": {
+        "valid": 15000,
+        "interval": [
+          3.633160096653086,
+          12.048810975609761
+        ]
+      },
+      "total_RR": {
+        "valid": 15000,
+        "interval": [
+          8.825748556998557,
+          27.958402777777778
+        ]
+      }
+    },
+    "littoral": {
+      "mayfly_increment_share": {
+        "valid": 15000,
+        "interval": [
+          0.5314363038025004,
+          0.7012121098259972
+        ]
+      },
+      "midge_share_delta": {
+        "valid": 15000,
+        "interval": [
+          -0.6292873019498223,
+          -0.2906701708278581
+        ]
+      },
+      "mayfly_vs_midge_RRR": {
+        "valid": 10624,
+        "interval": [
+          10.084803169734151,
+          51.25302393568426
+        ]
+      },
+      "mayfly_RR": {
+        "valid": 10624,
+        "interval": [
+          73.64895833333334,
+          336
+        ]
+      },
+      "midge_RR": {
+        "valid": 15000,
+        "interval": [
+          4.25,
+          11.416666666666666
+        ]
+      },
+      "moth_RR": {
+        "valid": 14451,
+        "interval": [
+          2.05,
+          14.25
+        ]
+      },
+      "remaining_RR": {
+        "valid": 15000,
+        "interval": [
+          9.432589285714286,
+          25.624999999999993
+        ]
+      },
+      "total_RR": {
+        "valid": 15000,
+        "interval": [
+          20.4790625,
+          64.93802083333333
+        ]
+      }
+    },
+    "riparian": {
+      "mayfly_increment_share": {
+        "valid": 15000,
+        "interval": [
+          0.6566408256666513,
+          0.8975716646274293
+        ]
+      },
+      "midge_share_delta": {
+        "valid": 15000,
+        "interval": [
+          -0.3443511931786595,
+          0.04788987669154992
+        ]
+      },
+      "mayfly_vs_midge_RRR": {
+        "valid": 14430,
+        "interval": [
+          14.258426966292134,
+          55.69827586206896
+        ]
+      },
+      "mayfly_RR": {
+        "valid": 15000,
+        "interval": [
+          37.15,
+          82.5020833333333
+        ]
+      },
+      "midge_RR": {
+        "valid": 14430,
+        "interval": [
+          0.9027777777777777,
+          5.000000000000001
+        ]
+      },
+      "moth_RR": {
+        "valid": 0,
+        "interval": [
+          null,
+          null
+        ]
+      },
+      "remaining_RR": {
+        "valid": 15000,
+        "interval": [
+          1.2650891829689295,
+          7.8166666666666655
+        ]
+      },
+      "total_RR": {
+        "valid": 15000,
+        "interval": [
+          3.4558210784313723,
+          18.569444444444443
+        ]
+      }
+    }
+  },
+  "scope": "Two distinct Michigan physical programmes in one research lineage. Group definitions are disjoint taxonomic categories, not measured functional guilds. Mayflies have nonfunctional adult mouthparts but incidental pollen transport is possible; midge/mosquito families contain known flower visitors, not all individuals pollinators; other Diptera and moth labels heterogeneous. Caenidae+Baetidae are mayflies; absent labels contribute zero recorded catches only. Caddisflies not classified as nonpollinators. Counts of arthropods not biomass, nectar intake, flower visits, or pollen deposition. 2016 family-column sums (preserve disagreements with source totals); 2022 equal colour and placement means, not raw pooled light vs dark with unequal sample effort. Bootstrap resamples independent arms (fish allocation unavailable) or traps within 10 cells, assumes conditional independence, not independent geographical replication. Nonfinite ratios omitted only in bootstrap summaries and valid n recorded. No meta pooling, no new study programme."
+}
