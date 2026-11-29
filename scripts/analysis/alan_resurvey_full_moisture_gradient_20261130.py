@@ -35,12 +35,13 @@ def full_traits(frozen):
         b=path.read_bytes();rec['sha256']=hashlib.sha256(b).hexdigest()
         if rec['sha256']!=EIV_SHA:raise ValueError('author file differs from frozen historical hash')
         x=pd.read_csv(path,index_col=0,encoding='latin1')
-        assert 'MOIST' in x.columns and len(x)>10000
+        assert 'MOIST' in x.columns and len(x)>=8000, (len(x), list(x.columns))
         q=pd.to_numeric(x.MOIST,errors='coerce')
         q=q[q.between(1,12)]
         valid={}
+        q.index=q.index.map(lambda k:str(k).strip())
         for k,a in q.groupby(level=0):
-            if a.nunique()==1:valid[str(k).strip()]=float(a.iloc[0])
+            if a.nunique()==1:valid[str(k)]=float(a.iloc[0])
         assert len(valid)>5000
         overlap=set(valid)&set(frozen);diff=[k for k in overlap if abs(valid[k]-frozen[k])>1e-8]
         rec.update(used=True,rows=len(x),numeric_valid_names=len(valid),shared_frozen_names=len(overlap),shared_conflicts=len(diff))

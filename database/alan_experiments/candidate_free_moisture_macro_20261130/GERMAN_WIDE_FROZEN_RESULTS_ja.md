@@ -1,0 +1,16 @@
+# Germany continuous moisture gradient: first completed frozen-trait extension
+
+[Run 46311245776](https://github.com/zuizui0223/alan/actions/runs/46311245776), job 141497896613, head 2b13201fa70acd098d0c09779869766b79140977. All analysis stages completed. Author EIV CSV retrieved 385002 bytes and matched historical SHA256 ffeb2a5f45c95886625f970734e431098587c65baad7def786d35364a761dbba, but the implementation imposed an unjustified >10000-row assertion. Published paper reports 8908 species/aggregates with at least one indicator, 8030 moisture values. The analysis correctly recorded full-trait source as unused and ran frozen traits only. Fix row gate to >=8000 without relaxing checksum, and rerun; do not claim full trait extension from this run.
+
+Herb-layer known-F exact names in the frozen table: 622 of 1762 unique names. Continuous gradient within each early-roster plot, >=5 species, >=3 distinct F, F range>=2; species annualized cover differences regressed on F; separately adjust log1p baseline cover. No use of late newcomers or outcome-derived species labels. Mean gradient and adjusted gradient (cover pp/decade/F):
+|Window|Plots|Published coords|Projects|Raw plot mean|Baseline-adjusted plot mean|Baseline-adjusted project equal|
+|---|---:|---:|---:|---:|---:|---:|
+|1992+|631|109|18|+0.289|-0.061|-0.012|
+|1999+|426|77|10|+0.140|-0.261|-0.284|
+|2000+|415|74|9|+0.117|-0.287|-0.394|
+
+Actual survey-year harmonized light matched 1992+ and 1999+; water matched 1999+ when design passed light support and conservative count gates. Distinct project/public coordinate/endpoint-year means, project and spatial FE, clustered intervals. At 50km, 1992+ gradient 116 units,17 blocks,12 projects; light association raw -0.015 [-0.608,0.578], baseline-adjusted -0.033 [-0.666,0.599]. At 1999+ gradient 74 units,10 blocks,8 projects, all endpoint data complete. Light association raw -0.162 [-0.746,0.422]; baseline-adjusted -0.066 [-0.568,0.435]. Add water covariates, raw -0.264 [-0.725,0.197]; baseline-adjusted -0.120 [-0.521,0.280]. Per 10DN x 1pp open-water change interaction raw -0.329 [-2.221,1.563], baseline-adjusted +0.028 [-1.188,1.244]; frequency raw -0.196 [-2.586,2.195], baseline-adjusted +0.048 [-2.008,2.104]. All intervals include zero. Effective information for primary light-only gradient at 50km (1999+) 2.92 blocks and 2.38 projects; area interaction effective blocks 4.30, projects 3.98. Limited information and no independent verification of modification.
+
+Categorical F>7 vs <=7, >=1992: estimated 38 units, 14 blocks, 8 projects at 50km, light slope gap -4.675 [-19.495,10.145]. >=1999: only 100km model passes for water, 33 units,8 blocks,5 projects; area interaction -8.231 [-28.934,12.473], frequency -9.930 [-41.396,21.536], project-cluster intervals also include zero. Direction opposite Belgian regional recording-rate interaction, but too imprecise and distinct outcome/exposure windows to claim contradiction. More restrictive cohorts fail support. No pooled estimates. No built/climate/groundwater covariates. Source-specific regional data; actual cover outcomes do not confirm macro light effect. Main unchanged.
+
+See [verified log summary](german_wide_frozen_verified_summary.json). 

@@ -1,0 +1,3147 @@
+{
+  "run_id": 46311245776,
+  "job_id": 141497896613,
+  "results": {
+    "WIDE_TRAITS": {
+      "url": "https://www.sci.muni.cz/botany/juice/NET/sources/EIV_Europe.csv",
+      "expected_sha256": "ffeb2a5f45c95886625f970734e431098587c65baad7def786d35364a761dbba",
+      "used": false,
+      "bytes": 385002,
+      "sha256": "ffeb2a5f45c95886625f970734e431098587c65baad7def786d35364a761dbba",
+      "error": "AssertionError()",
+      "herb_layer_unique_names": 1762,
+      "frozen_matched_names": 622
+    },
+    "WIDE_COVER_1992_frozen_Fle7_min1": {
+      "kind": "groups",
+      "metadata_pairs": 938,
+      "summary": {
+        "plots": 305,
+        "projects": 15,
+        "coordinates": 49,
+        "project_coordinate_year_pairs": 52,
+        "marked_methods_1_2": 102,
+        "median_span": 16,
+        "plot_mean": {
+          "wet": -0.64950010156217,
+          "ref": -1.1900438524862496,
+          "difference": 0.5405437509240797
+        },
+        "project_equal_mean": {
+          "wet": -0.37870575371537263,
+          "ref": -0.7510060176986387,
+          "difference": 0.37230026398326616
+        }
+      },
+      "reject": {
+        "missing_layer": 2,
+        "invalid_cover": 0,
+        "insufficient_traits": 631
+      }
+    },
+    "WIDE_COVER_1992_frozen_Fle7_min3": {
+      "kind": "groups",
+      "metadata_pairs": 938,
+      "summary": {
+        "plots": 37,
+        "projects": 9,
+        "coordinates": 16,
+        "project_coordinate_year_pairs": 16,
+        "marked_methods_1_2": 3,
+        "median_span": 18,
+        "plot_mean": {
+          "wet": -1.050814348096957,
+          "ref": -1.6091582914952478,
+          "difference": 0.5583439433982912
+        },
+        "project_equal_mean": {
+          "wet": -0.5206901282096817,
+          "ref": -1.2433713751188447,
+          "difference": 0.7226812469091626
+        }
+      },
+      "reject": {
+        "missing_layer": 2,
+        "invalid_cover": 0,
+        "insufficient_traits": 899
+      }
+    },
+    "WIDE_COVER_1992_frozen_Fle5_min1": {
+      "kind": "groups",
+      "metadata_pairs": 938,
+      "summary": {
+        "plots": 235,
+        "projects": 11,
+        "coordinates": 33,
+        "project_coordinate_year_pairs": 35,
+        "marked_methods_1_2": 95,
+        "median_span": 16,
+        "plot_mean": {
+          "wet": -0.6550590971410417,
+          "ref": -1.6823516405659291,
+          "difference": 1.0272925434248876
+        },
+        "project_equal_mean": {
+          "wet": -0.19566602297573074,
+          "ref": -1.2820613387114235,
+          "difference": 1.086395315735693
+        }
+      },
+      "reject": {
+        "missing_layer": 2,
+        "invalid_cover": 0,
+        "insufficient_traits": 701
+      }
+    },
+    "WIDE_COVER_1992_frozen_Fle5_min3": {
+      "kind": "groups",
+      "metadata_pairs": 938,
+      "summary": {
+        "plots": 2,
+        "projects": 2,
+        "coordinates": 2,
+        "project_coordinate_year_pairs": 2,
+        "marked_methods_1_2": 1,
+        "median_span": 11.5,
+        "plot_mean": {
+          "wet": -1.1410256410256412,
+          "ref": -0.05641025641025629,
+          "difference": -1.084615384615385
+        },
+        "project_equal_mean": {
+          "wet": -1.1410256410256412,
+          "ref": -0.05641025641025629,
+          "difference": -1.084615384615385
+        }
+      },
+      "reject": {
+        "missing_layer": 2,
+        "invalid_cover": 0,
+        "insufficient_traits": 934
+      }
+    },
+    "WIDE_COVER_1992_frozen_gradient": {
+      "kind": "gradient",
+      "metadata_pairs": 938,
+      "summary": {
+        "plots": 631,
+        "projects": 18,
+        "coordinates": 109,
+        "project_coordinate_year_pairs": 128,
+        "marked_methods_1_2": 315,
+        "median_span": 16,
+        "plot_mean": {
+          "gradient": 0.2892594156195331,
+          "gradient_baseline_adjusted": -0.06124199072173497
+        },
+        "project_equal_mean": {
+          "gradient": 0.3122388252570343,
+          "gradient_baseline_adjusted": -0.011801871541970361
+        }
+      },
+      "reject": {
+        "missing_layer": 2,
+        "invalid_cover": 0,
+        "f_support": 305,
+        "baseline_collinear": 0
+      }
+    },
+    "WIDE_COVER_1999_frozen_Fle7_min1": {
+      "kind": "groups",
+      "metadata_pairs": 587,
+      "summary": {
+        "plots": 151,
+        "projects": 8,
+        "coordinates": 39,
+        "project_coordinate_year_pairs": 40,
+        "marked_methods_1_2": 101,
+        "median_span": 11,
+        "plot_mean": {
+          "wet": -1.2372988438667707,
+          "ref": -0.5272487540759369,
+          "difference": -0.710050089790834
+        },
+        "project_equal_mean": {
+          "wet": -0.9458964750556336,
+          "ref": -0.541171215653536,
+          "difference": -0.4047252594020976
+        }
+      },
+      "reject": {
+        "missing_layer": 0,
+        "invalid_cover": 0,
+        "insufficient_traits": 436
+      }
+    },
+    "WIDE_COVER_1999_frozen_Fle7_min3": {
+      "kind": "groups",
+      "metadata_pairs": 587,
+      "summary": {
+        "plots": 5,
+        "projects": 3,
+        "coordinates": 5,
+        "project_coordinate_year_pairs": 5,
+        "marked_methods_1_2": 0,
+        "median_span": 13,
+        "plot_mean": {
+          "wet": -1.0738825988825986,
+          "ref": -1.2116064491064489,
+          "difference": 0.13772385022384998
+        },
+        "project_equal_mean": {
+          "wet": -0.3763032235254456,
+          "ref": -2.128081023914357,
+          "difference": 1.7517778003889113
+        }
+      },
+      "reject": {
+        "missing_layer": 0,
+        "invalid_cover": 0,
+        "insufficient_traits": 582
+      }
+    },
+    "WIDE_COVER_1999_frozen_Fle5_min1": {
+      "kind": "groups",
+      "metadata_pairs": 587,
+      "summary": {
+        "plots": 118,
+        "projects": 5,
+        "coordinates": 24,
+        "project_coordinate_year_pairs": 25,
+        "marked_methods_1_2": 96,
+        "median_span": 11,
+        "plot_mean": {
+          "wet": -1.2226194721258872,
+          "ref": -0.5549171425547158,
+          "difference": -0.667702329571171
+        },
+        "project_equal_mean": {
+          "wet": -0.5262915577016294,
+          "ref": -0.5409072984994422,
+          "difference": 0.01461574079781296
+        }
+      },
+      "reject": {
+        "missing_layer": 0,
+        "invalid_cover": 0,
+        "insufficient_traits": 469
+      }
+    },
+    "WIDE_COVER_1999_frozen_Fle5_min3": {
+      "kind": "groups",
+      "metadata_pairs": 587,
+      "summary": {
+        "plots": 0
+      },
+      "reject": {
+        "missing_layer": 0,
+        "invalid_cover": 0,
+        "insufficient_traits": 587
+      }
+    },
+    "WIDE_COVER_1999_frozen_gradient": {
+      "kind": "gradient",
+      "metadata_pairs": 587,
+      "summary": {
+        "plots": 426,
+        "projects": 10,
+        "coordinates": 77,
+        "project_coordinate_year_pairs": 83,
+        "marked_methods_1_2": 307,
+        "median_span": 11,
+        "plot_mean": {
+          "gradient": 0.1402366888485668,
+          "gradient_baseline_adjusted": -0.26093939113328035
+        },
+        "project_equal_mean": {
+          "gradient": 0.1585463082529623,
+          "gradient_baseline_adjusted": -0.28449599061762304
+        }
+      },
+      "reject": {
+        "missing_layer": 0,
+        "invalid_cover": 0,
+        "f_support": 161,
+        "baseline_collinear": 0
+      }
+    },
+    "WIDE_COVER_2000_frozen_Fle7_min1": {
+      "kind": "groups",
+      "metadata_pairs": 571,
+      "summary": {
+        "plots": 146,
+        "projects": 7,
+        "coordinates": 37,
+        "project_coordinate_year_pairs": 38,
+        "marked_methods_1_2": 96,
+        "median_span": 11,
+        "plot_mean": {
+          "wet": -1.206066663886917,
+          "ref": -0.4670273317595552,
+          "difference": -0.7390393321273618
+        },
+        "project_equal_mean": {
+          "wet": -0.77398475730951,
+          "ref": -0.2919507770734288,
+          "difference": -0.48203398023608107
+        }
+      },
+      "reject": {
+        "missing_layer": 0,
+        "invalid_cover": 0,
+        "insufficient_traits": 425
+      }
+    },
+    "WIDE_COVER_2000_frozen_Fle7_min3": {
+      "kind": "groups",
+      "metadata_pairs": 571,
+      "summary": {
+        "plots": 5,
+        "projects": 3,
+        "coordinates": 5,
+        "project_coordinate_year_pairs": 5,
+        "marked_methods_1_2": 0,
+        "median_span": 13,
+        "plot_mean": {
+          "wet": -1.0738825988825986,
+          "ref": -1.2116064491064489,
+          "difference": 0.13772385022384998
+        },
+        "project_equal_mean": {
+          "wet": -0.3763032235254456,
+          "ref": -2.128081023914357,
+          "difference": 1.7517778003889113
+        }
+      },
+      "reject": {
+        "missing_layer": 0,
+        "invalid_cover": 0,
+        "insufficient_traits": 566
+      }
+    },
+    "WIDE_COVER_2000_frozen_Fle5_min1": {
+      "kind": "groups",
+      "metadata_pairs": 571,
+      "summary": {
+        "plots": 118,
+        "projects": 5,
+        "coordinates": 24,
+        "project_coordinate_year_pairs": 25,
+        "marked_methods_1_2": 96,
+        "median_span": 11,
+        "plot_mean": {
+          "wet": -1.2226194721258872,
+          "ref": -0.5549171425547158,
+          "difference": -0.667702329571171
+        },
+        "project_equal_mean": {
+          "wet": -0.5262915577016294,
+          "ref": -0.5409072984994422,
+          "difference": 0.01461574079781296
+        }
+      },
+      "reject": {
+        "missing_layer": 0,
+        "invalid_cover": 0,
+        "insufficient_traits": 453
+      }
+    },
+    "WIDE_COVER_2000_frozen_Fle5_min3": {
+      "kind": "groups",
+      "metadata_pairs": 571,
+      "summary": {
+        "plots": 0
+      },
+      "reject": {
+        "missing_layer": 0,
+        "invalid_cover": 0,
+        "insufficient_traits": 571
+      }
+    },
+    "WIDE_COVER_2000_frozen_gradient": {
+      "kind": "gradient",
+      "metadata_pairs": 571,
+      "summary": {
+        "plots": 415,
+        "projects": 9,
+        "coordinates": 74,
+        "project_coordinate_year_pairs": 80,
+        "marked_methods_1_2": 296,
+        "median_span": 11,
+        "plot_mean": {
+          "gradient": 0.11729342245784072,
+          "gradient_baseline_adjusted": -0.2865306291810728
+        },
+        "project_equal_mean": {
+          "gradient": 0.06440439170040681,
+          "gradient_baseline_adjusted": -0.39438979247784167
+        }
+      },
+      "reject": {
+        "missing_layer": 0,
+        "invalid_cover": 0,
+        "f_support": 156,
+        "baseline_collinear": 0
+      }
+    },
+    "WIDE_LIGHT_1999_frozen_Fle5_min1": {
+      "kind": "groups",
+      "original": {
+        "plots": 118,
+        "projects": 5,
+        "coordinates": 24,
+        "project_coordinate_year_pairs": 25,
+        "marked_methods_1_2": 96,
+        "median_span": 11,
+        "plot_mean": {
+          "wet": -1.2226194721258872,
+          "ref": -0.5549171425547158,
+          "difference": -0.667702329571171
+        },
+        "project_equal_mean": {
+          "wet": -0.5262915577016294,
+          "ref": -0.5409072984994422,
+          "difference": 0.01461574079781296
+        }
+      },
+      "complete": {
+        "plots": 118,
+        "projects": 5,
+        "coordinates": 24,
+        "project_coordinate_year_pairs": 25,
+        "marked_methods_1_2": 96,
+        "median_span": 11,
+        "plot_mean": {
+          "wet": -1.2226194721258872,
+          "ref": -0.5549171425547158,
+          "difference": -0.667702329571171
+        },
+        "project_equal_mean": {
+          "wet": -0.5262915577016294,
+          "ref": -0.5409072984994422,
+          "difference": 0.01461574079781296
+        }
+      },
+      "models": {
+        "25": {
+          "before_singletons": {
+            "units": 25,
+            "blocks": 15,
+            "projects": 5
+          },
+          "units": 18,
+          "blocks": 8,
+          "projects": 4,
+          "status": "insufficient_groups"
+        },
+        "50": {
+          "before_singletons": {
+            "units": 25,
+            "blocks": 13,
+            "projects": 5
+          },
+          "units": 20,
+          "blocks": 8,
+          "projects": 4,
+          "status": "insufficient_groups"
+        },
+        "100": {
+          "before_singletons": {
+            "units": 25,
+            "blocks": 10,
+            "projects": 5
+          },
+          "units": 22,
+          "blocks": 7,
+          "projects": 4,
+          "status": "insufficient_groups"
+        }
+      }
+    },
+    "WIDE_LIGHT_1992_frozen_gradient": {
+      "kind": "gradient",
+      "original": {
+        "plots": 631,
+        "projects": 18,
+        "coordinates": 109,
+        "project_coordinate_year_pairs": 128,
+        "marked_methods_1_2": 315,
+        "median_span": 16,
+        "plot_mean": {
+          "gradient": 0.2892594156195331,
+          "gradient_baseline_adjusted": -0.06124199072173497
+        },
+        "project_equal_mean": {
+          "gradient": 0.3122388252570343,
+          "gradient_baseline_adjusted": -0.011801871541970361
+        }
+      },
+      "complete": {
+        "plots": 631,
+        "projects": 18,
+        "coordinates": 109,
+        "project_coordinate_year_pairs": 128,
+        "marked_methods_1_2": 315,
+        "median_span": 16,
+        "plot_mean": {
+          "gradient": 0.2892594156195331,
+          "gradient_baseline_adjusted": -0.06124199072173497
+        },
+        "project_equal_mean": {
+          "gradient": 0.3122388252570343,
+          "gradient_baseline_adjusted": -0.011801871541970361
+        }
+      },
+      "models": {
+        "25": {
+          "before_singletons": {
+            "units": 128,
+            "blocks": 38,
+            "projects": 18
+          },
+          "units": 110,
+          "blocks": 20,
+          "projects": 12,
+          "df": 78,
+          "informative_blocks": 20,
+          "informative_projects": 12,
+          "effective_blocks": 3.946013361191989,
+          "max_block_information": 0.3693360018055763,
+          "effective_projects": 2.1688930474671455,
+          "status": "estimated",
+          "coefficients": {
+            "gradient": {
+              "block": {
+                "x": {
+                  "beta": -0.07737779791111923,
+                  "ci": [
+                    -0.47486509261101695,
+                    0.32010949678877854
+                  ]
+                }
+              },
+              "project": {
+                "x": {
+                  "beta": -0.07737779791111923,
+                  "ci": [
+                    -0.49062893992714607,
+                    0.33587334410490755
+                  ]
+                }
+              }
+            },
+            "gradient_baseline_adjusted": {
+              "block": {
+                "x": {
+                  "beta": 0.057342980577650936,
+                  "ci": [
+                    -0.6973210982549317,
+                    0.8120070594102337
+                  ]
+                }
+              },
+              "project": {
+                "x": {
+                  "beta": 0.057342980577650936,
+                  "ci": [
+                    -0.7040355627078887,
+                    0.8187215238631906
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "50": {
+          "before_singletons": {
+            "units": 128,
+            "blocks": 28,
+            "projects": 18
+          },
+          "units": 116,
+          "blocks": 17,
+          "projects": 12,
+          "df": 86,
+          "informative_blocks": 17,
+          "informative_projects": 12,
+          "effective_blocks": 2.8775113683026543,
+          "max_block_information": 0.512762816756387,
+          "effective_projects": 2.0910069937674716,
+          "status": "estimated",
+          "coefficients": {
+            "gradient": {
+              "block": {
+                "x": {
+                  "beta": -0.015210219886637668,
+                  "ci": [
+                    -0.6082263651067326,
+                    0.5778059253334573
+                  ]
+                }
+              },
+              "project": {
+                "x": {
+                  "beta": -0.015210219886637668,
+                  "ci": [
+                    -0.4893490646507675,
+                    0.45892862487749214
+                  ]
+                }
+              }
+            },
+            "gradient_baseline_adjusted": {
+              "block": {
+                "x": {
+                  "beta": -0.033385013643660755,
+                  "ci": [
+                    -0.6661214480145063,
+                    0.5993514207271848
+                  ]
+                }
+              },
+              "project": {
+                "x": {
+                  "beta": -0.033385013643660755,
+                  "ci": [
+                    -0.6656414547585122,
+                    0.5988714274711907
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "100": {
+          "before_singletons": {
+            "units": 128,
+            "blocks": 18,
+            "projects": 18
+          },
+          "units": 119,
+          "blocks": 12,
+          "projects": 12,
+          "df": 93,
+          "informative_blocks": 12,
+          "informative_projects": 12,
+          "effective_blocks": 2.5345138232651525,
+          "max_block_information": 0.5637831765899831,
+          "effective_projects": 2.215125131589617,
+          "status": "estimated",
+          "coefficients": {
+            "gradient": {
+              "block": {
+                "x": {
+                  "beta": -0.02828942657941174,
+                  "ci": [
+                    -0.5659724239574894,
+                    0.509393570798666
+                  ]
+                }
+              },
+              "project": {
+                "x": {
+                  "beta": -0.02828942657941174,
+                  "ci": [
+                    -0.48280889410401007,
+                    0.4262300409451866
+                  ]
+                }
+              }
+            },
+            "gradient_baseline_adjusted": {
+              "block": {
+                "x": {
+                  "beta": -0.0056077502932801795,
+                  "ci": [
+                    -0.5898625917758074,
+                    0.578647091189247
+                  ]
+                }
+              },
+              "project": {
+                "x": {
+                  "beta": -0.0056077502932801795,
+                  "ci": [
+                    -0.5813524428400496,
+                    0.5701369422534892
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "WIDE_LIGHT_1992_frozen_Fle7_min1": {
+      "kind": "groups",
+      "original": {
+        "plots": 305,
+        "projects": 15,
+        "coordinates": 49,
+        "project_coordinate_year_pairs": 52,
+        "marked_methods_1_2": 102,
+        "median_span": 16,
+        "plot_mean": {
+          "wet": -0.64950010156217,
+          "ref": -1.1900438524862496,
+          "difference": 0.5405437509240797
+        },
+        "project_equal_mean": {
+          "wet": -0.37870575371537263,
+          "ref": -0.7510060176986387,
+          "difference": 0.37230026398326616
+        }
+      },
+      "complete": {
+        "plots": 305,
+        "projects": 15,
+        "coordinates": 49,
+        "project_coordinate_year_pairs": 52,
+        "marked_methods_1_2": 102,
+        "median_span": 16,
+        "plot_mean": {
+          "wet": -0.64950010156217,
+          "ref": -1.1900438524862496,
+          "difference": 0.5405437509240797
+        },
+        "project_equal_mean": {
+          "wet": -0.37870575371537263,
+          "ref": -0.7510060176986387,
+          "difference": 0.37230026398326616
+        }
+      },
+      "models": {
+        "25": {
+          "before_singletons": {
+            "units": 52,
+            "blocks": 32,
+            "projects": 15
+          },
+          "units": 33,
+          "blocks": 13,
+          "projects": 8,
+          "df": 10,
+          "informative_blocks": 13,
+          "informative_projects": 8,
+          "effective_blocks": 5.8361672367059665,
+          "max_block_information": 0.3135538806945353,
+          "effective_projects": 4.551532914085767,
+          "status": "estimated",
+          "coefficients": {
+            "wet": {
+              "block": {
+                "x": {
+                  "beta": -5.96434714361886,
+                  "ci": [
+                    -19.970854693957435,
+                    8.042160406719717
+                  ]
+                }
+              },
+              "project": {
+                "x": {
+                  "beta": -5.96434714361886,
+                  "ci": [
+                    -19.030156713468777,
+                    7.101462426231058
+                  ]
+                }
+              }
+            },
+            "ref": {
+              "block": {
+                "x": {
+                  "beta": 1.4746396702023323,
+                  "ci": [
+                    -10.328474558436541,
+                    13.277753898841206
+                  ]
+                }
+              },
+              "project": {
+                "x": {
+                  "beta": 1.4746396702023323,
+                  "ci": [
+                    -9.648583204721678,
+                    12.597862545126343
+                  ]
+                }
+              }
+            },
+            "difference": {
+              "block": {
+                "x": {
+                  "beta": -7.438986813821193,
+                  "ci": [
+                    -30.95022167442177,
+                    16.072248046779386
+                  ]
+                }
+              },
+              "project": {
+                "x": {
+                  "beta": -7.438986813821193,
+                  "ci": [
+                    -28.499541427874377,
+                    13.621567800231988
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "50": {
+          "before_singletons": {
+            "units": 52,
+            "blocks": 27,
+            "projects": 15
+          },
+          "units": 38,
+          "blocks": 14,
+          "projects": 8,
+          "df": 14,
+          "informative_blocks": 14,
+          "informative_projects": 8,
+          "effective_blocks": 7.260345569408362,
+          "max_block_information": 0.22705743285452182,
+          "effective_projects": 5.206854994146774,
+          "status": "estimated",
+          "coefficients": {
+            "wet": {
+              "block": {
+                "x": {
+                  "beta": -2.6511741347151663,
+                  "ci": [
+                    -13.37292953630592,
+                    8.070581266875587
+                  ]
+                }
+              },
+              "project": {
+                "x": {
+                  "beta": -2.6511741347151663,
+                  "ci": [
+                    -10.707872860349244,
+                    5.405524590918912
+                  ]
+                }
+              }
+            },
+            "ref": {
+              "block": {
+                "x": {
+                  "beta": 2.0238445622817625,
+                  "ci": [
+                    -9.11726229555795,
+                    13.164951420121476
+                  ]
+                }
+              },
+              "project": {
+                "x": {
+                  "beta": 2.0238445622817625,
+                  "ci": [
+                    -10.909179641427405,
+                    14.956868765990931
+                  ]
+                }
+              }
+            },
+            "difference": {
+              "block": {
+                "x": {
+                  "beta": -4.675018696996929,
+                  "ci": [
+                    -19.49538638324526,
+                    10.145348989251403
+                  ]
+                }
+              },
+              "project": {
+                "x": {
+                  "beta": -4.675018696996929,
+                  "ci": [
+                    -17.31345327388053,
+                    7.963415879886671
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "100": {
+          "before_singletons": {
+            "units": 52,
+            "blocks": 15,
+            "projects": 15
+          },
+          "units": 42,
+          "blocks": 10,
+          "projects": 8,
+          "df": 21,
+          "informative_blocks": 10,
+          "informative_projects": 8,
+          "effective_blocks": 4.952497644939285,
+          "max_block_information": 0.3149838313461647,
+          "effective_projects": 5.332522373776827,
+          "status": "estimated",
+          "coefficients": {
+            "wet": {
+              "block": {
+                "x": {
+                  "beta": -1.1771077153599112,
+                  "ci": [
+                    -8.432400958978178,
+                    6.078185528258355
+                  ]
+                }
+              },
+              "project": {
+                "x": {
+                  "beta": -1.1771077153599112,
+                  "ci": [
+                    -4.03280564139406,
+                    1.6785902106742379
+                  ]
+                }
+              }
+            },
+            "ref": {
+              "block": {
+                "x": {
+                  "beta": 1.6141410963754865,
+                  "ci": [
+                    -6.8180376074610995,
+                    10.046319800212073
+                  ]
+                }
+              },
+              "project": {
+                "x": {
+                  "beta": 1.6141410963754865,
+                  "ci": [
+                    -7.7817690259135235,
+                    11.010051218664497
+                  ]
+                }
+              }
+            },
+            "difference": {
+              "block": {
+                "x": {
+                  "beta": -2.7912488117353966,
+                  "ci": [
+                    -13.688732925039695,
+                    8.106235301568901
+                  ]
+                }
+              },
+              "project": {
+                "x": {
+                  "beta": -2.7912488117353966,
+                  "ci": [
+                    -12.07523087470806,
+                    6.492733251237267
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "WIDE_LIGHT_1992_frozen_Fle7_min3": {
+      "kind": "groups",
+      "original": {
+        "plots": 37,
+        "projects": 9,
+        "coordinates": 16,
+        "project_coordinate_year_pairs": 16,
+        "marked_methods_1_2": 3,
+        "median_span": 18,
+        "plot_mean": {
+          "wet": -1.050814348096957,
+          "ref": -1.6091582914952478,
+          "difference": 0.5583439433982912
+        },
+        "project_equal_mean": {
+          "wet": -0.5206901282096817,
+          "ref": -1.2433713751188447,
+          "difference": 0.7226812469091626
+        }
+      },
+      "complete": {
+        "plots": 37,
+        "projects": 9,
+        "coordinates": 16,
+        "project_coordinate_year_pairs": 16,
+        "marked_methods_1_2": 3,
+        "median_span": 18,
+        "plot_mean": {
+          "wet": -1.050814348096957,
+          "ref": -1.6091582914952478,
+          "difference": 0.5583439433982912
+        },
+        "project_equal_mean": {
+          "wet": -0.5206901282096817,
+          "ref": -1.2433713751188447,
+          "difference": 0.7226812469091626
+        }
+      },
+      "models": {
+        "25": {
+          "before_singletons": {
+            "units": 16,
+            "blocks": 13,
+            "projects": 9
+          },
+          "units": 4,
+          "blocks": 2,
+          "projects": 1,
+          "status": "insufficient_groups"
+        },
+        "50": {
+          "before_singletons": {
+            "units": 16,
+            "blocks": 13,
+            "projects": 9
+          },
+          "units": 4,
+          "blocks": 2,
+          "projects": 1,
+          "status": "insufficient_groups"
+        },
+        "100": {
+          "before_singletons": {
+            "units": 16,
+            "blocks": 7,
+            "projects": 9
+          },
+          "units": 9,
+          "blocks": 2,
+          "projects": 3,
+          "status": "insufficient_groups"
+        }
+      }
+    },
+    "WIDE_LIGHT_1992_frozen_Fle5_min3": {
+      "kind": "groups",
+      "original": {
+        "plots": 2,
+        "projects": 2,
+        "coordinates": 2,
+        "project_coordinate_year_pairs": 2,
+        "marked_methods_1_2": 1,
+        "median_span": 11.5,
+        "plot_mean": {
+          "wet": -1.1410256410256412,
+          "ref": -0.05641025641025629,
+          "difference": -1.084615384615385
+        },
+        "project_equal_mean": {
+          "wet": -1.1410256410256412,
+          "ref": -0.05641025641025629,
+          "difference": -1.084615384615385
+        }
+      },
+      "complete": {
+        "plots": 2,
+        "projects": 2,
+        "coordinates": 2,
+        "project_coordinate_year_pairs": 2,
+        "marked_methods_1_2": 1,
+        "median_span": 11.5,
+        "plot_mean": {
+          "wet": -1.1410256410256412,
+          "ref": -0.05641025641025629,
+          "difference": -1.084615384615385
+        },
+        "project_equal_mean": {
+          "wet": -1.1410256410256412,
+          "ref": -0.05641025641025629,
+          "difference": -1.084615384615385
+        }
+      },
+      "models": {
+        "25": {
+          "before_singletons": {
+            "units": 2,
+            "blocks": 2,
+            "projects": 2
+          },
+          "units": 0,
+          "blocks": 0,
+          "projects": 0,
+          "status": "insufficient_groups"
+        },
+        "50": {
+          "before_singletons": {
+            "units": 2,
+            "blocks": 2,
+            "projects": 2
+          },
+          "units": 0,
+          "blocks": 0,
+          "projects": 0,
+          "status": "insufficient_groups"
+        },
+        "100": {
+          "before_singletons": {
+            "units": 2,
+            "blocks": 2,
+            "projects": 2
+          },
+          "units": 0,
+          "blocks": 0,
+          "projects": 0,
+          "status": "insufficient_groups"
+        }
+      }
+    },
+    "WIDE_LIGHT_1992_frozen_Fle5_min1": {
+      "kind": "groups",
+      "original": {
+        "plots": 235,
+        "projects": 11,
+        "coordinates": 33,
+        "project_coordinate_year_pairs": 35,
+        "marked_methods_1_2": 95,
+        "median_span": 16,
+        "plot_mean": {
+          "wet": -0.6550590971410417,
+          "ref": -1.6823516405659291,
+          "difference": 1.0272925434248876
+        },
+        "project_equal_mean": {
+          "wet": -0.19566602297573074,
+          "ref": -1.2820613387114235,
+          "difference": 1.086395315735693
+        }
+      },
+      "complete": {
+        "plots": 235,
+        "projects": 11,
+        "coordinates": 33,
+        "project_coordinate_year_pairs": 35,
+        "marked_methods_1_2": 95,
+        "median_span": 16,
+        "plot_mean": {
+          "wet": -0.6550590971410417,
+          "ref": -1.6823516405659291,
+          "difference": 1.0272925434248876
+        },
+        "project_equal_mean": {
+          "wet": -0.19566602297573074,
+          "ref": -1.2820613387114235,
+          "difference": 1.086395315735693
+        }
+      },
+      "models": {
+        "25": {
+          "before_singletons": {
+            "units": 35,
+            "blocks": 23,
+            "projects": 11
+          },
+          "units": 22,
+          "blocks": 10,
+          "projects": 6,
+          "status": "conservative_df_gate"
+        },
+        "50": {
+          "before_singletons": {
+            "units": 35,
+            "blocks": 19,
+            "projects": 11
+          },
+          "units": 25,
+          "blocks": 10,
+          "projects": 6,
+          "status": "conservative_df_gate"
+        },
+        "100": {
+          "before_singletons": {
+            "units": 35,
+            "blocks": 12,
+            "projects": 11
+          },
+          "units": 29,
+          "blocks": 8,
+          "projects": 6,
+          "df": 10,
+          "informative_blocks": 8,
+          "informative_projects": 6,
+          "effective_blocks": 3.6975795923775623,
+          "max_block_information": 0.40135865386204517,
+          "effective_projects": 4.432817294448318,
+          "status": "estimated",
+          "coefficients": {
+            "wet": {
+              "block": {
+                "x": {
+                  "beta": -0.36510927902122187,
+                  "ci": [
+                    -8.575901799938249,
+                    7.845683241895805
+                  ]
+                }
+              },
+              "project": {
+                "x": {
+                  "beta": -0.36510927902122187,
+                  "ci": [
+                    -8.75445635061683,
+                    8.024237792574384
+                  ]
+                }
+              }
+            },
+            "ref": {
+              "block": {
+                "x": {
+                  "beta": -2.9049408894527584,
+                  "ci": [
+                    -9.878688779150112,
+                    4.068807000244595
+                  ]
+                }
+              },
+              "project": {
+                "x": {
+                  "beta": -2.9049408894527584,
+                  "ci": [
+                    -10.146671826461745,
+                    4.336790047556227
+                  ]
+                }
+              }
+            },
+            "difference": {
+              "block": {
+                "x": {
+                  "beta": 2.5398316104315364,
+                  "ci": [
+                    -10.296819620160774,
+                    15.376482841023845
+                  ]
+                }
+              },
+              "project": {
+                "x": {
+                  "beta": 2.5398316104315364,
+                  "ci": [
+                    -10.430770400680943,
+                    15.510433621544015
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "WIDE_LIGHT_1999_frozen_Fle7_min1": {
+      "kind": "groups",
+      "original": {
+        "plots": 151,
+        "projects": 8,
+        "coordinates": 39,
+        "project_coordinate_year_pairs": 40,
+        "marked_methods_1_2": 101,
+        "median_span": 11,
+        "plot_mean": {
+          "wet": -1.2372988438667707,
+          "ref": -0.5272487540759369,
+          "difference": -0.710050089790834
+        },
+        "project_equal_mean": {
+          "wet": -0.9458964750556336,
+          "ref": -0.541171215653536,
+          "difference": -0.4047252594020976
+        }
+      },
+      "complete": {
+        "plots": 151,
+        "projects": 8,
+        "coordinates": 39,
+        "project_coordinate_year_pairs": 40,
+        "marked_methods_1_2": 101,
+        "median_span": 11,
+        "plot_mean": {
+          "wet": -1.2372988438667707,
+          "ref": -0.5272487540759369,
+          "difference": -0.710050089790834
+        },
+        "project_equal_mean": {
+          "wet": -0.9458964750556336,
+          "ref": -0.541171215653536,
+          "difference": -0.4047252594020976
+        }
+      },
+      "models": {
+        "25": {
+          "before_singletons": {
+            "units": 40,
+            "blocks": 21,
+            "projects": 8
+          },
+          "units": 28,
+          "blocks": 9,
+          "projects": 5,
+          "df": 10,
+          "informative_blocks": 8,
+          "informative_projects": 4,
+          "effective_blocks": 2.881524310775031,
+          "max_block_information": 0.4898992465114564,
+          "effective_projects": 2.0456188858305397,
+          "status": "insufficient_informative_groups"
+        },
+        "50": {
+          "before_singletons": {
+            "units": 40,
+            "blocks": 19,
+            "projects": 8
+          },
+          "units": 30,
+          "blocks": 9,
+          "projects": 5,
+          "df": 12,
+          "informative_blocks": 8,
+          "informative_projects": 4,
+          "effective_blocks": 3.242590633298084,
+          "max_block_information": 0.4501841367317085,
+          "effective_projects": 1.9894965306054333,
+          "status": "insufficient_informative_groups"
+        },
+        "100": {
+          "before_singletons": {
+            "units": 40,
+            "blocks": 14,
+            "projects": 8
+          },
+          "units": 33,
+          "blocks": 8,
+          "projects": 5,
+          "df": 15,
+          "informative_blocks": 8,
+          "informative_projects": 5,
+          "effective_blocks": 4.670887301474418,
+          "max_block_information": 0.2641454152610603,
+          "effective_projects": 3.1283785881242605,
+          "status": "estimated",
+          "coefficients": {
+            "wet": {
+              "block": {
+                "x": {
+                  "beta": 2.962800247954823,
+                  "ci": [
+                    -20.98323467916232,
+                    26.908835175071967
+                  ]
+                }
+              },
+              "project": {
+                "x": {
+                  "beta": 2.962800247954823,
+                  "ci": [
+                    -7.038838399175562,
+                    12.964438895085207
+                  ]
+                }
+              }
+            },
+            "ref": {
+              "block": {
+                "x": {
+                  "beta": 1.1762826279215548,
+                  "ci": [
+                    -10.600499627354171,
+                    12.953064883197282
+                  ]
+                }
+              },
+              "project": {
+                "x": {
+                  "beta": 1.1762826279215548,
+                  "ci": [
+                    -15.361154198209974,
+                    17.713719454053084
+                  ]
+                }
+              }
+            },
+            "difference": {
+              "block": {
+                "x": {
+                  "beta": 1.786517620033267,
+                  "ci": [
+                    -23.220416548555573,
+                    26.793451788622104
+                  ]
+                }
+              },
+              "project": {
+                "x": {
+                  "beta": 1.786517620033267,
+                  "ci": [
+                    -18.976216609370848,
+                    22.54925184943738
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "WIDE_LIGHT_1999_frozen_gradient": {
+      "kind": "gradient",
+      "original": {
+        "plots": 426,
+        "projects": 10,
+        "coordinates": 77,
+        "project_coordinate_year_pairs": 83,
+        "marked_methods_1_2": 307,
+        "median_span": 11,
+        "plot_mean": {
+          "gradient": 0.1402366888485668,
+          "gradient_baseline_adjusted": -0.26093939113328035
+        },
+        "project_equal_mean": {
+          "gradient": 0.1585463082529623,
+          "gradient_baseline_adjusted": -0.28449599061762304
+        }
+      },
+      "complete": {
+        "plots": 426,
+        "projects": 10,
+        "coordinates": 77,
+        "project_coordinate_year_pairs": 83,
+        "marked_methods_1_2": 307,
+        "median_span": 11,
+        "plot_mean": {
+          "gradient": 0.1402366888485668,
+          "gradient_baseline_adjusted": -0.26093939113328035
+        },
+        "project_equal_mean": {
+          "gradient": 0.1585463082529623,
+          "gradient_baseline_adjusted": -0.28449599061762304
+        }
+      },
+      "models": {
+        "25": {
+          "before_singletons": {
+            "units": 83,
+            "blocks": 25,
+            "projects": 10
+          },
+          "units": 71,
+          "blocks": 13,
+          "projects": 8,
+          "df": 47,
+          "informative_blocks": 13,
+          "informative_projects": 8,
+          "effective_blocks": 3.4275186587850737,
+          "max_block_information": 0.4020022044099582,
+          "effective_projects": 2.429899893033437,
+          "status": "estimated",
+          "coefficients": {
+            "gradient": {
+              "block": {
+                "x": {
+                  "beta": -0.14360040070229724,
+                  "ci": [
+                    -0.6577921780479223,
+                    0.3705913766433279
+                  ]
+                }
+              },
+              "project": {
+                "x": {
+                  "beta": -0.14360040070229724,
+                  "ci": [
+                    -0.5916624085404301,
+                    0.30446160713583564
+                  ]
+                }
+              }
+            },
+            "gradient_baseline_adjusted": {
+              "block": {
+                "x": {
+                  "beta": 0.06516906889967157,
+                  "ci": [
+                    -0.6003967767961046,
+                    0.7307349145954477
+                  ]
+                }
+              },
+              "project": {
+                "x": {
+                  "beta": 0.06516906889967157,
+                  "ci": [
+                    -0.659207410196749,
+                    0.7895455479960921
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "50": {
+          "before_singletons": {
+            "units": 83,
+            "blocks": 19,
+            "projects": 10
+          },
+          "units": 74,
+          "blocks": 10,
+          "projects": 8,
+          "df": 53,
+          "informative_blocks": 10,
+          "informative_projects": 8,
+          "effective_blocks": 2.9232032086600683,
+          "max_block_information": 0.44182043260475856,
+          "effective_projects": 2.377812328104962,
+          "status": "estimated",
+          "coefficients": {
+            "gradient": {
+              "block": {
+                "x": {
+                  "beta": -0.1620015555412151,
+                  "ci": [
+                    -0.7464739112542278,
+                    0.4224708001717976
+                  ]
+                }
+              },
+              "project": {
+                "x": {
+                  "beta": -0.1620015555412151,
+                  "ci": [
+                    -0.5823655675659252,
+                    0.25836245648349504
+                  ]
+                }
+              }
+            },
+            "gradient_baseline_adjusted": {
+              "block": {
+                "x": {
+                  "beta": -0.06623045707433298,
+                  "ci": [
+                    -0.567599378951852,
+                    0.4351384648031861
+                  ]
+                }
+              },
+              "project": {
+                "x": {
+                  "beta": -0.06623045707433298,
+                  "ci": [
+                    -0.638708760774741,
+                    0.5062478466260751
+                  ]
+                }
+              }
+            }
+          }
+        },
+        "100": {
+          "before_singletons": {
+            "units": 83,
+            "blocks": 14,
+            "projects": 10
+          },
+          "units": 77,
+          "blocks": 9,
+          "projects": 8,
+          "df": 56,
+          "informative_blocks": 9,
+          "informative_projects": 8,
+          "effective_blocks": 2.5983309769746117,
+          "max_block_information": 0.4913229087815477,
+          "effective_projects": 2.3758154162216942,
+          "status": "estimated",
+          "coefficients": {
+            "gradient": {
+              "block": {
+                "x": {
+                  "beta": -0.15768342812548708,
+                  "ci": [
+                    -0.7600777766986602,
+                    0.444710920447686
+                  ]
+                }
+              },
+              "project": {
+                "x": {
+                  "beta": -0.15768342812548708,
+                  "ci": [
+                    -0.567086482629517,
+                    0.2517196263785428
+                  ]
+                }
+              }
+            },
+            "gradient_baseline_adjusted": {
+              "block": {
+                "x": {
+                  "beta": -0.04721010279067039,
+                  "ci": [
+                    -0.5785466149439858,
+                    0.48412640936264506
+                  ]
+                }
+              },
+              "project": {
+                "x": {
+                  "beta": -0.04721010279067039,
+                  "ci": [
+                    -0.6215324460800371,
+                    0.5271122404986963
+                  ]
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "WIDE_LIGHT_1999_frozen_Fle7_min3": {
+      "kind": "groups",
+      "original": {
+        "plots": 5,
+        "projects": 3,
+        "coordinates": 5,
+        "project_coordinate_year_pairs": 5,
+        "marked_methods_1_2": 0,
+        "median_span": 13,
+        "plot_mean": {
+          "wet": -1.0738825988825986,
+          "ref": -1.2116064491064489,
+          "difference": 0.13772385022384998
+        },
+        "project_equal_mean": {
+          "wet": -0.3763032235254456,
+          "ref": -2.128081023914357,
+          "difference": 1.7517778003889113
+        }
+      },
+      "complete": {
+        "plots": 5,
+        "projects": 3,
+        "coordinates": 5,
+        "project_coordinate_year_pairs": 5,
+        "marked_methods_1_2": 0,
+        "median_span": 13,
+        "plot_mean": {
+          "wet": -1.0738825988825986,
+          "ref": -1.2116064491064489,
+          "difference": 0.13772385022384998
+        },
+        "project_equal_mean": {
+          "wet": -0.3763032235254456,
+          "ref": -2.128081023914357,
+          "difference": 1.7517778003889113
+        }
+      },
+      "models": {
+        "25": {
+          "before_singletons": {
+            "units": 5,
+            "blocks": 5,
+            "projects": 3
+          },
+          "units": 0,
+          "blocks": 0,
+          "projects": 0,
+          "status": "insufficient_groups"
+        },
+        "50": {
+          "before_singletons": {
+            "units": 5,
+            "blocks": 5,
+            "projects": 3
+          },
+          "units": 0,
+          "blocks": 0,
+          "projects": 0,
+          "status": "insufficient_groups"
+        },
+        "100": {
+          "before_singletons": {
+            "units": 5,
+            "blocks": 4,
+            "projects": 3
+          },
+          "units": 2,
+          "blocks": 1,
+          "projects": 1,
+          "status": "insufficient_groups"
+        }
+      }
+    },
+    "WIDE_WATER_GATE": {
+      "eligible": [
+        "1999_frozen_Fle7_min1",
+        "1999_frozen_gradient"
+      ],
+      "reason": "light design and conservative count for added water terms; independent of effect direction"
+    },
+    "WIDE_WATER_1999_frozen_Fle7_min1": {
+      "complete": {
+        "plots": 151,
+        "projects": 8,
+        "coordinates": 39,
+        "project_coordinate_year_pairs": 40,
+        "marked_methods_1_2": 101,
+        "median_span": 11,
+        "plot_mean": {
+          "wet": -1.2372988438667707,
+          "ref": -0.5272487540759369,
+          "difference": -0.710050089790834
+        },
+        "project_equal_mean": {
+          "wet": -0.9458964750556336,
+          "ref": -0.541171215653536,
+          "difference": -0.4047252594020976
+        }
+      },
+      "models": {
+        "25": {
+          "light_on_water_support": {
+            "before_singletons": {
+              "units": 40,
+              "blocks": 21,
+              "projects": 8
+            },
+            "units": 28,
+            "blocks": 9,
+            "projects": 5,
+            "df": 10,
+            "informative_blocks": 8,
+            "informative_projects": 4,
+            "effective_blocks": 2.881524310775031,
+            "max_block_information": 0.4898992465114564,
+            "effective_projects": 2.0456188858305397,
+            "status": "insufficient_informative_groups"
+          },
+          "water_adjusted": {
+            "before_singletons": {
+              "units": 40,
+              "blocks": 21,
+              "projects": 8
+            },
+            "units": 28,
+            "blocks": 9,
+            "projects": 5,
+            "df": 6,
+            "informative_blocks": 7,
+            "informative_projects": 3,
+            "effective_blocks": 2.9382919855708813,
+            "max_block_information": 0.4350678438031965,
+            "effective_projects": 1.8349196047093435,
+            "status": "insufficient_informative_groups"
+          },
+          "area_interaction": {
+            "before_singletons": {
+              "units": 40,
+              "blocks": 21,
+              "projects": 8
+            },
+            "units": 28,
+            "blocks": 9,
+            "projects": 5,
+            "status": "conservative_df_gate"
+          },
+          "freq_interaction": {
+            "before_singletons": {
+              "units": 40,
+              "blocks": 21,
+              "projects": 8
+            },
+            "units": 28,
+            "blocks": 9,
+            "projects": 5,
+            "status": "conservative_df_gate"
+          }
+        },
+        "50": {
+          "light_on_water_support": {
+            "before_singletons": {
+              "units": 40,
+              "blocks": 19,
+              "projects": 8
+            },
+            "units": 30,
+            "blocks": 9,
+            "projects": 5,
+            "df": 12,
+            "informative_blocks": 8,
+            "informative_projects": 4,
+            "effective_blocks": 3.242590633298084,
+            "max_block_information": 0.4501841367317085,
+            "effective_projects": 1.9894965306054333,
+            "status": "insufficient_informative_groups"
+          },
+          "water_adjusted": {
+            "before_singletons": {
+              "units": 40,
+              "blocks": 19,
+              "projects": 8
+            },
+            "units": 30,
+            "blocks": 9,
+            "projects": 5,
+            "df": 8,
+            "informative_blocks": 8,
+            "informative_projects": 4,
+            "effective_blocks": 3.694338311516572,
+            "max_block_information": 0.3451769073668957,
+            "effective_projects": 1.8096369577724314,
+            "status": "insufficient_informative_groups"
+          },
+          "area_interaction": {
+            "before_singletons": {
+              "units": 40,
+              "blocks": 19,
+              "projects": 8
+            },
+            "units": 30,
+            "blocks": 9,
+            "projects": 5,
+            "df": 7,
+            "informative_blocks": 8,
+            "informative_projects": 4,
+            "effective_blocks": 3.626692726151376,
+            "max_block_information": 0.3934968366779077,
+            "effective_projects": 1.6383643503318999,
+            "status": "insufficient_informative_groups"
+          },
+          "freq_interaction": {
+            "before_singletons": {
+              "units": 40,
+              "blocks": 19,
+              "projects": 8
+            },
+            "units": 30,
+            "blocks": 9,
+            "projects": 5,
+            "df": 7,
+            "informative_blocks": 8,
+            "informative_projects": 4,
+            "effective_blocks": 4.0735377956601235,
+            "max_block_information": 0.3451244289258137,
+            "effective_projects": 1.797783591237204,
+            "status": "insufficient_informative_groups"
+          }
+        },
+        "100": {
+          "light_on_water_support": {
+            "before_singletons": {
+              "units": 40,
+              "blocks": 14,
+              "projects": 8
+            },
+            "units": 33,
+            "blocks": 8,
+            "projects": 5,
+            "df": 15,
+            "informative_blocks": 8,
+            "informative_projects": 5,
+            "effective_blocks": 4.670887301474418,
+            "max_block_information": 0.2641454152610603,
+            "effective_projects": 3.1283785881242605,
+            "status": "estimated",
+            "coefficients": {
+              "wet": {
+                "block": {
+                  "x": {
+                    "beta": 2.962800247954823,
+                    "ci": [
+                      -20.98323467916232,
+                      26.908835175071967
+                    ]
+                  }
+                },
+                "project": {
+                  "x": {
+                    "beta": 2.962800247954823,
+                    "ci": [
+                      -7.038838399175562,
+                      12.964438895085207
+                    ]
+                  }
+                }
+              },
+              "ref": {
+                "block": {
+                  "x": {
+                    "beta": 1.1762826279215548,
+                    "ci": [
+                      -10.600499627354171,
+                      12.953064883197282
+                    ]
+                  }
+                },
+                "project": {
+                  "x": {
+                    "beta": 1.1762826279215548,
+                    "ci": [
+                      -15.361154198209974,
+                      17.713719454053084
+                    ]
+                  }
+                }
+              },
+              "difference": {
+                "block": {
+                  "x": {
+                    "beta": 1.786517620033267,
+                    "ci": [
+                      -23.220416548555573,
+                      26.793451788622104
+                    ]
+                  }
+                },
+                "project": {
+                  "x": {
+                    "beta": 1.786517620033267,
+                    "ci": [
+                      -18.976216609370848,
+                      22.54925184943738
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          "water_adjusted": {
+            "before_singletons": {
+              "units": 40,
+              "blocks": 14,
+              "projects": 8
+            },
+            "units": 33,
+            "blocks": 8,
+            "projects": 5,
+            "df": 11,
+            "informative_blocks": 8,
+            "informative_projects": 5,
+            "effective_blocks": 4.8024685701620555,
+            "max_block_information": 0.3073136522557226,
+            "effective_projects": 3.139269901278224,
+            "status": "estimated",
+            "coefficients": {
+              "wet": {
+                "block": {
+                  "x": {
+                    "beta": 0.34683569511106466,
+                    "ci": [
+                      -24.487926735681228,
+                      25.181598125903356
+                    ]
+                  }
+                },
+                "project": {
+                  "x": {
+                    "beta": 0.34683569511106466,
+                    "ci": [
+                      -21.09017720213241,
+                      21.783848592354538
+                    ]
+                  }
+                }
+              },
+              "ref": {
+                "block": {
+                  "x": {
+                    "beta": 1.447944287236124,
+                    "ci": [
+                      -12.379041457876308,
+                      15.274930032348557
+                    ]
+                  }
+                },
+                "project": {
+                  "x": {
+                    "beta": 1.447944287236124,
+                    "ci": [
+                      -17.869340556123227,
+                      20.765229130595472
+                    ]
+                  }
+                }
+              },
+              "difference": {
+                "block": {
+                  "x": {
+                    "beta": -1.1011085921250603,
+                    "ci": [
+                      -28.443359550058954,
+                      26.24114236580883
+                    ]
+                  }
+                },
+                "project": {
+                  "x": {
+                    "beta": -1.1011085921250603,
+                    "ci": [
+                      -34.01562727266136,
+                      31.813410088411242
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          "area_interaction": {
+            "before_singletons": {
+              "units": 40,
+              "blocks": 14,
+              "projects": 8
+            },
+            "units": 33,
+            "blocks": 8,
+            "projects": 5,
+            "df": 10,
+            "informative_blocks": 8,
+            "informative_projects": 5,
+            "effective_blocks": 4.441804284025013,
+            "max_block_information": 0.2888272837537762,
+            "effective_projects": 2.0568178428073973,
+            "status": "estimated",
+            "coefficients": {
+              "wet": {
+                "block": {
+                  "x": {
+                    "beta": -3.6640982147050294,
+                    "ci": [
+                      -22.463821006526437,
+                      15.13562457711638
+                    ]
+                  },
+                  "xz": {
+                    "beta": -6.177656323791884,
+                    "ci": [
+                      -18.67312878812042,
+                      6.317816140536652
+                    ]
+                  }
+                },
+                "project": {
+                  "x": {
+                    "beta": -3.6640982147050294,
+                    "ci": [
+                      -22.31904467999235,
+                      14.99084825058229
+                    ]
+                  },
+                  "xz": {
+                    "beta": -6.177656323791884,
+                    "ci": [
+                      -16.1160647164882,
+                      3.7607520689044316
+                    ]
+                  }
+                }
+              },
+              "ref": {
+                "block": {
+                  "x": {
+                    "beta": 2.780842816578966,
+                    "ci": [
+                      -18.40082549098109,
+                      23.96251112413902
+                    ]
+                  },
+                  "xz": {
+                    "beta": 2.0529356040038143,
+                    "ci": [
+                      -14.99344405718642,
+                      19.099315265194047
+                    ]
+                  }
+                },
+                "project": {
+                  "x": {
+                    "beta": 2.780842816578966,
+                    "ci": [
+                      -23.73890118271577,
+                      29.300586815873707
+                    ]
+                  },
+                  "xz": {
+                    "beta": 2.0529356040038143,
+                    "ci": [
+                      -7.3763288425472595,
+                      11.482200050554887
+                    ]
+                  }
+                }
+              },
+              "difference": {
+                "block": {
+                  "x": {
+                    "beta": -6.444941031284001,
+                    "ci": [
+                      -38.31037890460073,
+                      25.420496842032726
+                    ]
+                  },
+                  "xz": {
+                    "beta": -8.230591927795702,
+                    "ci": [
+                      -28.934475438927223,
+                      12.473291583335817
+                    ]
+                  }
+                },
+                "project": {
+                  "x": {
+                    "beta": -6.444941031284001,
+                    "ci": [
+                      -42.77242830416386,
+                      29.882546241595854
+                    ]
+                  },
+                  "xz": {
+                    "beta": -8.230591927795702,
+                    "ci": [
+                      -20.63852348145322,
+                      4.177339625861814
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          "freq_interaction": {
+            "before_singletons": {
+              "units": 40,
+              "blocks": 14,
+              "projects": 8
+            },
+            "units": 33,
+            "blocks": 8,
+            "projects": 5,
+            "df": 10,
+            "informative_blocks": 8,
+            "informative_projects": 5,
+            "effective_blocks": 4.829746583397677,
+            "max_block_information": 0.2746539972224535,
+            "effective_projects": 2.3304210344005503,
+            "status": "estimated",
+            "coefficients": {
+              "wet": {
+                "block": {
+                  "x": {
+                    "beta": -2.3869959057996195,
+                    "ci": [
+                      -24.504773790678662,
+                      19.730781979079424
+                    ]
+                  },
+                  "xz": {
+                    "beta": -6.610729283023739,
+                    "ci": [
+                      -26.03313712487988,
+                      12.8116785588324
+                    ]
+                  }
+                },
+                "project": {
+                  "x": {
+                    "beta": -2.3869959057996195,
+                    "ci": [
+                      -24.161100465847024,
+                      19.387108654247786
+                    ]
+                  },
+                  "xz": {
+                    "beta": -6.610729283023739,
+                    "ci": [
+                      -22.63812515805683,
+                      9.416666592009351
+                    ]
+                  }
+                }
+              },
+              "ref": {
+                "block": {
+                  "x": {
+                    "beta": 2.8206430502697826,
+                    "ci": [
+                      -17.49590065794087,
+                      23.137186758480436
+                    ]
+                  },
+                  "xz": {
+                    "beta": 3.319348531392409,
+                    "ci": [
+                      -19.469346968033392,
+                      26.108044030818206
+                    ]
+                  }
+                },
+                "project": {
+                  "x": {
+                    "beta": 2.8206430502697826,
+                    "ci": [
+                      -22.652908229663968,
+                      28.294194330203535
+                    ]
+                  },
+                  "xz": {
+                    "beta": 3.319348531392409,
+                    "ci": [
+                      -8.831809381873837,
+                      15.470506444658655
+                    ]
+                  }
+                }
+              },
+              "difference": {
+                "block": {
+                  "x": {
+                    "beta": -5.207638956069407,
+                    "ci": [
+                      -38.584795546366436,
+                      28.16951763422762
+                    ]
+                  },
+                  "xz": {
+                    "beta": -9.930077814416155,
+                    "ci": [
+                      -41.39579779348761,
+                      21.5356421646553
+                    ]
+                  }
+                },
+                "project": {
+                  "x": {
+                    "beta": -5.207638956069407,
+                    "ci": [
+                      -43.16380328140975,
+                      32.74852536927093
+                    ]
+                  },
+                  "xz": {
+                    "beta": -9.930077814416155,
+                    "ci": [
+                      -29.519707356280204,
+                      9.659551727447894
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "WIDE_WATER_1999_frozen_gradient": {
+      "complete": {
+        "plots": 426,
+        "projects": 10,
+        "coordinates": 77,
+        "project_coordinate_year_pairs": 83,
+        "marked_methods_1_2": 307,
+        "median_span": 11,
+        "plot_mean": {
+          "gradient": 0.1402366888485668,
+          "gradient_baseline_adjusted": -0.26093939113328035
+        },
+        "project_equal_mean": {
+          "gradient": 0.1585463082529623,
+          "gradient_baseline_adjusted": -0.28449599061762304
+        }
+      },
+      "models": {
+        "25": {
+          "light_on_water_support": {
+            "before_singletons": {
+              "units": 83,
+              "blocks": 25,
+              "projects": 10
+            },
+            "units": 71,
+            "blocks": 13,
+            "projects": 8,
+            "df": 47,
+            "informative_blocks": 13,
+            "informative_projects": 8,
+            "effective_blocks": 3.4275186587850737,
+            "max_block_information": 0.4020022044099582,
+            "effective_projects": 2.429899893033437,
+            "status": "estimated",
+            "coefficients": {
+              "gradient": {
+                "block": {
+                  "x": {
+                    "beta": -0.14360040070229724,
+                    "ci": [
+                      -0.6577921780479223,
+                      0.3705913766433279
+                    ]
+                  }
+                },
+                "project": {
+                  "x": {
+                    "beta": -0.14360040070229724,
+                    "ci": [
+                      -0.5916624085404301,
+                      0.30446160713583564
+                    ]
+                  }
+                }
+              },
+              "gradient_baseline_adjusted": {
+                "block": {
+                  "x": {
+                    "beta": 0.06516906889967157,
+                    "ci": [
+                      -0.6003967767961046,
+                      0.7307349145954477
+                    ]
+                  }
+                },
+                "project": {
+                  "x": {
+                    "beta": 0.06516906889967157,
+                    "ci": [
+                      -0.659207410196749,
+                      0.7895455479960921
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          "water_adjusted": {
+            "before_singletons": {
+              "units": 83,
+              "blocks": 25,
+              "projects": 10
+            },
+            "units": 71,
+            "blocks": 13,
+            "projects": 8,
+            "df": 43,
+            "informative_blocks": 13,
+            "informative_projects": 8,
+            "effective_blocks": 3.414052871437214,
+            "max_block_information": 0.4062362254497634,
+            "effective_projects": 2.4529021730268474,
+            "status": "estimated",
+            "coefficients": {
+              "gradient": {
+                "block": {
+                  "x": {
+                    "beta": -0.2400632616178839,
+                    "ci": [
+                      -0.8357361535527966,
+                      0.35560963031702875
+                    ]
+                  }
+                },
+                "project": {
+                  "x": {
+                    "beta": -0.2400632616178839,
+                    "ci": [
+                      -0.9314234317618793,
+                      0.4512969085261114
+                    ]
+                  }
+                }
+              },
+              "gradient_baseline_adjusted": {
+                "block": {
+                  "x": {
+                    "beta": -0.039074313693603854,
+                    "ci": [
+                      -0.6310840734233837,
+                      0.5529354460361761
+                    ]
+                  }
+                },
+                "project": {
+                  "x": {
+                    "beta": -0.039074313693603854,
+                    "ci": [
+                      -0.8086077640935696,
+                      0.730459136706362
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          "area_interaction": {
+            "before_singletons": {
+              "units": 83,
+              "blocks": 25,
+              "projects": 10
+            },
+            "units": 71,
+            "blocks": 13,
+            "projects": 8,
+            "df": 42,
+            "informative_blocks": 13,
+            "informative_projects": 8,
+            "effective_blocks": 6.708988758406353,
+            "max_block_information": 0.25179458093282797,
+            "effective_projects": 4.239890527008853,
+            "status": "estimated",
+            "coefficients": {
+              "gradient": {
+                "block": {
+                  "x": {
+                    "beta": -0.23730002087161783,
+                    "ci": [
+                      -0.8745186148155218,
+                      0.3999185730722862
+                    ]
+                  },
+                  "xz": {
+                    "beta": -0.5312537385852227,
+                    "ci": [
+                      -3.4682581366082275,
+                      2.405750659437782
+                    ]
+                  }
+                },
+                "project": {
+                  "x": {
+                    "beta": -0.23730002087161783,
+                    "ci": [
+                      -0.9730640763097242,
+                      0.4984640345664886
+                    ]
+                  },
+                  "xz": {
+                    "beta": -0.5312537385852227,
+                    "ci": [
+                      -3.6108765313029445,
+                      2.548369054132499
+                    ]
+                  }
+                }
+              },
+              "gradient_baseline_adjusted": {
+                "block": {
+                  "x": {
+                    "beta": -0.03903517076749039,
+                    "ci": [
+                      -0.6442852077364474,
+                      0.5662148662014665
+                    ]
+                  },
+                  "xz": {
+                    "beta": -0.007525520845424111,
+                    "ci": [
+                      -1.8500714023590388,
+                      1.8350203606681905
+                    ]
+                  }
+                },
+                "project": {
+                  "x": {
+                    "beta": -0.03903517076749039,
+                    "ci": [
+                      -0.8266519005595416,
+                      0.7485815590245608
+                    ]
+                  },
+                  "xz": {
+                    "beta": -0.007525520845424111,
+                    "ci": [
+                      -2.245368297078648,
+                      2.2303172553878
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          "freq_interaction": {
+            "before_singletons": {
+              "units": 83,
+              "blocks": 25,
+              "projects": 10
+            },
+            "units": 71,
+            "blocks": 13,
+            "projects": 8,
+            "df": 42,
+            "informative_blocks": 13,
+            "informative_projects": 8,
+            "effective_blocks": 6.232364927271167,
+            "max_block_information": 0.30356020193816124,
+            "effective_projects": 3.889381908218409,
+            "status": "estimated",
+            "coefficients": {
+              "gradient": {
+                "block": {
+                  "x": {
+                    "beta": -0.23982851592150578,
+                    "ci": [
+                      -0.8524874584712202,
+                      0.37283042662820864
+                    ]
+                  },
+                  "xz": {
+                    "beta": -0.26939771589518235,
+                    "ci": [
+                      -4.004466558526979,
+                      3.4656711267366145
+                    ]
+                  }
+                },
+                "project": {
+                  "x": {
+                    "beta": -0.23982851592150578,
+                    "ci": [
+                      -0.9498428027250656,
+                      0.47018577088205404
+                    ]
+                  },
+                  "xz": {
+                    "beta": -0.26939771589518235,
+                    "ci": [
+                      -3.65604795118208,
+                      3.117252519391715
+                    ]
+                  }
+                }
+              },
+              "gradient_baseline_adjusted": {
+                "block": {
+                  "x": {
+                    "beta": -0.03908322759389397,
+                    "ci": [
+                      -0.6402661437832255,
+                      0.5620996885954377
+                    ]
+                  },
+                  "xz": {
+                    "beta": 0.010229726955264327,
+                    "ci": [
+                      -3.438718195026318,
+                      3.4591776489368464
+                    ]
+                  }
+                },
+                "project": {
+                  "x": {
+                    "beta": -0.03908322759389397,
+                    "ci": [
+                      -0.8206797420404073,
+                      0.7425132868526194
+                    ]
+                  },
+                  "xz": {
+                    "beta": 0.010229726955264327,
+                    "ci": [
+                      -4.249527611312076,
+                      4.2699870652226055
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        },
+        "50": {
+          "light_on_water_support": {
+            "before_singletons": {
+              "units": 83,
+              "blocks": 19,
+              "projects": 10
+            },
+            "units": 74,
+            "blocks": 10,
+            "projects": 8,
+            "df": 53,
+            "informative_blocks": 10,
+            "informative_projects": 8,
+            "effective_blocks": 2.9232032086600683,
+            "max_block_information": 0.44182043260475856,
+            "effective_projects": 2.377812328104962,
+            "status": "estimated",
+            "coefficients": {
+              "gradient": {
+                "block": {
+                  "x": {
+                    "beta": -0.1620015555412151,
+                    "ci": [
+                      -0.7464739112542278,
+                      0.4224708001717976
+                    ]
+                  }
+                },
+                "project": {
+                  "x": {
+                    "beta": -0.1620015555412151,
+                    "ci": [
+                      -0.5823655675659252,
+                      0.25836245648349504
+                    ]
+                  }
+                }
+              },
+              "gradient_baseline_adjusted": {
+                "block": {
+                  "x": {
+                    "beta": -0.06623045707433298,
+                    "ci": [
+                      -0.567599378951852,
+                      0.4351384648031861
+                    ]
+                  }
+                },
+                "project": {
+                  "x": {
+                    "beta": -0.06623045707433298,
+                    "ci": [
+                      -0.638708760774741,
+                      0.5062478466260751
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          "water_adjusted": {
+            "before_singletons": {
+              "units": 83,
+              "blocks": 19,
+              "projects": 10
+            },
+            "units": 74,
+            "blocks": 10,
+            "projects": 8,
+            "df": 49,
+            "informative_blocks": 10,
+            "informative_projects": 8,
+            "effective_blocks": 2.7462087440626854,
+            "max_block_information": 0.4549183209999892,
+            "effective_projects": 2.3928820832077102,
+            "status": "estimated",
+            "coefficients": {
+              "gradient": {
+                "block": {
+                  "x": {
+                    "beta": -0.2639228651227557,
+                    "ci": [
+                      -0.7246061281695562,
+                      0.19676039792404482
+                    ]
+                  }
+                },
+                "project": {
+                  "x": {
+                    "beta": -0.2639228651227557,
+                    "ci": [
+                      -0.7523391613548015,
+                      0.2244934311092901
+                    ]
+                  }
+                }
+              },
+              "gradient_baseline_adjusted": {
+                "block": {
+                  "x": {
+                    "beta": -0.12031732076660397,
+                    "ci": [
+                      -0.521075453395011,
+                      0.28044081186180314
+                    ]
+                  }
+                },
+                "project": {
+                  "x": {
+                    "beta": -0.12031732076660397,
+                    "ci": [
+                      -0.6455485412511403,
+                      0.40491389971793235
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          "area_interaction": {
+            "before_singletons": {
+              "units": 83,
+              "blocks": 19,
+              "projects": 10
+            },
+            "units": 74,
+            "blocks": 10,
+            "projects": 8,
+            "df": 48,
+            "informative_blocks": 10,
+            "informative_projects": 8,
+            "effective_blocks": 4.300255170175172,
+            "max_block_information": 0.37668019643308237,
+            "effective_projects": 3.9828394832669387,
+            "status": "estimated",
+            "coefficients": {
+              "gradient": {
+                "block": {
+                  "x": {
+                    "beta": -0.2648131473456331,
+                    "ci": [
+                      -0.7514728451797266,
+                      0.22184655048846036
+                    ]
+                  },
+                  "xz": {
+                    "beta": -0.3289820197707867,
+                    "ci": [
+                      -2.220818712518148,
+                      1.5628546729765747
+                    ]
+                  }
+                },
+                "project": {
+                  "x": {
+                    "beta": -0.2648131473456331,
+                    "ci": [
+                      -0.7782542745875056,
+                      0.24862797989623941
+                    ]
+                  },
+                  "xz": {
+                    "beta": -0.3289820197707867,
+                    "ci": [
+                      -2.1571516493017806,
+                      1.4991876097602073
+                    ]
+                  }
+                }
+              },
+              "gradient_baseline_adjusted": {
+                "block": {
+                  "x": {
+                    "beta": -0.12024242923935805,
+                    "ci": [
+                      -0.5243622720985877,
+                      0.2838774136198716
+                    ]
+                  },
+                  "xz": {
+                    "beta": 0.02767433209825216,
+                    "ci": [
+                      -1.188179296703294,
+                      1.2435279608997984
+                    ]
+                  }
+                },
+                "project": {
+                  "x": {
+                    "beta": -0.12024242923935805,
+                    "ci": [
+                      -0.6501648194613407,
+                      0.4096799609826247
+                    ]
+                  },
+                  "xz": {
+                    "beta": 0.02767433209825216,
+                    "ci": [
+                      -0.7743010922829036,
+                      0.829649756479408
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          "freq_interaction": {
+            "before_singletons": {
+              "units": 83,
+              "blocks": 19,
+              "projects": 10
+            },
+            "units": 74,
+            "blocks": 10,
+            "projects": 8,
+            "df": 48,
+            "informative_blocks": 10,
+            "informative_projects": 8,
+            "effective_blocks": 4.385564708003152,
+            "max_block_information": 0.38154982933167164,
+            "effective_projects": 3.9344327996405055,
+            "status": "estimated",
+            "coefficients": {
+              "gradient": {
+                "block": {
+                  "x": {
+                    "beta": -0.26412424750940805,
+                    "ci": [
+                      -0.7361608138535767,
+                      0.20791231883476052
+                    ]
+                  },
+                  "xz": {
+                    "beta": -0.19571732404615508,
+                    "ci": [
+                      -2.585990423266525,
+                      2.1945557751742153
+                    ]
+                  }
+                },
+                "project": {
+                  "x": {
+                    "beta": -0.26412424750940805,
+                    "ci": [
+                      -0.763529680942981,
+                      0.23528118592416486
+                    ]
+                  },
+                  "xz": {
+                    "beta": -0.19571732404615508,
+                    "ci": [
+                      -2.1240670096648424,
+                      1.732632361572532
+                    ]
+                  }
+                }
+              },
+              "gradient_baseline_adjusted": {
+                "block": {
+                  "x": {
+                    "beta": -0.12026785770418984,
+                    "ci": [
+                      -0.5251110983637486,
+                      0.28457538295536894
+                    ]
+                  },
+                  "xz": {
+                    "beta": 0.04807162322261511,
+                    "ci": [
+                      -2.007716616791838,
+                      2.103859863237068
+                    ]
+                  }
+                },
+                "project": {
+                  "x": {
+                    "beta": -0.12026785770418984,
+                    "ci": [
+                      -0.6510167198116222,
+                      0.4104810044032426
+                    ]
+                  },
+                  "xz": {
+                    "beta": 0.04807162322261511,
+                    "ci": [
+                      -0.7831562357936224,
+                      0.8792994822388527
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        },
+        "100": {
+          "light_on_water_support": {
+            "before_singletons": {
+              "units": 83,
+              "blocks": 14,
+              "projects": 10
+            },
+            "units": 77,
+            "blocks": 9,
+            "projects": 8,
+            "df": 56,
+            "informative_blocks": 9,
+            "informative_projects": 8,
+            "effective_blocks": 2.5983309769746117,
+            "max_block_information": 0.4913229087815477,
+            "effective_projects": 2.3758154162216942,
+            "status": "estimated",
+            "coefficients": {
+              "gradient": {
+                "block": {
+                  "x": {
+                    "beta": -0.15768342812548708,
+                    "ci": [
+                      -0.7600777766986602,
+                      0.444710920447686
+                    ]
+                  }
+                },
+                "project": {
+                  "x": {
+                    "beta": -0.15768342812548708,
+                    "ci": [
+                      -0.567086482629517,
+                      0.2517196263785428
+                    ]
+                  }
+                }
+              },
+              "gradient_baseline_adjusted": {
+                "block": {
+                  "x": {
+                    "beta": -0.04721010279067039,
+                    "ci": [
+                      -0.5785466149439858,
+                      0.48412640936264506
+                    ]
+                  }
+                },
+                "project": {
+                  "x": {
+                    "beta": -0.04721010279067039,
+                    "ci": [
+                      -0.6215324460800371,
+                      0.5271122404986963
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          "water_adjusted": {
+            "before_singletons": {
+              "units": 83,
+              "blocks": 14,
+              "projects": 10
+            },
+            "units": 77,
+            "blocks": 9,
+            "projects": 8,
+            "df": 52,
+            "informative_blocks": 9,
+            "informative_projects": 8,
+            "effective_blocks": 2.4805606953482213,
+            "max_block_information": 0.5025139221300067,
+            "effective_projects": 2.395955141184383,
+            "status": "estimated",
+            "coefficients": {
+              "gradient": {
+                "block": {
+                  "x": {
+                    "beta": -0.2878044672301852,
+                    "ci": [
+                      -0.7500878607372314,
+                      0.17447892627686096
+                    ]
+                  }
+                },
+                "project": {
+                  "x": {
+                    "beta": -0.2878044672301852,
+                    "ci": [
+                      -0.7889560907733886,
+                      0.2133471563130181
+                    ]
+                  }
+                }
+              },
+              "gradient_baseline_adjusted": {
+                "block": {
+                  "x": {
+                    "beta": -0.11632990244187597,
+                    "ci": [
+                      -0.5947008061239358,
+                      0.3620410012401839
+                    ]
+                  }
+                },
+                "project": {
+                  "x": {
+                    "beta": -0.11632990244187597,
+                    "ci": [
+                      -0.7226042462994402,
+                      0.4899444414156882
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          "area_interaction": {
+            "before_singletons": {
+              "units": 83,
+              "blocks": 14,
+              "projects": 10
+            },
+            "units": 77,
+            "blocks": 9,
+            "projects": 8,
+            "df": 51,
+            "informative_blocks": 9,
+            "informative_projects": 8,
+            "effective_blocks": 4.345365346440505,
+            "max_block_information": 0.3677259470090626,
+            "effective_projects": 4.104339383497928,
+            "status": "estimated",
+            "coefficients": {
+              "gradient": {
+                "block": {
+                  "x": {
+                    "beta": -0.2881540421975352,
+                    "ci": [
+                      -0.7749577414572663,
+                      0.19864965706219584
+                    ]
+                  },
+                  "xz": {
+                    "beta": -0.2808710363354378,
+                    "ci": [
+                      -2.2324113469899483,
+                      1.6706692743190725
+                    ]
+                  }
+                },
+                "project": {
+                  "x": {
+                    "beta": -0.2881540421975352,
+                    "ci": [
+                      -0.8098430448657477,
+                      0.2335349604706773
+                    ]
+                  },
+                  "xz": {
+                    "beta": -0.2808710363354378,
+                    "ci": [
+                      -2.065790699047694,
+                      1.5040486263768185
+                    ]
+                  }
+                }
+              },
+              "gradient_baseline_adjusted": {
+                "block": {
+                  "x": {
+                    "beta": -0.11654345005758468,
+                    "ci": [
+                      -0.5989177126290864,
+                      0.36583081251391714
+                    ]
+                  },
+                  "xz": {
+                    "beta": -0.17157790383496335,
+                    "ci": [
+                      -1.8523240644193826,
+                      1.5091682567494558
+                    ]
+                  }
+                },
+                "project": {
+                  "x": {
+                    "beta": -0.11654345005758468,
+                    "ci": [
+                      -0.7276320308689931,
+                      0.49454513075382367
+                    ]
+                  },
+                  "xz": {
+                    "beta": -0.17157790383496335,
+                    "ci": [
+                      -1.2240377015506314,
+                      0.8808818938807046
+                    ]
+                  }
+                }
+              }
+            }
+          },
+          "freq_interaction": {
+            "before_singletons": {
+              "units": 83,
+              "blocks": 14,
+              "projects": 10
+            },
+            "units": 77,
+            "blocks": 9,
+            "projects": 8,
+            "df": 51,
+            "informative_blocks": 9,
+            "informative_projects": 8,
+            "effective_blocks": 4.367075335260842,
+            "max_block_information": 0.3766053071908151,
+            "effective_projects": 4.049014021423827,
+            "status": "estimated",
+            "coefficients": {
+              "gradient": {
+                "block": {
+                  "x": {
+                    "beta": -0.28791300695385247,
+                    "ci": [
+                      -0.7581780097950799,
+                      0.18235199588737494
+                    ]
+                  },
+                  "xz": {
+                    "beta": -0.09887585756089148,
+                    "ci": [
+                      -2.672914941141808,
+                      2.4751632260200247
+                    ]
+                  }
+                },
+                "project": {
+                  "x": {
+                    "beta": -0.28791300695385247,
+                    "ci": [
+                      -0.7972629788698657,
+                      0.2214369649621608
+                    ]
+                  },
+                  "xz": {
+                    "beta": -0.09887585756089148,
+                    "ci": [
+                      -1.9948065709387346,
+                      1.7970548558169517
+                    ]
+                  }
+                }
+              },
+              "gradient_baseline_adjusted": {
+                "block": {
+                  "x": {
+                    "beta": -0.11663753169865969,
+                    "ci": [
+                      -0.5962133381060234,
+                      0.362938274708704
+                    ]
+                  },
+                  "xz": {
+                    "beta": -0.2802393957501461,
+                    "ci": [
+                      -3.4437372631154357,
+                      2.883258471615143
+                    ]
+                  }
+                },
+                "project": {
+                  "x": {
+                    "beta": -0.11663753169865969,
+                    "ci": [
+                      -0.7249171984218057,
+                      0.49164213502448634
+                    ]
+                  },
+                  "xz": {
+                    "beta": -0.2802393957501461,
+                    "ci": [
+                      -2.092913703987649,
+                      1.5324349124873564
+                    ]
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
