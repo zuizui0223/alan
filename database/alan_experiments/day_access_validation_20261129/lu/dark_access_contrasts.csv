@@ -1,0 +1,19 @@
+species,outcome,contrast,estimate,model_se,se_min_from_rounding,se_max_from_rounding,normal_low,normal_high,t4_sensitivity_low,t4_sensitivity_high
+P. kansuensis,arcsine_sqrt_seed_set,open_minus_bagged,0.701,0.0342,0.03415,0.03425,0.633968,0.768032,0.60604558,0.79595442
+P. kansuensis,arcsine_sqrt_seed_set,day_added_to_night,0.454,0.0342,0.03415,0.03425,0.386968,0.521032,0.35904558,0.54895442
+P. kansuensis,arcsine_sqrt_seed_set,day_added_to_bagged,0.44,0.04,0.03995,0.04005,0.3616,0.5184,0.3289422,0.5510578
+P. kansuensis,arcsine_sqrt_seed_set,night_added_to_day,0.261,0.0375,0.03745,0.03755,0.1875,0.3345,0.15688331,0.36511669
+P. kansuensis,arcsine_sqrt_seed_set,night_added_to_bagged,0.247,0.037,0.03695,0.03705,0.17448,0.31952,0.14427153,0.34972847
+P. kansuensis,arcsine_sqrt_seed_set,day_access_average_gain,0.447,0.026401326,0.026295461,0.026506815,0.3952534,0.4987466,0.37369817,0.52030183
+P. kansuensis,arcsine_sqrt_seed_set,night_access_average_gain,0.254,0.026454395,0.026348743,0.026559673,0.20214939,0.30585061,0.18055083,0.32744917
+P. kansuensis,arcsine_sqrt_seed_set,day_by_night_access_interaction,0.014,0.052451501,0.052238348,0.052663887,-0.088804943,0.11680494,-0.13162871,0.15962871
+P. kansuensis,arcsine_sqrt_seed_set,day_gain_minus_night_gain,0.193,0.0403,0.04025,0.04035,0.114012,0.271988,0.081109262,0.30489074
+E. regelii,arcsine_sqrt_seed_set,open_minus_bagged,0.0865,0.0305,0.03045,0.03055,0.02672,0.14628,0.0018184243,0.17118158
+E. regelii,arcsine_sqrt_seed_set,day_added_to_night,0.1017,0.0324,0.03235,0.03245,0.038196,0.165204,0.011743179,0.19165682
+E. regelii,arcsine_sqrt_seed_set,day_added_to_bagged,0.0779,0.0319,0.03185,0.03195,0.015376,0.140424,-0.010668599,0.1664686
+E. regelii,arcsine_sqrt_seed_set,night_added_to_day,0.0086,0.031,0.03095,0.03105,-0.05216,0.06936,-0.077469798,0.094669798
+E. regelii,arcsine_sqrt_seed_set,night_added_to_bagged,-0.0152,0.0333,0.03325,0.03335,-0.080468,0.050068,-0.10765562,0.077255622
+E. regelii,arcsine_sqrt_seed_set,day_access_average_gain,0.0898,0.022712442,0.022606111,0.022818331,0.045283615,0.13431639,0.026740153,0.15285985
+E. regelii,arcsine_sqrt_seed_set,night_access_average_gain,-0.0033,0.022740163,0.022633962,0.022845924,-0.047870719,0.041270719,-0.066436813,0.059836813
+E. regelii,arcsine_sqrt_seed_set,day_by_night_access_interaction,0.0238,0.045511757,0.045299503,0.045723134,-0.065403043,0.11300304,-0.10256089,0.15016089
+E. regelii,arcsine_sqrt_seed_set,day_gain_minus_night_gain,0.0931,0.0337,0.03365,0.03375,0.027048,0.159152,-0.00046620005,0.1866662

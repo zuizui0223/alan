@@ -1,0 +1,5 @@
+contrast,pedicularis_minus_euphrasia,max_se_including_rounding,normal_outer_low,normal_outer_high,t4_outer_low,t4_outer_high
+day_access_average_gain,0.3572,0.049325147,0.26052271,0.45387729,0.22025144,0.49414856
+night_access_average_gain,0.2573,0.049405598,0.16046503,0.35413497,0.12012807,0.39447193
+day_gain_minus_night_gain,0.0999,0.0741,-0.045336,0.245136,-0.10583458,0.30563458
+day_by_night_access_interaction,-0.0098,0.098387021,-0.20263856,0.18303856,-0.28296616,0.26336616

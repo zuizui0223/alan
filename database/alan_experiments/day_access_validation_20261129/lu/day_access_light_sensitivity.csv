@@ -1,0 +1,5 @@
+species,outcome,open_lit_minus_dark,night_lit_minus_dark,open_minus_night_light_response,possible_se_min,possible_se_max,outer_t4_sensitivity_low,outer_t4_sensitivity_high,rho_threshold_for_t4_individual_exclusion
+P. kansuensis,Pollen number,-14.59,-10.16,-4.43,0.39,9.35,-30.389762,21.529762,0.94514224
+P. kansuensis,Seed set,-0.0445,-0.1332,0.0887,0.011,0.0748,-0.11897809,0.29637809,0.67130978
+E. regelii,Pollen number,-0.303,-0.983,0.68,0.05,7.19,-19.28264,20.64264,0.99777595
+E. regelii,Seed set,0.0094,0.004,0.0054,0.0032,0.0648,-0.17451364,0.18531364,1.0030831

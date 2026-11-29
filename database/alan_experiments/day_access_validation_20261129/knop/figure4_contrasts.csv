@@ -1,0 +1,5 @@
+outcome,calibration,open_lit_over_dark,excluded_lit_minus_dark,open_lit_minus_dark,dark_open_minus_excluded,lit_open_minus_excluded,access_by_light_additive,lit_over_dark_access_gain
+developed_fruits_per_head,mean,0.87501,1.56406,-10.94096,75.03128,62.52626,-12.50501,0.83334
+developed_fruits_per_head,mean_local_tick,0.8743,1.53879,-11.02244,75.38555,62.82432,-12.56123,0.83337
+developed_fruit_percent,mean,0.87693,2.62813,-10.5127,72.27707,59.13625,-13.14082,0.81819
+developed_fruit_percent,mean_local_tick,0.87501,2.66712,-10.66464,71.9909,58.65914,-13.33176,0.81481

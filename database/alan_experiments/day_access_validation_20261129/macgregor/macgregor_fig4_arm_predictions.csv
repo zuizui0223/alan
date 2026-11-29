@@ -1,0 +1,13 @@
+endpoint,regime,arm,estimate,plotted_lower,plotted_upper
+probability_any_seed,full_night,lit,0.533482,0.398437,0.66183
+probability_any_seed,full_night,unlit,0.366071,0.234375,0.523437
+probability_any_seed,part_night,lit,0.305804,0.15067,0.524554
+probability_any_seed,part_night,unlit,0.323661,0.151786,0.560268
+seeds_per_unparasitized_seed_capsule,full_night,lit,71.069883,60.085584,84.051327
+seeds_per_unparasitized_seed_capsule,full_night,unlit,69.572024,53.395147,90.641907
+seeds_per_unparasitized_seed_capsule,part_night,lit,74.165458,61.283871,89.843049
+seeds_per_unparasitized_seed_capsule,part_night,unlit,69.472167,53.395147,90.442192
+mg_per_unparasitized_seed_capsule,full_night,lit,29.599788,24.259709,36.037828
+mg_per_unparasitized_seed_capsule,full_night,unlit,27.503682,20.816106,36.337272
+mg_per_unparasitized_seed_capsule,part_night,lit,29.499974,21.165457,41.128371
+mg_per_unparasitized_seed_capsule,part_night,unlit,28.152477,19.119258,41.427815

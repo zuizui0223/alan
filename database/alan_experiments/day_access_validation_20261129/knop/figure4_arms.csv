@@ -1,0 +1,9 @@
+outcome,access,illumination,mean,mean_local_tick
+developed_fruits_per_head,excluded,dark,12.50491,12.30287
+developed_fruits_per_head,excluded,lit,14.06897,13.84166
+developed_fruits_per_head,open,dark,87.53618,87.68842
+developed_fruits_per_head,open,lit,76.59523,76.66598
+developed_fruit_percent,excluded,dark,13.14091,13.33588
+developed_fruit_percent,excluded,lit,15.76904,16.003
+developed_fruit_percent,open,dark,85.41799,85.32678
+developed_fruit_percent,open,lit,74.90529,74.66214

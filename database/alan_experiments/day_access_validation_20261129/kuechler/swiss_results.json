@@ -1,0 +1,190 @@
+{
+  "kuechler_2017": {
+    "source_fig1_seed_means": {
+      "open_dark": {
+        "mean_seeds_per_head_approx": 6.022000116472337,
+        "displayed_se_approx": 5.666461171678498,
+        "local_tick_interpolation": 5.983847494992868
+      },
+      "open_lit": {
+        "mean_seeds_per_head_approx": 18.15008523603523,
+        "displayed_se_approx": 3.8960704113225972,
+        "local_tick_interpolation": 18.15515099843536
+      },
+      "night_only_dark": {
+        "mean_seeds_per_head_approx": 0.0,
+        "displayed_se_approx": null,
+        "local_tick_interpolation": 0.0
+      },
+      "night_only_lit": {
+        "mean_seeds_per_head_approx": 2.8061978906679217,
+        "displayed_se_approx": 1.8124434436064185,
+        "local_tick_interpolation": 2.8003839979855845
+      }
+    },
+    "lit_minus_dark_seeds_per_head": {
+      "open": 12.128085119562893,
+      "night_only": 2.8061978906679217
+    },
+    "open_minus_night_only_seeds_per_head": {
+      "lit": 15.34388734536731,
+      "dark": 6.022000116472337
+    },
+    "additive_light_by_day_access": 9.321887228894973,
+    "open_light_to_dark": 3.0139629500152645,
+    "night_only_light_to_dark": null,
+    "formal_contrast_se": null
+  },
+  "co_located_daytime_visit_support": {
+    "Centaurea jacea": {
+      "taxonomic_match": "genus only",
+      "author_label": "Centaurea_sp",
+      "spatial_pairs_with_matched_rounds": 0,
+      "paired_round_count": 0,
+      "pairs": [
+        {
+          "pair": 1,
+          "dark_rounds": 0,
+          "lit_rounds": 3,
+          "matched_rounds": []
+        },
+        {
+          "pair": 2,
+          "dark_rounds": 0,
+          "lit_rounds": 5,
+          "matched_rounds": []
+        },
+        {
+          "pair": 4,
+          "dark_rounds": 7,
+          "lit_rounds": 0,
+          "matched_rounds": []
+        }
+      ],
+      "equal_pair_summary": {}
+    },
+    "Cirsium oleraceum": {
+      "taxonomic_match": "exact",
+      "author_label": "Cirsium_oleraceum",
+      "spatial_pairs_with_matched_rounds": 3,
+      "paired_round_count": 13,
+      "pairs": [
+        {
+          "pair": 1,
+          "dark_rounds": 4,
+          "lit_rounds": 4,
+          "matched_rounds": [
+            3,
+            4,
+            5,
+            6
+          ],
+          "lit_visits_per_round": 18.25,
+          "dark_visits_per_round": 21.25
+        },
+        {
+          "pair": 2,
+          "dark_rounds": 4,
+          "lit_rounds": 4,
+          "matched_rounds": [
+            3,
+            4,
+            5,
+            6
+          ],
+          "lit_visits_per_round": 1.5,
+          "dark_visits_per_round": 19.5
+        },
+        {
+          "pair": 4,
+          "dark_rounds": 6,
+          "lit_rounds": 6,
+          "matched_rounds": [
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "lit_visits_per_round": 57.8,
+          "dark_visits_per_round": 26.6
+        }
+      ],
+      "equal_pair_summary": {
+        "lit_site_equal_visits_per_round": 25.849999999999998,
+        "dark_site_equal_visits_per_round": 22.45,
+        "visits_lit_to_dark": 1.1514476614699332,
+        "rr_by_pair_omitted": {
+          "1": 1.2863340563991321,
+          "2": 1.5893416927899686,
+          "4": 0.48466257668711654
+        }
+      }
+    },
+    "Daucus carota": {
+      "taxonomic_match": "exact",
+      "author_label": "Daucus_carota",
+      "spatial_pairs_with_matched_rounds": 1,
+      "paired_round_count": 4,
+      "pairs": [
+        {
+          "pair": 1,
+          "dark_rounds": 0,
+          "lit_rounds": 4,
+          "matched_rounds": []
+        },
+        {
+          "pair": 2,
+          "dark_rounds": 4,
+          "lit_rounds": 4,
+          "matched_rounds": [
+            3,
+            4,
+            5,
+            6
+          ],
+          "lit_visits_per_round": 34.75,
+          "dark_visits_per_round": 0.75
+        },
+        {
+          "pair": 4,
+          "dark_rounds": 0,
+          "lit_rounds": 0,
+          "matched_rounds": []
+        }
+      ],
+      "equal_pair_summary": {
+        "lit_site_equal_visits_per_round": 34.75,
+        "dark_site_equal_visits_per_round": 0.75,
+        "visits_lit_to_dark": 46.333333333333336
+      }
+    },
+    "Silene vulgaris": {
+      "taxonomic_match": "not in table",
+      "author_label": null,
+      "spatial_pairs_with_matched_rounds": 0,
+      "paired_round_count": 0,
+      "pairs": [
+        {
+          "pair": 1,
+          "dark_rounds": 0,
+          "lit_rounds": 0,
+          "matched_rounds": []
+        },
+        {
+          "pair": 2,
+          "dark_rounds": 0,
+          "lit_rounds": 0,
+          "matched_rounds": []
+        },
+        {
+          "pair": 4,
+          "dark_rounds": 0,
+          "lit_rounds": 0,
+          "matched_rounds": []
+        }
+      ],
+      "equal_pair_summary": {}
+    }
+  }
+}

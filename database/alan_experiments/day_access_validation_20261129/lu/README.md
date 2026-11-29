@@ -1,0 +1,38 @@
+# Lu et al. — visitor access in darkness and the change under experimental lighting
+
+Lu, Wang, Cai, Chen & Ding compared two Tibetan alpine-meadow species under lighting versus darkness, with daytime-only, nighttime-only, open and bagged pollination access. In darkness, *Pedicularis kansuensis* benefited from both day and night access. *Euphrasia regelii* benefited from day access, with little nighttime change. A direct day-access-by-light contrast for *P. kansuensis* is less precise. These measurements concern seed set (developed seeds per ovule), not population recruitment. [Publisher and original supplement](https://academic.oup.com/jpe/advance-article/doi/10.1093/jpe/rtag160/8731923?searchresult=1)
+
+## Visitor access under dark conditions
+
+The original supplement, Table S2, contains all six pairwise contrasts among the four access schedules for seed set under darkness. Its note specifies linear mixed models, estimated marginal means and arcsine-square-root transformation of seed set. The FDR adjustment applies to the authors' reported pairwise p-values. We use reported contrast estimates and standard errors, with no multiplicity-adjusted tests for the new contrasts. Units in this section are the **transformed seed-set scale**, not percentage points or shares of seeds.
+
+| Species | Gain from allowing day visits, averaged over night access (SE) | Gain from allowing night visits, averaged over day access (SE) | Day × night access interaction (SE) |
+|---|---:|---:|---:|
+| *P. kansuensis* | +0.4470 (0.02640) | +0.2540 (0.02645) | +0.0140 (0.05245) |
+| *E. regelii* | +0.0898 (0.02271) | −0.0033 (0.02274) | +0.0238 (0.04551) |
+
+Let O, D, N and B be the fitted open, day-only, night-only and bagged means. The marginal day gain averages D−B and O−N. The night gain averages N−B and O−D. The interaction is O−D−N+B. For *P. kansuensis*, opening daytime visits raises the transformed mean by 0.440 with nighttime visitors excluded and by 0.454 with them admitted. The corresponding nighttime increments are 0.247 and 0.261. For *E. regelii* the day increments are 0.0779 and 0.1017, and the night increments −0.0152 and 0.0086. These dark contrasts do not alone test the effect of lighting.
+
+Uncertainty is recoverable because all six pairwise variances are available *from the same dark-conditions model within each species*. For coefficients c summing to zero, Var(c′μ) = −∑ᵢ<ⱼ cᵢcⱼ Var(μᵢ−μⱼ). Equivalently, Cov(μᵢ−B, μⱼ−B) equals half the sum of the two variances versus B minus half the variance of their difference. Both calculations give the same SE to numerical precision. The script checks each reconstructed contrast-covariance matrix is positive semidefinite, all six estimates agree and SE rounding at the last printed digit makes little difference. It reconstructs covariance among fitted contrasts, not observed plot-to-plot covariance. The estimated means' common offset remains unidentified.
+
+On this model scale, the difference in average nighttime gains (*P. kansuensis* minus *E. regelii*) is +0.2573. Between-species covariance is unknown. Allow the two gain estimates to correlate anywhere in [−1,1]. The upper bound on SE, including digit rounding of the individual SEs, is 0.04941. A sensitivity display using 2.776 as a critical value gives +0.1201 to +0.3945. Daytime gains also differ (+0.3572, corresponding outer display +0.2203 to +0.4941). The species difference in day-minus-night gains is +0.0999, with outer range −0.1058 to +0.3056. One species per breeding system cannot identify mating-system causation. These are conditional model-based sensitivity displays. The reference t with 4 degrees of freedom is a stress test, not a verified effective design-based degrees of freedom or simultaneous coverage.
+
+## Nocturnal visits to the focal species
+
+In Table S3, the fitted light-condition coefficient for all visits to *P. kansuensis* was −0.170 (SE 0.631, p=0.789). The coefficients for Lepidoptera and Diptera had opposite signs, −1.06 (SE 0.490, p=0.0387) and +0.557 (SE 0.241, p=0.0292). The original abstract independently identifies a decline in Lepidoptera under lighting. The S3 heading names unlit versus lit and does not specify an arithmetic subtraction for the fitted coefficients, so the CSV preserves those coefficients as printed. The other reported rows are Coleoptera +0.427 (p=0.0811) and Others −0.141 (p=0.512). Each separate mixed model used visits in a 20-minute observation and a random plot effect. Total visits showed no resolved change even as groups responded differently. These coefficients do not quantify pollen transferred by either group or identify a visitor-to-seed mediation effect.
+
+## Does admitting daytime visitors buffer the effect of artificial light?
+
+Table S4b gives fitted light effects separately for open, day-only and night-only access. In *P. kansuensis*, converting to lit minus dark, the **night-only** seed-set estimate is −0.1332 (SE 0.0429) and the **open** estimate is −0.0445 (SE 0.0319). Their difference, +0.0887, has smaller possible SE 0.0110 and larger possible SE 0.0748. The outer t4 sensitivity range is −0.1190 to +0.2964. Correlation between the two reported effects would have to exceed +0.6713 for an individual t4 interval to exclude zero. The *E. regelii* difference is +0.0054, with outer display −0.1745 to +0.1853. Table S4a reports the seed-set omnibus interaction as F=6.11, p=0.0031 in *P. kansuensis* and F=0.060, p=0.9414 in *E. regelii*. Each test includes three access levels and does not identify the covariance or SE of the open-versus-night contrast. The direct route through Table S2 cannot recover that particular covariance from Table S4b. Table S4b does not state a transformation, so we retain its reported model units.
+
+The article reports *P. kansuensis* nighttime Lepidoptera visits −49.1%, nocturnal conspecific pollen deposition −53.8% and nighttime-access seed set −56.0%. The last percentage belongs to **night-only** access. An open-access seed-set RR is unavailable. The study-specific source registry also reports a raw-scale relative open-access pollen decline of 23.09%. An open-minus-night comparison of the *absolute* S4b pollen changes is −4.43 model units (−14.59 versus −10.16). Relative loss and absolute loss can differ when baseline pollen receipt differs across access schedules. No joint plant- or plot-level visit-to-seed association can be recovered from S1–S4. The dark-control experiment and the light contrasts concern the same published programme, and do not add independent study counts. [Accepted-manuscript results transcribed previously in IWE](https://github.com/zuizui0223/iwe/blob/cd0130b4730735f0ec90b1162780ad67b19a222a/data/registry/lu2026_access_scoped_contrasts_v01.csv)
+
+## Reproduction
+
+Retrieve the file labeled “rtag160_Supplementary_Data” on the publisher page. The signed download obtained in this replay was 198,613 bytes with SHA-256 `c9cc7ea119c6a99bcfee2b6956c76988c73cf776f20944f5570d00101c3e3abe`. It contains insect photographs, taxonomy and reported model tables, without row-level visit counts matched to fruit or plot seed data. Python 3.10+, NumPy and SciPy suffice.
+
+```sh
+python replay_lu.py /path/to/rtag160_supplementary_data.docx /path/to/output
+```
+
+The output files give all contrasts and both uncertainty sensitivities. Previous ALAN work had already reported the open-versus-night *P. kansuensis* seed coefficient and the bounds on its SE. The additional result here is the reconstruction of all within-dark Schedule contrasts, their SEs and the difference in nighttime gains between the two species under unknown between-species correlation. No primary observation file or plot-level covariance is supplied in this supplement.

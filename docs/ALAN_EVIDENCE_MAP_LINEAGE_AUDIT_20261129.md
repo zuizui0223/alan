@@ -16,3 +16,5 @@ Arithmetic executed in JS on rounded frozen summary values; no raw-data replay o
 ## Subsequent independent-source checks
 
 [Freshwater and other consumer-stage experiments, with the stage-level evidence table, figure and source replays](../database/alan_experiments/waterside_validation_20261129/README.md).
+
+[Daytime and nocturnal pollinator access, plant reproduction and matched macro taxa (M2)](../database/alan_experiments/day_access_validation_20261129/README.md).

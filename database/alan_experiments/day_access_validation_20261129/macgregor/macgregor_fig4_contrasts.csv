@@ -1,0 +1,7 @@
+endpoint,regime,fitted_lit,fitted_dark,difference,response_ratio
+probability_any_seed,full_night,0.533482,0.366071,0.167411,1.457317
+probability_any_seed,part_night,0.305804,0.323661,-0.017857,0.944828
+seeds_per_unparasitized_seed_capsule,full_night,71.069883,69.572024,1.497859,1.02153
+seeds_per_unparasitized_seed_capsule,part_night,74.165458,69.472167,4.693291,1.067556
+mg_per_unparasitized_seed_capsule,full_night,29.599788,27.503682,2.096106,1.076212
+mg_per_unparasitized_seed_capsule,part_night,29.499974,28.152477,1.347497,1.047864
