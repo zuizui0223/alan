@@ -1,0 +1,1352 @@
+{
+  "source": "10.1002/ece3.11443; Cast_pollExclData_submission20240310.csv",
+  "source_blob": "85491786cd9381120bea598b9a9d73ae08acd5ad",
+  "row_count": 525,
+  "pop_years": 10,
+  "physical_sites": 9,
+  "within_site_grouping": "SILB12 and SILB13 same site; do not count as independent programmes.",
+  "rows": [
+    {
+      "pop": "CQL",
+      "site": "CQL",
+      "year": "2019",
+      "corL": "short",
+      "period": "diurnal",
+      "sp": "C",
+      "rows": 28,
+      "unique_plants": 28,
+      "arms": {
+        "day": {
+          "plants": 9,
+          "records": 9,
+          "F": 138,
+          "Y": 42,
+          "plant_equal": 0.30237411056376573,
+          "flower_pooled": 0.30434782608695654,
+          "row_equal": 0.30237411056376573
+        },
+        "night": {
+          "plants": 10,
+          "records": 10,
+          "F": 85,
+          "Y": 10,
+          "plant_equal": 0.11865079365079365,
+          "flower_pooled": 0.11764705882352941,
+          "row_equal": 0.11865079365079365
+        },
+        "open": {
+          "plants": 9,
+          "records": 9,
+          "F": 96,
+          "Y": 29,
+          "plant_equal": 0.2554829339143065,
+          "flower_pooled": 0.3020833333333333,
+          "row_equal": 0.2554829339143065
+        }
+      },
+      "complete_plants": 0,
+      "matched": null,
+      "paired_additivity": null,
+      "by_weight": {
+        "plant_equal": {
+          "D": 0.30237411056376573,
+          "N": 0.11865079365079365,
+          "O": 0.2554829339143065,
+          "B": null,
+          "day_retention": 1.1835393696597651,
+          "night_retention": 0.4644176886217818,
+          "night_increment": -0.04689117664945924,
+          "night_increment_relative": -0.18353936965976514,
+          "both_minus_best": -0.04689117664945924,
+          "both_minus_best_relative": -0.18353936965976514,
+          "interaction": null,
+          "interaction_relative": null
+        },
+        "flower_pooled": {
+          "D": 0.30434782608695654,
+          "N": 0.11764705882352941,
+          "O": 0.3020833333333333,
+          "B": null,
+          "day_retention": 1.007496251874063,
+          "night_retention": 0.3894523326572008,
+          "night_increment": -0.0022644927536232262,
+          "night_increment_relative": -0.007496251874063094,
+          "both_minus_best": -0.0022644927536232262,
+          "both_minus_best_relative": -0.007496251874063094,
+          "interaction": null,
+          "interaction_relative": null
+        },
+        "row_equal": {
+          "D": 0.30237411056376573,
+          "N": 0.11865079365079365,
+          "O": 0.2554829339143065,
+          "B": null,
+          "day_retention": 1.1835393696597651,
+          "night_retention": 0.4644176886217818,
+          "night_increment": -0.04689117664945924,
+          "night_increment_relative": -0.18353936965976514,
+          "both_minus_best": -0.04689117664945924,
+          "both_minus_best_relative": -0.18353936965976514,
+          "interaction": null,
+          "interaction_relative": null
+        }
+      }
+    },
+    {
+      "pop": "LVH",
+      "site": "LVH",
+      "year": "2019",
+      "corL": "short",
+      "period": "diurnal",
+      "sp": "L",
+      "rows": 27,
+      "unique_plants": 27,
+      "arms": {
+        "day": {
+          "plants": 10,
+          "records": 10,
+          "F": 87,
+          "Y": 56,
+          "plant_equal": 0.6337895437895438,
+          "flower_pooled": 0.6436781609195402,
+          "row_equal": 0.6337895437895438
+        },
+        "night": {
+          "plants": 8,
+          "records": 8,
+          "F": 77,
+          "Y": 8,
+          "plant_equal": 0.10606060606060606,
+          "flower_pooled": 0.1038961038961039,
+          "row_equal": 0.10606060606060606
+        },
+        "open": {
+          "plants": 9,
+          "records": 9,
+          "F": 74,
+          "Y": 36,
+          "plant_equal": 0.5037359983012156,
+          "flower_pooled": 0.4864864864864865,
+          "row_equal": 0.5037359983012156
+        }
+      },
+      "complete_plants": 0,
+      "matched": null,
+      "paired_additivity": null,
+      "by_weight": {
+        "plant_equal": {
+          "D": 0.6337895437895438,
+          "N": 0.10606060606060606,
+          "O": 0.5037359983012156,
+          "B": null,
+          "day_retention": 1.2581779859428686,
+          "night_retention": 0.21054799819405742,
+          "night_increment": -0.13005354548832815,
+          "night_increment_relative": -0.2581779859428686,
+          "both_minus_best": -0.13005354548832815,
+          "both_minus_best_relative": -0.2581779859428686,
+          "interaction": null,
+          "interaction_relative": null
+        },
+        "flower_pooled": {
+          "D": 0.6436781609195402,
+          "N": 0.1038961038961039,
+          "O": 0.4864864864864865,
+          "B": null,
+          "day_retention": 1.3231162196679438,
+          "night_retention": 0.21356421356421357,
+          "night_increment": -0.1571916744330537,
+          "night_increment_relative": -0.32311621966794374,
+          "both_minus_best": -0.1571916744330537,
+          "both_minus_best_relative": -0.32311621966794374,
+          "interaction": null,
+          "interaction_relative": null
+        },
+        "row_equal": {
+          "D": 0.6337895437895438,
+          "N": 0.10606060606060606,
+          "O": 0.5037359983012156,
+          "B": null,
+          "day_retention": 1.2581779859428686,
+          "night_retention": 0.21054799819405742,
+          "night_increment": -0.13005354548832815,
+          "night_increment_relative": -0.2581779859428686,
+          "both_minus_best": -0.13005354548832815,
+          "both_minus_best_relative": -0.2581779859428686,
+          "interaction": null,
+          "interaction_relative": null
+        }
+      }
+    },
+    {
+      "pop": "SBL",
+      "site": "SBL",
+      "year": "2019",
+      "corL": "long",
+      "period": "nocturnal",
+      "sp": "S",
+      "rows": 30,
+      "unique_plants": 30,
+      "arms": {
+        "day": {
+          "plants": 10,
+          "records": 10,
+          "F": 109,
+          "Y": 0,
+          "plant_equal": 0,
+          "flower_pooled": 0,
+          "row_equal": 0
+        },
+        "night": {
+          "plants": 10,
+          "records": 10,
+          "F": 120,
+          "Y": 52,
+          "plant_equal": 0.41866466866466867,
+          "flower_pooled": 0.43333333333333335,
+          "row_equal": 0.41866466866466867
+        },
+        "open": {
+          "plants": 10,
+          "records": 10,
+          "F": 140,
+          "Y": 50,
+          "plant_equal": 0.39955555555555555,
+          "flower_pooled": 0.35714285714285715,
+          "row_equal": 0.39955555555555555
+        }
+      },
+      "complete_plants": 0,
+      "matched": null,
+      "paired_additivity": null,
+      "by_weight": {
+        "plant_equal": {
+          "D": 0,
+          "N": 0.41866466866466867,
+          "O": 0.39955555555555555,
+          "B": null,
+          "day_retention": 0,
+          "night_retention": 1.0478259226868794,
+          "night_increment": 0.39955555555555555,
+          "night_increment_relative": 1,
+          "both_minus_best": -0.01910911310911312,
+          "both_minus_best_relative": -0.04782592268687933,
+          "interaction": null,
+          "interaction_relative": null
+        },
+        "flower_pooled": {
+          "D": 0,
+          "N": 0.43333333333333335,
+          "O": 0.35714285714285715,
+          "B": null,
+          "day_retention": 0,
+          "night_retention": 1.2133333333333334,
+          "night_increment": 0.35714285714285715,
+          "night_increment_relative": 1,
+          "both_minus_best": -0.0761904761904762,
+          "both_minus_best_relative": -0.21333333333333335,
+          "interaction": null,
+          "interaction_relative": null
+        },
+        "row_equal": {
+          "D": 0,
+          "N": 0.41866466866466867,
+          "O": 0.39955555555555555,
+          "B": null,
+          "day_retention": 0,
+          "night_retention": 1.0478259226868794,
+          "night_increment": 0.39955555555555555,
+          "night_increment_relative": 1,
+          "both_minus_best": -0.01910911310911312,
+          "both_minus_best_relative": -0.04782592268687933,
+          "interaction": null,
+          "interaction_relative": null
+        }
+      }
+    },
+    {
+      "pop": "SCC",
+      "site": "SCC",
+      "year": "2012",
+      "corL": "long",
+      "period": "nocturnal",
+      "sp": "S",
+      "rows": 96,
+      "unique_plants": 28,
+      "arms": {
+        "bagged": {
+          "plants": 25,
+          "records": 25,
+          "F": 91,
+          "Y": 3,
+          "plant_equal": 0.026000000000000002,
+          "flower_pooled": 0.03296703296703297,
+          "row_equal": 0.026000000000000002
+        },
+        "day": {
+          "plants": 25,
+          "records": 25,
+          "F": 89,
+          "Y": 11,
+          "plant_equal": 0.12066666666666666,
+          "flower_pooled": 0.12359550561797752,
+          "row_equal": 0.12066666666666664
+        },
+        "night": {
+          "plants": 22,
+          "records": 22,
+          "F": 87,
+          "Y": 39,
+          "plant_equal": 0.4477272727272727,
+          "flower_pooled": 0.4482758620689655,
+          "row_equal": 0.4477272727272727
+        },
+        "open": {
+          "plants": 24,
+          "records": 24,
+          "F": 81,
+          "Y": 60,
+          "plant_equal": 0.7444444444444445,
+          "flower_pooled": 0.7407407407407407,
+          "row_equal": 0.7444444444444445
+        }
+      },
+      "complete_plants": 18,
+      "matched": {
+        "D": 0.13055555555555556,
+        "N": 0.4731481481481482,
+        "O": 0.7287037037037037,
+        "B": 0.036111111111111115,
+        "day_retention": 0.17916137229987295,
+        "night_retention": 0.6493011435832275,
+        "night_increment": 0.5981481481481482,
+        "night_increment_relative": 0.820838627700127,
+        "both_minus_best": 0.25555555555555554,
+        "both_minus_best_relative": 0.3506988564167725,
+        "interaction": 0.16111111111111112,
+        "interaction_relative": 0.22109275730622618
+      },
+      "paired_additivity": {
+        "n": 18,
+        "mean": 0.1611111111111111,
+        "se": 0.1069736188030755,
+        "positive": 13,
+        "negative": 5,
+        "zero": 0,
+        "loo": [
+          0.1264705882352941,
+          0.22058823529411764
+        ],
+        "nominal_t95": [
+          -0.06458354141751843,
+          0.3868057636397406
+        ]
+      },
+      "by_weight": {
+        "plant_equal": {
+          "D": 0.12066666666666666,
+          "N": 0.4477272727272727,
+          "O": 0.7444444444444445,
+          "B": 0.026000000000000002,
+          "day_retention": 0.16208955223880595,
+          "night_retention": 0.6014246947082768,
+          "night_increment": 0.6237777777777778,
+          "night_increment_relative": 0.8379104477611939,
+          "both_minus_best": 0.29671717171717177,
+          "both_minus_best_relative": 0.39857530529172325,
+          "interaction": 0.20205050505050506,
+          "interaction_relative": 0.2714111261872456
+        },
+        "flower_pooled": {
+          "D": 0.12359550561797752,
+          "N": 0.4482758620689655,
+          "O": 0.7407407407407407,
+          "B": 0.03296703296703297,
+          "day_retention": 0.16685393258426967,
+          "night_retention": 0.6051724137931035,
+          "night_increment": 0.6171452351227632,
+          "night_increment_relative": 0.8331460674157304,
+          "both_minus_best": 0.2924648786717752,
+          "both_minus_best_relative": 0.3948275862068965,
+          "interaction": 0.20183640602083064,
+          "interaction_relative": 0.27247914812812135
+        },
+        "row_equal": {
+          "D": 0.12066666666666664,
+          "N": 0.4477272727272727,
+          "O": 0.7444444444444445,
+          "B": 0.026000000000000002,
+          "day_retention": 0.16208955223880595,
+          "night_retention": 0.6014246947082768,
+          "night_increment": 0.6237777777777778,
+          "night_increment_relative": 0.8379104477611939,
+          "both_minus_best": 0.29671717171717177,
+          "both_minus_best_relative": 0.39857530529172325,
+          "interaction": 0.20205050505050506,
+          "interaction_relative": 0.2714111261872456
+        }
+      }
+    },
+    {
+      "pop": "SCL",
+      "site": "SCL",
+      "year": "2019",
+      "corL": "long",
+      "period": "nocturnal",
+      "sp": "S",
+      "rows": 30,
+      "unique_plants": 30,
+      "arms": {
+        "day": {
+          "plants": 10,
+          "records": 10,
+          "F": 151,
+          "Y": 20,
+          "plant_equal": 0.14062284334023464,
+          "flower_pooled": 0.13245033112582782,
+          "row_equal": 0.14062284334023464
+        },
+        "night": {
+          "plants": 10,
+          "records": 10,
+          "F": 194,
+          "Y": 50,
+          "plant_equal": 0.28688931757897274,
+          "flower_pooled": 0.25773195876288657,
+          "row_equal": 0.28688931757897274
+        },
+        "open": {
+          "plants": 10,
+          "records": 10,
+          "F": 229,
+          "Y": 85,
+          "plant_equal": 0.33580944546337255,
+          "flower_pooled": 0.37117903930131,
+          "row_equal": 0.33580944546337255
+        }
+      },
+      "complete_plants": 0,
+      "matched": null,
+      "paired_additivity": null,
+      "by_weight": {
+        "plant_equal": {
+          "D": 0.14062284334023464,
+          "N": 0.28688931757897274,
+          "O": 0.33580944546337255,
+          "B": null,
+          "day_retention": 0.41875785580180375,
+          "night_retention": 0.8543217632937736,
+          "night_increment": 0.1951866021231379,
+          "night_increment_relative": 0.5812421441981962,
+          "both_minus_best": 0.04892012788439981,
+          "both_minus_best_relative": 0.1456782367062264,
+          "interaction": null,
+          "interaction_relative": null
+        },
+        "flower_pooled": {
+          "D": 0.13245033112582782,
+          "N": 0.25773195876288657,
+          "O": 0.37117903930131,
+          "B": null,
+          "day_retention": 0.3568367744448773,
+          "night_retention": 0.6943602183141298,
+          "night_increment": 0.2387287081754822,
+          "night_increment_relative": 0.6431632255551226,
+          "both_minus_best": 0.11344708053842345,
+          "both_minus_best_relative": 0.30563978168587025,
+          "interaction": null,
+          "interaction_relative": null
+        },
+        "row_equal": {
+          "D": 0.14062284334023464,
+          "N": 0.28688931757897274,
+          "O": 0.33580944546337255,
+          "B": null,
+          "day_retention": 0.41875785580180375,
+          "night_retention": 0.8543217632937736,
+          "night_increment": 0.1951866021231379,
+          "night_increment_relative": 0.5812421441981962,
+          "both_minus_best": 0.04892012788439981,
+          "both_minus_best_relative": 0.1456782367062264,
+          "interaction": null,
+          "interaction_relative": null
+        }
+      }
+    },
+    {
+      "pop": "SIC",
+      "site": "SIC",
+      "year": "2019",
+      "corL": "short",
+      "period": "nocturnal",
+      "sp": "S",
+      "rows": 30,
+      "unique_plants": 30,
+      "arms": {
+        "day": {
+          "plants": 10,
+          "records": 10,
+          "F": 74,
+          "Y": 27,
+          "plant_equal": 0.38699134199134194,
+          "flower_pooled": 0.36486486486486486,
+          "row_equal": 0.38699134199134194
+        },
+        "night": {
+          "plants": 10,
+          "records": 10,
+          "F": 57,
+          "Y": 16,
+          "plant_equal": 0.335,
+          "flower_pooled": 0.2807017543859649,
+          "row_equal": 0.335
+        },
+        "open": {
+          "plants": 10,
+          "records": 10,
+          "F": 72,
+          "Y": 30,
+          "plant_equal": 0.4820707070707071,
+          "flower_pooled": 0.4166666666666667,
+          "row_equal": 0.4820707070707071
+        }
+      },
+      "complete_plants": 0,
+      "matched": null,
+      "paired_additivity": null,
+      "by_weight": {
+        "plant_equal": {
+          "D": 0.38699134199134194,
+          "N": 0.335,
+          "O": 0.4820707070707071,
+          "B": null,
+          "day_retention": 0.8027688393324851,
+          "night_retention": 0.6949188056574123,
+          "night_increment": 0.09507936507936515,
+          "night_increment_relative": 0.19723116066751492,
+          "both_minus_best": 0.09507936507936515,
+          "both_minus_best_relative": 0.19723116066751492,
+          "interaction": null,
+          "interaction_relative": null
+        },
+        "flower_pooled": {
+          "D": 0.36486486486486486,
+          "N": 0.2807017543859649,
+          "O": 0.4166666666666667,
+          "B": null,
+          "day_retention": 0.8756756756756756,
+          "night_retention": 0.6736842105263158,
+          "night_increment": 0.05180180180180183,
+          "night_increment_relative": 0.12432432432432439,
+          "both_minus_best": 0.05180180180180183,
+          "both_minus_best_relative": 0.12432432432432439,
+          "interaction": null,
+          "interaction_relative": null
+        },
+        "row_equal": {
+          "D": 0.38699134199134194,
+          "N": 0.335,
+          "O": 0.4820707070707071,
+          "B": null,
+          "day_retention": 0.8027688393324851,
+          "night_retention": 0.6949188056574123,
+          "night_increment": 0.09507936507936515,
+          "night_increment_relative": 0.19723116066751492,
+          "both_minus_best": 0.09507936507936515,
+          "both_minus_best_relative": 0.19723116066751492,
+          "interaction": null,
+          "interaction_relative": null
+        }
+      }
+    },
+    {
+      "pop": "SILB12",
+      "site": "SILB",
+      "year": "2012",
+      "corL": "long",
+      "period": "nocturnal",
+      "sp": "S",
+      "rows": 55,
+      "unique_plants": 19,
+      "arms": {
+        "bagged": {
+          "plants": 6,
+          "records": 6,
+          "F": 26,
+          "Y": 0,
+          "plant_equal": 0,
+          "flower_pooled": 0,
+          "row_equal": 0
+        },
+        "day": {
+          "plants": 19,
+          "records": 19,
+          "F": 87,
+          "Y": 10,
+          "plant_equal": 0.16416040100250626,
+          "flower_pooled": 0.11494252873563218,
+          "row_equal": 0.16416040100250626
+        },
+        "night": {
+          "plants": 19,
+          "records": 19,
+          "F": 88,
+          "Y": 12,
+          "plant_equal": 0.15275689223057645,
+          "flower_pooled": 0.13636363636363635,
+          "row_equal": 0.15275689223057642
+        },
+        "open": {
+          "plants": 11,
+          "records": 11,
+          "F": 62,
+          "Y": 28,
+          "plant_equal": 0.44101731601731603,
+          "flower_pooled": 0.45161290322580644,
+          "row_equal": 0.44101731601731603
+        }
+      },
+      "complete_plants": 3,
+      "matched": {
+        "D": 0.17857142857142858,
+        "N": 0.3611111111111111,
+        "O": 0.5714285714285715,
+        "B": 0,
+        "day_retention": 0.31249999999999994,
+        "night_retention": 0.6319444444444443,
+        "night_increment": 0.3928571428571429,
+        "night_increment_relative": 0.6875,
+        "both_minus_best": 0.2103174603174604,
+        "both_minus_best_relative": 0.36805555555555564,
+        "interaction": 0.0317460317460318,
+        "interaction_relative": 0.05555555555555564
+      },
+      "paired_additivity": {
+        "n": 3,
+        "mean": 0.031746031746031765,
+        "se": 0.16240779309270734,
+        "positive": 2,
+        "negative": 1,
+        "zero": 0,
+        "loo": [
+          -0.07738095238095236,
+          0.1904761904761905
+        ],
+        "nominal_t95": [
+          -0.6670383464276848,
+          0.7305304099197483
+        ]
+      },
+      "by_weight": {
+        "plant_equal": {
+          "D": 0.16416040100250626,
+          "N": 0.15275689223057645,
+          "O": 0.44101731601731603,
+          "B": 0,
+          "day_retention": 0.37223119147562156,
+          "night_retention": 0.346373910235712,
+          "night_increment": 0.2768569150148098,
+          "night_increment_relative": 0.6277688085243786,
+          "both_minus_best": 0.2768569150148098,
+          "both_minus_best_relative": 0.6277688085243786,
+          "interaction": 0.12410002278423335,
+          "interaction_relative": 0.28139489828866654
+        },
+        "flower_pooled": {
+          "D": 0.11494252873563218,
+          "N": 0.13636363636363635,
+          "O": 0.45161290322580644,
+          "B": 0,
+          "day_retention": 0.2545155993431856,
+          "night_retention": 0.3019480519480519,
+          "night_increment": 0.33667037449017423,
+          "night_increment_relative": 0.7454844006568144,
+          "both_minus_best": 0.3152492668621701,
+          "both_minus_best_relative": 0.698051948051948,
+          "interaction": 0.20030673812653788,
+          "interaction_relative": 0.44353634870876246
+        },
+        "row_equal": {
+          "D": 0.16416040100250626,
+          "N": 0.15275689223057642,
+          "O": 0.44101731601731603,
+          "B": 0,
+          "day_retention": 0.37223119147562156,
+          "night_retention": 0.34637391023571196,
+          "night_increment": 0.2768569150148098,
+          "night_increment_relative": 0.6277688085243786,
+          "both_minus_best": 0.2768569150148098,
+          "both_minus_best_relative": 0.6277688085243786,
+          "interaction": 0.12410002278423338,
+          "interaction_relative": 0.2813948982886666
+        }
+      }
+    },
+    {
+      "pop": "SILB13",
+      "site": "SILB",
+      "year": "2013",
+      "corL": "long",
+      "period": "diurnal",
+      "sp": "S",
+      "rows": 170,
+      "unique_plants": 42,
+      "arms": {
+        "bagged": {
+          "plants": 27,
+          "records": 58,
+          "F": 311,
+          "Y": 0,
+          "plant_equal": 0,
+          "flower_pooled": 0,
+          "row_equal": 0
+        },
+        "day": {
+          "plants": 13,
+          "records": 31,
+          "F": 223,
+          "Y": 8,
+          "plant_equal": 0.10545454545454547,
+          "flower_pooled": 0.03587443946188341,
+          "row_equal": 0.06927525879138782
+        },
+        "night": {
+          "plants": 14,
+          "records": 37,
+          "F": 282,
+          "Y": 5,
+          "plant_equal": 0.016948933419521656,
+          "flower_pooled": 0.01773049645390071,
+          "row_equal": 0.014919464919464921
+        },
+        "open": {
+          "plants": 15,
+          "records": 44,
+          "F": 270,
+          "Y": 42,
+          "plant_equal": 0.1403341307814992,
+          "flower_pooled": 0.15555555555555556,
+          "row_equal": 0.13696215400760858
+        }
+      },
+      "complete_plants": 0,
+      "matched": null,
+      "paired_additivity": null,
+      "by_weight": {
+        "plant_equal": {
+          "D": 0.10545454545454547,
+          "N": 0.016948933419521656,
+          "O": 0.1403341307814992,
+          "B": 0,
+          "day_retention": 0.7514532984049235,
+          "night_retention": 0.12077556133447831,
+          "night_increment": 0.03487958532695373,
+          "night_increment_relative": 0.24854670159507658,
+          "both_minus_best": 0.03487958532695373,
+          "both_minus_best_relative": 0.24854670159507658,
+          "interaction": 0.017930651907432076,
+          "interaction_relative": 0.12777114026059827
+        },
+        "flower_pooled": {
+          "D": 0.03587443946188341,
+          "N": 0.01773049645390071,
+          "O": 0.15555555555555556,
+          "B": 0,
+          "day_retention": 0.23062139654067904,
+          "night_retention": 0.11398176291793313,
+          "night_increment": 0.11968111609367216,
+          "night_increment_relative": 0.769378603459321,
+          "both_minus_best": 0.11968111609367216,
+          "both_minus_best_relative": 0.769378603459321,
+          "interaction": 0.10195061963977145,
+          "interaction_relative": 0.6553968405413879
+        },
+        "row_equal": {
+          "D": 0.06927525879138782,
+          "N": 0.014919464919464921,
+          "O": 0.13696215400760858,
+          "B": 0,
+          "day_retention": 0.5057985491929355,
+          "night_retention": 0.10893129585736588,
+          "night_increment": 0.06768689521622076,
+          "night_increment_relative": 0.49420145080706446,
+          "both_minus_best": 0.06768689521622076,
+          "both_minus_best_relative": 0.49420145080706446,
+          "interaction": 0.05276743029675584,
+          "interaction_relative": 0.3852701549496986
+        }
+      }
+    },
+    {
+      "pop": "SMP",
+      "site": "SMP",
+      "year": "2019",
+      "corL": "short",
+      "period": "diurnal",
+      "sp": "S",
+      "rows": 30,
+      "unique_plants": 30,
+      "arms": {
+        "day": {
+          "plants": 10,
+          "records": 10,
+          "F": 175,
+          "Y": 51,
+          "plant_equal": 0.2857514229065953,
+          "flower_pooled": 0.2914285714285714,
+          "row_equal": 0.2857514229065953
+        },
+        "night": {
+          "plants": 10,
+          "records": 10,
+          "F": 185,
+          "Y": 15,
+          "plant_equal": 0.09564050211736237,
+          "flower_pooled": 0.08108108108108109,
+          "row_equal": 0.09564050211736237
+        },
+        "open": {
+          "plants": 10,
+          "records": 10,
+          "F": 197,
+          "Y": 40,
+          "plant_equal": 0.15485805860805862,
+          "flower_pooled": 0.20304568527918782,
+          "row_equal": 0.15485805860805862
+        }
+      },
+      "complete_plants": 0,
+      "matched": null,
+      "paired_additivity": null,
+      "by_weight": {
+        "plant_equal": {
+          "D": 0.2857514229065953,
+          "N": 0.09564050211736237,
+          "O": 0.15485805860805862,
+          "B": null,
+          "day_retention": 1.8452473540936223,
+          "night_retention": 0.6176010662733786,
+          "night_increment": -0.13089336429853665,
+          "night_increment_relative": -0.8452473540936224,
+          "both_minus_best": -0.13089336429853665,
+          "both_minus_best_relative": -0.8452473540936224,
+          "interaction": null,
+          "interaction_relative": null
+        },
+        "flower_pooled": {
+          "D": 0.2914285714285714,
+          "N": 0.08108108108108109,
+          "O": 0.20304568527918782,
+          "B": null,
+          "day_retention": 1.4352857142857143,
+          "night_retention": 0.39932432432432435,
+          "night_increment": -0.08838288614938361,
+          "night_increment_relative": -0.4352857142857143,
+          "both_minus_best": -0.08838288614938361,
+          "both_minus_best_relative": -0.4352857142857143,
+          "interaction": null,
+          "interaction_relative": null
+        },
+        "row_equal": {
+          "D": 0.2857514229065953,
+          "N": 0.09564050211736237,
+          "O": 0.15485805860805862,
+          "B": null,
+          "day_retention": 1.8452473540936223,
+          "night_retention": 0.6176010662733786,
+          "night_increment": -0.13089336429853665,
+          "night_increment_relative": -0.8452473540936224,
+          "both_minus_best": -0.13089336429853665,
+          "both_minus_best_relative": -0.8452473540936224,
+          "interaction": null,
+          "interaction_relative": null
+        }
+      }
+    },
+    {
+      "pop": "SNRM",
+      "site": "SNRM",
+      "year": "2019",
+      "corL": "long",
+      "period": "diurnal",
+      "sp": "S",
+      "rows": 29,
+      "unique_plants": 29,
+      "arms": {
+        "day": {
+          "plants": 9,
+          "records": 9,
+          "F": 134,
+          "Y": 39,
+          "plant_equal": 0.30068077204300114,
+          "flower_pooled": 0.291044776119403,
+          "row_equal": 0.30068077204300114
+        },
+        "night": {
+          "plants": 10,
+          "records": 10,
+          "F": 121,
+          "Y": 20,
+          "plant_equal": 0.20766386391386393,
+          "flower_pooled": 0.1652892561983471,
+          "row_equal": 0.20766386391386393
+        },
+        "open": {
+          "plants": 10,
+          "records": 10,
+          "F": 156,
+          "Y": 47,
+          "plant_equal": 0.35179824561403505,
+          "flower_pooled": 0.30128205128205127,
+          "row_equal": 0.35179824561403505
+        }
+      },
+      "complete_plants": 0,
+      "matched": null,
+      "paired_additivity": null,
+      "by_weight": {
+        "plant_equal": {
+          "D": 0.30068077204300114,
+          "N": 0.20766386391386393,
+          "O": 0.35179824561403505,
+          "B": null,
+          "day_retention": 0.8546966216906154,
+          "night_retention": 0.5902924943568256,
+          "night_increment": 0.05111747357103391,
+          "night_increment_relative": 0.14530337830938453,
+          "both_minus_best": 0.05111747357103391,
+          "both_minus_best_relative": 0.14530337830938453,
+          "interaction": null,
+          "interaction_relative": null
+        },
+        "flower_pooled": {
+          "D": 0.291044776119403,
+          "N": 0.1652892561983471,
+          "O": 0.30128205128205127,
+          "B": null,
+          "day_retention": 0.9660209590346143,
+          "night_retention": 0.5486196588711096,
+          "night_increment": 0.010237275162648274,
+          "night_increment_relative": 0.03397904096538576,
+          "both_minus_best": 0.010237275162648274,
+          "both_minus_best_relative": 0.03397904096538576,
+          "interaction": null,
+          "interaction_relative": null
+        },
+        "row_equal": {
+          "D": 0.30068077204300114,
+          "N": 0.20766386391386393,
+          "O": 0.35179824561403505,
+          "B": null,
+          "day_retention": 0.8546966216906154,
+          "night_retention": 0.5902924943568256,
+          "night_increment": 0.05111747357103391,
+          "night_increment_relative": 0.14530337830938453,
+          "both_minus_best": 0.05111747357103391,
+          "both_minus_best_relative": 0.14530337830938453,
+          "interaction": null,
+          "interaction_relative": null
+        }
+      }
+    }
+  ],
+  "groups": [
+    {
+      "weight": "plant_equal",
+      "filter": "all",
+      "key": "long_nocturnal",
+      "n_pop_year": 4,
+      "n_sites": 4,
+      "median_D_over_O": 0.26716037185721375,
+      "median_N_over_O": 0.7278732290010252,
+      "median_night_increment_relative": 0.7328396281427862,
+      "both_exceeds_best": 3
+    },
+    {
+      "weight": "plant_equal",
+      "filter": "all",
+      "key": "long_diurnal",
+      "n_pop_year": 2,
+      "n_sites": 2,
+      "median_D_over_O": 0.8030749600477695,
+      "median_N_over_O": 0.35553402784565197,
+      "median_night_increment_relative": 0.19692503995223054,
+      "both_exceeds_best": 2
+    },
+    {
+      "weight": "plant_equal",
+      "filter": "all",
+      "key": "short_nocturnal",
+      "n_pop_year": 1,
+      "n_sites": 1,
+      "median_D_over_O": 0.8027688393324851,
+      "median_N_over_O": 0.6949188056574123,
+      "median_night_increment_relative": 0.19723116066751492,
+      "both_exceeds_best": 1
+    },
+    {
+      "weight": "plant_equal",
+      "filter": "all",
+      "key": "short_diurnal",
+      "n_pop_year": 3,
+      "n_sites": 3,
+      "median_D_over_O": 1.2581779859428686,
+      "median_N_over_O": 0.4644176886217818,
+      "median_night_increment_relative": -0.2581779859428686,
+      "both_exceeds_best": 0
+    },
+    {
+      "weight": "plant_equal",
+      "filter": "same_species_S",
+      "key": "long_nocturnal",
+      "n_pop_year": 4,
+      "n_sites": 4,
+      "median_D_over_O": 0.26716037185721375,
+      "median_N_over_O": 0.7278732290010252,
+      "median_night_increment_relative": 0.7328396281427862,
+      "both_exceeds_best": 3
+    },
+    {
+      "weight": "plant_equal",
+      "filter": "same_species_S",
+      "key": "long_diurnal",
+      "n_pop_year": 2,
+      "n_sites": 2,
+      "median_D_over_O": 0.8030749600477695,
+      "median_N_over_O": 0.35553402784565197,
+      "median_night_increment_relative": 0.19692503995223054,
+      "both_exceeds_best": 2
+    },
+    {
+      "weight": "plant_equal",
+      "filter": "same_species_S",
+      "key": "short_nocturnal",
+      "n_pop_year": 1,
+      "n_sites": 1,
+      "median_D_over_O": 0.8027688393324851,
+      "median_N_over_O": 0.6949188056574123,
+      "median_night_increment_relative": 0.19723116066751492,
+      "both_exceeds_best": 1
+    },
+    {
+      "weight": "plant_equal",
+      "filter": "same_species_S",
+      "key": "short_diurnal",
+      "n_pop_year": 1,
+      "n_sites": 1,
+      "median_D_over_O": 1.8452473540936223,
+      "median_N_over_O": 0.6176010662733786,
+      "median_night_increment_relative": -0.8452473540936224,
+      "both_exceeds_best": 0
+    },
+    {
+      "weight": "plant_equal",
+      "filter": "2019_only",
+      "key": "long_nocturnal",
+      "n_pop_year": 2,
+      "n_sites": 2,
+      "median_D_over_O": 0.20937892790090187,
+      "median_N_over_O": 0.9510738429903265,
+      "median_night_increment_relative": 0.790621072099098,
+      "both_exceeds_best": 1
+    },
+    {
+      "weight": "plant_equal",
+      "filter": "2019_only",
+      "key": "long_diurnal",
+      "n_pop_year": 1,
+      "n_sites": 1,
+      "median_D_over_O": 0.8546966216906154,
+      "median_N_over_O": 0.5902924943568256,
+      "median_night_increment_relative": 0.14530337830938453,
+      "both_exceeds_best": 1
+    },
+    {
+      "weight": "plant_equal",
+      "filter": "2019_only",
+      "key": "short_nocturnal",
+      "n_pop_year": 1,
+      "n_sites": 1,
+      "median_D_over_O": 0.8027688393324851,
+      "median_N_over_O": 0.6949188056574123,
+      "median_night_increment_relative": 0.19723116066751492,
+      "both_exceeds_best": 1
+    },
+    {
+      "weight": "plant_equal",
+      "filter": "2019_only",
+      "key": "short_diurnal",
+      "n_pop_year": 3,
+      "n_sites": 3,
+      "median_D_over_O": 1.2581779859428686,
+      "median_N_over_O": 0.4644176886217818,
+      "median_night_increment_relative": -0.2581779859428686,
+      "both_exceeds_best": 0
+    },
+    {
+      "weight": "flower_pooled",
+      "filter": "all",
+      "key": "long_nocturnal",
+      "n_pop_year": 4,
+      "n_sites": 4,
+      "median_D_over_O": 0.21068476596372762,
+      "median_N_over_O": 0.6497663160536167,
+      "median_night_increment_relative": 0.7893152340362724,
+      "both_exceeds_best": 3
+    },
+    {
+      "weight": "flower_pooled",
+      "filter": "all",
+      "key": "long_diurnal",
+      "n_pop_year": 2,
+      "n_sites": 2,
+      "median_D_over_O": 0.5983211777876467,
+      "median_N_over_O": 0.3313007108945214,
+      "median_night_increment_relative": 0.40167882221235335,
+      "both_exceeds_best": 2
+    },
+    {
+      "weight": "flower_pooled",
+      "filter": "all",
+      "key": "short_nocturnal",
+      "n_pop_year": 1,
+      "n_sites": 1,
+      "median_D_over_O": 0.8756756756756756,
+      "median_N_over_O": 0.6736842105263158,
+      "median_night_increment_relative": 0.12432432432432439,
+      "both_exceeds_best": 1
+    },
+    {
+      "weight": "flower_pooled",
+      "filter": "all",
+      "key": "short_diurnal",
+      "n_pop_year": 3,
+      "n_sites": 3,
+      "median_D_over_O": 1.3231162196679438,
+      "median_N_over_O": 0.3894523326572008,
+      "median_night_increment_relative": -0.32311621966794374,
+      "both_exceeds_best": 0
+    },
+    {
+      "weight": "flower_pooled",
+      "filter": "same_species_S",
+      "key": "long_nocturnal",
+      "n_pop_year": 4,
+      "n_sites": 4,
+      "median_D_over_O": 0.21068476596372762,
+      "median_N_over_O": 0.6497663160536167,
+      "median_night_increment_relative": 0.7893152340362724,
+      "both_exceeds_best": 3
+    },
+    {
+      "weight": "flower_pooled",
+      "filter": "same_species_S",
+      "key": "long_diurnal",
+      "n_pop_year": 2,
+      "n_sites": 2,
+      "median_D_over_O": 0.5983211777876467,
+      "median_N_over_O": 0.3313007108945214,
+      "median_night_increment_relative": 0.40167882221235335,
+      "both_exceeds_best": 2
+    },
+    {
+      "weight": "flower_pooled",
+      "filter": "same_species_S",
+      "key": "short_nocturnal",
+      "n_pop_year": 1,
+      "n_sites": 1,
+      "median_D_over_O": 0.8756756756756756,
+      "median_N_over_O": 0.6736842105263158,
+      "median_night_increment_relative": 0.12432432432432439,
+      "both_exceeds_best": 1
+    },
+    {
+      "weight": "flower_pooled",
+      "filter": "same_species_S",
+      "key": "short_diurnal",
+      "n_pop_year": 1,
+      "n_sites": 1,
+      "median_D_over_O": 1.4352857142857143,
+      "median_N_over_O": 0.39932432432432435,
+      "median_night_increment_relative": -0.4352857142857143,
+      "both_exceeds_best": 0
+    },
+    {
+      "weight": "flower_pooled",
+      "filter": "2019_only",
+      "key": "long_nocturnal",
+      "n_pop_year": 2,
+      "n_sites": 2,
+      "median_D_over_O": 0.17841838722243866,
+      "median_N_over_O": 0.9538467758237316,
+      "median_night_increment_relative": 0.8215816127775613,
+      "both_exceeds_best": 1
+    },
+    {
+      "weight": "flower_pooled",
+      "filter": "2019_only",
+      "key": "long_diurnal",
+      "n_pop_year": 1,
+      "n_sites": 1,
+      "median_D_over_O": 0.9660209590346143,
+      "median_N_over_O": 0.5486196588711096,
+      "median_night_increment_relative": 0.03397904096538576,
+      "both_exceeds_best": 1
+    },
+    {
+      "weight": "flower_pooled",
+      "filter": "2019_only",
+      "key": "short_nocturnal",
+      "n_pop_year": 1,
+      "n_sites": 1,
+      "median_D_over_O": 0.8756756756756756,
+      "median_N_over_O": 0.6736842105263158,
+      "median_night_increment_relative": 0.12432432432432439,
+      "both_exceeds_best": 1
+    },
+    {
+      "weight": "flower_pooled",
+      "filter": "2019_only",
+      "key": "short_diurnal",
+      "n_pop_year": 3,
+      "n_sites": 3,
+      "median_D_over_O": 1.3231162196679438,
+      "median_N_over_O": 0.3894523326572008,
+      "median_night_increment_relative": -0.32311621966794374,
+      "both_exceeds_best": 0
+    },
+    {
+      "weight": "row_equal",
+      "filter": "all",
+      "key": "long_nocturnal",
+      "n_pop_year": 4,
+      "n_sites": 4,
+      "median_D_over_O": 0.26716037185721375,
+      "median_N_over_O": 0.7278732290010252,
+      "median_night_increment_relative": 0.7328396281427862,
+      "both_exceeds_best": 3
+    },
+    {
+      "weight": "row_equal",
+      "filter": "all",
+      "key": "long_diurnal",
+      "n_pop_year": 2,
+      "n_sites": 2,
+      "median_D_over_O": 0.6802475854417755,
+      "median_N_over_O": 0.3496118951070958,
+      "median_night_increment_relative": 0.3197524145582245,
+      "both_exceeds_best": 2
+    },
+    {
+      "weight": "row_equal",
+      "filter": "all",
+      "key": "short_nocturnal",
+      "n_pop_year": 1,
+      "n_sites": 1,
+      "median_D_over_O": 0.8027688393324851,
+      "median_N_over_O": 0.6949188056574123,
+      "median_night_increment_relative": 0.19723116066751492,
+      "both_exceeds_best": 1
+    },
+    {
+      "weight": "row_equal",
+      "filter": "all",
+      "key": "short_diurnal",
+      "n_pop_year": 3,
+      "n_sites": 3,
+      "median_D_over_O": 1.2581779859428686,
+      "median_N_over_O": 0.4644176886217818,
+      "median_night_increment_relative": -0.2581779859428686,
+      "both_exceeds_best": 0
+    },
+    {
+      "weight": "row_equal",
+      "filter": "same_species_S",
+      "key": "long_nocturnal",
+      "n_pop_year": 4,
+      "n_sites": 4,
+      "median_D_over_O": 0.26716037185721375,
+      "median_N_over_O": 0.7278732290010252,
+      "median_night_increment_relative": 0.7328396281427862,
+      "both_exceeds_best": 3
+    },
+    {
+      "weight": "row_equal",
+      "filter": "same_species_S",
+      "key": "long_diurnal",
+      "n_pop_year": 2,
+      "n_sites": 2,
+      "median_D_over_O": 0.6802475854417755,
+      "median_N_over_O": 0.3496118951070958,
+      "median_night_increment_relative": 0.3197524145582245,
+      "both_exceeds_best": 2
+    },
+    {
+      "weight": "row_equal",
+      "filter": "same_species_S",
+      "key": "short_nocturnal",
+      "n_pop_year": 1,
+      "n_sites": 1,
+      "median_D_over_O": 0.8027688393324851,
+      "median_N_over_O": 0.6949188056574123,
+      "median_night_increment_relative": 0.19723116066751492,
+      "both_exceeds_best": 1
+    },
+    {
+      "weight": "row_equal",
+      "filter": "same_species_S",
+      "key": "short_diurnal",
+      "n_pop_year": 1,
+      "n_sites": 1,
+      "median_D_over_O": 1.8452473540936223,
+      "median_N_over_O": 0.6176010662733786,
+      "median_night_increment_relative": -0.8452473540936224,
+      "both_exceeds_best": 0
+    },
+    {
+      "weight": "row_equal",
+      "filter": "2019_only",
+      "key": "long_nocturnal",
+      "n_pop_year": 2,
+      "n_sites": 2,
+      "median_D_over_O": 0.20937892790090187,
+      "median_N_over_O": 0.9510738429903265,
+      "median_night_increment_relative": 0.790621072099098,
+      "both_exceeds_best": 1
+    },
+    {
+      "weight": "row_equal",
+      "filter": "2019_only",
+      "key": "long_diurnal",
+      "n_pop_year": 1,
+      "n_sites": 1,
+      "median_D_over_O": 0.8546966216906154,
+      "median_N_over_O": 0.5902924943568256,
+      "median_night_increment_relative": 0.14530337830938453,
+      "both_exceeds_best": 1
+    },
+    {
+      "weight": "row_equal",
+      "filter": "2019_only",
+      "key": "short_nocturnal",
+      "n_pop_year": 1,
+      "n_sites": 1,
+      "median_D_over_O": 0.8027688393324851,
+      "median_N_over_O": 0.6949188056574123,
+      "median_night_increment_relative": 0.19723116066751492,
+      "both_exceeds_best": 1
+    },
+    {
+      "weight": "row_equal",
+      "filter": "2019_only",
+      "key": "short_diurnal",
+      "n_pop_year": 3,
+      "n_sites": 3,
+      "median_D_over_O": 1.2581779859428686,
+      "median_N_over_O": 0.4644176886217818,
+      "median_night_increment_relative": -0.2581779859428686,
+      "both_exceeds_best": 0
+    }
+  ],
+  "limitations": "No ALAN manipulation. 2019 random assignment at plant level; 2012/13 paper describes within-plant stem treatment, but SILB13 has no complete four-arm IDs. Aggregate stems by counts within plant/arm; complete-case comparisons condition on measured arms. No imputed bagged control for 2019. Population/year dominance label is observational; no causal effect of visitor composition or corolla length. Nominal paired t intervals are exploratory, not robust multiplicity-adjusted. No new formal ALAN meta-analysis inclusion."
+}
