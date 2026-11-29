@@ -1,0 +1,24 @@
+name: ALAN full European EIV public source gate
+on:
+  push:
+    branches: [analysis/alan-evidence-map-robustness-20261129]
+    paths:
+      - 'scripts/acquisition/alan_eiv_europe_original_gate_20261130.py'
+      - '.github/workflows/alan-eiv-full-source-gate-20261130.yml'
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify author CSV and official Zenodo workbook
+        run: pip install requests pandas openpyxl && python scripts/acquisition/alan_eiv_europe_original_gate_20261130.py results/eiv_original_gate
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: alan-eiv-original-gate
+          path: results/eiv_original_gate
