@@ -1,0 +1,30 @@
+name: ALAN Denmark fixed-grid monitoring reconstruction
+on:
+  push:
+    branches: [analysis/alan-evidence-map-robustness-20261129]
+    paths:
+      - 'scripts/analysis/alan_danish_grid_water_20261130.py'
+      - '.github/workflows/alan-danish-grid-water-20261130.yml'
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install dependencies
+        run: pip install numpy pandas duckdb requests rasterio pyproj scipy
+      - name: Reconstruct fixed cells and early survey footprints
+        run: python scripts/analysis/alan_danish_grid_water_20261130.py /tmp/alan-dk-grid results/dk_grid_replay
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: alan-dk-grid-replay
+          path: results/dk_grid_replay
+          if-no-files-found: warn
