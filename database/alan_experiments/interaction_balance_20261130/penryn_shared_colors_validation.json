@@ -1,0 +1,18 @@
+{
+  "community": {
+    "log_identity_error": 0,
+    "variance_identity_error": 0
+  },
+  "lotus": {
+    "log_identity_error": 4.440892098500626e-16,
+    "variance_identity_error": 2.7755575615628914e-17
+  },
+  "lotus_relative_other3": {
+    "log_identity_error": 0,
+    "variance_identity_error": 2.7755575615628914e-17
+  },
+  "lotus_relative_anthoxanthum": {
+    "log_identity_error": 0,
+    "variance_identity_error": 2.7755575615628914e-17
+  }
+}
