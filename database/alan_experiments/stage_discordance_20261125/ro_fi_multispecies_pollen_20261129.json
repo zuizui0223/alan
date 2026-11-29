@@ -1,0 +1,549 @@
+{
+  "source_hashes": {
+    "romania_table1": "878859e7b3312bb705cad9475880d646837f83848fa8bbee369e1206cdae134a",
+    "finland_table1": "98a581a8156afd349e423e9ff9c3c8b883aa9cd1e5d360b69072e525b262ac56",
+    "finland_csv": "cd80ae6fef2ff25e6621a24d17479447537f44ecd4fa931b98400c8d15074873",
+    "roster": "f50c1d28447ab44f13e19269c1521a1ba0feafa69a081e3c2bc448c26640bac9"
+  },
+  "macro_commit": "db82976f834cc048e76e69e6f621ba11e3ef33e5",
+  "name_crosswalk": {
+    "Silene suecica": "Viscaria alpina (https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:911449-1)",
+    "Trollius europaenus": "Trollius europaeus (spelling in the experimental methods in the same paper)"
+  },
+  "romania": {
+    "article_doi": "10.1093/aobpla/ply068",
+    "source_xml": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6302952/fullTextXML",
+    "location": "One 3.8 ha hay meadow, Ghetari, July 2017; marked flowers, inflorescences or plants.",
+    "species": [
+      {
+        "paper_name": "Campanula serrata",
+        "roster_matches": 0,
+        "group": "unmatched",
+        "endpoint": "Seeds per flower",
+        "natural": {
+          "mean": 76.0,
+          "se": 19.13,
+          "n": 8
+        },
+        "supplement": {
+          "mean": 70.83,
+          "se": 39.33,
+          "n": 6
+        },
+        "reported_tukey_p_sup_vs_control": 0.6,
+        "ln_sup_div_natural": -0.07045070052079987
+      },
+      {
+        "paper_name": "Cirsium erisithales",
+        "roster_matches": 0,
+        "group": "unmatched",
+        "endpoint": "Seeds per flower",
+        "natural": {
+          "mean": 47.88,
+          "se": 9.44,
+          "n": 8
+        },
+        "supplement": {
+          "mean": 41.75,
+          "se": 11.39,
+          "n": 8
+        },
+        "reported_tukey_p_sup_vs_control": 0.94,
+        "ln_sup_div_natural": -0.1369984293929079
+      },
+      {
+        "paper_name": "Dianthus carthusianorum",
+        "macro_name": "Dianthus carthusianorum",
+        "macro_id": "6CPYS",
+        "roster_matches": 1,
+        "group": "reference",
+        "EIV": null,
+        "endpoint": "Seeds per plant",
+        "natural": {
+          "mean": 12.75,
+          "se": 4.35,
+          "n": 8
+        },
+        "supplement": {
+          "mean": 37.5,
+          "se": 10.73,
+          "n": 8
+        },
+        "reported_tukey_p_sup_vs_control": 0.73,
+        "ln_sup_div_natural": 1.07880966137193
+      },
+      {
+        "paper_name": "Helianthemum nummularium",
+        "macro_name": "Helianthemum nummularium",
+        "macro_id": "6LHN7",
+        "roster_matches": 1,
+        "group": "candidate",
+        "EIV": null,
+        "endpoint": "Seeds per plant",
+        "natural": {
+          "mean": 16.5,
+          "se": 4.03,
+          "n": 10
+        },
+        "supplement": {
+          "mean": 13.5,
+          "se": 3.96,
+          "n": 10
+        },
+        "reported_tukey_p_sup_vs_control": 0.82,
+        "ln_sup_div_natural": -0.2006706954621511
+      },
+      {
+        "paper_name": "Hypericum perforatum",
+        "macro_name": "Hypericum perforatum",
+        "macro_id": "3NPZ3",
+        "roster_matches": 1,
+        "group": "reference",
+        "EIV": 3.9,
+        "endpoint": "Seeds per plant",
+        "natural": {
+          "mean": 228.33,
+          "se": 65.32,
+          "n": 6
+        },
+        "supplement": {
+          "mean": 153.5,
+          "se": 42.37,
+          "n": 10
+        },
+        "reported_tukey_p_sup_vs_control": 0.96,
+        "ln_sup_div_natural": -0.3970913839201581
+      },
+      {
+        "paper_name": "Lotus corniculatus",
+        "macro_name": "Lotus corniculatus",
+        "macro_id": "3W7ZK",
+        "roster_matches": 1,
+        "group": "reference",
+        "EIV": null,
+        "endpoint": "Seeds per fruit",
+        "natural": {
+          "mean": 14.9,
+          "se": 5.26,
+          "n": 10
+        },
+        "supplement": {
+          "mean": 2.67,
+          "se": 1.36,
+          "n": 6
+        },
+        "reported_tukey_p_sup_vs_control": 0.53,
+        "ln_sup_div_natural": -1.7192827405392552
+      },
+      {
+        "paper_name": "Scabiosa columbaria",
+        "macro_name": "Scabiosa columbaria",
+        "macro_id": "6XSRV",
+        "roster_matches": 1,
+        "group": "reference",
+        "EIV": null,
+        "endpoint": "Seeds per flower",
+        "natural": {
+          "mean": 56.0,
+          "se": 10.19,
+          "n": 10
+        },
+        "supplement": {
+          "mean": 45.44,
+          "se": 8.75,
+          "n": 9
+        },
+        "reported_tukey_p_sup_vs_control": 0.52,
+        "ln_sup_div_natural": -0.20895891632225339
+      },
+      {
+        "paper_name": "Sonchus arvensis",
+        "macro_name": "Sonchus arvensis",
+        "macro_id": "4Y969",
+        "roster_matches": 1,
+        "group": "reference",
+        "EIV": 5.4,
+        "endpoint": "Seeds per plant",
+        "natural": {
+          "mean": 110.4,
+          "se": 24.86,
+          "n": 10
+        },
+        "supplement": {
+          "mean": 68.5,
+          "se": 19.06,
+          "n": 10
+        },
+        "reported_tukey_p_sup_vs_control": 0.2,
+        "ln_sup_div_natural": -0.47727638857481547
+      },
+      {
+        "paper_name": "Trollius europaenus",
+        "macro_name": "Trollius europaeus",
+        "macro_id": "7CVTJ",
+        "roster_matches": 1,
+        "group": "reference",
+        "EIV": 7.1,
+        "endpoint": "Seeds per flower",
+        "natural": {
+          "mean": 82.38,
+          "se": 21.17,
+          "n": 8
+        },
+        "supplement": {
+          "mean": 165.0,
+          "se": 41.15,
+          "n": 3
+        },
+        "reported_tukey_p_sup_vs_control": 0.99,
+        "ln_sup_div_natural": 0.6946027848926459
+      }
+    ],
+    "by_endpoint": {
+      "Seeds per flower": {
+        "candidate": {
+          "species": 0,
+          "mean_log_response": null
+        },
+        "reference": {
+          "species": 2,
+          "mean_log_response": 0.24282193428519627
+        },
+        "difference": null
+      },
+      "Seeds per fruit": {
+        "candidate": {
+          "species": 0,
+          "mean_log_response": null
+        },
+        "reference": {
+          "species": 1,
+          "mean_log_response": -1.7192827405392552
+        },
+        "difference": null
+      },
+      "Seeds per plant": {
+        "candidate": {
+          "species": 1,
+          "mean_log_response": -0.2006706954621511
+        },
+        "reference": {
+          "species": 3,
+          "mean_log_response": 0.06814729629231882
+        },
+        "difference": -0.2688179917544699
+      }
+    }
+  },
+  "finland": {
+    "article_doi": "10.1002/ece3.6884",
+    "source_data_doi": "10.5061/dryad.t76hdr7xk",
+    "download": "https://datadryad.org/api/v2/versions/103832/download",
+    "source_xml": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7771129/fullTextXML",
+    "location": "Sites within about 7 km radius of Kittila, Finland. Meadow, riparian, bog and forest habitats. Separate source sites and different species, not replicate individuals in one meadow.",
+    "design": "Whole plants randomized to treatment. From the integer viable seed and flower totals, compute seeds per flower per plant, then average plants equally per arm.",
+    "plants": 269,
+    "missing_seed_counts": [
+      [
+        "Dactylorhiza maculata",
+        "SDacmac9"
+      ]
+    ],
+    "species": [
+      {
+        "paper_name": "Anthriscus sylvestris",
+        "macro_name": "Anthriscus sylvestris",
+        "macro_id": "67HWS",
+        "roster_matches": 1,
+        "group": "reference",
+        "EIV": null,
+        "study_year": 2019,
+        "coordinates": [
+          [
+            67.66663333333334,
+            24.88515
+          ]
+        ],
+        "n_plants": {
+          "Bagged": 10,
+          "Supplement": 12,
+          "Natural": 12
+        },
+        "seeds_per_flower": {
+          "Bagged": 9.690714285714286,
+          "Supplement": 37.3955266955267,
+          "Natural": 52.91388888888889
+        },
+        "ln_sup_div_natural": -0.347114764093031,
+        "nearest_candidate_km": 5.038817356564191
+      },
+      {
+        "paper_name": "Dactylorhiza maculata",
+        "macro_name": "Dactylorhiza maculata",
+        "macro_id": "33WM5",
+        "roster_matches": 1,
+        "group": "candidate",
+        "EIV": null,
+        "study_year": 2019,
+        "coordinates": [
+          [
+            67.66008333333333,
+            24.767166666666668
+          ]
+        ],
+        "n_plants": {
+          "Bagged": 6,
+          "Supplement": 4,
+          "Natural": 4
+        },
+        "seeds_per_flower": {
+          "Bagged": 0.0,
+          "Supplement": 235.03790726817044,
+          "Natural": 106.7548076923077
+        },
+        "ln_sup_div_natural": 0.7892121206347441,
+        "nearest_candidate_km": 0.0
+      },
+      {
+        "paper_name": "Dianthus superbus",
+        "macro_name": "Dianthus superbus",
+        "macro_id": "35B5Q",
+        "roster_matches": 1,
+        "group": "reference",
+        "EIV": 6.8,
+        "study_year": 2019,
+        "coordinates": [
+          [
+            67.64855,
+            24.918933333333335
+          ]
+        ],
+        "n_plants": {
+          "Bagged": 18,
+          "Supplement": 19,
+          "Natural": 18
+        },
+        "seeds_per_flower": {
+          "Bagged": 1.9296296296296296,
+          "Supplement": 17.690350877192984,
+          "Natural": 26.55648148148148
+        },
+        "ln_sup_div_natural": -0.40625449873962,
+        "nearest_candidate_km": 6.54294112386462
+      },
+      {
+        "paper_name": "Geranium sylvaticum",
+        "macro_name": "Geranium sylvaticum",
+        "macro_id": "3FV8Q",
+        "roster_matches": 1,
+        "group": "reference",
+        "EIV": null,
+        "study_year": 2019,
+        "coordinates": [
+          [
+            67.69068333333334,
+            24.909466666666667
+          ]
+        ],
+        "n_plants": {
+          "Bagged": 12,
+          "Supplement": 10,
+          "Natural": 11
+        },
+        "seeds_per_flower": {
+          "Bagged": 0.0,
+          "Supplement": 0.2733258408258408,
+          "Natural": 0.5412044970839438
+        },
+        "ln_sup_div_natural": -0.6831325661281483,
+        "nearest_candidate_km": 6.906720338085677
+      },
+      {
+        "paper_name": "Menyanthes trifoliata",
+        "macro_name": "Menyanthes trifoliata",
+        "macro_id": "3ZSPG",
+        "roster_matches": 1,
+        "group": "reference",
+        "EIV": 9.6,
+        "study_year": 2018,
+        "coordinates": [
+          [
+            67.60285,
+            24.944966666666666
+          ]
+        ],
+        "n_plants": {
+          "Bagged": 11,
+          "Natural": 9,
+          "Supplement": 10
+        },
+        "seeds_per_flower": {
+          "Bagged": 0.7277802843436294,
+          "Natural": 3.695289148797921,
+          "Supplement": 3.9818939393939394
+        },
+        "ln_sup_div_natural": 0.07469876486724658,
+        "nearest_candidate_km": 9.854445615974077
+      },
+      {
+        "paper_name": "Ranunculus acris",
+        "macro_name": "Ranunculus acris",
+        "macro_id": "4RFJN",
+        "roster_matches": 1,
+        "group": "reference",
+        "EIV": null,
+        "study_year": 2019,
+        "coordinates": [
+          [
+            67.69056666666667,
+            24.909
+          ]
+        ],
+        "n_plants": {
+          "Bagged": 12,
+          "Supplement": 12,
+          "Natural": 12
+        },
+        "seeds_per_flower": {
+          "Bagged": 0.41434953934953933,
+          "Supplement": 11.18359187109187,
+          "Natural": 14.000610269360271
+        },
+        "ln_sup_div_natural": -0.22465322672102192,
+        "nearest_candidate_km": 6.883189426959472
+      },
+      {
+        "paper_name": "Silene suecica",
+        "macro_name": "Viscaria alpina",
+        "macro_id": "5BK97",
+        "roster_matches": 1,
+        "group": "reference",
+        "EIV": 4.0,
+        "study_year": 2019,
+        "coordinates": [
+          [
+            67.6907,
+            24.911183333333334
+          ],
+          [
+            67.6907,
+            24.910733333333333
+          ]
+        ],
+        "n_plants": {
+          "Bagged": 10,
+          "Supplement": 12,
+          "Natural": 12
+        },
+        "seeds_per_flower": {
+          "Bagged": 3.2175514874141875,
+          "Supplement": 36.01141774891775,
+          "Natural": 34.22715605472958
+        },
+        "ln_sup_div_natural": 0.050816682187559165,
+        "nearest_candidate_km": 6.954233801752753
+      },
+      {
+        "paper_name": "Vaccinium vitis-idaea",
+        "macro_name": "Vaccinium vitis-idaea",
+        "macro_id": "7F8TT",
+        "roster_matches": 1,
+        "group": "reference",
+        "EIV": 4.8,
+        "study_year": 2019,
+        "coordinates": [
+          [
+            67.6907,
+            24.911183333333334
+          ],
+          [
+            67.69076666666666,
+            24.911416666666668
+          ]
+        ],
+        "n_plants": {
+          "Bagged": 12,
+          "Supplement": 10,
+          "Natural": 10
+        },
+        "seeds_per_flower": {
+          "Bagged": 0.0,
+          "Supplement": 1.1915873015873015,
+          "Natural": 0.6535714285714286
+        },
+        "ln_sup_div_natural": 0.600589735521207,
+        "nearest_candidate_km": 6.970813673454622
+      }
+    ],
+    "by_known_year_and_source_distance": {
+      "0": {
+        "candidate": {
+          "species": 1,
+          "mean_log_response": 0.7892121206347441
+        },
+        "reference": {
+          "species": 0,
+          "mean_log_response": null
+        },
+        "difference": null
+      },
+      "1": {
+        "candidate": {
+          "species": 1,
+          "mean_log_response": 0.7892121206347441
+        },
+        "reference": {
+          "species": 0,
+          "mean_log_response": null
+        },
+        "difference": null
+      },
+      "10": {
+        "candidate": {
+          "species": 1,
+          "mean_log_response": 0.7892121206347441
+        },
+        "reference": {
+          "species": 6,
+          "mean_log_response": -0.16829143966217586
+        },
+        "difference": 0.95750356029692
+      }
+    },
+    "including_previous_year_reference": {
+      "candidate": {
+        "species": 1,
+        "mean_log_response": 0.7892121206347441
+      },
+      "reference": {
+        "species": 7,
+        "mean_log_response": -0.1335785533008298
+      },
+      "difference": 0.9227906739355739
+    },
+    "candidate_plant_seeds_per_flower": {
+      "natural": [
+        237.30769230769232,
+        91.46153846153847,
+        98.25,
+        0.0
+      ],
+      "supplement": [
+        441.1666666666667,
+        212.8421052631579,
+        0.0,
+        286.14285714285717
+      ]
+    },
+    "candidate_complete_case_plant_permutation": {
+      "assignments": 70,
+      "two_sided_as_extreme": 22,
+      "p": 0.3142857142857143
+    },
+    "sensitivity_missing_supplement_zero": {
+      "mean_sup": 188.03032581453635,
+      "log_response": 0.5660685693205343
+    }
+  },
+  "interpretation": "Natural and supplemental flowers were open to visits in both trials. Different field samples, with shared authors Bennett and Knight. Cohort labels were not randomized. Each contrast has only one candidate with frozen EIV missing. Neither trial manipulated ALAN."
+}

@@ -1,0 +1,280 @@
+{
+  "source": "10.6084/m9.figshare.1287696.v1",
+  "file_id": 1864473,
+  "sha256": "5a99430b31b0abda93674594963199b3b8ab194addecb7916e34862eeb99bcd9",
+  "paper": "10.1111/1365-2745.12374",
+  "roster_commit": "db82976",
+  "species": {
+    "Leucanthemum": {
+      "name": "Leucanthemum vulgare",
+      "id": "723WW",
+      "candidate": true,
+      "EIV": null
+    },
+    "Centaurea": {
+      "name": "Centaurea jacea",
+      "id": "S6S6",
+      "candidate": false,
+      "EIV": 5.3
+    }
+  },
+  "input_audit": {
+    "visits_per_head_20min": {
+      "rows": 593,
+      "unique_species_arm_pair_years": 164,
+      "observed_zeros": 150
+    },
+    "seed_set": {
+      "rows": 184,
+      "unique_species_arm_pair_years": 184,
+      "observed_zeros": 1
+    },
+    "next_year_seedlings": {
+      "rows": 256,
+      "unique_species_arm_pair_years": 255,
+      "observed_zeros": 63
+    }
+  },
+  "field_design": "30 randomized pairs in one Norwegian hay meadow. E restricts pollinator access, C is open. No ALAN manipulation. Visits were recorded in daylight.",
+  "aggregation": "Visitation rates averaged over available rounds in species/arm/pair/year. All-reported means equally weight observed plot-years in each arm. Paired estimates weight pairs equally after averaging each pair's available common years. Missing plot-years are not zeros. In the recruits sheet Leucanthemum 7E 2008 occurs twice after trimming spaces, both with 10 next-year seedlings. Count once.",
+  "all_three_common_pair_years": [
+    {
+      "flowering_year": 2006,
+      "pair": 12
+    },
+    {
+      "flowering_year": 2006,
+      "pair": 13
+    },
+    {
+      "flowering_year": 2006,
+      "pair": 14
+    },
+    {
+      "flowering_year": 2007,
+      "pair": 14
+    },
+    {
+      "flowering_year": 2008,
+      "pair": 14
+    },
+    {
+      "flowering_year": 2008,
+      "pair": 15
+    },
+    {
+      "flowering_year": 2008,
+      "pair": 20
+    }
+  ],
+  "support_caution": "Shared observations condition on occurrence and measurement. All species need not have been seen in the same 20-minute round. Seedlings in t+1 need not be descendants of the measured flowers.",
+  "results": {
+    "visits_per_head_20min": {
+      "all_reported_plot_years_each_arm": {
+        "Leucanthemum": {
+          "control": 0.6665358531249054,
+          "reduced": 0.27210519770854547,
+          "reduced_over_control": 0.4082379011314105
+        },
+        "Centaurea": {
+          "control": 4.07071670788223,
+          "reduced": 2.735530311519514,
+          "reduced_over_control": 0.6720021332417062
+        }
+      },
+      "stage_with_both_species_both_arms": {
+        "pair_years": 7,
+        "pairs": 5,
+        "means": {
+          "Leucanthemum": {
+            "control": 0.6621961463969697,
+            "reduced": 0.14423062123333333,
+            "reduced_over_control": 0.2178064943719421,
+            "leave_one_pair_out_ratio_range": [
+              0.16249326716602847,
+              0.34990773808552433
+            ]
+          },
+          "Centaurea": {
+            "control": 4.022533037066667,
+            "reduced": 4.624941520466666,
+            "reduced_over_control": 1.1497584924347297,
+            "leave_one_pair_out_ratio_range": [
+              0.9454548751997031,
+              1.3219882144929733
+            ]
+          }
+        }
+      },
+      "same_pairs_years_all_three_stages": {
+        "pair_years": 7,
+        "pairs": 5,
+        "means": {
+          "Leucanthemum": {
+            "control": 0.6621961463969697,
+            "reduced": 0.14423062123333333,
+            "reduced_over_control": 0.2178064943719421,
+            "leave_one_pair_out_ratio_range": [
+              0.16249326716602847,
+              0.34990773808552433
+            ]
+          },
+          "Centaurea": {
+            "control": 4.022533037066667,
+            "reduced": 4.624941520466666,
+            "reduced_over_control": 1.1497584924347297,
+            "leave_one_pair_out_ratio_range": [
+              0.9454548751997031,
+              1.3219882144929733
+            ]
+          }
+        }
+      }
+    },
+    "seed_set": {
+      "all_reported_plot_years_each_arm": {
+        "Leucanthemum": {
+          "control": 0.42053102734615383,
+          "reduced": 0.3239725746078432,
+          "reduced_over_control": 0.7703892306171501
+        },
+        "Centaurea": {
+          "control": 0.6505521142926829,
+          "reduced": 0.6636329615750001,
+          "reduced_over_control": 1.0201073011599378
+        }
+      },
+      "stage_with_both_species_both_arms": {
+        "pair_years": 11,
+        "pairs": 8,
+        "means": {
+          "Leucanthemum": {
+            "control": 0.4553635403958334,
+            "reduced": 0.40449329087499997,
+            "reduced_over_control": 0.8882865117470461,
+            "leave_one_pair_out_ratio_range": [
+              0.7539776317183863,
+              0.9736022664460694
+            ]
+          },
+          "Centaurea": {
+            "control": 0.5909736070833334,
+            "reduced": 0.7224009509583333,
+            "reduced_over_control": 1.2223912240745252,
+            "leave_one_pair_out_ratio_range": [
+              1.1636961080746482,
+              1.2768169547739026
+            ]
+          }
+        }
+      },
+      "same_pairs_years_all_three_stages": {
+        "pair_years": 7,
+        "pairs": 5,
+        "means": {
+          "Leucanthemum": {
+            "control": 0.46836859053333335,
+            "reduced": 0.376269266,
+            "reduced_over_control": 0.8033614414056685,
+            "leave_one_pair_out_ratio_range": [
+              0.742257260879531,
+              0.9230095267577709
+            ]
+          },
+          "Centaurea": {
+            "control": 0.6339579059333333,
+            "reduced": 0.7531024843333333,
+            "reduced_over_control": 1.187937680538255,
+            "leave_one_pair_out_ratio_range": [
+              1.1048582313045918,
+              1.266499459484334
+            ]
+          }
+        }
+      }
+    },
+    "next_year_seedlings": {
+      "all_reported_plot_years_each_arm": {
+        "Leucanthemum": {
+          "control": 2.9452054794520546,
+          "reduced": 2.5211267605633805,
+          "reduced_over_control": 0.8560104814936129
+        },
+        "Centaurea": {
+          "control": 24.472727272727273,
+          "reduced": 21.178571428571427,
+          "reduced_over_control": 0.865394820632562
+        }
+      },
+      "stage_with_both_species_both_arms": {
+        "pair_years": 31,
+        "pairs": 16,
+        "means": {
+          "Leucanthemum": {
+            "control": 3.6875,
+            "reduced": 3.96875,
+            "reduced_over_control": 1.076271186440678,
+            "leave_one_pair_out_ratio_range": [
+              0.839622641509434,
+              1.2450980392156863
+            ]
+          },
+          "Centaurea": {
+            "control": 26.395833333333332,
+            "reduced": 21.447916666666668,
+            "reduced_over_control": 0.8125493291239149,
+            "leave_one_pair_out_ratio_range": [
+              0.7137577002053389,
+              1.0035282258064517
+            ]
+          }
+        }
+      },
+      "same_pairs_years_all_three_stages": {
+        "pair_years": 7,
+        "pairs": 5,
+        "means": {
+          "Leucanthemum": {
+            "control": 3.1333333333333333,
+            "reduced": 3.4666666666666663,
+            "reduced_over_control": 1.106382978723404,
+            "leave_one_pair_out_ratio_range": [
+              0.7045454545454544,
+              1.793103448275862
+            ]
+          },
+          "Centaurea": {
+            "control": 13.73333333333333,
+            "reduced": 13.666666666666668,
+            "reduced_over_control": 0.9951456310679614,
+            "leave_one_pair_out_ratio_range": [
+              0.7054794520547946,
+              1.7157894736842105
+            ]
+          }
+        }
+      }
+    }
+  },
+  "supplementation_subexperiment_2006_published_means": {
+    "Leucanthemum": {
+      "natural_control": 0.63,
+      "natural_reduced": 0.44,
+      "supplement_control": 0.55,
+      "supplement_reduced": 0.51,
+      "gap_natural_reduced_minus_control": -0.19,
+      "gap_supplemented_reduced_minus_control": -0.040000000000000036,
+      "difference_in_gaps": 0.14999999999999997
+    },
+    "Centaurea": {
+      "natural_control": 0.67,
+      "natural_reduced": 0.6,
+      "supplement_control": 0.59,
+      "supplement_reduced": 0.55,
+      "gap_natural_reduced_minus_control": -0.07000000000000006,
+      "gap_supplemented_reduced_minus_control": -0.039999999999999925,
+      "difference_in_gaps": 0.030000000000000138
+    }
+  },
+  "supplementation_caution": "Descriptive difference in gaps uses rounded means; separate simple-effect tests in paper are not a test of the interaction. Years 2007-2008 were not supplementation replicates."
+}

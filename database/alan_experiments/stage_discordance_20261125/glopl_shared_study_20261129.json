@@ -1,0 +1,2157 @@
+{
+  "source_version": "GloPL 10.5061/dryad.dt437 version 22216; WCVP 2026-06-04; ALAN db82976",
+  "hashes_sha256": [
+    "3ddd2b995865464402b89933196e5804daf664dd77e59c30743f2d0c535cf27d",
+    "f50c1d28447ab44f13e19269c1521a1ba0feafa69a081e3c2bc448c26640bac9",
+    "d32ea2b3a85e489b14e83bcc9eae7274532e1d113753f7be290d4b2dfde573fa"
+  ],
+  "source_DOI_crosswalk": {
+    "10.1111/j.2008.0030-1299.16561.x": "10.1111/j.0030-1299.2008.16561.x",
+    "Thompson_&_Knight submitted": "10.1007/s00442-018-4096-4",
+    "10.1007/s00442-009-_1346-5": "10.1007/s00442-009-1346-5"
+  },
+  "roster": {
+    "candidate": 283,
+    "reference": 3618
+  },
+  "source_rows": 2969,
+  "source_rows_name_matched_any_arm": 588,
+  "unique_species_linked_any_arm": 151,
+  "taxonomy": {
+    "rule": "Exact GloPL accepted name or unambiguous WCVP species ID. Withhold sources mapping to multiple macro IDs, or where the author name maps to a conflicting macro ID. No genus-level or author-name-only rescue.",
+    "resolved_aliases": {
+      "Potentilla anserina": {
+        "roster_name": "Argentina anserina",
+        "id": "5W2SS",
+        "accepted_wcvp_id": "2941910"
+      },
+      "Silene viscaria": {
+        "roster_name": "Viscaria vulgaris",
+        "id": "5BK9V",
+        "accepted_wcvp_id": "2458298"
+      },
+      "Mimulus guttatus": {
+        "roster_name": "Erythranthe guttata",
+        "id": "3BCS5",
+        "accepted_wcvp_id": "3000970"
+      },
+      "Jasminum fruticans": {
+        "roster_name": "Chrysojasminum fruticans",
+        "id": "5YQCD",
+        "accepted_wcvp_id": "488352"
+      },
+      "Saxifraga stellaris": {
+        "roster_name": "Micranthes stellaris",
+        "id": "6RG7N",
+        "accepted_wcvp_id": "2506968"
+      },
+      "Sorbus torminalis": {
+        "roster_name": "Aria torminalis",
+        "id": "GLJH",
+        "accepted_wcvp_id": "2942149"
+      },
+      "Dorycnium hirsutum": {
+        "roster_name": "Lotus hirsutus",
+        "id": "3W83Q",
+        "accepted_wcvp_id": "2346186"
+      },
+      "Malus sieversii": {
+        "roster_name": "Malus domestica",
+        "id": "7NHJZ",
+        "accepted_wcvp_id": "2950597"
+      },
+      "Calystegia sepium": {
+        "roster_name": "Convolvulus sepium",
+        "id": "5ZXB5",
+        "accepted_wcvp_id": "484934"
+      }
+    },
+    "withheld_records": {
+      "Oenothera biennis | Oenothera biennis": [
+        1060
+      ],
+      "Anacamptis coriophora | Anacamptis fragrans": [
+        1224,
+        1225
+      ],
+      "Solanum americanum | Solanum nigrum": [
+        1846
+      ],
+      "Centaurium littorale | Centaurium littorale": [
+        1871,
+        1872
+      ],
+      "Fumana thymifolia | Fumana hispidula": [
+        2166
+      ]
+    }
+  },
+  "coverage": {
+    "all_endpoints": {
+      "candidates": {
+        "species": 12,
+        "source_rows": 57,
+        "row_endpoints": 58
+      },
+      "references": {
+        "species": 108,
+        "source_rows": 462,
+        "row_endpoints": 682
+      }
+    },
+    "selected_primary_only": {
+      "candidates": {
+        "species": 12,
+        "source_rows": 57,
+        "row_endpoints": 57
+      },
+      "references": {
+        "species": 107,
+        "source_rows": 458,
+        "row_endpoints": 458
+      }
+    },
+    "finite_log_only": {
+      "candidates": {
+        "species": 12,
+        "source_rows": 57,
+        "row_endpoints": 58
+      },
+      "references": {
+        "species": 108,
+        "source_rows": 456,
+        "row_endpoints": 676
+      }
+    },
+    "direct_name_only": {
+      "candidates": {
+        "species": 12,
+        "source_rows": 57,
+        "row_endpoints": 58
+      },
+      "references": {
+        "species": 101,
+        "source_rows": 439,
+        "row_endpoints": 655
+      }
+    }
+  },
+  "distinct_papers_both_groups_any_metric": [
+    "10.1007/s00442-009-_1346-5",
+    "10.1034/j.1600-0706.2000.890217.x",
+    "10.1093/aob/mcr032",
+    "10.1111/1365-2745.12374",
+    "10.1111/j.2008.0030-1299.16561.x",
+    "10.3732/ajb.0800369",
+    "Thompson_&_Knight submitted"
+  ],
+  "study_coordinates_both_groups_any_metric": [
+    [
+      "10.1034/j.1600-0706.2000.890217.x",
+      61.195055,
+      22.414455
+    ],
+    [
+      "10.1093/aob/mcr032",
+      51.102309,
+      2.606552
+    ],
+    [
+      "10.1111/1365-2745.12374",
+      59.73416667,
+      10.03388889
+    ],
+    [
+      "10.1111/j.2008.0030-1299.16561.x",
+      61.163523,
+      7.175563
+    ],
+    [
+      "10.3732/ajb.0800369",
+      38.522413,
+      -90.563587
+    ],
+    [
+      "Thompson_&_Knight submitted",
+      38.524718,
+      -90.562494
+    ]
+  ],
+  "shared_study_coordinate_endpoint_any_time": [
+    {
+      "study": "10.1034/j.1600-0706.2000.890217.x",
+      "latitude": 61.195055,
+      "longitude": 22.414455,
+      "metric": "FS",
+      "candidate_species": [
+        "Platanthera bifolia"
+      ],
+      "reference_species": [
+        "Dactylorhiza incarnata"
+      ],
+      "finite_log_species": [
+        1,
+        1
+      ],
+      "row_endpoints": 8,
+      "candidate_minus_reference_lnRR": -0.17926949966100575,
+      "species_lnRR": {
+        "Dactylorhiza incarnata": 0.28877059523166043,
+        "Platanthera bifolia": 0.10950109557065468
+      },
+      "candidate_minus_reference_absolute_proportion_change_including_zeros": -0.132
+    },
+    {
+      "study": "10.1093/aob/mcr032",
+      "latitude": 51.102309,
+      "longitude": 2.606552,
+      "metric": "SO",
+      "candidate_species": [
+        "Centaurium pulchellum"
+      ],
+      "reference_species": [
+        "Centaurium erythraea"
+      ],
+      "finite_log_species": [
+        1,
+        1
+      ],
+      "row_endpoints": 4,
+      "candidate_minus_reference_lnRR": -0.07248067579314424,
+      "species_lnRR": {
+        "Centaurium erythraea": 0.1552205670148139,
+        "Centaurium pulchellum": 0.08273989122166966
+      },
+      "candidate_minus_reference_absolute_proportion_change_including_zeros": -0.05800000000000005
+    },
+    {
+      "study": "10.1111/1365-2745.12374",
+      "latitude": 59.73416667,
+      "longitude": 10.03388889,
+      "metric": "SO",
+      "candidate_species": [
+        "Leucanthemum vulgare"
+      ],
+      "reference_species": [
+        "Centaurea jacea"
+      ],
+      "finite_log_species": [
+        1,
+        1
+      ],
+      "row_endpoints": 2,
+      "candidate_minus_reference_lnRR": -0.008646365673814882,
+      "species_lnRR": {
+        "Centaurea jacea": -0.12715517548524674,
+        "Leucanthemum vulgare": -0.13580154115906162
+      },
+      "candidate_minus_reference_absolute_proportion_change_including_zeros": 1.1102230246251565e-16
+    },
+    {
+      "study": "10.1111/j.2008.0030-1299.16561.x",
+      "latitude": 61.163523,
+      "longitude": 7.175563,
+      "metric": "SPFL",
+      "candidate_species": [
+        "Hypericum maculatum"
+      ],
+      "reference_species": [
+        "Carum carvi",
+        "Centaurea jacea",
+        "Clinopodium vulgare",
+        "Geum rivale",
+        "Lotus corniculatus",
+        "Pimpinella saxifraga",
+        "Potentilla erecta",
+        "Prunella vulgaris",
+        "Ranunculus acris",
+        "Trifolium repens"
+      ],
+      "finite_log_species": [
+        1,
+        10
+      ],
+      "row_endpoints": 11,
+      "candidate_minus_reference_lnRR": 0.23267404187959836,
+      "species_lnRR": {
+        "Carum carvi": 0.011320875624482075,
+        "Centaurea jacea": 0.345361184038459,
+        "Clinopodium vulgare": 0.05406722127027579,
+        "Geum rivale": 0.10648348040245013,
+        "Hypericum maculatum": 0.07619578378100939,
+        "Lotus corniculatus": -2.03688192726104,
+        "Pimpinella saxifraga": 0.08236131754696299,
+        "Potentilla erecta": 0.08855339734144503,
+        "Prunella vulgaris": 0.15906469462968728,
+        "Ranunculus acris": -0.06495789627477237,
+        "Trifolium repens": -0.31015492830383945
+      },
+      "leave_one_reference_out": {
+        "Carum carvi": 0.2513183900710507,
+        "Centaurea jacea": 0.2884339798948259,
+        "Clinopodium vulgare": 0.25606798403169445,
+        "Geum rivale": 0.26189201282415825,
+        "Lotus corniculatus": 0.02374030086154822,
+        "Pimpinella saxifraga": 0.2592117725068819,
+        "Potentilla erecta": 0.25989978137293546,
+        "Prunella vulgaris": 0.2677343699605179,
+        "Ranunculus acris": 0.24284297097113353,
+        "Trifolium repens": 0.21559885630123718
+      }
+    },
+    {
+      "study": "10.3732/ajb.0800369",
+      "latitude": 38.522413,
+      "longitude": -90.563587,
+      "metric": "FS",
+      "candidate_species": [
+        "Barbarea vulgaris",
+        "Convolvulus arvensis"
+      ],
+      "reference_species": [
+        "Convolvulus sepium",
+        "Dianthus armeria",
+        "Lonicera japonica",
+        "Potentilla recta",
+        "Verbascum blattaria",
+        "Vicia villosa"
+      ],
+      "finite_log_species": [
+        2,
+        5
+      ],
+      "row_endpoints": 8,
+      "candidate_minus_reference_lnRR": -0.4989849201103138,
+      "species_lnRR": {
+        "Barbarea vulgaris": -0.19337139298053965,
+        "Convolvulus arvensis": 0.4054651081081644,
+        "Convolvulus sepium": 0.7081850579244858,
+        "Dianthus armeria": 0.0,
+        "Lonicera japonica": null,
+        "Potentilla recta": 0.0,
+        "Verbascum blattaria": 0.3710636813908321,
+        "Vicia villosa": 1.9459101490553132
+      },
+      "leave_one_reference_out": {
+        "Convolvulus sepium": -0.473196600047724,
+        "Dianthus armeria": -0.6502428645288454,
+        "Potentilla recta": -0.6502428645288454,
+        "Verbascum blattaria": -0.5574769441811374,
+        "Vicia villosa": -0.16376532726501714
+      },
+      "candidate_minus_reference_absolute_proportion_change_including_zeros": -0.1916666666666667
+    },
+    {
+      "study": "10.3732/ajb.0800369",
+      "latitude": 38.522413,
+      "longitude": -90.563587,
+      "metric": "SPFL",
+      "candidate_species": [
+        "Barbarea vulgaris"
+      ],
+      "reference_species": [
+        "Dianthus armeria",
+        "Potentilla recta",
+        "Verbascum blattaria",
+        "Vicia villosa"
+      ],
+      "finite_log_species": [
+        1,
+        4
+      ],
+      "row_endpoints": 5,
+      "candidate_minus_reference_lnRR": 0.17540979775991522,
+      "species_lnRR": {
+        "Barbarea vulgaris": 0.4231200433468852,
+        "Dianthus armeria": -0.028250466285851733,
+        "Potentilla recta": 0.12478629995176026,
+        "Verbascum blattaria": 0.025267301658361833,
+        "Vicia villosa": 0.8690378470236095
+      },
+      "leave_one_reference_out": {
+        "Dianthus armeria": 0.08342289380230794,
+        "Potentilla recta": 0.13443514921484534,
+        "Verbascum blattaria": 0.10126214978371251,
+        "Vicia villosa": 0.3825189982387951
+      }
+    },
+    {
+      "study": "Thompson_&_Knight submitted",
+      "latitude": 38.524718,
+      "longitude": -90.562494,
+      "metric": "SO",
+      "candidate_species": [
+        "Carduus nutans"
+      ],
+      "reference_species": [
+        "Perilla frutescens",
+        "Torilis arvensis"
+      ],
+      "finite_log_species": [
+        1,
+        2
+      ],
+      "row_endpoints": 3,
+      "candidate_minus_reference_lnRR": 2.445871050681274,
+      "species_lnRR": {
+        "Carduus nutans": 2.3598214218287743,
+        "Perilla frutescens": -0.05568890586058854,
+        "Torilis arvensis": -0.11641035184441122
+      },
+      "leave_one_reference_out": {
+        "Perilla frutescens": 2.4762317736731854,
+        "Torilis arvensis": 2.415510327689363
+      },
+      "candidate_minus_reference_absolute_proportion_change_including_zeros": 0.7296999999999999
+    }
+  ],
+  "shared_study_coordinate_endpoint_single_year_as_deposited": [
+    {
+      "study": "10.1093/aob/mcr032",
+      "latitude": 51.102309,
+      "longitude": 2.606552,
+      "year": "2009",
+      "metric": "SO",
+      "candidate_species": [
+        "Centaurium pulchellum"
+      ],
+      "reference_species": [
+        "Centaurium erythraea"
+      ],
+      "finite_log_species": [
+        1,
+        1
+      ],
+      "row_endpoints": 4,
+      "candidate_minus_reference_lnRR": -0.07248067579314424,
+      "species_lnRR": {
+        "Centaurium erythraea": 0.1552205670148139,
+        "Centaurium pulchellum": 0.08273989122166966
+      },
+      "candidate_minus_reference_absolute_proportion_change_including_zeros": -0.05800000000000005
+    },
+    {
+      "study": "10.1111/j.2008.0030-1299.16561.x",
+      "latitude": 61.163523,
+      "longitude": 7.175563,
+      "year": "2004",
+      "metric": "SPFL",
+      "candidate_species": [
+        "Hypericum maculatum"
+      ],
+      "reference_species": [
+        "Clinopodium vulgare",
+        "Lotus corniculatus",
+        "Pimpinella saxifraga",
+        "Prunella vulgaris"
+      ],
+      "finite_log_species": [
+        1,
+        4
+      ],
+      "row_endpoints": 5,
+      "candidate_minus_reference_lnRR": 0.5115429572345379,
+      "species_lnRR": {
+        "Clinopodium vulgare": 0.05406722127027579,
+        "Hypericum maculatum": 0.07619578378100939,
+        "Lotus corniculatus": -2.03688192726104,
+        "Pimpinella saxifraga": 0.08236131754696299,
+        "Prunella vulgaris": 0.15906469462968728
+      },
+      "leave_one_reference_out": {
+        "Clinopodium vulgare": 0.6746810888091392,
+        "Lotus corniculatus": -0.022301960701299306,
+        "Pimpinella saxifraga": 0.6841124542347017,
+        "Prunella vulgaris": 0.7096802465956098
+      }
+    },
+    {
+      "study": "10.3732/ajb.0800369",
+      "latitude": 38.522413,
+      "longitude": -90.563587,
+      "year": "2008",
+      "metric": "FS",
+      "candidate_species": [
+        "Barbarea vulgaris",
+        "Convolvulus arvensis"
+      ],
+      "reference_species": [
+        "Convolvulus sepium"
+      ],
+      "finite_log_species": [
+        2,
+        1
+      ],
+      "row_endpoints": 3,
+      "candidate_minus_reference_lnRR": -0.6021382003606734,
+      "species_lnRR": {
+        "Barbarea vulgaris": -0.19337139298053965,
+        "Convolvulus arvensis": 0.4054651081081644,
+        "Convolvulus sepium": 0.7081850579244858
+      },
+      "candidate_minus_reference_absolute_proportion_change_including_zeros": -0.29500000000000004
+    },
+    {
+      "study": "Thompson_&_Knight submitted",
+      "latitude": 38.524718,
+      "longitude": -90.562494,
+      "year": "2014",
+      "metric": "SO",
+      "candidate_species": [
+        "Carduus nutans"
+      ],
+      "reference_species": [
+        "Perilla frutescens"
+      ],
+      "finite_log_species": [
+        1,
+        1
+      ],
+      "row_endpoints": 2,
+      "candidate_minus_reference_lnRR": 2.415510327689363,
+      "species_lnRR": {
+        "Carduus nutans": 2.3598214218287743,
+        "Perilla frutescens": -0.05568890586058854
+      },
+      "candidate_minus_reference_absolute_proportion_change_including_zeros": 0.7356999999999999
+    }
+  ],
+  "shared_study_coordinate_endpoint_primary_single_year_as_deposited": [
+    {
+      "study": "10.1093/aob/mcr032",
+      "latitude": 51.102309,
+      "longitude": 2.606552,
+      "year": "2009",
+      "metric": "SO",
+      "candidate_species": [
+        "Centaurium pulchellum"
+      ],
+      "reference_species": [
+        "Centaurium erythraea"
+      ],
+      "finite_log_species": [
+        1,
+        1
+      ],
+      "row_endpoints": 4,
+      "candidate_minus_reference_lnRR": -0.07248067579314424
+    },
+    {
+      "study": "10.1111/j.2008.0030-1299.16561.x",
+      "latitude": 61.163523,
+      "longitude": 7.175563,
+      "year": "2004",
+      "metric": "SPFL",
+      "candidate_species": [
+        "Hypericum maculatum"
+      ],
+      "reference_species": [
+        "Clinopodium vulgare",
+        "Lotus corniculatus",
+        "Pimpinella saxifraga",
+        "Prunella vulgaris"
+      ],
+      "finite_log_species": [
+        1,
+        4
+      ],
+      "row_endpoints": 5,
+      "candidate_minus_reference_lnRR": 0.5115429572345379
+    },
+    {
+      "study": "10.3732/ajb.0800369",
+      "latitude": 38.522413,
+      "longitude": -90.563587,
+      "year": "2008",
+      "metric": "FS",
+      "candidate_species": [
+        "Convolvulus arvensis"
+      ],
+      "reference_species": [
+        "Convolvulus sepium"
+      ],
+      "finite_log_species": [
+        1,
+        1
+      ],
+      "row_endpoints": 2,
+      "candidate_minus_reference_lnRR": -0.30271994981632144
+    },
+    {
+      "study": "Thompson_&_Knight submitted",
+      "latitude": 38.524718,
+      "longitude": -90.562494,
+      "year": "2014",
+      "metric": "SO",
+      "candidate_species": [
+        "Carduus nutans"
+      ],
+      "reference_species": [
+        "Perilla frutescens"
+      ],
+      "finite_log_species": [
+        1,
+        1
+      ],
+      "row_endpoints": 2,
+      "candidate_minus_reference_lnRR": 2.415510327689363
+    }
+  ],
+  "hegland_2004_published_flower_application_only": [
+    {
+      "study": "10.1111/j.2008.0030-1299.16561.x",
+      "latitude": 61.163523,
+      "longitude": 7.175563,
+      "year": "2004",
+      "metric": "SPFL",
+      "candidate_species": [
+        "Hypericum maculatum"
+      ],
+      "reference_species": [
+        "Clinopodium vulgare",
+        "Lotus corniculatus",
+        "Prunella vulgaris"
+      ],
+      "finite_log_species": [
+        1,
+        3
+      ],
+      "row_endpoints": 4,
+      "candidate_minus_reference_lnRR": 0.6841124542347017,
+      "species_lnRR": {
+        "Clinopodium vulgare": 0.05406722127027579,
+        "Hypericum maculatum": 0.07619578378100939,
+        "Lotus corniculatus": -2.03688192726104,
+        "Prunella vulgaris": 0.15906469462968728
+      },
+      "leave_one_reference_out": {
+        "Clinopodium vulgare": 1.0151044000966858,
+        "Lotus corniculatus": -0.030370174168972155,
+        "Prunella vulgaris": 1.0676031367763916
+      }
+    }
+  ],
+  "hegland_2004_matched_treated_and_collected_unit": [
+    {
+      "study": "10.1111/j.2008.0030-1299.16561.x",
+      "latitude": 61.163523,
+      "longitude": 7.175563,
+      "year": "2004",
+      "metric": "SPFL",
+      "candidate_species": [
+        "Hypericum maculatum"
+      ],
+      "reference_species": [
+        "Clinopodium vulgare"
+      ],
+      "finite_log_species": [
+        1,
+        1
+      ],
+      "row_endpoints": 2,
+      "candidate_minus_reference_lnRR": 0.022128562510733592
+    }
+  ],
+  "source_evidence": {
+    "10.1111/j.2008.0030-1299.16561.x": "2004 at Rudsviki; 2003 comparisons separately. Original definition includes viable seeds or fruits per flower or inflorescence, and Pimpinella treatment used whole umbels. Source: published Table 1 (flower vs inflorescence) and Table 2; 10.1111/j.0030-1299.2008.16561.x.",
+    "10.1111/1365-2745.12374": "Both focal Asteraceae supplemented in 2006 at Ryghsetra; deposited 2006-2008 also includes other measurements. Source: article 10.1111/1365-2745.12374.",
+    "10.3732/ajb.0800369": "Tyson Research Center. In 2008 the candidate C. arvensis and reference C. sepium are a congeneric species pair in the original design. Barbarea in the same facility and year supplies a separate secondary fruit-set measure, outside that pair. Control C. sepium had only three sample units.",
+    "10.1093/aob/mcr032": "Different species-specific populations in Belgian coastal dunes in 2009; same deposited coordinates lack plot-level verification.",
+    "10.1034/j.1600-0706.2000.890217.x": "Dactylorhiza from the Katajaneva mire and Platanthera from mixed forest (Mattila 2000 thesis). Exclude from comparisons at the same site despite equal deposited coordinates.",
+    "Thompson_&_Knight submitted": "Same Tyson facility as Harmon-Threatt and coauthor Knight. Online Resource 1 and species accounts in 10.1007/s00442-018-4096-4 distinguish Carduus seeds per ovule, Perilla fruits per flower and Torilis viable mericarps per mericarp. The shared SO labels are withheld in the source-reviewed set."
+  },
+  "documented_field_facility_known_year_broad_output": [
+    {
+      "study": "10.1111/1365-2745.12374",
+      "latitude": 59.73416667,
+      "longitude": 10.03388889,
+      "year": "2006",
+      "metric": "SO",
+      "candidate_species": [
+        "Leucanthemum vulgare"
+      ],
+      "reference_species": [
+        "Centaurea jacea"
+      ],
+      "finite_log_species": [
+        1,
+        1
+      ],
+      "row_endpoints": 2,
+      "candidate_minus_reference_lnRR": -0.008646365673814882,
+      "species_lnRR": {
+        "Centaurea jacea": -0.12715517548524674,
+        "Leucanthemum vulgare": -0.13580154115906162
+      },
+      "candidate_minus_reference_absolute_proportion_change_including_zeros": 1.1102230246251565e-16
+    },
+    {
+      "study": "10.1111/j.2008.0030-1299.16561.x",
+      "latitude": 61.163523,
+      "longitude": 7.175563,
+      "year": "2004",
+      "metric": "SPFL",
+      "candidate_species": [
+        "Hypericum maculatum"
+      ],
+      "reference_species": [
+        "Clinopodium vulgare",
+        "Lotus corniculatus",
+        "Pimpinella saxifraga",
+        "Prunella vulgaris"
+      ],
+      "finite_log_species": [
+        1,
+        4
+      ],
+      "row_endpoints": 5,
+      "candidate_minus_reference_lnRR": 0.5115429572345379,
+      "species_lnRR": {
+        "Clinopodium vulgare": 0.05406722127027579,
+        "Hypericum maculatum": 0.07619578378100939,
+        "Lotus corniculatus": -2.03688192726104,
+        "Pimpinella saxifraga": 0.08236131754696299,
+        "Prunella vulgaris": 0.15906469462968728
+      },
+      "leave_one_reference_out": {
+        "Clinopodium vulgare": 0.6746810888091392,
+        "Lotus corniculatus": -0.022301960701299306,
+        "Pimpinella saxifraga": 0.6841124542347017,
+        "Prunella vulgaris": 0.7096802465956098
+      }
+    },
+    {
+      "study": "10.3732/ajb.0800369",
+      "latitude": 38.522413,
+      "longitude": -90.563587,
+      "year": "2008",
+      "metric": "FS",
+      "candidate_species": [
+        "Barbarea vulgaris",
+        "Convolvulus arvensis"
+      ],
+      "reference_species": [
+        "Convolvulus sepium"
+      ],
+      "finite_log_species": [
+        2,
+        1
+      ],
+      "row_endpoints": 3,
+      "candidate_minus_reference_lnRR": -0.6021382003606734,
+      "species_lnRR": {
+        "Barbarea vulgaris": -0.19337139298053965,
+        "Convolvulus arvensis": 0.4054651081081644,
+        "Convolvulus sepium": 0.7081850579244858
+      },
+      "candidate_minus_reference_absolute_proportion_change_including_zeros": -0.29500000000000004
+    }
+  ],
+  "documented_field_facility_known_year_unambiguous_FS_or_SO": [
+    {
+      "study": "10.1111/1365-2745.12374",
+      "latitude": 59.73416667,
+      "longitude": 10.03388889,
+      "year": "2006",
+      "metric": "SO",
+      "candidate_species": [
+        "Leucanthemum vulgare"
+      ],
+      "reference_species": [
+        "Centaurea jacea"
+      ],
+      "finite_log_species": [
+        1,
+        1
+      ],
+      "row_endpoints": 2,
+      "candidate_minus_reference_lnRR": -0.008646365673814882
+    },
+    {
+      "study": "10.3732/ajb.0800369",
+      "latitude": 38.522413,
+      "longitude": -90.563587,
+      "year": "2008",
+      "metric": "FS",
+      "candidate_species": [
+        "Barbarea vulgaris",
+        "Convolvulus arvensis"
+      ],
+      "reference_species": [
+        "Convolvulus sepium"
+      ],
+      "finite_log_species": [
+        2,
+        1
+      ],
+      "row_endpoints": 3,
+      "candidate_minus_reference_lnRR": -0.6021382003606734
+    }
+  ],
+  "documented_field_facility_known_year_unambiguous_primary_FS_or_SO": [
+    {
+      "study": "10.1111/1365-2745.12374",
+      "latitude": 59.73416667,
+      "longitude": 10.03388889,
+      "year": "2006",
+      "metric": "SO",
+      "candidate_species": [
+        "Leucanthemum vulgare"
+      ],
+      "reference_species": [
+        "Centaurea jacea"
+      ],
+      "finite_log_species": [
+        1,
+        1
+      ],
+      "row_endpoints": 2,
+      "candidate_minus_reference_lnRR": -0.008646365673814882
+    },
+    {
+      "study": "10.3732/ajb.0800369",
+      "latitude": 38.522413,
+      "longitude": -90.563587,
+      "year": "2008",
+      "metric": "FS",
+      "candidate_species": [
+        "Convolvulus arvensis"
+      ],
+      "reference_species": [
+        "Convolvulus sepium"
+      ],
+      "finite_log_species": [
+        1,
+        1
+      ],
+      "row_endpoints": 2,
+      "candidate_minus_reference_lnRR": -0.30271994981632144
+    }
+  ],
+  "shared_study_coordinate_endpoint_single_year_source_review": [
+    {
+      "study": "10.1093/aob/mcr032",
+      "latitude": 51.102309,
+      "longitude": 2.606552,
+      "year": "2009",
+      "metric": "SO",
+      "candidate_species": [
+        "Centaurium pulchellum"
+      ],
+      "reference_species": [
+        "Centaurium erythraea"
+      ],
+      "finite_log_species": [
+        1,
+        1
+      ],
+      "row_endpoints": 4,
+      "candidate_minus_reference_lnRR": -0.07248067579314424,
+      "species_lnRR": {
+        "Centaurium erythraea": 0.1552205670148139,
+        "Centaurium pulchellum": 0.08273989122166966
+      },
+      "candidate_minus_reference_absolute_proportion_change_including_zeros": -0.05800000000000005
+    },
+    {
+      "study": "10.1111/1365-2745.12374",
+      "latitude": 59.73416667,
+      "longitude": 10.03388889,
+      "year": "2006",
+      "metric": "SO",
+      "candidate_species": [
+        "Leucanthemum vulgare"
+      ],
+      "reference_species": [
+        "Centaurea jacea"
+      ],
+      "finite_log_species": [
+        1,
+        1
+      ],
+      "row_endpoints": 2,
+      "candidate_minus_reference_lnRR": -0.008646365673814882,
+      "species_lnRR": {
+        "Centaurea jacea": -0.12715517548524674,
+        "Leucanthemum vulgare": -0.13580154115906162
+      },
+      "candidate_minus_reference_absolute_proportion_change_including_zeros": 1.1102230246251565e-16
+    },
+    {
+      "study": "10.1111/j.2008.0030-1299.16561.x",
+      "latitude": 61.163523,
+      "longitude": 7.175563,
+      "year": "2004",
+      "metric": "SPFL",
+      "candidate_species": [
+        "Hypericum maculatum"
+      ],
+      "reference_species": [
+        "Clinopodium vulgare",
+        "Lotus corniculatus",
+        "Pimpinella saxifraga",
+        "Prunella vulgaris"
+      ],
+      "finite_log_species": [
+        1,
+        4
+      ],
+      "row_endpoints": 5,
+      "candidate_minus_reference_lnRR": 0.5115429572345379,
+      "species_lnRR": {
+        "Clinopodium vulgare": 0.05406722127027579,
+        "Hypericum maculatum": 0.07619578378100939,
+        "Lotus corniculatus": -2.03688192726104,
+        "Pimpinella saxifraga": 0.08236131754696299,
+        "Prunella vulgaris": 0.15906469462968728
+      },
+      "leave_one_reference_out": {
+        "Clinopodium vulgare": 0.6746810888091392,
+        "Lotus corniculatus": -0.022301960701299306,
+        "Pimpinella saxifraga": 0.6841124542347017,
+        "Prunella vulgaris": 0.7096802465956098
+      }
+    },
+    {
+      "study": "10.3732/ajb.0800369",
+      "latitude": 38.522413,
+      "longitude": -90.563587,
+      "year": "2008",
+      "metric": "FS",
+      "candidate_species": [
+        "Barbarea vulgaris",
+        "Convolvulus arvensis"
+      ],
+      "reference_species": [
+        "Convolvulus sepium"
+      ],
+      "finite_log_species": [
+        2,
+        1
+      ],
+      "row_endpoints": 3,
+      "candidate_minus_reference_lnRR": -0.6021382003606734,
+      "species_lnRR": {
+        "Barbarea vulgaris": -0.19337139298053965,
+        "Convolvulus arvensis": 0.4054651081081644,
+        "Convolvulus sepium": 0.7081850579244858
+      },
+      "candidate_minus_reference_absolute_proportion_change_including_zeros": -0.29500000000000004
+    }
+  ],
+  "shared_study_coordinate_endpoint_primary_single_year_source_review": [
+    {
+      "study": "10.1093/aob/mcr032",
+      "latitude": 51.102309,
+      "longitude": 2.606552,
+      "year": "2009",
+      "metric": "SO",
+      "candidate_species": [
+        "Centaurium pulchellum"
+      ],
+      "reference_species": [
+        "Centaurium erythraea"
+      ],
+      "finite_log_species": [
+        1,
+        1
+      ],
+      "row_endpoints": 4,
+      "candidate_minus_reference_lnRR": -0.07248067579314424
+    },
+    {
+      "study": "10.1111/1365-2745.12374",
+      "latitude": 59.73416667,
+      "longitude": 10.03388889,
+      "year": "2006",
+      "metric": "SO",
+      "candidate_species": [
+        "Leucanthemum vulgare"
+      ],
+      "reference_species": [
+        "Centaurea jacea"
+      ],
+      "finite_log_species": [
+        1,
+        1
+      ],
+      "row_endpoints": 2,
+      "candidate_minus_reference_lnRR": -0.008646365673814882
+    },
+    {
+      "study": "10.1111/j.2008.0030-1299.16561.x",
+      "latitude": 61.163523,
+      "longitude": 7.175563,
+      "year": "2004",
+      "metric": "SPFL",
+      "candidate_species": [
+        "Hypericum maculatum"
+      ],
+      "reference_species": [
+        "Clinopodium vulgare",
+        "Lotus corniculatus",
+        "Pimpinella saxifraga",
+        "Prunella vulgaris"
+      ],
+      "finite_log_species": [
+        1,
+        4
+      ],
+      "row_endpoints": 5,
+      "candidate_minus_reference_lnRR": 0.5115429572345379
+    },
+    {
+      "study": "10.3732/ajb.0800369",
+      "latitude": 38.522413,
+      "longitude": -90.563587,
+      "year": "2008",
+      "metric": "FS",
+      "candidate_species": [
+        "Convolvulus arvensis"
+      ],
+      "reference_species": [
+        "Convolvulus sepium"
+      ],
+      "finite_log_species": [
+        1,
+        1
+      ],
+      "row_endpoints": 2,
+      "candidate_minus_reference_lnRR": -0.30271994981632144
+    }
+  ],
+  "shared_study_coordinate_endpoint_exact_species_names_single_year_source_review": [
+    {
+      "study": "10.1093/aob/mcr032",
+      "latitude": 51.102309,
+      "longitude": 2.606552,
+      "year": "2009",
+      "metric": "SO",
+      "candidate_species": [
+        "Centaurium pulchellum"
+      ],
+      "reference_species": [
+        "Centaurium erythraea"
+      ],
+      "finite_log_species": [
+        1,
+        1
+      ],
+      "row_endpoints": 4,
+      "candidate_minus_reference_lnRR": -0.07248067579314424
+    },
+    {
+      "study": "10.1111/1365-2745.12374",
+      "latitude": 59.73416667,
+      "longitude": 10.03388889,
+      "year": "2006",
+      "metric": "SO",
+      "candidate_species": [
+        "Leucanthemum vulgare"
+      ],
+      "reference_species": [
+        "Centaurea jacea"
+      ],
+      "finite_log_species": [
+        1,
+        1
+      ],
+      "row_endpoints": 2,
+      "candidate_minus_reference_lnRR": -0.008646365673814882
+    },
+    {
+      "study": "10.1111/j.2008.0030-1299.16561.x",
+      "latitude": 61.163523,
+      "longitude": 7.175563,
+      "year": "2004",
+      "metric": "SPFL",
+      "candidate_species": [
+        "Hypericum maculatum"
+      ],
+      "reference_species": [
+        "Clinopodium vulgare",
+        "Lotus corniculatus",
+        "Pimpinella saxifraga",
+        "Prunella vulgaris"
+      ],
+      "finite_log_species": [
+        1,
+        4
+      ],
+      "row_endpoints": 5,
+      "candidate_minus_reference_lnRR": 0.5115429572345379
+    }
+  ],
+  "zero_rows_excluded_from_log": [
+    {
+      "record": 866,
+      "name": "Epipactis helleborine",
+      "metric": "FS",
+      "natural": 0.0,
+      "supplemented": 1.0
+    },
+    {
+      "record": 1546,
+      "name": "Lonicera japonica",
+      "metric": "FS",
+      "natural": 0.0,
+      "supplemented": 0.17
+    },
+    {
+      "record": 2734,
+      "name": "Convolvulus lineatus",
+      "metric": "FS",
+      "natural": 0.0884,
+      "supplemented": 0.0
+    },
+    {
+      "record": 2735,
+      "name": "Convolvulus lineatus",
+      "metric": "FS",
+      "natural": 0.0,
+      "supplemented": 0.1892
+    },
+    {
+      "record": 2736,
+      "name": "Convolvulus lineatus",
+      "metric": "FS",
+      "natural": 0.0,
+      "supplemented": 0.8846
+    },
+    {
+      "record": 2740,
+      "name": "Convolvulus lineatus",
+      "metric": "FS",
+      "natural": 0.0,
+      "supplemented": 0.0281
+    }
+  ],
+  "shared_endpoint_source_rows": [
+    {
+      "csv_record_1_based": 712,
+      "macro_id": "33WLL",
+      "species": "Dactylorhiza incarnata",
+      "candidate": false,
+      "eiv": 8.3,
+      "author_species": "Dactylorhiza incarnata",
+      "accepted_species": "Dactylorhiza incarnata",
+      "direct_name": true,
+      "study": "10.1034/j.1600-0706.2000.890217.x",
+      "latitude": 61.195055,
+      "longitude": 22.414455,
+      "year": "NA",
+      "population": "1",
+      "level": "whole_plant",
+      "subgroup": ">15_no_fertilizer",
+      "metric": "FS",
+      "primary": true,
+      "natural": 0.766,
+      "supplemented": 0.909,
+      "n_natural": "15",
+      "n_supplemented": "15",
+      "log_ratio": 0.17116292443688752,
+      "difference": 0.14300000000000002
+    },
+    {
+      "csv_record_1_based": 713,
+      "macro_id": "33WLL",
+      "species": "Dactylorhiza incarnata",
+      "candidate": false,
+      "eiv": 8.3,
+      "author_species": "Dactylorhiza incarnata",
+      "accepted_species": "Dactylorhiza incarnata",
+      "direct_name": true,
+      "study": "10.1034/j.1600-0706.2000.890217.x",
+      "latitude": 61.195055,
+      "longitude": 22.414455,
+      "year": "NA",
+      "population": "1",
+      "level": "whole_plant",
+      "subgroup": ">_15_fertilizer",
+      "metric": "FS",
+      "primary": true,
+      "natural": 0.759,
+      "supplemented": 0.912,
+      "n_natural": "15",
+      "n_supplemented": "15",
+      "log_ratio": 0.18363821267870142,
+      "difference": 0.15300000000000002
+    },
+    {
+      "csv_record_1_based": 714,
+      "macro_id": "33WLL",
+      "species": "Dactylorhiza incarnata",
+      "candidate": false,
+      "eiv": 8.3,
+      "author_species": "Dactylorhiza incarnata",
+      "accepted_species": "Dactylorhiza incarnata",
+      "direct_name": true,
+      "study": "10.1034/j.1600-0706.2000.890217.x",
+      "latitude": 61.195055,
+      "longitude": 22.414455,
+      "year": "NA",
+      "population": "1",
+      "level": "whole_plant",
+      "subgroup": "<15_no_fertilizer",
+      "metric": "FS",
+      "primary": true,
+      "natural": 0.596,
+      "supplemented": 0.883,
+      "n_natural": "15",
+      "n_supplemented": "15",
+      "log_ratio": 0.3930845335386104,
+      "difference": 0.28700000000000003
+    },
+    {
+      "csv_record_1_based": 715,
+      "macro_id": "33WLL",
+      "species": "Dactylorhiza incarnata",
+      "candidate": false,
+      "eiv": 8.3,
+      "author_species": "Dactylorhiza incarnata",
+      "accepted_species": "Dactylorhiza incarnata",
+      "direct_name": true,
+      "study": "10.1034/j.1600-0706.2000.890217.x",
+      "latitude": 61.195055,
+      "longitude": 22.414455,
+      "year": "NA",
+      "population": "1",
+      "level": "whole_plant",
+      "subgroup": "<_15_fertilizer",
+      "metric": "FS",
+      "primary": true,
+      "natural": 0.577,
+      "supplemented": 0.867,
+      "n_natural": "15",
+      "n_supplemented": "15",
+      "log_ratio": 0.4071967102724424,
+      "difference": 0.29000000000000004
+    },
+    {
+      "csv_record_1_based": 716,
+      "macro_id": "4JMVK",
+      "species": "Platanthera bifolia",
+      "candidate": true,
+      "eiv": null,
+      "author_species": "Platanthera bifolia",
+      "accepted_species": "Platanthera bifolia",
+      "direct_name": true,
+      "study": "10.1034/j.1600-0706.2000.890217.x",
+      "latitude": 61.195055,
+      "longitude": 22.414455,
+      "year": "NA",
+      "population": "1",
+      "level": "whole_plant",
+      "subgroup": ">15_no_fertilizer",
+      "metric": "FS",
+      "primary": true,
+      "natural": 0.712,
+      "supplemented": 0.949,
+      "n_natural": "15",
+      "n_supplemented": "15",
+      "log_ratio": 0.2873308871979521,
+      "difference": 0.237
+    },
+    {
+      "csv_record_1_based": 717,
+      "macro_id": "4JMVK",
+      "species": "Platanthera bifolia",
+      "candidate": true,
+      "eiv": null,
+      "author_species": "Platanthera bifolia",
+      "accepted_species": "Platanthera bifolia",
+      "direct_name": true,
+      "study": "10.1034/j.1600-0706.2000.890217.x",
+      "latitude": 61.195055,
+      "longitude": 22.414455,
+      "year": "NA",
+      "population": "1",
+      "level": "whole_plant",
+      "subgroup": ">_15_fertilizer",
+      "metric": "FS",
+      "primary": true,
+      "natural": 0.713,
+      "supplemented": 0.803,
+      "n_natural": "15",
+      "n_supplemented": "15",
+      "log_ratio": 0.11887329353246578,
+      "difference": 0.09000000000000008
+    },
+    {
+      "csv_record_1_based": 718,
+      "macro_id": "4JMVK",
+      "species": "Platanthera bifolia",
+      "candidate": true,
+      "eiv": null,
+      "author_species": "Platanthera bifolia",
+      "accepted_species": "Platanthera bifolia",
+      "direct_name": true,
+      "study": "10.1034/j.1600-0706.2000.890217.x",
+      "latitude": 61.195055,
+      "longitude": 22.414455,
+      "year": "NA",
+      "population": "1",
+      "level": "whole_plant",
+      "subgroup": "<15_no_fertilizer",
+      "metric": "FS",
+      "primary": true,
+      "natural": 0.621,
+      "supplemented": 0.653,
+      "n_natural": "15",
+      "n_supplemented": "15",
+      "log_ratio": 0.0502460473429523,
+      "difference": 0.03200000000000003
+    },
+    {
+      "csv_record_1_based": 719,
+      "macro_id": "4JMVK",
+      "species": "Platanthera bifolia",
+      "candidate": true,
+      "eiv": null,
+      "author_species": "Platanthera bifolia",
+      "accepted_species": "Platanthera bifolia",
+      "direct_name": true,
+      "study": "10.1034/j.1600-0706.2000.890217.x",
+      "latitude": 61.195055,
+      "longitude": 22.414455,
+      "year": "NA",
+      "population": "1",
+      "level": "whole_plant",
+      "subgroup": "<_15_fertilizer",
+      "metric": "FS",
+      "primary": true,
+      "natural": 0.766,
+      "supplemented": 0.752,
+      "n_natural": "15",
+      "n_supplemented": "15",
+      "log_ratio": -0.018445845790751456,
+      "difference": -0.014000000000000012
+    },
+    {
+      "csv_record_1_based": 1407,
+      "macro_id": "RHGC",
+      "species": "Carum carvi",
+      "candidate": false,
+      "eiv": null,
+      "author_species": "Carum carvi",
+      "accepted_species": "Carum carvi",
+      "direct_name": true,
+      "study": "10.1111/j.2008.0030-1299.16561.x",
+      "latitude": 61.163523,
+      "longitude": 7.175563,
+      "year": "2003",
+      "population": "1",
+      "level": "flower",
+      "subgroup": "NA",
+      "metric": "SPFL",
+      "primary": true,
+      "natural": 105.4,
+      "supplemented": 106.6,
+      "n_natural": "17",
+      "n_supplemented": "17",
+      "log_ratio": 0.011320875624482075,
+      "difference": 1.1999999999999886
+    },
+    {
+      "csv_record_1_based": 1408,
+      "macro_id": "S6S6",
+      "species": "Centaurea jacea",
+      "candidate": false,
+      "eiv": 5.3,
+      "author_species": "Centaurea jacea",
+      "accepted_species": "Centaurea jacea",
+      "direct_name": true,
+      "study": "10.1111/j.2008.0030-1299.16561.x",
+      "latitude": 61.163523,
+      "longitude": 7.175563,
+      "year": "2003",
+      "population": "1",
+      "level": "flower",
+      "subgroup": "NA",
+      "metric": "SPFL",
+      "primary": true,
+      "natural": 16.0,
+      "supplemented": 22.6,
+      "n_natural": "19",
+      "n_supplemented": "19",
+      "log_ratio": 0.345361184038459,
+      "difference": 6.600000000000001
+    },
+    {
+      "csv_record_1_based": 1409,
+      "macro_id": "W6WV",
+      "species": "Clinopodium vulgare",
+      "candidate": false,
+      "eiv": 4.3,
+      "author_species": "Clinopodium vulgare",
+      "accepted_species": "Clinopodium vulgare",
+      "direct_name": true,
+      "study": "10.1111/j.2008.0030-1299.16561.x",
+      "latitude": 61.163523,
+      "longitude": 7.175563,
+      "year": "2004",
+      "population": "1",
+      "level": "flower",
+      "subgroup": "NA",
+      "metric": "SPFL",
+      "primary": true,
+      "natural": 3.6,
+      "supplemented": 3.8,
+      "n_natural": "15",
+      "n_supplemented": "15",
+      "log_ratio": 0.05406722127027579,
+      "difference": 0.19999999999999973
+    },
+    {
+      "csv_record_1_based": 1410,
+      "macro_id": "3FYD8",
+      "species": "Geum rivale",
+      "candidate": false,
+      "eiv": 7.5,
+      "author_species": "Geum rivale",
+      "accepted_species": "Geum rivale",
+      "direct_name": true,
+      "study": "10.1111/j.2008.0030-1299.16561.x",
+      "latitude": 61.163523,
+      "longitude": 7.175563,
+      "year": "2003",
+      "population": "1",
+      "level": "flower",
+      "subgroup": "NA",
+      "metric": "SPFL",
+      "primary": true,
+      "natural": 71.2,
+      "supplemented": 79.2,
+      "n_natural": "20",
+      "n_supplemented": "20",
+      "log_ratio": 0.10648348040245013,
+      "difference": 8.0
+    },
+    {
+      "csv_record_1_based": 1411,
+      "macro_id": "3NPTQ",
+      "species": "Hypericum maculatum",
+      "candidate": true,
+      "eiv": null,
+      "author_species": "Hypericum maculatum",
+      "accepted_species": "Hypericum maculatum",
+      "direct_name": true,
+      "study": "10.1111/j.2008.0030-1299.16561.x",
+      "latitude": 61.163523,
+      "longitude": 7.175563,
+      "year": "2004",
+      "population": "1",
+      "level": "flower",
+      "subgroup": "NA",
+      "metric": "SPFL",
+      "primary": true,
+      "natural": 290.5,
+      "supplemented": 313.5,
+      "n_natural": "20",
+      "n_supplemented": "20",
+      "log_ratio": 0.07619578378100939,
+      "difference": 23.0
+    },
+    {
+      "csv_record_1_based": 1412,
+      "macro_id": "3W7ZK",
+      "species": "Lotus corniculatus",
+      "candidate": false,
+      "eiv": null,
+      "author_species": "Lotus corniculatus",
+      "accepted_species": "Lotus corniculatus",
+      "direct_name": true,
+      "study": "10.1111/j.2008.0030-1299.16561.x",
+      "latitude": 61.163523,
+      "longitude": 7.175563,
+      "year": "2004",
+      "population": "1",
+      "level": "flower",
+      "subgroup": "NA",
+      "metric": "SPFL",
+      "primary": true,
+      "natural": 2.3,
+      "supplemented": 0.3,
+      "n_natural": "16",
+      "n_supplemented": "16",
+      "log_ratio": -2.03688192726104,
+      "difference": -1.9999999999999998
+    },
+    {
+      "csv_record_1_based": 1413,
+      "macro_id": "4HX85",
+      "species": "Pimpinella saxifraga",
+      "candidate": false,
+      "eiv": 3.7,
+      "author_species": "Pimpinella saxifraga",
+      "accepted_species": "Pimpinella saxifraga",
+      "direct_name": true,
+      "study": "10.1111/j.2008.0030-1299.16561.x",
+      "latitude": 61.163523,
+      "longitude": 7.175563,
+      "year": "2004",
+      "population": "1",
+      "level": "flower",
+      "subgroup": "NA",
+      "metric": "SPFL",
+      "primary": true,
+      "natural": 192.2,
+      "supplemented": 208.7,
+      "n_natural": "19",
+      "n_supplemented": "19",
+      "log_ratio": 0.08236131754696299,
+      "difference": 16.5
+    },
+    {
+      "csv_record_1_based": 1414,
+      "macro_id": "6VVPW",
+      "species": "Potentilla erecta",
+      "candidate": false,
+      "eiv": null,
+      "author_species": "Potentilla erecta",
+      "accepted_species": "Potentilla erecta",
+      "direct_name": true,
+      "study": "10.1111/j.2008.0030-1299.16561.x",
+      "latitude": 61.163523,
+      "longitude": 7.175563,
+      "year": "2003",
+      "population": "1",
+      "level": "flower",
+      "subgroup": "NA",
+      "metric": "SPFL",
+      "primary": true,
+      "natural": 5.4,
+      "supplemented": 5.9,
+      "n_natural": "19",
+      "n_supplemented": "19",
+      "log_ratio": 0.08855339734144503,
+      "difference": 0.5
+    },
+    {
+      "csv_record_1_based": 1415,
+      "macro_id": "4N8DF",
+      "species": "Prunella vulgaris",
+      "candidate": false,
+      "eiv": 5.6,
+      "author_species": "Prunella vulgaris",
+      "accepted_species": "Prunella vulgaris",
+      "direct_name": true,
+      "study": "10.1111/j.2008.0030-1299.16561.x",
+      "latitude": 61.163523,
+      "longitude": 7.175563,
+      "year": "2004",
+      "population": "1",
+      "level": "flower",
+      "subgroup": "NA",
+      "metric": "SPFL",
+      "primary": true,
+      "natural": 2.9,
+      "supplemented": 3.4,
+      "n_natural": "16",
+      "n_supplemented": "16",
+      "log_ratio": 0.15906469462968728,
+      "difference": 0.5
+    },
+    {
+      "csv_record_1_based": 1416,
+      "macro_id": "4RFJN",
+      "species": "Ranunculus acris",
+      "candidate": false,
+      "eiv": null,
+      "author_species": "Ranunculus acris",
+      "accepted_species": "Ranunculus acris",
+      "direct_name": true,
+      "study": "10.1111/j.2008.0030-1299.16561.x",
+      "latitude": 61.163523,
+      "longitude": 7.175563,
+      "year": "2003",
+      "population": "1",
+      "level": "flower",
+      "subgroup": "NA",
+      "metric": "SPFL",
+      "primary": true,
+      "natural": 15.9,
+      "supplemented": 14.9,
+      "n_natural": "20",
+      "n_supplemented": "20",
+      "log_ratio": -0.06495789627477237,
+      "difference": -1.0
+    },
+    {
+      "csv_record_1_based": 1417,
+      "macro_id": "58Q4Y",
+      "species": "Trifolium repens",
+      "candidate": false,
+      "eiv": null,
+      "author_species": "Trifolium repens",
+      "accepted_species": "Trifolium repens",
+      "direct_name": true,
+      "study": "10.1111/j.2008.0030-1299.16561.x",
+      "latitude": 61.163523,
+      "longitude": 7.175563,
+      "year": "2003",
+      "population": "1",
+      "level": "flower",
+      "subgroup": "NA",
+      "metric": "SPFL",
+      "primary": true,
+      "natural": 1.5,
+      "supplemented": 1.1,
+      "n_natural": "20",
+      "n_supplemented": "20",
+      "log_ratio": -0.31015492830383945,
+      "difference": -0.3999999999999999
+    },
+    {
+      "csv_record_1_based": 1538,
+      "macro_id": "KM6S",
+      "species": "Barbarea vulgaris",
+      "candidate": true,
+      "eiv": 6.1,
+      "author_species": "Barbarea vulgaris",
+      "accepted_species": "Barbarea vulgaris",
+      "direct_name": true,
+      "study": "10.3732/ajb.0800369",
+      "latitude": 38.522413,
+      "longitude": -90.563587,
+      "year": "2008",
+      "population": "1",
+      "level": "flower",
+      "subgroup": "NA",
+      "metric": "SPFL",
+      "primary": true,
+      "natural": 6.55,
+      "supplemented": 10.0,
+      "n_natural": "11",
+      "n_supplemented": "11",
+      "log_ratio": 0.4231200433468852,
+      "difference": 3.45
+    },
+    {
+      "csv_record_1_based": 1538,
+      "macro_id": "KM6S",
+      "species": "Barbarea vulgaris",
+      "candidate": true,
+      "eiv": 6.1,
+      "author_species": "Barbarea vulgaris",
+      "accepted_species": "Barbarea vulgaris",
+      "direct_name": true,
+      "study": "10.3732/ajb.0800369",
+      "latitude": 38.522413,
+      "longitude": -90.563587,
+      "year": "2008",
+      "population": "1",
+      "level": "flower",
+      "subgroup": "NA",
+      "metric": "FS",
+      "primary": false,
+      "natural": 0.91,
+      "supplemented": 0.75,
+      "n_natural": "11",
+      "n_supplemented": "12",
+      "log_ratio": -0.19337139298053965,
+      "difference": -0.16000000000000003
+    },
+    {
+      "csv_record_1_based": 1541,
+      "macro_id": "5ZXFY",
+      "species": "Convolvulus arvensis",
+      "candidate": true,
+      "eiv": 4.0,
+      "author_species": "Convolvulus arvensis",
+      "accepted_species": "Convolvulus arvensis",
+      "direct_name": true,
+      "study": "10.3732/ajb.0800369",
+      "latitude": 38.522413,
+      "longitude": -90.563587,
+      "year": "2008",
+      "population": "1",
+      "level": "flower",
+      "subgroup": "NA",
+      "metric": "FS",
+      "primary": true,
+      "natural": 0.5,
+      "supplemented": 0.75,
+      "n_natural": "4",
+      "n_supplemented": "4",
+      "log_ratio": 0.4054651081081644,
+      "difference": 0.25
+    },
+    {
+      "csv_record_1_based": 1542,
+      "macro_id": "5ZXB5",
+      "species": "Convolvulus sepium",
+      "candidate": false,
+      "eiv": 7.0,
+      "author_species": "Convolvulus sepium",
+      "accepted_species": "Calystegia sepium",
+      "direct_name": false,
+      "study": "10.3732/ajb.0800369",
+      "latitude": 38.522413,
+      "longitude": -90.563587,
+      "year": "2008",
+      "population": "1",
+      "level": "flower",
+      "subgroup": "NA",
+      "metric": "FS",
+      "primary": true,
+      "natural": 0.33,
+      "supplemented": 0.67,
+      "n_natural": "3",
+      "n_supplemented": "3",
+      "log_ratio": 0.7081850579244858,
+      "difference": 0.34
+    },
+    {
+      "csv_record_1_based": 1543,
+      "macro_id": "6D287",
+      "species": "Dianthus armeria",
+      "candidate": false,
+      "eiv": 4.2,
+      "author_species": "Dianthus armeria",
+      "accepted_species": "Dianthus armeria",
+      "direct_name": true,
+      "study": "10.3732/ajb.0800369",
+      "latitude": 38.522413,
+      "longitude": -90.563587,
+      "year": "2004",
+      "population": "1",
+      "level": "flower",
+      "subgroup": "NA",
+      "metric": "SPFL",
+      "primary": true,
+      "natural": 71.8,
+      "supplemented": 69.8,
+      "n_natural": "13",
+      "n_supplemented": "13",
+      "log_ratio": -0.028250466285851733,
+      "difference": -2.0
+    },
+    {
+      "csv_record_1_based": 1543,
+      "macro_id": "6D287",
+      "species": "Dianthus armeria",
+      "candidate": false,
+      "eiv": 4.2,
+      "author_species": "Dianthus armeria",
+      "accepted_species": "Dianthus armeria",
+      "direct_name": true,
+      "study": "10.3732/ajb.0800369",
+      "latitude": 38.522413,
+      "longitude": -90.563587,
+      "year": "2004",
+      "population": "1",
+      "level": "flower",
+      "subgroup": "NA",
+      "metric": "FS",
+      "primary": false,
+      "natural": 1.0,
+      "supplemented": 1.0,
+      "n_natural": "14",
+      "n_supplemented": "13",
+      "log_ratio": 0.0,
+      "difference": 0.0
+    },
+    {
+      "csv_record_1_based": 1546,
+      "macro_id": "6QN36",
+      "species": "Lonicera japonica",
+      "candidate": false,
+      "eiv": null,
+      "author_species": "Lonicera japonica",
+      "accepted_species": "Lonicera japonica",
+      "direct_name": true,
+      "study": "10.3732/ajb.0800369",
+      "latitude": 38.522413,
+      "longitude": -90.563587,
+      "year": "2007",
+      "population": "1",
+      "level": "flower",
+      "subgroup": "NA",
+      "metric": "FS",
+      "primary": true,
+      "natural": 0.0,
+      "supplemented": 0.17,
+      "n_natural": "8",
+      "n_supplemented": "24",
+      "log_ratio": null,
+      "difference": 0.17
+    },
+    {
+      "csv_record_1_based": 1548,
+      "macro_id": "4M5WP",
+      "species": "Potentilla recta",
+      "candidate": false,
+      "eiv": 3.4,
+      "author_species": "Potentilla recta",
+      "accepted_species": "Potentilla recta",
+      "direct_name": true,
+      "study": "10.3732/ajb.0800369",
+      "latitude": 38.522413,
+      "longitude": -90.563587,
+      "year": "2005",
+      "population": "1",
+      "level": "flower",
+      "subgroup": "NA",
+      "metric": "SPFL",
+      "primary": true,
+      "natural": 124.9,
+      "supplemented": 141.5,
+      "n_natural": "14",
+      "n_supplemented": "14",
+      "log_ratio": 0.12478629995176026,
+      "difference": 16.599999999999994
+    },
+    {
+      "csv_record_1_based": 1548,
+      "macro_id": "4M5WP",
+      "species": "Potentilla recta",
+      "candidate": false,
+      "eiv": 3.4,
+      "author_species": "Potentilla recta",
+      "accepted_species": "Potentilla recta",
+      "direct_name": true,
+      "study": "10.3732/ajb.0800369",
+      "latitude": 38.522413,
+      "longitude": -90.563587,
+      "year": "2005",
+      "population": "1",
+      "level": "flower",
+      "subgroup": "NA",
+      "metric": "FS",
+      "primary": false,
+      "natural": 1.0,
+      "supplemented": 1.0,
+      "n_natural": "15",
+      "n_supplemented": "14",
+      "log_ratio": 0.0,
+      "difference": 0.0
+    },
+    {
+      "csv_record_1_based": 1552,
+      "macro_id": "7FPGM",
+      "species": "Verbascum blattaria",
+      "candidate": false,
+      "eiv": 3.8,
+      "author_species": "Verbascum blattaria",
+      "accepted_species": "Verbascum blattaria",
+      "direct_name": true,
+      "study": "10.3732/ajb.0800369",
+      "latitude": 38.522413,
+      "longitude": -90.563587,
+      "year": "2005",
+      "population": "1",
+      "level": "flower",
+      "subgroup": "NA",
+      "metric": "SPFL",
+      "primary": true,
+      "natural": 148.5,
+      "supplemented": 152.3,
+      "n_natural": "13",
+      "n_supplemented": "13",
+      "log_ratio": 0.025267301658361833,
+      "difference": 3.8000000000000114
+    },
+    {
+      "csv_record_1_based": 1552,
+      "macro_id": "7FPGM",
+      "species": "Verbascum blattaria",
+      "candidate": false,
+      "eiv": 3.8,
+      "author_species": "Verbascum blattaria",
+      "accepted_species": "Verbascum blattaria",
+      "direct_name": true,
+      "study": "10.3732/ajb.0800369",
+      "latitude": 38.522413,
+      "longitude": -90.563587,
+      "year": "2005",
+      "population": "1",
+      "level": "flower",
+      "subgroup": "NA",
+      "metric": "FS",
+      "primary": false,
+      "natural": 0.69,
+      "supplemented": 1.0,
+      "n_natural": "13",
+      "n_supplemented": "13",
+      "log_ratio": 0.3710636813908321,
+      "difference": 0.31000000000000005
+    },
+    {
+      "csv_record_1_based": 1553,
+      "macro_id": "5BCZ6",
+      "species": "Vicia villosa",
+      "candidate": false,
+      "eiv": null,
+      "author_species": "Vicia villosa",
+      "accepted_species": "Vicia villosa",
+      "direct_name": true,
+      "study": "10.3732/ajb.0800369",
+      "latitude": 38.522413,
+      "longitude": -90.563587,
+      "year": "2005",
+      "population": "1",
+      "level": "flower",
+      "subgroup": "NA",
+      "metric": "SPFL",
+      "primary": true,
+      "natural": 1.3,
+      "supplemented": 3.1,
+      "n_natural": "10",
+      "n_supplemented": "10",
+      "log_ratio": 0.8690378470236095,
+      "difference": 1.8
+    },
+    {
+      "csv_record_1_based": 1553,
+      "macro_id": "5BCZ6",
+      "species": "Vicia villosa",
+      "candidate": false,
+      "eiv": null,
+      "author_species": "Vicia villosa",
+      "accepted_species": "Vicia villosa",
+      "direct_name": true,
+      "study": "10.3732/ajb.0800369",
+      "latitude": 38.522413,
+      "longitude": -90.563587,
+      "year": "2005",
+      "population": "1",
+      "level": "flower",
+      "subgroup": "NA",
+      "metric": "FS",
+      "primary": false,
+      "natural": 0.1,
+      "supplemented": 0.7,
+      "n_natural": "10",
+      "n_supplemented": "10",
+      "log_ratio": 1.9459101490553132,
+      "difference": 0.6
+    },
+    {
+      "csv_record_1_based": 1869,
+      "macro_id": "69GFC",
+      "species": "Centaurium erythraea",
+      "candidate": false,
+      "eiv": null,
+      "author_species": "Centaurium erythraea",
+      "accepted_species": "Centaurium erythraea",
+      "direct_name": true,
+      "study": "10.1093/aob/mcr032",
+      "latitude": 51.102309,
+      "longitude": 2.606552,
+      "year": "2009",
+      "population": "1",
+      "level": "flower",
+      "subgroup": "population_1",
+      "metric": "SO",
+      "primary": true,
+      "natural": 0.755,
+      "supplemented": 0.893,
+      "n_natural": "30",
+      "n_supplemented": "30",
+      "log_ratio": 0.16786883162747432,
+      "difference": 0.138
+    },
+    {
+      "csv_record_1_based": 1870,
+      "macro_id": "69GFC",
+      "species": "Centaurium erythraea",
+      "candidate": false,
+      "eiv": null,
+      "author_species": "Centaurium erythraea",
+      "accepted_species": "Centaurium erythraea",
+      "direct_name": true,
+      "study": "10.1093/aob/mcr032",
+      "latitude": 51.102309,
+      "longitude": 2.606552,
+      "year": "2009",
+      "population": "2",
+      "level": "flower",
+      "subgroup": "population_2",
+      "metric": "SO",
+      "primary": true,
+      "natural": 0.757,
+      "supplemented": 0.873,
+      "n_natural": "30",
+      "n_supplemented": "30",
+      "log_ratio": 0.14257230240215346,
+      "difference": 0.11599999999999999
+    },
+    {
+      "csv_record_1_based": 1873,
+      "macro_id": "S7WP",
+      "species": "Centaurium pulchellum",
+      "candidate": true,
+      "eiv": 6.7,
+      "author_species": "Centaurium pulchellum",
+      "accepted_species": "Centaurium pulchellum",
+      "direct_name": true,
+      "study": "10.1093/aob/mcr032",
+      "latitude": 51.102309,
+      "longitude": 2.606552,
+      "year": "2009",
+      "population": "1",
+      "level": "flower",
+      "subgroup": "population_1",
+      "metric": "SO",
+      "primary": true,
+      "natural": 0.811,
+      "supplemented": 0.876,
+      "n_natural": "30",
+      "n_supplemented": "30",
+      "log_ratio": 0.07709803682097853,
+      "difference": 0.06499999999999995
+    },
+    {
+      "csv_record_1_based": 1874,
+      "macro_id": "S7WP",
+      "species": "Centaurium pulchellum",
+      "candidate": true,
+      "eiv": 6.7,
+      "author_species": "Centaurium pulchellum",
+      "accepted_species": "Centaurium pulchellum",
+      "direct_name": true,
+      "study": "10.1093/aob/mcr032",
+      "latitude": 51.102309,
+      "longitude": 2.606552,
+      "year": "2009",
+      "population": "2",
+      "level": "flower",
+      "subgroup": "population_2",
+      "metric": "SO",
+      "primary": true,
+      "natural": 0.79,
+      "supplemented": 0.863,
+      "n_natural": "30",
+      "n_supplemented": "30",
+      "log_ratio": 0.08838174562236081,
+      "difference": 0.07299999999999995
+    },
+    {
+      "csv_record_1_based": 2309,
+      "macro_id": "S6S6",
+      "species": "Centaurea jacea",
+      "candidate": false,
+      "eiv": 5.3,
+      "author_species": "Centaurea jacea",
+      "accepted_species": "Centaurea jacea",
+      "direct_name": true,
+      "study": "10.1111/1365-2745.12374",
+      "latitude": 59.73416667,
+      "longitude": 10.03388889,
+      "year": "2006-2008",
+      "population": "1",
+      "level": "flower",
+      "subgroup": "NA",
+      "metric": "SO",
+      "primary": true,
+      "natural": 0.67,
+      "supplemented": 0.59,
+      "n_natural": "3",
+      "n_supplemented": "3",
+      "log_ratio": -0.12715517548524674,
+      "difference": -0.08000000000000007
+    },
+    {
+      "csv_record_1_based": 2310,
+      "macro_id": "723WW",
+      "species": "Leucanthemum vulgare",
+      "candidate": true,
+      "eiv": null,
+      "author_species": "Leucanthemum vulgare",
+      "accepted_species": "Leucanthemum vulgare",
+      "direct_name": true,
+      "study": "10.1111/1365-2745.12374",
+      "latitude": 59.73416667,
+      "longitude": 10.03388889,
+      "year": "2006-2008",
+      "population": "1",
+      "level": "flower",
+      "subgroup": "NA",
+      "metric": "SO",
+      "primary": true,
+      "natural": 0.63,
+      "supplemented": 0.55,
+      "n_natural": "3",
+      "n_supplemented": "3",
+      "log_ratio": -0.13580154115906162,
+      "difference": -0.07999999999999996
+    },
+    {
+      "csv_record_1_based": 2953,
+      "macro_id": "R6ZB",
+      "species": "Carduus nutans",
+      "candidate": true,
+      "eiv": null,
+      "author_species": "Carduus nutans",
+      "accepted_species": "Carduus nutans",
+      "direct_name": true,
+      "study": "Thompson_&_Knight submitted",
+      "latitude": 38.524718,
+      "longitude": -90.562494,
+      "year": "2014",
+      "population": "1",
+      "level": "inflorescense",
+      "subgroup": "NA",
+      "metric": "SO",
+      "primary": true,
+      "natural": 0.0713,
+      "supplemented": 0.755,
+      "n_natural": "8",
+      "n_supplemented": "10",
+      "log_ratio": 2.3598214218287743,
+      "difference": 0.6837
+    },
+    {
+      "csv_record_1_based": 2959,
+      "macro_id": "76TV9",
+      "species": "Perilla frutescens",
+      "candidate": false,
+      "eiv": null,
+      "author_species": "Perilla frutescens",
+      "accepted_species": "Perilla frutescens",
+      "direct_name": true,
+      "study": "Thompson_&_Knight submitted",
+      "latitude": 38.524718,
+      "longitude": -90.562494,
+      "year": "2014",
+      "population": "1",
+      "level": "flower",
+      "subgroup": "NA",
+      "metric": "SO",
+      "primary": true,
+      "natural": 0.96,
+      "supplemented": 0.908,
+      "n_natural": "20",
+      "n_supplemented": "25",
+      "log_ratio": -0.05568890586058854,
+      "difference": -0.051999999999999935
+    },
+    {
+      "csv_record_1_based": 2961,
+      "macro_id": "57FNY",
+      "species": "Torilis arvensis",
+      "candidate": false,
+      "eiv": 3.7,
+      "author_species": "Torilis arvensis",
+      "accepted_species": "Torilis arvensis",
+      "direct_name": true,
+      "study": "Thompson_&_Knight submitted",
+      "latitude": 38.524718,
+      "longitude": -90.562494,
+      "year": "2015",
+      "population": "1",
+      "level": "flower",
+      "subgroup": "NA",
+      "metric": "SO",
+      "primary": true,
+      "natural": 0.364,
+      "supplemented": 0.324,
+      "n_natural": "16",
+      "n_supplemented": "16",
+      "log_ratio": -0.11641035184441122,
+      "difference": -0.03999999999999998
+    }
+  ],
+  "scope": "Same deposited coordinates need original-paper locality verification. Each row is one comparable endpoint. Species carry equal weight. Sources, endpoints and shared authors need not be independent. No synthetic mean across endpoints, inverse-variance inference, ALAN manipulation or assumed year for undated records."
+}
