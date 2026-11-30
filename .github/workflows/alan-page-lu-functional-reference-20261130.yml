@@ -1,0 +1,27 @@
+name: ALAN empirical pollinator functional weight reference
+on:
+  push:
+    branches: [analysis/alan-evidence-map-robustness-20261129]
+    paths:
+      - 'database/alan_experiments/interaction_balance_20261130/page_lu_efficiency_reference.py'
+      - '.github/workflows/alan-page-lu-functional-reference-20261130.yml'
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Obtain original Page and Lu data and evaluate external functional reference
+        run: pip install pandas numpy scipy requests openpyxl && PYTHONPATH=. python database/alan_experiments/interaction_balance_20261130/page_lu_efficiency_reference.py results/page_lu_reference
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: alan-page-lu-reference
+          path: results/page_lu_reference
