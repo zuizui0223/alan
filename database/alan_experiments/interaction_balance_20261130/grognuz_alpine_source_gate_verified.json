@@ -1,0 +1,29 @@
+{
+  "run_id": 46438122306,
+  "job_id": 141915520198,
+  "grognuz": {
+    "dataset": "10.17632/drhzznh4ps.1",
+    "attempts": [
+      {
+        "url": "https://data.mendeley.com/public-api/datasets/drhzznh4ps/files?version=1",
+        "status": 200
+      },
+      {
+        "url": "https://api.mendeley.com/datasets/drhzznh4ps/files?version=1",
+        "status": 401
+      }
+    ],
+    "files": 0,
+    "downloaded": 0
+  },
+  "alpine": {
+    "doi": "10.1002/ece3.74368",
+    "pmcid": "PMC13645961",
+    "title": "Artificial Light at Night Alters Both of Nocturnal and Diurnal Pollination Networks in Alpine Meadows",
+    "existing_source": "lu_sources/extraction_audit.json",
+    "same_doi": true,
+    "existing_rows": 400,
+    "blocks": 5
+  },
+  "new_independent_programmes": 0
+}
