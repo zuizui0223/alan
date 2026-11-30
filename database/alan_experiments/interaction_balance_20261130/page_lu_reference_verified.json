@@ -1,0 +1,432 @@
+{
+  "run_id": 46441938172,
+  "job_id": 141929019636,
+  "results": {
+    "PAGE_LU_REFERENCE": {
+      "source_sha256": "e28ebe99e0dfb27b73fbe6638e568bf98fa95b92c920e1d3d981e8eaea27519a",
+      "raw_rows": 623,
+      "source_studies": 69,
+      "source_plants": 102,
+      "q_metric_rows": 485,
+      "q_metric_studies": 47,
+      "q_metric_plants": 79,
+      "group_counts": {
+        "bee": 407,
+        "fly": 108,
+        "bird": 32,
+        "butterfly": 29,
+        "beetle": 14,
+        "moth": 12,
+        "wasp": 12,
+        "ant": 5,
+        "butterfly/moth": 2,
+        "bug": 1,
+        "other": 1
+      },
+      "thresholds": {
+        "day": 1.2909836065573772,
+        "night": 5.911398131212693,
+        "source_plant_threshold_records": [
+          {
+            "original_label": "甘肃马先蒿",
+            "Latin_abbreviation_author_R": "P. kansuensis",
+            "paired_spatial_blocks": 4,
+            "moth_delta": -8,
+            "fly_delta": 12,
+            "necessary_fly_effectiveness_ratio": 0.6666666666666666
+          },
+          {
+            "original_label": "铃铃香青",
+            "Latin_abbreviation_author_R": "A. hancockii",
+            "paired_spatial_blocks": 5,
+            "moth_delta": -188,
+            "fly_delta": 8,
+            "necessary_fly_effectiveness_ratio": 23.5
+          },
+          {
+            "original_label": "火绒草",
+            "Latin_abbreviation_author_R": "L. leontopodioides",
+            "paired_spatial_blocks": 4,
+            "moth_delta": -39,
+            "fly_delta": 10,
+            "necessary_fly_effectiveness_ratio": 3.9
+          },
+          {
+            "original_label": "葛缕子",
+            "Latin_abbreviation_author_R": "C. carvi",
+            "paired_spatial_blocks": 4,
+            "moth_delta": -11,
+            "fly_delta": 4,
+            "necessary_fly_effectiveness_ratio": 2.75
+          },
+          {
+            "original_label": "金露梅",
+            "Latin_abbreviation_author_R": "D. fruticosa",
+            "paired_spatial_blocks": 3,
+            "moth_delta": -20,
+            "fly_delta": 5,
+            "necessary_fly_effectiveness_ratio": 4
+          },
+          {
+            "original_label": "刺儿菜",
+            "Latin_abbreviation_author_R": "C. setosum",
+            "paired_spatial_blocks": 2,
+            "moth_delta": -5,
+            "fly_delta": 2,
+            "necessary_fly_effectiveness_ratio": 2.5
+          },
+          {
+            "original_label": "路边青",
+            "Latin_abbreviation_author_R": "G. aleppicum",
+            "paired_spatial_blocks": 2,
+            "moth_delta": -1,
+            "fly_delta": 1,
+            "necessary_fly_effectiveness_ratio": 1
+          }
+        ]
+      },
+      "summary": {
+        "taxon_equal_q": {
+          "profile_cells": 43,
+          "studies": 17,
+          "plants": 40,
+          "exclusions": {
+            "unmapped_group_rows": 21
+          },
+          "comparators": {
+            "D_over_C": {
+              "cells": 5,
+              "finite": 5,
+              "studies": 2,
+              "plants": 5,
+              "zero_reference_q_cells": 0,
+              "zero_fly_q_cells": 1,
+              "quantiles": [
+                0,
+                0.6455696202531646,
+                2.5100401606425704,
+                2.7,
+                6.81748148148148
+              ],
+              "day_pass_n": 3,
+              "night_pass_n": 1,
+              "study_equal_day_fraction": 0.75,
+              "study_equal_night_fraction": 0.125
+            },
+            "D_over_H": {
+              "cells": 43,
+              "finite": 43,
+              "studies": 17,
+              "plants": 40,
+              "zero_reference_q_cells": 0,
+              "zero_fly_q_cells": 3,
+              "quantiles": [
+                0,
+                0.17520837303942544,
+                0.3555240793201133,
+                0.7788461538461537,
+                17.999999999999996
+              ],
+              "day_pass_n": 4,
+              "night_pass_n": 1,
+              "study_equal_day_fraction": 0.0853517877739331,
+              "study_equal_night_fraction": 0.058823529411764705
+            },
+            "D_over_L": {
+              "cells": 7,
+              "finite": 6,
+              "studies": 6,
+              "plants": 6,
+              "zero_reference_q_cells": 1,
+              "zero_fly_q_cells": 0,
+              "quantiles": [
+                0.17389558232931726,
+                0.3080037304027827,
+                0.7644444444444445,
+                1.2347222222222223,
+                6.153846153846153
+              ],
+              "day_pass_n": 2,
+              "night_pass_n": 1,
+              "study_equal_day_fraction": 0.3333333333333333,
+              "study_equal_night_fraction": 0.16666666666666666
+            },
+            "D_over_available_order_mean": {
+              "cells": 43,
+              "finite": 43,
+              "studies": 17,
+              "plants": 40,
+              "zero_reference_q_cells": 0,
+              "zero_fly_q_cells": 3,
+              "quantiles": [
+                0,
+                0.17169376264981506,
+                0.3555240793201133,
+                0.8128970414201183,
+                4.172575542707539
+              ],
+              "day_pass_n": 4,
+              "night_pass_n": 0,
+              "study_equal_day_fraction": 0.0853517877739331,
+              "study_equal_night_fraction": 0
+            }
+          }
+        },
+        "visit_weighted_q": {
+          "profile_cells": 42,
+          "studies": 16,
+          "plants": 39,
+          "exclusions": {
+            "unmapped_group_rows": 21,
+            "invalid_visit_cell": 4,
+            "duplicated_taxon_order_cell": 2
+          },
+          "comparators": {
+            "D_over_C": {
+              "cells": 5,
+              "finite": 5,
+              "studies": 2,
+              "plants": 5,
+              "zero_reference_q_cells": 0,
+              "zero_fly_q_cells": 1,
+              "quantiles": [
+                0,
+                0.6455696202531646,
+                3.084382284382284,
+                3.553714859437751,
+                6.868765819110646
+              ],
+              "day_pass_n": 3,
+              "night_pass_n": 1,
+              "study_equal_day_fraction": 0.75,
+              "study_equal_night_fraction": 0.125
+            },
+            "D_over_H": {
+              "cells": 42,
+              "finite": 42,
+              "studies": 16,
+              "plants": 39,
+              "zero_reference_q_cells": 0,
+              "zero_fly_q_cells": 3,
+              "quantiles": [
+                0,
+                0.1939323883751355,
+                0.42578615677974363,
+                0.7320243422326441,
+                2.8470588235294123
+              ],
+              "day_pass_n": 3,
+              "night_pass_n": 0,
+              "study_equal_day_fraction": 0.02818627450980392,
+              "study_equal_night_fraction": 0
+            },
+            "D_over_L": {
+              "cells": 6,
+              "finite": 5,
+              "studies": 5,
+              "plants": 5,
+              "zero_reference_q_cells": 1,
+              "zero_fly_q_cells": 0,
+              "quantiles": [
+                0.17389558232931726,
+                0.32640240987345703,
+                0.6084575600851841,
+                1.542191142191142,
+                3.0805218173639224
+              ],
+              "day_pass_n": 2,
+              "night_pass_n": 0,
+              "study_equal_day_fraction": 0.4,
+              "study_equal_night_fraction": 0
+            },
+            "D_over_available_nonfly_visit_weighted": {
+              "cells": 42,
+              "finite": 42,
+              "studies": 16,
+              "plants": 39,
+              "zero_reference_q_cells": 0,
+              "zero_fly_q_cells": 3,
+              "quantiles": [
+                0,
+                0.1939323883751355,
+                0.42578615677974363,
+                0.7320243422326441,
+                2.8470588235294123
+              ],
+              "day_pass_n": 3,
+              "night_pass_n": 0,
+              "study_equal_day_fraction": 0.02818627450980392,
+              "study_equal_night_fraction": 0
+            },
+            "D_over_available_order_mean": {
+              "cells": 42,
+              "finite": 42,
+              "studies": 16,
+              "plants": 39,
+              "zero_reference_q_cells": 0,
+              "zero_fly_q_cells": 3,
+              "quantiles": [
+                0,
+                0.1939323883751355,
+                0.4035721480245386,
+                0.767126222730738,
+                2.8470588235294123
+              ],
+              "day_pass_n": 4,
+              "night_pass_n": 0,
+              "study_equal_day_fraction": 0.031862745098039214,
+              "study_equal_night_fraction": 0
+            }
+          }
+        }
+      },
+      "all_four_order_scenarios": {
+        "taxon_equal_q": {
+          "cells": 1,
+          "studies": 1,
+          "plants": 1,
+          "Diurnal": {
+            "nonnegative": 0,
+            "quantiles": [
+              -37.8909090909091,
+              -37.8909090909091,
+              -37.8909090909091,
+              -37.8909090909091,
+              -37.8909090909091
+            ]
+          },
+          "Nocturnal": {
+            "nonnegative": 0,
+            "quantiles": [
+              -46.70050286413923,
+              -46.70050286413923,
+              -46.70050286413923,
+              -46.70050286413923,
+              -46.70050286413923
+            ]
+          }
+        },
+        "visit_weighted_q": {
+          "cells": 1,
+          "studies": 1,
+          "plants": 1,
+          "Diurnal": {
+            "nonnegative": 0,
+            "quantiles": [
+              -25.734809269783817,
+              -25.734809269783817,
+              -25.734809269783817,
+              -25.734809269783817,
+              -25.734809269783817
+            ]
+          },
+          "Nocturnal": {
+            "nonnegative": 0,
+            "quantiles": [
+              -45.809055774744195,
+              -45.809055774744195,
+              -45.809055774744195,
+              -45.809055774744195,
+              -45.809055774744195
+            ]
+          }
+        }
+      },
+      "lu_source_overlap": {
+        "status": "source_read",
+        "qa": {
+          "source_original_worksheet_raw_rows": 1606,
+          "source_valid_plant_visitation_rows": 1605,
+          "original_rows_with_unreported_light_or_diel": 1,
+          "original_source_guild_subtotal_row_disagreements": 0,
+          "original_distinct_plant_labels": 44,
+          "original_plant_labels_by_diel": {
+            "night": 31,
+            "day": 42
+          },
+          "source_plants_are_not_independent_lighting_installations": true,
+          "original_unlabelled_plant_not_assumed_0_visits": true
+        },
+        "mapped_abbreviations": 0,
+        "candidate_abbreviation_overlap": [],
+        "verified_exact_match_count": 0,
+        "note": "Abbreviations alone cannot authorize species match. Full binomial crosswalk required."
+      },
+      "interpretation": "No ALAN-specific q measured. Ratios and profiles are empirical external reference distributions; pass fraction is descriptive of selected Page cells, not probability of compensation at Lu. Other visitors and residuals excluded in four-order arithmetic. No original taxon sampling variance or cross-plant transfer; no new independent ALAN experiments."
+    },
+    "PAGE_LU_SCENARIO_taxon_equal_q": [
+      {
+        "study": "Larsson_2005_1",
+        "plant": "Knautia_arvensis",
+        "year": "2001-2003",
+        "q": {
+          "C": 5,
+          "D": 13.5,
+          "H": 37.5,
+          "L": 10
+        },
+        "scenario": {
+          "Diurnal": {
+            "weighted_change": -37.8909090909091,
+            "positive_blocks": 2,
+            "changes_by_block": [
+              39.30303030303031,
+              -73.33333333333333,
+              28.696969696969695,
+              -111.06060606060608,
+              -73.06060606060606
+            ]
+          },
+          "Nocturnal": {
+            "weighted_change": -46.70050286413923,
+            "positive_blocks": 0,
+            "changes_by_block": [
+              -22.424242424242426,
+              -71.08417508417509,
+              -17.3030303030303,
+              -56.33608815426998,
+              -66.35497835497837
+            ]
+          }
+        }
+      }
+    ],
+    "PAGE_LU_SCENARIO_visit_weighted_q": [
+      {
+        "study": "Larsson_2005_1",
+        "plant": "Knautia_arvensis",
+        "year": "2001-2003",
+        "q": {
+          "C": 5,
+          "D": 15.421911421911421,
+          "H": 33.35258152173913,
+          "L": 10
+        },
+        "scenario": {
+          "Diurnal": {
+            "weighted_change": -25.734809269783817,
+            "positive_blocks": 2,
+            "changes_by_block": [
+              52.51969145349542,
+              -62.568805015848525,
+              39.47522303313844,
+              -97.53300457402703,
+              -60.56715124567739
+            ]
+          },
+          "Nocturnal": {
+            "weighted_change": -45.809055774744195,
+            "positive_blocks": 0,
+            "changes_by_block": [
+              -22.87692790972931,
+              -70.13308250415763,
+              -15.692672977737573,
+              -56.15614821639572,
+              -64.18644726570079
+            ]
+          }
+        }
+      }
+    ]
+  }
+}

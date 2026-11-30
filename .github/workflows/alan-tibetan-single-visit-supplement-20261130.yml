@@ -1,0 +1,24 @@
+name: ALAN Tibetan single visit publisher supplement gate
+on:
+  push:
+    branches: [analysis/alan-evidence-map-robustness-20261129]
+    paths:
+      - 'database/alan_experiments/interaction_balance_20261130/acquire_tibetan_publisher_supplements.py'
+      - '.github/workflows/alan-tibetan-single-visit-supplement-20261130.yml'
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify original supplemental tables
+        run: pip install pandas requests pymupdf openpyxl && python database/alan_experiments/interaction_balance_20261130/acquire_tibetan_publisher_supplements.py results/tibetan_supplement_gate
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: alan-tibetan-single-visit-gate
+          path: results/tibetan_supplement_gate

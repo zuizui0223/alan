@@ -1,0 +1,405 @@
+{
+  "run_id": 46442258487,
+  "job_id": 141930163946,
+  "article": {
+    "id": 24564775,
+    "title": "Mixed effects of honey bees on pollination function in the Tibetan alpine grasslands",
+    "doi": "10.6084/m9.figshare.24564775.v1",
+    "version": 1,
+    "license": {
+      "value": 1,
+      "name": "CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    "published_date": "2024-09-18T07:02:15Z"
+  },
+  "files": [
+    {
+      "id": 43149598,
+      "name": "48 network.zip",
+      "size": 38004,
+      "supplied_md5": "1c01264d7623315032ddaf3bf6d1867c",
+      "download_url": "https://ndownloader.figshare.com/files/43149598",
+      "sha256": "15c5c502c07d52c6e553dfd47531ae8f38f617279691e0d84d9dbaa34b058814",
+      "verified_bytes": 38004,
+      "downloaded": true,
+      "members": [
+        {
+          "name": "48 network/BDK.txt",
+          "bytes": 6282,
+          "rows": 16,
+          "columns": 171
+        },
+        {
+          "name": "48 network/BG.txt",
+          "bytes": 8347,
+          "rows": 22,
+          "columns": 171
+        },
+        {
+          "name": "48 network/BHXZXXX.txt",
+          "bytes": 8356,
+          "rows": 22,
+          "columns": 171
+        },
+        {
+          "name": "48 network/BYC.txt",
+          "bytes": 6610,
+          "rows": 17,
+          "columns": 171
+        },
+        {
+          "name": "48 network/CHSC.txt",
+          "bytes": 10760,
+          "rows": 29,
+          "columns": 171
+        },
+        {
+          "name": "48 network/DKEC.txt",
+          "bytes": 7309,
+          "rows": 19,
+          "columns": 171
+        },
+        {
+          "name": "48 network/DT.txt",
+          "bytes": 5930,
+          "rows": 15,
+          "columns": 171
+        },
+        {
+          "name": "48 network/DYC.txt",
+          "bytes": 8356,
+          "rows": 22,
+          "columns": 171
+        },
+        {
+          "name": "48 network/ELJ.txt",
+          "bytes": 5918,
+          "rows": 15,
+          "columns": 171
+        },
+        {
+          "name": "48 network/ET.txt",
+          "bytes": 8350,
+          "rows": 22,
+          "columns": 171
+        },
+        {
+          "name": "48 network/FXK.txt",
+          "bytes": 7719,
+          "rows": 20,
+          "columns": 171
+        },
+        {
+          "name": "48 network/GZH.txt",
+          "bytes": 7305,
+          "rows": 19,
+          "columns": 171
+        },
+        {
+          "name": "48 network/HCX.txt",
+          "bytes": 9746,
+          "rows": 26,
+          "columns": 171
+        },
+        {
+          "name": "48 network/HCXSK.txt",
+          "bytes": 3508,
+          "rows": 8,
+          "columns": 171
+        },
+        {
+          "name": "48 network/HEG.txt",
+          "bytes": 5571,
+          "rows": 14,
+          "columns": 171
+        },
+        {
+          "name": "48 network/HKZ.txt",
+          "bytes": 7678,
+          "rows": 20,
+          "columns": 171
+        },
+        {
+          "name": "48 network/HMYDJ.txt",
+          "bytes": 6639,
+          "rows": 17,
+          "columns": 171
+        },
+        {
+          "name": "48 network/HMYDY.txt",
+          "bytes": 5587,
+          "rows": 14,
+          "columns": 171
+        },
+        {
+          "name": "48 network/HSW.txt",
+          "bytes": 6657,
+          "rows": 17,
+          "columns": 171
+        },
+        {
+          "name": "48 network/JFWJ.txt",
+          "bytes": 11473,
+          "rows": 31,
+          "columns": 171
+        },
+        {
+          "name": "48 network/JFWY.txt",
+          "bytes": 5927,
+          "rows": 15,
+          "columns": 171
+        },
+        {
+          "name": "48 network/LHC.txt",
+          "bytes": 5925,
+          "rows": 15,
+          "columns": 171
+        },
+        {
+          "name": "48 network/MCTC.txt",
+          "bytes": 8004,
+          "rows": 21,
+          "columns": 171
+        },
+        {
+          "name": "48 network/MDJ.txt",
+          "bytes": 7312,
+          "rows": 19,
+          "columns": 171
+        },
+        {
+          "name": "48 network/MJWC.txt",
+          "bytes": 9760,
+          "rows": 26,
+          "columns": 171
+        },
+        {
+          "name": "48 network/MQCC.txt",
+          "bytes": 7676,
+          "rows": 20,
+          "columns": 171
+        },
+        {
+          "name": "48 network/NGZ.txt",
+          "bytes": 8007,
+          "rows": 21,
+          "columns": 171
+        },
+        {
+          "name": "48 network/QHHLB.txt",
+          "bytes": 5584,
+          "rows": 14,
+          "columns": 171
+        },
+        {
+          "name": "48 network/QHHMSKZ.txt",
+          "bytes": 6954,
+          "rows": 18,
+          "columns": 171
+        },
+        {
+          "name": "48 network/QJK.txt",
+          "bytes": 8069,
+          "rows": 21,
+          "columns": 172
+        },
+        {
+          "name": "48 network/QSZFLZ.txt",
+          "bytes": 6640,
+          "rows": 17,
+          "columns": 171
+        },
+        {
+          "name": "48 network/RYS.txt",
+          "bytes": 7305,
+          "rows": 19,
+          "columns": 171
+        },
+        {
+          "name": "48 network/SJC.txt",
+          "bytes": 7662,
+          "rows": 20,
+          "columns": 171
+        },
+        {
+          "name": "48 network/STL.txt",
+          "bytes": 7310,
+          "rows": 19,
+          "columns": 171
+        },
+        {
+          "name": "48 network/STMC.txt",
+          "bytes": 10772,
+          "rows": 29,
+          "columns": 171
+        },
+        {
+          "name": "48 network/STMXG.txt",
+          "bytes": 6664,
+          "rows": 17,
+          "columns": 172
+        },
+        {
+          "name": "48 network/TET.txt",
+          "bytes": 10084,
+          "rows": 27,
+          "columns": 171
+        },
+        {
+          "name": "48 network/TETC.txt",
+          "bytes": 7011,
+          "rows": 18,
+          "columns": 172
+        },
+        {
+          "name": "48 network/XGJ.txt",
+          "bytes": 6277,
+          "rows": 16,
+          "columns": 171
+        },
+        {
+          "name": "48 network/XGL.txt",
+          "bytes": 8698,
+          "rows": 23,
+          "columns": 171
+        },
+        {
+          "name": "48 network/XGLJ.txt",
+          "bytes": 8068,
+          "rows": 21,
+          "columns": 172
+        },
+        {
+          "name": "48 network/XLWTC.txt",
+          "bytes": 9389,
+          "rows": 25,
+          "columns": 171
+        },
+        {
+          "name": "48 network/XLWTY.txt",
+          "bytes": 5267,
+          "rows": 13,
+          "columns": 172
+        },
+        {
+          "name": "48 network/XQC.txt",
+          "bytes": 9043,
+          "rows": 24,
+          "columns": 171
+        },
+        {
+          "name": "48 network/XZC.txt",
+          "bytes": 4543,
+          "rows": 11,
+          "columns": 171
+        },
+        {
+          "name": "48 network/YGZ.txt",
+          "bytes": 6286,
+          "rows": 16,
+          "columns": 171
+        },
+        {
+          "name": "48 network/YLMDD.txt",
+          "bytes": 9205,
+          "rows": 24,
+          "columns": 174
+        },
+        {
+          "name": "48 network/ZLDS.txt",
+          "bytes": 6967,
+          "rows": 18,
+          "columns": 171
+        }
+      ]
+    },
+    {
+      "id": 43149601,
+      "name": "bees.csv",
+      "size": 9725,
+      "supplied_md5": "505bcee8afdfe11529d65fecd4046dfc",
+      "download_url": "https://ndownloader.figshare.com/files/43149601",
+      "sha256": "b80633448ce60421a6b708e399d355ad96d32e97ec5e4478021ffe2c378eeaa5",
+      "verified_bytes": 9725,
+      "downloaded": true,
+      "table": {
+        "rows": 48,
+        "columns": [
+          "year",
+          "ID",
+          "latitude",
+          "longitude",
+          "elevation",
+          "mfc",
+          "distance",
+          "apiary",
+          "codes",
+          "modularity",
+          "mean-dpollinator",
+          "mean-dplant",
+          "hbeevisits",
+          "totalvisits",
+          "rate",
+          "narate",
+          "flowernumbers",
+          "interactions",
+          "weighted.nestedness",
+          "Shannon.diversity",
+          "interaction.evenness",
+          "H2",
+          "number.of.pollinator",
+          "number.of.plants",
+          "niche.overlap",
+          "functional.complementarity",
+          "generality",
+          "vulnerability"
+        ]
+      }
+    },
+    {
+      "id": 43149604,
+      "name": "README.md",
+      "size": 65,
+      "supplied_md5": "82f229a5923571130cde93a01737d654",
+      "download_url": "https://ndownloader.figshare.com/files/43149604",
+      "sha256": "0d2ed56f307e9a5be020490f833f45021f61fe71a72b73b8864a1fe6e751ee7d",
+      "verified_bytes": 65,
+      "downloaded": true,
+      "status": "no_tabular_inspection"
+    },
+    {
+      "id": 43149607,
+      "name": "README.txt",
+      "size": 891,
+      "supplied_md5": "9a39f7602fc824054efd18570e9512d6",
+      "download_url": "https://ndownloader.figshare.com/files/43149607",
+      "sha256": "7457f0c01cee03b234f7a410342c0e3e87f2f1bacbbe927c91bd418e8b6ebc05",
+      "verified_bytes": 891,
+      "downloaded": true,
+      "status": "no_tabular_inspection"
+    },
+    {
+      "id": 43149610,
+      "name": "seed21species.csv",
+      "size": 314517,
+      "supplied_md5": "6a7888ade6094e067a14bce0d56a981c",
+      "download_url": "https://ndownloader.figshare.com/files/43149610",
+      "sha256": "60c17ceb413b642f633afbe2e4ae64968da4ce0776b3e9145a32351cd8c8e389",
+      "verified_bytes": 314517,
+      "downloaded": true,
+      "table": {
+        "rows": 11749,
+        "columns": [
+          "year",
+          "species",
+          "plants",
+          "seed",
+          "fruitset",
+          "mfc",
+          "distance"
+        ]
+      }
+    }
+  ]
+}
