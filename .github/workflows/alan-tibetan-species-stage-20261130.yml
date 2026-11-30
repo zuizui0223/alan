@@ -1,0 +1,24 @@
+name: ALAN Tibetan reproductive stage matched group audit
+on:
+  push:
+    branches: [analysis/alan-evidence-map-robustness-20261129]
+    paths:
+      - 'database/alan_experiments/interaction_balance_20261130/tibetan_species_stage_replay.py'
+      - '.github/workflows/alan-tibetan-species-stage-20261130.yml'
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Replay all species reproductive stages and network group contrasts
+        run: pip install pandas numpy scipy requests && python database/alan_experiments/interaction_balance_20261130/tibetan_species_stage_replay.py results/tibet_species_stage
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: tibet-species-stage
+          path: results/tibet_species_stage
