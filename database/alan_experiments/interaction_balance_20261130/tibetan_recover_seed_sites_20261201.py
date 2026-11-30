@@ -45,56 +45,51 @@ def main():
         'rcode_relevant_lines':[v[:500] for v in rcode.splitlines() if re.search(r'(ratesbee|seed21species|\brsp\b|Apis|mellifera|\bH1\b|Bombus|\bCK\b|\bHBZ\b|\bPDK\b|\bMLXX\b|\bWLX\b)',v,re.I)][:80]}
     out={'qa':qa}
     log('RECOVERY_QA',qa)
-    # Match site names literally; compare exposure codes without using
-    # seed outcomes, including category mappings learned solely from verified
-    # site metadata. Unmatched site aliases remain unresolved.
+    # The two archives have the same row order for year, species, plant
+    # label and all 11,747 available old seed counts. Old categorical labels
+    # have inconsistencies with current site metadata. Do not silently
+    # translate categories or assign sites by numerically similar rates.
+    rowid=['year','species','plants']
+    id_match=a[rowid].eq(b[rowid]).all(axis=1)
+    seed_match=a.seed.eq(b.seed)
+    qa2={'row_identity_agree':int(id_match.sum()),'observed_seed_agree':int((id_match&seed_match).sum()),
+         'old_seed_missing':int(s.seed.isna().sum()),'new_seed_for_old_missing':new.loc[s.seed.isna(),'seed'].tolist()}
+    log('RECOVERY_VERSION',qa2);out['version_reconciliation']=qa2
+    assert id_match.all() and (seed_match|a.seed.isna()).all(), 'row version alignment not verified'
     m=meta.copy();m['join']=m.codes.astype(str).str.strip().str.casefold()
     o=s.copy();o['join']=o.sites.astype(str).str.strip().str.casefold()
+    o['published_mfc']=new.mfc
+    o['published_distance']=new.distance
+    o['published_fruit']=new.fruitset
+    o['row_identity_verified']=id_match&seed_match
     j=o.merge(m[['join','codes','ID','apiary','year','mfc','distance','rate','flowernumbers','totalvisits','hbeevisits']],on='join',suffixes=('','_site'),how='left',validate='m:1')
     known=j.codes.notna()
     u=pd.to_numeric(j.ratesbee,errors='coerce');v=pd.to_numeric(j.rate,errors='coerce')
     rateok=known&np.isclose(u,v,atol=.011,rtol=0)
-    def c(x):return str(x).strip().casefold()
-    # Category maps must be one-to-one from all literal-site, rate-matched
-    # records, never from reproductive outcomes. Year is not relabelled.
-    maps={}
-    for col in ['mfc','distance']:
-        t0=j.loc[rateok,[col,col+'_site']].drop_duplicates()
-        p=collections.defaultdict(set)
-        for a0,b0 in t0.itertuples(index=False,name=None):p[c(a0)].add(c(b0))
-        maps[col]={'pairs':[[k,sorted(v)] for k,v in sorted(p.items())],
-            'map':{k:next(iter(v)) for k,v in p.items() if len(v)==1}}
-        if len(maps[col]['map'])!=len(p) or len(set(maps[col]['map'].values()))!=len(p):maps[col]['map']={}
-    y0=pd.to_numeric(j.year,errors='coerce');y1=pd.to_numeric(j.year_site,errors='coerce')
-    j['verified_year']=y0.eq(y1)
-    for k in ['mfc','distance']:j['verified_'+k]=j[k].map(c).map(maps[k]['map']).eq(j[k+'_site'].map(c))
-    good=rateok&j.verified_year&j.verified_mfc&j.verified_distance
-    mapping={'literal_matches':int(known.sum()),'rate_matches':int(rateok.sum()),'year_matches':int((rateok&j.verified_year).sum()),
-             'category_maps':maps,'all_exposure_matches':int(good.sum()),'sites':int(j.loc[good,'codes'].nunique()),
-             'old_site_summary':[{'label':str(k),'n':len(g),'years':sorted(map(str,g.year.unique())),'mfc':sorted(map(str,g.mfc.unique())),
-                                  'distance':sorted(map(str,g.distance.unique())),'rates':sorted(map(float,g.ratesbee.unique())),
-                                  'literal_site_match_rows':int(g.codes.notna().sum()),'verified_rows':int(good.loc[g.index].sum())} for k,g in j.groupby('sites')]}
+    yearok=j.year.eq(j.year_site)
+    pubok=j.published_mfc.eq(j.mfc_site)&j.published_distance.eq(j.distance_site)
+    fruitok=j.seed.gt(0).eq(j.published_fruit.eq(1))
+    good=rateok&yearok&pubok&j.row_identity_verified&fruitok
+    # All row and site restrictions are explicit; no old seed missing fill.
+    # Restrict entire old site where updated categories fail on any observed row.
+    site_consistent=(rateok&yearok&pubok).groupby(j.sites).transform('all')
+    good &= site_consistent
+    mapping={'literal_matches':int(known.sum()),'rate_and_year_matches':int((rateok&yearok).sum()),
+             'published_categories_match':int((rateok&yearok&pubok).sum()),'verified_observed_rows':int(good.sum()),
+             'verified_sites':int(j.loc[good,'codes'].nunique()),
+             'per_old_site':[{'label':str(k),'n':len(g),'literal_rows':int(g.codes.notna().sum()),
+                 'updated_category_agreement':int(pubok.loc[g.index].sum()),'verified':int(good.loc[g.index].sum()),
+                 'old_categories':g[['mfc','distance']].drop_duplicates().astype(str).values.tolist(),
+                 'new_categories':g[['published_mfc','published_distance']].drop_duplicates().astype(str).values.tolist(),
+                 'site_categories':g[['mfc_site','distance_site']].drop_duplicates().astype(str).values.tolist()} for k,g in j.groupby('sites')]}
     out['site_mapping']=mapping;log('RECOVERY_MAPPING',mapping)
-    # New-vs-old comparison after explicit, verified category translation.
-    # Compare only common available values; no recovery of two absent seeds.
-    aa=canon(s);bb=canon(new)
-    for k in ['mfc','distance']:aa[k]=aa[k].map(maps[k]['map'])
-    # Report field-wise equality, record multiset and key order. A record key
-    # using outcome counts is for identity audit only, never site assignment.
-    qa2={'fieldwise_row_order_agreement':{k:int(aa[k].eq(bb[k]).sum()) for k in fields},
-         'common_without_seed':sum((collections.Counter(map(tuple,aa[[k for k in fields if k!='seed']].to_numpy()))&collections.Counter(map(tuple,bb[[k for k in fields if k!='seed']].to_numpy()))).values()),
-         'complete_common_rows':sum((collections.Counter(map(tuple,aa.dropna().to_numpy()))&collections.Counter(map(tuple,bb.dropna().to_numpy()))).values()),
-         'old_missing_seed':int(s.seed.isna().sum())}
-    out['version_reconciliation']=qa2;log('RECOVERY_VERSION',qa2)
-    # The old archive itself provides a valid same-source site label and seed
-    # count for its observed rows. Do not attach old sites to newer records.
-    z=j.loc[good&j.seed.notna()].copy()
+    z=j.loc[good].copy()
     if z.empty:
         out['status']='source_or_site_identity_not_resolved'
         (OUT/'results.json').write_text(json.dumps(clean(out),indent=2,allow_nan=False));return
     z['sp']=z.species.astype(str).str.strip().str.casefold()
-    assert z.seed.ge(0).all()
-    z['fruit']=z.seed.gt(0).astype(int)
+    assert z.seed.notna().all() and z.seed.ge(0).all()
+    z['fruit']=z.published_fruit
     z['year']=z.year_site.astype(int);z['mfc']=z.mfc_site;z['distance']=z.distance_site
     out['recovered_support']={'old_observed_rows':len(z),'sites':int(z.codes.nunique()),'apiaries':int(z.apiary.nunique()),
         'plant_site_species_keys':int(z[['codes','sp','plants']].drop_duplicates().shape[0]),
@@ -182,8 +177,8 @@ def main():
             ret['+'.join(names)]={**d0,'status':'estimated','coefficients':{k:{'beta':float(beta[i]),'reference_ci':[float(beta[i]-crit*se[i]),float(beta[i]+crit*se[i])]} for i,k in enumerate(names)}}
         return ret
     out['exploratory_models']={'all':{k:regression(q,k) for k in ['seed','fruit']},'exact_network_total':{k:regression(q[q.network_matches],k) for k in ['seed','fruit']}}
-    out['status']='verified_literal_site_subset_old_archive_only'
-    out['scope']='Use old author observed records only, literal site names with rate/year and exposure-category checks. Version match is audited separately; no old site labels assigned to final records. Casefolded plant code overlap provisional; no synonym/prefix inference. Equal site means; fruit and conditional seed site averages need not multiply to mean seed. Observational exposure, species-stratum-normalized response, apiary-cluster reference intervals only. No independently measured single-visit q or ALAN.'
+    out['status']='verified_literal_site_subset_version_aligned'
+    out['scope']='Use old author observed records only; version row order and observed outcomes verified, current categories match literal site and rate/year across all rows of included sites. No missing seeds filled, no unmatched site inferred. Casefolded plant code overlap provisional; no synonym/prefix inference. Equal site means; fruit and conditional seed site averages need not multiply to mean seed. Observational exposure, species-stratum-normalized response, apiary-cluster reference intervals only. No independently measured single-visit q or ALAN.'
     out=clean(out)
     for k in ['recovered_support','joint_support','comparison','exploratory_models','status']:log('RECOVERY_'+k.upper(),out[k])
     (OUT/'results.json').write_text(json.dumps(out,indent=2,allow_nan=False,ensure_ascii=False))
