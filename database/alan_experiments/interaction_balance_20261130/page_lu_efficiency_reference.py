@@ -29,6 +29,9 @@ def retry(fn):
         except Exception:
             if i==2:raise
             time.sleep(2**i)
+def json_default(x):
+    if isinstance(x,np.generic):return x.item()
+    raise TypeError(type(x).__name__)
 def quant(x):
     return np.quantile(np.array(x,float),[0,.25,.5,.75,1]).tolist() if len(x) else None
 def empirical_profiles(d,weighted):
@@ -165,7 +168,7 @@ def main():
       'summary':summary,'profiles':profiles,'all_four_order_scenarios':scenarios,'all_four_order_scenario_rows':scenario_rows,'lu_source_overlap':lu,
       'interpretation':'No ALAN-specific q measured. Ratios and profiles are empirical external reference distributions; pass fraction is descriptive of selected Page cells, not probability of compensation at Lu. Other visitors and residuals excluded in four-order arithmetic. No original taxon sampling variance or cross-plant transfer; no new independent ALAN experiments.'}
     out=Path(sys.argv[1]);out.mkdir(parents=True,exist_ok=True)
-    (out/'results.json').write_text(json.dumps(result,indent=2,allow_nan=False))
-    print('PAGE_LU_REFERENCE='+json.dumps({k:v for k,v in result.items() if k not in ['profiles','all_four_order_scenario_rows']},separators=(',',':'),allow_nan=False),flush=True)
-    for k,v in scenario_rows.items():print('PAGE_LU_SCENARIO_'+k+'='+json.dumps(v,separators=(',',':'),allow_nan=False),flush=True)
+    (out/'results.json').write_text(json.dumps(result,indent=2,allow_nan=False,default=json_default))
+    print('PAGE_LU_REFERENCE='+json.dumps({k:v for k,v in result.items() if k not in ['profiles','all_four_order_scenario_rows']},separators=(',',':'),allow_nan=False,default=json_default),flush=True)
+    for k,v in scenario_rows.items():print('PAGE_LU_SCENARIO_'+k+'='+json.dumps(v,separators=(',',':'),allow_nan=False,default=json_default),flush=True)
 if __name__=='__main__':main()
