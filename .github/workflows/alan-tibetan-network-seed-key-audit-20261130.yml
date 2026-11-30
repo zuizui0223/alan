@@ -1,0 +1,39 @@
+name: ALAN Tibetan network and seed key audit
+on:
+  push:
+    branches: [analysis/alan-evidence-map-robustness-20261129]
+    paths:
+      - 'database/alan_experiments/interaction_balance_20261130/tibetan_network_seed_source_replay.py'
+      - 'database/alan_experiments/interaction_balance_20261130/tibetan_publisher_individual_gate.py'
+      - '.github/workflows/alan-tibetan-network-seed-key-audit-20261130.yml'
+permissions:
+  contents: read
+jobs:
+  figshare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify original network and seed keys
+        run: pip install pandas numpy requests && python database/alan_experiments/interaction_balance_20261130/tibetan_network_seed_source_replay.py results/tibet_key_audit
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: tibet-key-audit
+          path: results/tibet_key_audit
+  publisher:
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Inspect individually linked publisher supplements
+        run: pip install pandas openpyxl requests pymupdf && python database/alan_experiments/interaction_balance_20261130/tibetan_publisher_individual_gate.py results/tibet_publisher
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: tibet-publisher-audit
+          path: results/tibet_publisher
