@@ -1,0 +1,188 @@
+{
+  "source": {
+    "doi": "10.1002/ece3.74368",
+    "artifact": 14401198217,
+    "inner_sha256": "0c816ee60601d90553efbb7602d36f067d5304ac05cae182971261579eb8cf1e",
+    "original_workbook_sha256": "ba7e15e66986f64943a38fd294e49d7128cf7719d318578f6b805d29cde8f98f",
+    "community_csv_blob": "db4693f7079eca9947a94aeb2ed81e2357cbeec0"
+  },
+  "strict_plant_panel": {
+    "n": 10,
+    "moth_declining": 8,
+    "fly_increasing_among_declining": 7,
+    "nonnegative_total_visits_among_declining": 3,
+    "delta_among_declining": [
+      -273,
+      42,
+      -39
+    ],
+    "loss_all_weights_fly_other_0_to_2": 5,
+    "weight_dependent": 3,
+    "records": [
+      [
+        "铃铃香青",
+        -188,
+        8,
+        -16,
+        23.5,
+        25.5
+      ],
+      [
+        "火绒草",
+        -39,
+        10,
+        -21,
+        3.9,
+        6
+      ],
+      [
+        "金露梅",
+        -20,
+        5,
+        -13,
+        4,
+        6.6
+      ],
+      [
+        "甘肃马先蒿",
+        -8,
+        12,
+        7,
+        0.6666666666666666,
+        0.08333333333333333
+      ],
+      [
+        "葛缕子",
+        -11,
+        4,
+        -1,
+        2.75,
+        3
+      ],
+      [
+        "刺儿菜",
+        -5,
+        2,
+        -1,
+        2.5,
+        3
+      ],
+      [
+        "路边青",
+        -1,
+        1,
+        4,
+        1,
+        0
+      ],
+      [
+        "丝叶毛茛",
+        -1,
+        0,
+        2,
+        null,
+        null
+      ]
+    ]
+  },
+  "record_columns": [
+    "plant_label",
+    "delta_night_lepidoptera",
+    "delta_night_diptera",
+    "delta_other_orders",
+    "fly_threshold_other_zero",
+    "fly_threshold_other_equal_lepidoptera"
+  ],
+  "broad_plant_panel": {
+    "n": 10,
+    "moth_declining": 9,
+    "fly_increasing_among_declining": 6,
+    "nonnegative_total_visits_among_declining": 4,
+    "delta_among_declining": [
+      -458,
+      45,
+      -43
+    ],
+    "loss_all_weights_fly_other_0_to_2": 3
+  },
+  "both_supports": {
+    "moth_declining": 8,
+    "loss_both_supports_under_0_to_2": [
+      "铃铃香青",
+      "刺儿菜"
+    ],
+    "loss_both_supports_under_0p5_to_2": [
+      "铃铃香青",
+      "火绒草",
+      "金露梅",
+      "刺儿菜"
+    ],
+    "loss_both_supports_under_0_to_10": [
+      "铃铃香青"
+    ]
+  },
+  "cross_diel": {
+    "matched_plant_block_pairs": 33,
+    "night_moth_loss_pairs": 21,
+    "neither_fly_increase": 6,
+    "night_lepidoptera_loss": 372,
+    "positive_night_diptera_gain": 41,
+    "positive_day_diptera_gain": 105,
+    "equal_weight_optimistic_coverage": 0.3924731182795699,
+    "minimum_common_fly_efficiency": 2.547945205479452,
+    "night_only_minimum_efficiency": 9.073170731707316,
+    "day_efficiency_min_if_night_fly_efficiency_1": 3.1523809523809523
+  },
+  "community": {
+    "order": [
+      "L",
+      "D",
+      "H",
+      "C",
+      "O"
+    ],
+    "counts": {
+      "night": [
+        -481,
+        97,
+        -3,
+        -39,
+        -46
+      ],
+      "day": [
+        -43,
+        244,
+        -146,
+        -103,
+        -23
+      ],
+      "fly_threshold_night": 5.865979381443299,
+      "fly_threshold_day_and_night": 2.592375366568915,
+      "day_night_upper_under_independent_0p5_to_2": -0.5
+    },
+    "row_normalized": {
+      "fly_threshold_night": 5.911398131212693,
+      "fly_threshold_day_and_night": 2.6056838085057814,
+      "day_night_upper_under_independent_0p5_to_2": -4.207792207792224
+    },
+    "strict_blocks_1_3": {
+      "night": [
+        -162,
+        47,
+        12,
+        -24,
+        -18
+      ],
+      "day": [
+        -14,
+        147,
+        -15,
+        -32,
+        14
+      ],
+      "fly_threshold_day_and_night": 1.231958762886598,
+      "day_night_upper_under_independent_0p5_to_2": 226.5
+    }
+  },
+  "limits": "Source-derived summaries recovered from prior artifact; raw workbook not downloaded this run (DNS failure). Ten plants are not independent studies, five spatial blocks. Strict matching source rows may still have unequal within-key row counts. Fixed q for each category across treatments; other order pooled q is assumed, not measured. Positive-only cross-diel gain is optimistic count arithmetic not biological upper bound outside assumptions. No causal pollen inference, no formal new meta-analysis admission."
+}
