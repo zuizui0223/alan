@@ -1,0 +1,434 @@
+{
+  "source_blob": "433e67105583796668005904ba8383923e880218",
+  "scope": "Scenario-bound on seed count, conditional on missing seed counts lying in [0,max observed within species]. Visits use all deployed slots, not seed-complete slots. Not a biological bound, no independent lighting inference, not per-visit efficiency.",
+  "results": {
+    "T_equal_date": {
+      "n": 320,
+      "blocks": 20,
+      "dates": 5,
+      "max_observed_seeds": 44,
+      "arms": {
+        "D0": {
+          "visits": 1.8,
+          "seed_lower": 4.450000000000002,
+          "missing_weight": 0.025,
+          "missing_count": 2,
+          "n": 80
+        },
+        "D1": {
+          "visits": 1.4499999999999995,
+          "seed_lower": 5.3375,
+          "missing_weight": 0,
+          "missing_count": 0,
+          "n": 80
+        },
+        "L0": {
+          "visits": 1.5999999999999994,
+          "seed_lower": 3.6125000000000003,
+          "missing_weight": 0.0125,
+          "missing_count": 1,
+          "n": 80
+        },
+        "L1": {
+          "visits": 1.4999999999999993,
+          "seed_lower": 3.1375,
+          "missing_weight": 0.075,
+          "missing_count": 6,
+          "n": 80
+        }
+      },
+      "c": {
+        "no_slug": {
+          "visits_rr": 0.8888888888888885,
+          "seed_rr_bounds": [
+            0.6509009009009007,
+            0.935393258426966
+          ],
+          "seed_per_visit_rr_bounds": [
+            0.7322635135135136,
+            1.0523174157303372
+          ],
+          "baseline_zero_missing_stage_rr": 0.9132724719101124,
+          "lit_missing_mean_to_reach_proportionality_if_dark_missing_zero": 27.444444444444436,
+          "common_missing_mean_for_proportionality": -35.28571428571431,
+          "lit_missing_mean_required_dark_missing_scenario": [
+            27.444444444444436,
+            105.66666666666666
+          ],
+          "shared_missing_scenario_stage_rr": [
+            0.9132724719101124,
+            0.8437500000000001
+          ],
+          "direction_identified_at_scenario_max": "not_identified"
+        },
+        "slug": {
+          "visits_rr": 1.0344827586206895,
+          "seed_rr_bounds": [
+            0.5878220140515222,
+            1.2060889929742389
+          ],
+          "seed_per_visit_rr_bounds": [
+            0.5682279469164716,
+            1.1658860265417643
+          ],
+          "baseline_zero_missing_stage_rr": 0.5682279469164716,
+          "lit_missing_mean_to_reach_proportionality_if_dark_missing_zero": 31.787356321839074,
+          "common_missing_mean_for_proportionality": 31.787356321839074,
+          "lit_missing_mean_required_dark_missing_scenario": [
+            31.787356321839074,
+            31.787356321839074
+          ],
+          "shared_missing_scenario_stage_rr": [
+            0.5682279469164716,
+            1.1658860265417643
+          ],
+          "direction_identified_at_scenario_max": "not_identified"
+        },
+        "both_equal": {
+          "visits_rr": 0.9538461538461536,
+          "seed_rr_bounds": [
+            0.6199770378874856,
+            1.0830140485312898
+          ],
+          "seed_per_visit_rr_bounds": [
+            0.6499759268175254,
+            1.1354179541053848
+          ],
+          "baseline_zero_missing_stage_rr": 0.7230255839822026,
+          "lit_missing_mean_to_reach_proportionality_if_dark_missing_zero": 29.55164835164833,
+          "common_missing_mean_for_proportionality": 40.62235649546824,
+          "lit_missing_mean_required_dark_missing_scenario": [
+            29.55164835164833,
+            41.54285714285712
+          ],
+          "shared_missing_scenario_stage_rr": [
+            0.7230255839822026,
+            1.020702936928262
+          ],
+          "direction_identified_at_scenario_max": "not_identified"
+        }
+      }
+    },
+    "T_equal_round": {
+      "n": 320,
+      "blocks": 20,
+      "dates": 5,
+      "max_observed_seeds": 44,
+      "arms": {
+        "D0": {
+          "visits": 1.8,
+          "seed_lower": 4.450000000000002,
+          "missing_weight": 0.025,
+          "missing_count": 2,
+          "n": 80
+        },
+        "D1": {
+          "visits": 1.4499999999999995,
+          "seed_lower": 5.3375,
+          "missing_weight": 0,
+          "missing_count": 0,
+          "n": 80
+        },
+        "L0": {
+          "visits": 1.5999999999999994,
+          "seed_lower": 3.6125000000000003,
+          "missing_weight": 0.0125,
+          "missing_count": 1,
+          "n": 80
+        },
+        "L1": {
+          "visits": 1.4999999999999993,
+          "seed_lower": 3.1375,
+          "missing_weight": 0.075,
+          "missing_count": 6,
+          "n": 80
+        }
+      },
+      "c": {
+        "no_slug": {
+          "visits_rr": 0.8888888888888885,
+          "seed_rr_bounds": [
+            0.6509009009009007,
+            0.935393258426966
+          ],
+          "seed_per_visit_rr_bounds": [
+            0.7322635135135136,
+            1.0523174157303372
+          ],
+          "baseline_zero_missing_stage_rr": 0.9132724719101124,
+          "lit_missing_mean_to_reach_proportionality_if_dark_missing_zero": 27.444444444444436,
+          "common_missing_mean_for_proportionality": -35.28571428571431,
+          "lit_missing_mean_required_dark_missing_scenario": [
+            27.444444444444436,
+            105.66666666666666
+          ],
+          "shared_missing_scenario_stage_rr": [
+            0.9132724719101124,
+            0.8437500000000001
+          ],
+          "direction_identified_at_scenario_max": "not_identified"
+        },
+        "slug": {
+          "visits_rr": 1.0344827586206895,
+          "seed_rr_bounds": [
+            0.5878220140515222,
+            1.2060889929742389
+          ],
+          "seed_per_visit_rr_bounds": [
+            0.5682279469164716,
+            1.1658860265417643
+          ],
+          "baseline_zero_missing_stage_rr": 0.5682279469164716,
+          "lit_missing_mean_to_reach_proportionality_if_dark_missing_zero": 31.787356321839074,
+          "common_missing_mean_for_proportionality": 31.787356321839074,
+          "lit_missing_mean_required_dark_missing_scenario": [
+            31.787356321839074,
+            31.787356321839074
+          ],
+          "shared_missing_scenario_stage_rr": [
+            0.5682279469164716,
+            1.1658860265417643
+          ],
+          "direction_identified_at_scenario_max": "not_identified"
+        },
+        "both_equal": {
+          "visits_rr": 0.9538461538461536,
+          "seed_rr_bounds": [
+            0.6199770378874856,
+            1.0830140485312898
+          ],
+          "seed_per_visit_rr_bounds": [
+            0.6499759268175254,
+            1.1354179541053848
+          ],
+          "baseline_zero_missing_stage_rr": 0.7230255839822026,
+          "lit_missing_mean_to_reach_proportionality_if_dark_missing_zero": 29.55164835164833,
+          "common_missing_mean_for_proportionality": 40.62235649546824,
+          "lit_missing_mean_required_dark_missing_scenario": [
+            29.55164835164833,
+            41.54285714285712
+          ],
+          "shared_missing_scenario_stage_rr": [
+            0.7230255839822026,
+            1.020702936928262
+          ],
+          "direction_identified_at_scenario_max": "not_identified"
+        }
+      }
+    },
+    "C_equal_date": {
+      "n": 128,
+      "blocks": 8,
+      "dates": 6,
+      "max_observed_seeds": 19,
+      "arms": {
+        "D0": {
+          "visits": 2.6666666666666665,
+          "seed_lower": 1.3124999999999998,
+          "missing_weight": 0.16666666666666666,
+          "missing_count": 4,
+          "n": 32
+        },
+        "D1": {
+          "visits": 2.1875,
+          "seed_lower": 1.4375,
+          "missing_weight": 0.08333333333333333,
+          "missing_count": 2,
+          "n": 32
+        },
+        "L0": {
+          "visits": 1.6874999999999996,
+          "seed_lower": 0.35416666666666663,
+          "missing_weight": 0.125,
+          "missing_count": 3,
+          "n": 32
+        },
+        "L1": {
+          "visits": 3.125,
+          "seed_lower": 1.7916666666666667,
+          "missing_weight": 0.12499999999999999,
+          "missing_count": 5,
+          "n": 32
+        }
+      },
+      "c": {
+        "no_slug": {
+          "visits_rr": 0.6328124999999999,
+          "seed_rr_bounds": [
+            0.07906976744186046,
+            2.0793650793650795
+          ],
+          "seed_per_visit_rr_bounds": [
+            0.12494975595750792,
+            3.2859102488732126
+          ],
+          "baseline_zero_missing_stage_rr": 0.4264158338232414,
+          "lit_missing_mean_to_reach_proportionality_if_dark_missing_zero": 3.8111979166666643,
+          "common_missing_mean_for_proportionality": 24.391666666666616,
+          "lit_missing_mean_required_dark_missing_scenario": [
+            3.8111979166666643,
+            19.84244791666666
+          ],
+          "shared_missing_scenario_stage_rr": [
+            0.4264158338232414,
+            0.962848119437267
+          ],
+          "direction_identified_at_scenario_max": "not_identified"
+        },
+        "slug": {
+          "visits_rr": 1.4285714285714286,
+          "seed_rr_bounds": [
+            0.5931034482758621,
+            2.8985507246376807
+          ],
+          "seed_per_visit_rr_bounds": [
+            0.4151724137931035,
+            2.0289855072463765
+          ],
+          "baseline_zero_missing_stage_rr": 0.872463768115942,
+          "lit_missing_mean_to_reach_proportionality_if_dark_missing_zero": 2.095238095238097,
+          "common_missing_mean_for_proportionality": 44.000000000000085,
+          "lit_missing_mean_required_dark_missing_scenario": [
+            2.095238095238097,
+            20.190476190476186
+          ],
+          "shared_missing_scenario_stage_rr": [
+            0.872463768115942,
+            0.9655172413793103
+          ],
+          "direction_identified_at_scenario_max": "not_identified"
+        },
+        "both_equal": {
+          "visits_rr": 0.9914163090128757,
+          "seed_rr_bounds": [
+            0.28611111111111115,
+            2.507575757575758
+          ],
+          "seed_per_visit_rr_bounds": [
+            0.28858826358826356,
+            2.529286370195461
+          ],
+          "baseline_zero_missing_stage_rr": 0.7870589006952643,
+          "lit_missing_mean_to_reach_proportionality_if_dark_missing_zero": 2.322246065808299,
+          "common_missing_mean_for_proportionality": 270.54166666667186,
+          "lit_missing_mean_required_dark_missing_scenario": [
+            2.322246065808299,
+            21.159155937052937
+          ],
+          "shared_missing_scenario_stage_rr": [
+            0.7870589006952643,
+            0.9274050024050023
+          ],
+          "direction_identified_at_scenario_max": "not_identified"
+        }
+      }
+    },
+    "C_equal_round": {
+      "n": 128,
+      "blocks": 8,
+      "dates": 6,
+      "max_observed_seeds": 19,
+      "arms": {
+        "D0": {
+          "visits": 2.9375,
+          "seed_lower": 1.5,
+          "missing_weight": 0.125,
+          "missing_count": 4,
+          "n": 32
+        },
+        "D1": {
+          "visits": 2.125,
+          "seed_lower": 1.4375,
+          "missing_weight": 0.0625,
+          "missing_count": 2,
+          "n": 32
+        },
+        "L0": {
+          "visits": 1.65625,
+          "seed_lower": 0.375,
+          "missing_weight": 0.09375,
+          "missing_count": 3,
+          "n": 32
+        },
+        "L1": {
+          "visits": 3.09375,
+          "seed_lower": 1.5625,
+          "missing_weight": 0.15625,
+          "missing_count": 5,
+          "n": 32
+        }
+      },
+      "c": {
+        "no_slug": {
+          "visits_rr": 0.5638297872340425,
+          "seed_rr_bounds": [
+            0.0967741935483871,
+            1.4375
+          ],
+          "seed_per_visit_rr_bounds": [
+            0.17163724893487523,
+            2.5495283018867925
+          ],
+          "baseline_zero_missing_stage_rr": 0.44339622641509435,
+          "lit_missing_mean_to_reach_proportionality_if_dark_missing_zero": 5.0212765957446805,
+          "common_missing_mean_for_proportionality": 20.228571428571424,
+          "lit_missing_mean_required_dark_missing_scenario": [
+            5.0212765957446805,
+            19.30496453900709
+          ],
+          "shared_missing_scenario_stage_rr": [
+            0.44339622641509435,
+            0.9869141813755326
+          ],
+          "direction_identified_at_scenario_max": "not_identified"
+        },
+        "slug": {
+          "visits_rr": 1.4558823529411764,
+          "seed_rr_bounds": [
+            0.5952380952380952,
+            3.152173913043478
+          ],
+          "seed_per_visit_rr_bounds": [
+            0.40885040885040885,
+            2.165129556433904
+          ],
+          "baseline_zero_missing_stage_rr": 0.7465963987703118,
+          "lit_missing_mean_to_reach_proportionality_if_dark_missing_zero": 3.394117647058823,
+          "common_missing_mean_for_proportionality": 8.12676056338028,
+          "lit_missing_mean_required_dark_missing_scenario": [
+            3.394117647058823,
+            14.458823529411763
+          ],
+          "shared_missing_scenario_stage_rr": [
+            0.7465963987703118,
+            1.1856661856661859
+          ],
+          "direction_identified_at_scenario_max": "not_identified"
+        },
+        "both_equal": {
+          "visits_rr": 0.9382716049382716,
+          "seed_rr_bounds": [
+            0.2980769230769231,
+            2.276595744680851
+          ],
+          "seed_per_visit_rr_bounds": [
+            0.31768724696356276,
+            2.426371780515118
+          ],
+          "baseline_zero_missing_stage_rr": 0.7029675251959686,
+          "lit_missing_mean_to_reach_proportionality_if_dark_missing_zero": 3.2746913580246915,
+          "common_missing_mean_for_proportionality": 11.052083333333334,
+          "lit_missing_mean_required_dark_missing_scenario": [
+            3.2746913580246915,
+            16.64506172839506
+          ],
+          "shared_missing_scenario_stage_rr": [
+            0.7029675251959686,
+            1.0965334008097165
+          ],
+          "direction_identified_at_scenario_max": "not_identified"
+        }
+      }
+    }
+  }
+}
