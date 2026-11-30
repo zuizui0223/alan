@@ -1,0 +1,39 @@
+name: ALAN Tibetan visitor redundancy and source version check
+on:
+  push:
+    branches: [analysis/alan-evidence-map-robustness-20261129]
+    paths:
+      - 'database/alan_experiments/interaction_balance_20261130/tibetan_redundancy_same_site_20261201.py'
+      - 'database/alan_experiments/interaction_balance_20261130/tibetan_archive_version1_gate_20261201.py'
+      - '.github/workflows/alan-tibetan-redundancy-20261201.yml'
+permissions:
+  contents: read
+jobs:
+  redundancy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Reconstruct same-site visitor redundancy sensitivity
+        run: pip install pandas numpy scipy requests && python database/alan_experiments/interaction_balance_20261130/tibetan_redundancy_same_site_20261201.py results/tibet_redundancy
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: tibet-redundancy
+          path: results/tibet_redundancy
+  source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Audit exact author-linked archive versions
+        run: pip install pandas requests && python database/alan_experiments/interaction_balance_20261130/tibetan_archive_version1_gate_20261201.py results/tibet_version1
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: tibet-version1
+          path: results/tibet_version1
