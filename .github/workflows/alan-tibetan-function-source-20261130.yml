@@ -1,0 +1,24 @@
+name: ALAN Tibetan alpine pollination function original data
+on:
+  push:
+    branches: [analysis/alan-evidence-map-robustness-20261129]
+    paths:
+      - 'database/alan_experiments/interaction_balance_20261130/acquire_tibetan_pollination_function.py'
+      - '.github/workflows/alan-tibetan-function-source-20261130.yml'
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Inspect Figshare original datasets
+        run: pip install pandas requests openpyxl && python database/alan_experiments/interaction_balance_20261130/acquire_tibetan_pollination_function.py results/tibetan_function_gate
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: alan-tibetan-function-source
+          path: results/tibetan_function_gate
