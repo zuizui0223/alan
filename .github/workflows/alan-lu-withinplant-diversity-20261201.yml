@@ -1,0 +1,24 @@
+name: ALAN Lu within-plant guild diversity decomposition
+on:
+  push:
+    branches: [analysis/alan-evidence-map-robustness-20261129]
+    paths:
+      - 'database/alan_experiments/interaction_balance_20261130/lu_withinplant_diversity_replay_20261201.py'
+      - '.github/workflows/alan-lu-withinplant-diversity-20261201.yml'
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Acquire source-verified workbook and decompose within-plant diversity
+        run: pip install numpy pandas scipy && PYTHONPATH=. python database/alan_experiments/interaction_balance_20261130/lu_withinplant_diversity_replay_20261201.py results/lu_withinplant
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: lu-withinplant-diversity
+          path: results/lu_withinplant
