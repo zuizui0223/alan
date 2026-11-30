@@ -1,0 +1,24 @@
+name: ALAN independent Swiss and Lu common order diversity
+on:
+  push:
+    branches: [analysis/alan-evidence-map-robustness-20261129]
+    paths:
+      - 'database/alan_experiments/interaction_balance_20261130/giavi_lu_common_order_replay_20261201.py'
+      - '.github/workflows/alan-giavi-lu-common-order-20261201.yml'
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Recompute independent Swiss and Tibetan common-guild composition
+        run: pip install pandas numpy scipy requests rdata==1.1.0 && PYTHONPATH=. python database/alan_experiments/interaction_balance_20261130/giavi_lu_common_order_replay_20261201.py results/giavi_lu_common
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: alan-giavi-lu-common-order
+          path: results/giavi_lu_common/results.json
