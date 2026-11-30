@@ -1,0 +1,2196 @@
+{
+  "run_id": 46525406130,
+  "jobs": [
+    142224974398,
+    142224974833
+  ],
+  "head": "ca8c5b84c574a6bdca93958b9c0e3a383361d70d",
+  "sources": [
+    {
+      "url": "https://api.figshare.com/v2/articles/23685879/versions/1",
+      "files": [
+        {
+          "id": 41564979,
+          "name": "48 network.zip",
+          "size": 38004,
+          "download_url": "https://ndownloader.figshare.com/files/41564979",
+          "supplied_md5": "1c01264d7623315032ddaf3bf6d1867c",
+          "sha256": "15c5c502c07d52c6e553dfd47531ae8f38f617279691e0d84d9dbaa34b058814",
+          "members": [
+            "48 network/BDK.txt",
+            "48 network/BG.txt",
+            "48 network/BHXZXXX.txt",
+            "48 network/BYC.txt",
+            "48 network/CHSC.txt",
+            "48 network/DKEC.txt",
+            "48 network/DT.txt",
+            "48 network/DYC.txt",
+            "48 network/ELJ.txt",
+            "48 network/ET.txt",
+            "48 network/FXK.txt",
+            "48 network/GZH.txt",
+            "48 network/HCX.txt",
+            "48 network/HCXSK.txt",
+            "48 network/HEG.txt",
+            "48 network/HKZ.txt",
+            "48 network/HMYDJ.txt",
+            "48 network/HMYDY.txt",
+            "48 network/HSW.txt",
+            "48 network/JFWJ.txt",
+            "48 network/JFWY.txt",
+            "48 network/LHC.txt",
+            "48 network/MCTC.txt",
+            "48 network/MDJ.txt",
+            "48 network/MJWC.txt",
+            "48 network/MQCC.txt",
+            "48 network/NGZ.txt",
+            "48 network/QHHLB.txt",
+            "48 network/QHHMSKZ.txt",
+            "48 network/QJK.txt",
+            "48 network/QSZFLZ.txt",
+            "48 network/RYS.txt",
+            "48 network/SJC.txt",
+            "48 network/STL.txt",
+            "48 network/STMC.txt",
+            "48 network/STMXG.txt",
+            "48 network/TET.txt",
+            "48 network/TETC.txt",
+            "48 network/XGJ.txt",
+            "48 network/XGL.txt",
+            "48 network/XGLJ.txt",
+            "48 network/XLWTC.txt",
+            "48 network/XLWTY.txt",
+            "48 network/XQC.txt",
+            "48 network/XZC.txt",
+            "48 network/YGZ.txt",
+            "48 network/YLMDD.txt",
+            "48 network/ZLDS.txt"
+          ]
+        },
+        {
+          "id": 41564991,
+          "name": "qinghai2021.R",
+          "size": 183308,
+          "download_url": "https://ndownloader.figshare.com/files/41564991",
+          "supplied_md5": "b1d855d93aa8b3035a2cf6e5c5b426a0",
+          "sha256": "b07302b65a448d0eb4fddd4d4ec6712f8afd568042b5e1233e1a6d8513a0b2f5",
+          "potential_mapping_lines": []
+        },
+        {
+          "id": 41565051,
+          "name": "seed21species.csv",
+          "size": 674299,
+          "download_url": "https://ndownloader.figshare.com/files/41565051",
+          "supplied_md5": "77adbbdd408a929e0b8b5b7de9b74610",
+          "sha256": "a397fbb08afab3fda02bb6379f7a2cf01b8a759d31bb84c77a2e61923ff4ddec",
+          "rows": 11749,
+          "columns": [
+            "year",
+            "sites",
+            "species",
+            "plants",
+            "seed",
+            "logseed",
+            "ratesbee",
+            "rsp",
+            "mfc",
+            "distance",
+            "Unnamed: 10",
+            "Unnamed: 11"
+          ]
+        }
+      ],
+      "meta": {
+        "id": 23685879,
+        "title": "<strong>Honey bees enhance pollination network stability and function</strong>",
+        "doi": "10.6084/m9.figshare.23685879.v1",
+        "version": 1
+      }
+    },
+    {
+      "url": "https://api.figshare.com/v2/articles/24564775/versions/1",
+      "files": [
+        {
+          "id": 43149598,
+          "name": "48 network.zip",
+          "size": 38004,
+          "download_url": "https://ndownloader.figshare.com/files/43149598",
+          "supplied_md5": "1c01264d7623315032ddaf3bf6d1867c",
+          "sha256": "15c5c502c07d52c6e553dfd47531ae8f38f617279691e0d84d9dbaa34b058814",
+          "members": [
+            "48 network/BDK.txt",
+            "48 network/BG.txt",
+            "48 network/BHXZXXX.txt",
+            "48 network/BYC.txt",
+            "48 network/CHSC.txt",
+            "48 network/DKEC.txt",
+            "48 network/DT.txt",
+            "48 network/DYC.txt",
+            "48 network/ELJ.txt",
+            "48 network/ET.txt",
+            "48 network/FXK.txt",
+            "48 network/GZH.txt",
+            "48 network/HCX.txt",
+            "48 network/HCXSK.txt",
+            "48 network/HEG.txt",
+            "48 network/HKZ.txt",
+            "48 network/HMYDJ.txt",
+            "48 network/HMYDY.txt",
+            "48 network/HSW.txt",
+            "48 network/JFWJ.txt",
+            "48 network/JFWY.txt",
+            "48 network/LHC.txt",
+            "48 network/MCTC.txt",
+            "48 network/MDJ.txt",
+            "48 network/MJWC.txt",
+            "48 network/MQCC.txt",
+            "48 network/NGZ.txt",
+            "48 network/QHHLB.txt",
+            "48 network/QHHMSKZ.txt",
+            "48 network/QJK.txt",
+            "48 network/QSZFLZ.txt",
+            "48 network/RYS.txt",
+            "48 network/SJC.txt",
+            "48 network/STL.txt",
+            "48 network/STMC.txt",
+            "48 network/STMXG.txt",
+            "48 network/TET.txt",
+            "48 network/TETC.txt",
+            "48 network/XGJ.txt",
+            "48 network/XGL.txt",
+            "48 network/XGLJ.txt",
+            "48 network/XLWTC.txt",
+            "48 network/XLWTY.txt",
+            "48 network/XQC.txt",
+            "48 network/XZC.txt",
+            "48 network/YGZ.txt",
+            "48 network/YLMDD.txt",
+            "48 network/ZLDS.txt"
+          ]
+        },
+        {
+          "id": 43149601,
+          "name": "bees.csv",
+          "size": 9725,
+          "download_url": "https://ndownloader.figshare.com/files/43149601",
+          "supplied_md5": "505bcee8afdfe11529d65fecd4046dfc",
+          "sha256": "b80633448ce60421a6b708e399d355ad96d32e97ec5e4478021ffe2c378eeaa5",
+          "rows": 48,
+          "columns": [
+            "year",
+            "ID",
+            "latitude",
+            "longitude",
+            "elevation",
+            "mfc",
+            "distance",
+            "apiary",
+            "codes",
+            "modularity",
+            "mean-dpollinator",
+            "mean-dplant",
+            "hbeevisits",
+            "totalvisits",
+            "rate",
+            "narate",
+            "flowernumbers",
+            "interactions",
+            "weighted.nestedness",
+            "Shannon.diversity",
+            "interaction.evenness",
+            "H2",
+            "number.of.pollinator",
+            "number.of.plants",
+            "niche.overlap",
+            "functional.complementarity",
+            "generality",
+            "vulnerability"
+          ]
+        },
+        {
+          "id": 43149604,
+          "name": "README.md",
+          "size": 65,
+          "download_url": "https://ndownloader.figshare.com/files/43149604",
+          "supplied_md5": "82f229a5923571130cde93a01737d654",
+          "sha256": "0d2ed56f307e9a5be020490f833f45021f61fe71a72b73b8864a1fe6e751ee7d"
+        },
+        {
+          "id": 43149607,
+          "name": "README.txt",
+          "size": 891,
+          "download_url": "https://ndownloader.figshare.com/files/43149607",
+          "supplied_md5": "9a39f7602fc824054efd18570e9512d6",
+          "sha256": "7457f0c01cee03b234f7a410342c0e3e87f2f1bacbbe927c91bd418e8b6ebc05"
+        },
+        {
+          "id": 43149610,
+          "name": "seed21species.csv",
+          "size": 314517,
+          "download_url": "https://ndownloader.figshare.com/files/43149610",
+          "supplied_md5": "6a7888ade6094e067a14bce0d56a981c",
+          "sha256": "60c17ceb413b642f633afbe2e4ae64968da4ce0776b3e9145a32351cd8c8e389",
+          "rows": 11749,
+          "columns": [
+            "year",
+            "species",
+            "plants",
+            "seed",
+            "fruitset",
+            "mfc",
+            "distance"
+          ]
+        }
+      ],
+      "meta": {
+        "id": 24564775,
+        "title": "Mixed effects of honey bees on pollination function in the Tibetan alpine grasslands",
+        "doi": "10.6084/m9.figshare.24564775.v1",
+        "version": 1
+      }
+    }
+  ],
+  "results": {
+    "REDUNDANCY_SUPPORT": {
+      "positive_visit_cells": 30,
+      "min2": 28,
+      "min5": 26,
+      "min10": 22,
+      "min20": 18,
+      "min5_valid_rarefaction": 26,
+      "visitor_code_counts_not_species": true
+    },
+    "REDUNDANCY_top_share_exact0_strict0": {
+      "seed": {
+        "cells": 12,
+        "sites": 10,
+        "apiaries": 6,
+        "strata": 4,
+        "species": 3,
+        "status": "exploratory",
+        "models": {
+          "v": {
+            "status": "estimated",
+            "df": 7,
+            "coefficients": {
+              "v": {
+                "beta": 0.11053102758824121,
+                "reference_ci": [
+                  -0.22333776402951425,
+                  0.4443998192059967
+                ]
+              }
+            }
+          },
+          "z": {
+            "status": "estimated",
+            "df": 7,
+            "coefficients": {
+              "z": {
+                "beta": 0.957233969720426,
+                "reference_ci": [
+                  -1.6873454520145799,
+                  3.6018133914554316
+                ]
+              }
+            }
+          },
+          "v+z": {
+            "status": "estimated",
+            "df": 6,
+            "coefficients": {
+              "v": {
+                "beta": 0.05995525003324985,
+                "reference_ci": [
+                  -0.21127599001974878,
+                  0.3311864900862485
+                ]
+              },
+              "z": {
+                "beta": 0.6985142753613898,
+                "reference_ci": [
+                  -2.4527673477349126,
+                  3.8497958984576925
+                ]
+              }
+            }
+          },
+          "v+z+h": {
+            "status": "estimated",
+            "df": 5,
+            "coefficients": {
+              "v": {
+                "beta": 0.07737491229626925,
+                "reference_ci": [
+                  -0.21755349923411405,
+                  0.37230332382665254
+                ]
+              },
+              "z": {
+                "beta": -0.5554435669334857,
+                "reference_ci": [
+                  -3.5709609370812836,
+                  2.460073803214312
+                ]
+              },
+              "h": {
+                "beta": 0.9784238819386488,
+                "reference_ci": [
+                  -1.4107654260719908,
+                  3.3676131899492887
+                ]
+              }
+            }
+          }
+        }
+      },
+      "fruit": {
+        "cells": 12,
+        "sites": 10,
+        "apiaries": 6,
+        "strata": 4,
+        "species": 3,
+        "status": "exploratory",
+        "models": {
+          "v": {
+            "status": "estimated",
+            "df": 7,
+            "coefficients": {
+              "v": {
+                "beta": 0.03437487177563765,
+                "reference_ci": [
+                  -0.03775653771412596,
+                  0.10650628126540126
+                ]
+              }
+            }
+          },
+          "z": {
+            "status": "estimated",
+            "df": 7,
+            "coefficients": {
+              "z": {
+                "beta": 0.21246441786563403,
+                "reference_ci": [
+                  -1.1802937558703201,
+                  1.6052225916015883
+                ]
+              }
+            }
+          },
+          "v+z": {
+            "status": "estimated",
+            "df": 6,
+            "coefficients": {
+              "v": {
+                "beta": 0.027621573233285467,
+                "reference_ci": [
+                  -0.056532070557379605,
+                  0.11177521702395055
+                ]
+              },
+              "z": {
+                "beta": 0.09327143675608644,
+                "reference_ci": [
+                  -1.7032698308175327,
+                  1.8898127043297057
+                ]
+              }
+            }
+          },
+          "v+z+h": {
+            "status": "estimated",
+            "df": 5,
+            "coefficients": {
+              "v": {
+                "beta": 0.02102907772384749,
+                "reference_ci": [
+                  -0.05669707623794511,
+                  0.09875523168564009
+                ]
+              },
+              "z": {
+                "beta": 0.5678335332843909,
+                "reference_ci": [
+                  -1.7383536535722584,
+                  2.87402072014104
+                ]
+              },
+              "h": {
+                "beta": -0.3702858844571739,
+                "reference_ci": [
+                  -0.7253515578516508,
+                  -0.015220211062696998
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "REDUNDANCY_top_share_exact0_strict1": {
+      "seed": {
+        "cells": 0,
+        "sites": 0,
+        "apiaries": 0,
+        "strata": 0,
+        "species": 0,
+        "status": "support_stop"
+      },
+      "fruit": {
+        "cells": 0,
+        "sites": 0,
+        "apiaries": 0,
+        "strata": 0,
+        "species": 0,
+        "status": "support_stop"
+      }
+    },
+    "REDUNDANCY_top_share_exact1_strict0": {
+      "seed": {
+        "cells": 12,
+        "sites": 10,
+        "apiaries": 6,
+        "strata": 4,
+        "species": 3,
+        "status": "exploratory",
+        "models": {
+          "v": {
+            "status": "estimated",
+            "df": 7,
+            "coefficients": {
+              "v": {
+                "beta": 0.11053102758824121,
+                "reference_ci": [
+                  -0.22333776402951425,
+                  0.4443998192059967
+                ]
+              }
+            }
+          },
+          "z": {
+            "status": "estimated",
+            "df": 7,
+            "coefficients": {
+              "z": {
+                "beta": 0.957233969720426,
+                "reference_ci": [
+                  -1.6873454520145799,
+                  3.6018133914554316
+                ]
+              }
+            }
+          },
+          "v+z": {
+            "status": "estimated",
+            "df": 6,
+            "coefficients": {
+              "v": {
+                "beta": 0.05995525003324985,
+                "reference_ci": [
+                  -0.21127599001974878,
+                  0.3311864900862485
+                ]
+              },
+              "z": {
+                "beta": 0.6985142753613898,
+                "reference_ci": [
+                  -2.4527673477349126,
+                  3.8497958984576925
+                ]
+              }
+            }
+          },
+          "v+z+h": {
+            "status": "estimated",
+            "df": 5,
+            "coefficients": {
+              "v": {
+                "beta": 0.07737491229626925,
+                "reference_ci": [
+                  -0.21755349923411405,
+                  0.37230332382665254
+                ]
+              },
+              "z": {
+                "beta": -0.5554435669334857,
+                "reference_ci": [
+                  -3.5709609370812836,
+                  2.460073803214312
+                ]
+              },
+              "h": {
+                "beta": 0.9784238819386488,
+                "reference_ci": [
+                  -1.4107654260719908,
+                  3.3676131899492887
+                ]
+              }
+            }
+          }
+        }
+      },
+      "fruit": {
+        "cells": 12,
+        "sites": 10,
+        "apiaries": 6,
+        "strata": 4,
+        "species": 3,
+        "status": "exploratory",
+        "models": {
+          "v": {
+            "status": "estimated",
+            "df": 7,
+            "coefficients": {
+              "v": {
+                "beta": 0.03437487177563765,
+                "reference_ci": [
+                  -0.03775653771412596,
+                  0.10650628126540126
+                ]
+              }
+            }
+          },
+          "z": {
+            "status": "estimated",
+            "df": 7,
+            "coefficients": {
+              "z": {
+                "beta": 0.21246441786563403,
+                "reference_ci": [
+                  -1.1802937558703201,
+                  1.6052225916015883
+                ]
+              }
+            }
+          },
+          "v+z": {
+            "status": "estimated",
+            "df": 6,
+            "coefficients": {
+              "v": {
+                "beta": 0.027621573233285467,
+                "reference_ci": [
+                  -0.056532070557379605,
+                  0.11177521702395055
+                ]
+              },
+              "z": {
+                "beta": 0.09327143675608644,
+                "reference_ci": [
+                  -1.7032698308175327,
+                  1.8898127043297057
+                ]
+              }
+            }
+          },
+          "v+z+h": {
+            "status": "estimated",
+            "df": 5,
+            "coefficients": {
+              "v": {
+                "beta": 0.02102907772384749,
+                "reference_ci": [
+                  -0.05669707623794511,
+                  0.09875523168564009
+                ]
+              },
+              "z": {
+                "beta": 0.5678335332843909,
+                "reference_ci": [
+                  -1.7383536535722584,
+                  2.87402072014104
+                ]
+              },
+              "h": {
+                "beta": -0.3702858844571739,
+                "reference_ci": [
+                  -0.7253515578516508,
+                  -0.015220211062696998
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "REDUNDANCY_top_share_exact1_strict1": {
+      "seed": {
+        "cells": 0,
+        "sites": 0,
+        "apiaries": 0,
+        "strata": 0,
+        "species": 0,
+        "status": "support_stop"
+      },
+      "fruit": {
+        "cells": 0,
+        "sites": 0,
+        "apiaries": 0,
+        "strata": 0,
+        "species": 0,
+        "status": "support_stop"
+      }
+    },
+    "REDUNDANCY_hill2_exact0_strict0": {
+      "seed": {
+        "cells": 12,
+        "sites": 10,
+        "apiaries": 6,
+        "strata": 4,
+        "species": 3,
+        "status": "exploratory",
+        "models": {
+          "v": {
+            "status": "estimated",
+            "df": 7,
+            "coefficients": {
+              "v": {
+                "beta": 0.11053102758824121,
+                "reference_ci": [
+                  -0.22333776402951425,
+                  0.4443998192059967
+                ]
+              }
+            }
+          },
+          "z": {
+            "status": "estimated",
+            "df": 7,
+            "coefficients": {
+              "z": {
+                "beta": -0.1256298160883196,
+                "reference_ci": [
+                  -1.0503438135669667,
+                  0.7990841813903276
+                ]
+              }
+            }
+          },
+          "v+z": {
+            "status": "estimated",
+            "df": 6,
+            "coefficients": {
+              "v": {
+                "beta": 0.10047270728512278,
+                "reference_ci": [
+                  -0.20770652166632061,
+                  0.40865193623656615
+                ]
+              },
+              "z": {
+                "beta": -0.045733884622437646,
+                "reference_ci": [
+                  -0.947603962718763,
+                  0.8561361934738877
+                ]
+              }
+            }
+          },
+          "v+z+h": {
+            "status": "estimated",
+            "df": 5,
+            "coefficients": {
+              "v": {
+                "beta": 0.07673878690409065,
+                "reference_ci": [
+                  -0.16876876266926666,
+                  0.322246336477448
+                ]
+              },
+              "z": {
+                "beta": 0.2506254751471035,
+                "reference_ci": [
+                  -0.41840609116849087,
+                  0.9196570414626979
+                ]
+              },
+              "h": {
+                "beta": 1.1856460921719865,
+                "reference_ci": [
+                  -0.5450277443763063,
+                  2.916319928720279
+                ]
+              }
+            }
+          }
+        }
+      },
+      "fruit": {
+        "cells": 12,
+        "sites": 10,
+        "apiaries": 6,
+        "strata": 4,
+        "species": 3,
+        "status": "exploratory",
+        "models": {
+          "v": {
+            "status": "estimated",
+            "df": 7,
+            "coefficients": {
+              "v": {
+                "beta": 0.03437487177563765,
+                "reference_ci": [
+                  -0.03775653771412596,
+                  0.10650628126540126
+                ]
+              }
+            }
+          },
+          "z": {
+            "status": "estimated",
+            "df": 7,
+            "coefficients": {
+              "z": {
+                "beta": 0.01259588040765889,
+                "reference_ci": [
+                  -0.4033278406770388,
+                  0.4285196014923566
+                ]
+              }
+            }
+          },
+          "v+z": {
+            "status": "estimated",
+            "df": 6,
+            "coefficients": {
+              "v": {
+                "beta": 0.04501834084575603,
+                "reference_ci": [
+                  -0.026819324329715614,
+                  0.11685600602122767
+                ]
+              },
+              "z": {
+                "beta": 0.04839448056594115,
+                "reference_ci": [
+                  -0.3614227497491798,
+                  0.4582117108810621
+                ]
+              }
+            }
+          },
+          "v+z+h": {
+            "status": "estimated",
+            "df": 5,
+            "coefficients": {
+              "v": {
+                "beta": 0.04463995214076195,
+                "reference_ci": [
+                  -0.031863561596273994,
+                  0.1211434658777979
+                ]
+              },
+              "z": {
+                "beta": 0.0531193230089829,
+                "reference_ci": [
+                  -0.37748855417325555,
+                  0.4837272001912214
+                ]
+              },
+              "h": {
+                "beta": 0.01890269631800082,
+                "reference_ci": [
+                  -0.8147813606185911,
+                  0.8525867532545927
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "REDUNDANCY_hill2_exact0_strict1": {
+      "seed": {
+        "cells": 0,
+        "sites": 0,
+        "apiaries": 0,
+        "strata": 0,
+        "species": 0,
+        "status": "support_stop"
+      },
+      "fruit": {
+        "cells": 0,
+        "sites": 0,
+        "apiaries": 0,
+        "strata": 0,
+        "species": 0,
+        "status": "support_stop"
+      }
+    },
+    "REDUNDANCY_hill2_exact1_strict0": {
+      "seed": {
+        "cells": 12,
+        "sites": 10,
+        "apiaries": 6,
+        "strata": 4,
+        "species": 3,
+        "status": "exploratory",
+        "models": {
+          "v": {
+            "status": "estimated",
+            "df": 7,
+            "coefficients": {
+              "v": {
+                "beta": 0.11053102758824121,
+                "reference_ci": [
+                  -0.22333776402951425,
+                  0.4443998192059967
+                ]
+              }
+            }
+          },
+          "z": {
+            "status": "estimated",
+            "df": 7,
+            "coefficients": {
+              "z": {
+                "beta": -0.1256298160883196,
+                "reference_ci": [
+                  -1.0503438135669667,
+                  0.7990841813903276
+                ]
+              }
+            }
+          },
+          "v+z": {
+            "status": "estimated",
+            "df": 6,
+            "coefficients": {
+              "v": {
+                "beta": 0.10047270728512278,
+                "reference_ci": [
+                  -0.20770652166632061,
+                  0.40865193623656615
+                ]
+              },
+              "z": {
+                "beta": -0.045733884622437646,
+                "reference_ci": [
+                  -0.947603962718763,
+                  0.8561361934738877
+                ]
+              }
+            }
+          },
+          "v+z+h": {
+            "status": "estimated",
+            "df": 5,
+            "coefficients": {
+              "v": {
+                "beta": 0.07673878690409065,
+                "reference_ci": [
+                  -0.16876876266926666,
+                  0.322246336477448
+                ]
+              },
+              "z": {
+                "beta": 0.2506254751471035,
+                "reference_ci": [
+                  -0.41840609116849087,
+                  0.9196570414626979
+                ]
+              },
+              "h": {
+                "beta": 1.1856460921719865,
+                "reference_ci": [
+                  -0.5450277443763063,
+                  2.916319928720279
+                ]
+              }
+            }
+          }
+        }
+      },
+      "fruit": {
+        "cells": 12,
+        "sites": 10,
+        "apiaries": 6,
+        "strata": 4,
+        "species": 3,
+        "status": "exploratory",
+        "models": {
+          "v": {
+            "status": "estimated",
+            "df": 7,
+            "coefficients": {
+              "v": {
+                "beta": 0.03437487177563765,
+                "reference_ci": [
+                  -0.03775653771412596,
+                  0.10650628126540126
+                ]
+              }
+            }
+          },
+          "z": {
+            "status": "estimated",
+            "df": 7,
+            "coefficients": {
+              "z": {
+                "beta": 0.01259588040765889,
+                "reference_ci": [
+                  -0.4033278406770388,
+                  0.4285196014923566
+                ]
+              }
+            }
+          },
+          "v+z": {
+            "status": "estimated",
+            "df": 6,
+            "coefficients": {
+              "v": {
+                "beta": 0.04501834084575603,
+                "reference_ci": [
+                  -0.026819324329715614,
+                  0.11685600602122767
+                ]
+              },
+              "z": {
+                "beta": 0.04839448056594115,
+                "reference_ci": [
+                  -0.3614227497491798,
+                  0.4582117108810621
+                ]
+              }
+            }
+          },
+          "v+z+h": {
+            "status": "estimated",
+            "df": 5,
+            "coefficients": {
+              "v": {
+                "beta": 0.04463995214076195,
+                "reference_ci": [
+                  -0.031863561596273994,
+                  0.1211434658777979
+                ]
+              },
+              "z": {
+                "beta": 0.0531193230089829,
+                "reference_ci": [
+                  -0.37748855417325555,
+                  0.4837272001912214
+                ]
+              },
+              "h": {
+                "beta": 0.01890269631800082,
+                "reference_ci": [
+                  -0.8147813606185911,
+                  0.8525867532545927
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "REDUNDANCY_hill2_exact1_strict1": {
+      "seed": {
+        "cells": 0,
+        "sites": 0,
+        "apiaries": 0,
+        "strata": 0,
+        "species": 0,
+        "status": "support_stop"
+      },
+      "fruit": {
+        "cells": 0,
+        "sites": 0,
+        "apiaries": 0,
+        "strata": 0,
+        "species": 0,
+        "status": "support_stop"
+      }
+    },
+    "REDUNDANCY_collision_exact0_strict0": {
+      "seed": {
+        "cells": 12,
+        "sites": 10,
+        "apiaries": 6,
+        "strata": 4,
+        "species": 3,
+        "status": "exploratory",
+        "models": {
+          "v": {
+            "status": "estimated",
+            "df": 7,
+            "coefficients": {
+              "v": {
+                "beta": 0.11053102758824121,
+                "reference_ci": [
+                  -0.22333776402951425,
+                  0.4443998192059967
+                ]
+              }
+            }
+          },
+          "z": {
+            "status": "estimated",
+            "df": 7,
+            "coefficients": {
+              "z": {
+                "beta": 0.7832981228759527,
+                "reference_ci": [
+                  -0.7667664809672318,
+                  2.333362726719137
+                ]
+              }
+            }
+          },
+          "v+z": {
+            "status": "estimated",
+            "df": 6,
+            "coefficients": {
+              "v": {
+                "beta": 0.04096563432035535,
+                "reference_ci": [
+                  -0.20634136954948093,
+                  0.2882726381901916
+                ]
+              },
+              "z": {
+                "beta": 0.648401110684273,
+                "reference_ci": [
+                  -1.3172954321932293,
+                  2.6140976535617755
+                ]
+              }
+            }
+          },
+          "v+z+h": {
+            "status": "estimated",
+            "df": 5,
+            "coefficients": {
+              "v": {
+                "beta": 0.06167739494961564,
+                "reference_ci": [
+                  -0.2209994492622002,
+                  0.3443542391614315
+                ]
+              },
+              "z": {
+                "beta": -0.06361130833028818,
+                "reference_ci": [
+                  -2.3209406828473624,
+                  2.193718066186786
+                ]
+              },
+              "h": {
+                "beta": 0.7424678969461732,
+                "reference_ci": [
+                  -2.2366429930264005,
+                  3.721578786918747
+                ]
+              }
+            }
+          }
+        }
+      },
+      "fruit": {
+        "cells": 12,
+        "sites": 10,
+        "apiaries": 6,
+        "strata": 4,
+        "species": 3,
+        "status": "exploratory",
+        "models": {
+          "v": {
+            "status": "estimated",
+            "df": 7,
+            "coefficients": {
+              "v": {
+                "beta": 0.03437487177563765,
+                "reference_ci": [
+                  -0.03775653771412596,
+                  0.10650628126540126
+                ]
+              }
+            }
+          },
+          "z": {
+            "status": "estimated",
+            "df": 7,
+            "coefficients": {
+              "z": {
+                "beta": 0.20433349029150555,
+                "reference_ci": [
+                  -0.6031723602318102,
+                  1.0118393408148214
+                ]
+              }
+            }
+          },
+          "v+z": {
+            "status": "estimated",
+            "df": 6,
+            "coefficients": {
+              "v": {
+                "beta": 0.019255054484841445,
+                "reference_ci": [
+                  -0.06525119058980805,
+                  0.10376129955949095
+                ]
+              },
+              "z": {
+                "beta": 0.14092792211988145,
+                "reference_ci": [
+                  -0.991228853449014,
+                  1.2730846976887769
+                ]
+              }
+            }
+          },
+          "v+z+h": {
+            "status": "estimated",
+            "df": 5,
+            "coefficients": {
+              "v": {
+                "beta": 0.004377258372552499,
+                "reference_ci": [
+                  -0.07066869416466216,
+                  0.07942321090976716
+                ]
+              },
+              "z": {
+                "beta": 0.6523849531822683,
+                "reference_ci": [
+                  -0.7041960433296504,
+                  2.008965949694187
+                ]
+              },
+              "h": {
+                "beta": -0.5333339926244435,
+                "reference_ci": [
+                  -0.8162843710886399,
+                  -0.250383614160247
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "REDUNDANCY_collision_exact0_strict1": {
+      "seed": {
+        "cells": 0,
+        "sites": 0,
+        "apiaries": 0,
+        "strata": 0,
+        "species": 0,
+        "status": "support_stop"
+      },
+      "fruit": {
+        "cells": 0,
+        "sites": 0,
+        "apiaries": 0,
+        "strata": 0,
+        "species": 0,
+        "status": "support_stop"
+      }
+    },
+    "REDUNDANCY_collision_exact1_strict0": {
+      "seed": {
+        "cells": 12,
+        "sites": 10,
+        "apiaries": 6,
+        "strata": 4,
+        "species": 3,
+        "status": "exploratory",
+        "models": {
+          "v": {
+            "status": "estimated",
+            "df": 7,
+            "coefficients": {
+              "v": {
+                "beta": 0.11053102758824121,
+                "reference_ci": [
+                  -0.22333776402951425,
+                  0.4443998192059967
+                ]
+              }
+            }
+          },
+          "z": {
+            "status": "estimated",
+            "df": 7,
+            "coefficients": {
+              "z": {
+                "beta": 0.7832981228759527,
+                "reference_ci": [
+                  -0.7667664809672318,
+                  2.333362726719137
+                ]
+              }
+            }
+          },
+          "v+z": {
+            "status": "estimated",
+            "df": 6,
+            "coefficients": {
+              "v": {
+                "beta": 0.04096563432035535,
+                "reference_ci": [
+                  -0.20634136954948093,
+                  0.2882726381901916
+                ]
+              },
+              "z": {
+                "beta": 0.648401110684273,
+                "reference_ci": [
+                  -1.3172954321932293,
+                  2.6140976535617755
+                ]
+              }
+            }
+          },
+          "v+z+h": {
+            "status": "estimated",
+            "df": 5,
+            "coefficients": {
+              "v": {
+                "beta": 0.06167739494961564,
+                "reference_ci": [
+                  -0.2209994492622002,
+                  0.3443542391614315
+                ]
+              },
+              "z": {
+                "beta": -0.06361130833028818,
+                "reference_ci": [
+                  -2.3209406828473624,
+                  2.193718066186786
+                ]
+              },
+              "h": {
+                "beta": 0.7424678969461732,
+                "reference_ci": [
+                  -2.2366429930264005,
+                  3.721578786918747
+                ]
+              }
+            }
+          }
+        }
+      },
+      "fruit": {
+        "cells": 12,
+        "sites": 10,
+        "apiaries": 6,
+        "strata": 4,
+        "species": 3,
+        "status": "exploratory",
+        "models": {
+          "v": {
+            "status": "estimated",
+            "df": 7,
+            "coefficients": {
+              "v": {
+                "beta": 0.03437487177563765,
+                "reference_ci": [
+                  -0.03775653771412596,
+                  0.10650628126540126
+                ]
+              }
+            }
+          },
+          "z": {
+            "status": "estimated",
+            "df": 7,
+            "coefficients": {
+              "z": {
+                "beta": 0.20433349029150555,
+                "reference_ci": [
+                  -0.6031723602318102,
+                  1.0118393408148214
+                ]
+              }
+            }
+          },
+          "v+z": {
+            "status": "estimated",
+            "df": 6,
+            "coefficients": {
+              "v": {
+                "beta": 0.019255054484841445,
+                "reference_ci": [
+                  -0.06525119058980805,
+                  0.10376129955949095
+                ]
+              },
+              "z": {
+                "beta": 0.14092792211988145,
+                "reference_ci": [
+                  -0.991228853449014,
+                  1.2730846976887769
+                ]
+              }
+            }
+          },
+          "v+z+h": {
+            "status": "estimated",
+            "df": 5,
+            "coefficients": {
+              "v": {
+                "beta": 0.004377258372552499,
+                "reference_ci": [
+                  -0.07066869416466216,
+                  0.07942321090976716
+                ]
+              },
+              "z": {
+                "beta": 0.6523849531822683,
+                "reference_ci": [
+                  -0.7041960433296504,
+                  2.008965949694187
+                ]
+              },
+              "h": {
+                "beta": -0.5333339926244435,
+                "reference_ci": [
+                  -0.8162843710886399,
+                  -0.250383614160247
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "REDUNDANCY_collision_exact1_strict1": {
+      "seed": {
+        "cells": 0,
+        "sites": 0,
+        "apiaries": 0,
+        "strata": 0,
+        "species": 0,
+        "status": "support_stop"
+      },
+      "fruit": {
+        "cells": 0,
+        "sites": 0,
+        "apiaries": 0,
+        "strata": 0,
+        "species": 0,
+        "status": "support_stop"
+      }
+    },
+    "REDUNDANCY_rich5_exact0_strict0": {
+      "seed": {
+        "cells": 11,
+        "sites": 9,
+        "apiaries": 6,
+        "strata": 4,
+        "species": 3,
+        "status": "exploratory",
+        "models": {
+          "v": {
+            "status": "estimated",
+            "df": 6,
+            "coefficients": {
+              "v": {
+                "beta": 0.13840794840537263,
+                "reference_ci": [
+                  -0.2535664554826804,
+                  0.5303823522934257
+                ]
+              }
+            }
+          },
+          "z": {
+            "status": "estimated",
+            "df": 6,
+            "coefficients": {
+              "z": {
+                "beta": -0.4547450991337363,
+                "reference_ci": [
+                  -1.6869750690924248,
+                  0.7774848708249522
+                ]
+              }
+            }
+          },
+          "v+z": {
+            "status": "estimated",
+            "df": 5,
+            "coefficients": {
+              "v": {
+                "beta": 0.06474469193671138,
+                "reference_ci": [
+                  -0.18053419270246496,
+                  0.3100235765758877
+                ]
+              },
+              "z": {
+                "beta": -0.3947675637843325,
+                "reference_ci": [
+                  -1.7656827436902083,
+                  0.9761476161215434
+                ]
+              }
+            }
+          },
+          "v+z+h": {
+            "status": "estimated",
+            "df": 4,
+            "coefficients": {
+              "v": {
+                "beta": 0.08675108704575778,
+                "reference_ci": [
+                  -0.18263795853420728,
+                  0.35614013262572286
+                ]
+              },
+              "z": {
+                "beta": -0.020857247028465947,
+                "reference_ci": [
+                  -1.1218225818019179,
+                  1.0801080877449858
+                ]
+              },
+              "h": {
+                "beta": 1.1164922236969028,
+                "reference_ci": [
+                  -1.225088285444217,
+                  3.4580727328380227
+                ]
+              }
+            }
+          }
+        }
+      },
+      "fruit": {
+        "cells": 11,
+        "sites": 9,
+        "apiaries": 6,
+        "strata": 4,
+        "species": 3,
+        "status": "exploratory",
+        "models": {
+          "v": {
+            "status": "estimated",
+            "df": 6,
+            "coefficients": {
+              "v": {
+                "beta": 0.004285631691217169,
+                "reference_ci": [
+                  -0.028132006166235433,
+                  0.03670326954866977
+                ]
+              }
+            }
+          },
+          "z": {
+            "status": "estimated",
+            "df": 6,
+            "coefficients": {
+              "z": {
+                "beta": 0.04897520625423579,
+                "reference_ci": [
+                  -0.2719846927743529,
+                  0.3699351052828245
+                ]
+              }
+            }
+          },
+          "v+z": {
+            "status": "estimated",
+            "df": 5,
+            "coefficients": {
+              "v": {
+                "beta": 0.016229846485765847,
+                "reference_ci": [
+                  -0.054025573255950365,
+                  0.08648526622748207
+                ]
+              },
+              "z": {
+                "beta": 0.06401004790993402,
+                "reference_ci": [
+                  -0.3431082736337032,
+                  0.4711283694535713
+                ]
+              }
+            }
+          },
+          "v+z+h": {
+            "status": "estimated",
+            "df": 4,
+            "coefficients": {
+              "v": {
+                "beta": 0.008371089034880552,
+                "reference_ci": [
+                  -0.04937229776660909,
+                  0.0661144758363702
+                ]
+              },
+              "z": {
+                "beta": -0.06951797761206965,
+                "reference_ci": [
+                  -0.5689034415870599,
+                  0.4298674863629205
+                ]
+              },
+              "h": {
+                "beta": -0.3987132621383588,
+                "reference_ci": [
+                  -0.6198180343120253,
+                  -0.17760848996469222
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "REDUNDANCY_rich5_exact0_strict1": {
+      "seed": {
+        "cells": 0,
+        "sites": 0,
+        "apiaries": 0,
+        "strata": 0,
+        "species": 0,
+        "status": "support_stop"
+      },
+      "fruit": {
+        "cells": 0,
+        "sites": 0,
+        "apiaries": 0,
+        "strata": 0,
+        "species": 0,
+        "status": "support_stop"
+      }
+    },
+    "REDUNDANCY_rich5_exact1_strict0": {
+      "seed": {
+        "cells": 11,
+        "sites": 9,
+        "apiaries": 6,
+        "strata": 4,
+        "species": 3,
+        "status": "exploratory",
+        "models": {
+          "v": {
+            "status": "estimated",
+            "df": 6,
+            "coefficients": {
+              "v": {
+                "beta": 0.13840794840537263,
+                "reference_ci": [
+                  -0.2535664554826804,
+                  0.5303823522934257
+                ]
+              }
+            }
+          },
+          "z": {
+            "status": "estimated",
+            "df": 6,
+            "coefficients": {
+              "z": {
+                "beta": -0.4547450991337363,
+                "reference_ci": [
+                  -1.6869750690924248,
+                  0.7774848708249522
+                ]
+              }
+            }
+          },
+          "v+z": {
+            "status": "estimated",
+            "df": 5,
+            "coefficients": {
+              "v": {
+                "beta": 0.06474469193671138,
+                "reference_ci": [
+                  -0.18053419270246496,
+                  0.3100235765758877
+                ]
+              },
+              "z": {
+                "beta": -0.3947675637843325,
+                "reference_ci": [
+                  -1.7656827436902083,
+                  0.9761476161215434
+                ]
+              }
+            }
+          },
+          "v+z+h": {
+            "status": "estimated",
+            "df": 4,
+            "coefficients": {
+              "v": {
+                "beta": 0.08675108704575778,
+                "reference_ci": [
+                  -0.18263795853420728,
+                  0.35614013262572286
+                ]
+              },
+              "z": {
+                "beta": -0.020857247028465947,
+                "reference_ci": [
+                  -1.1218225818019179,
+                  1.0801080877449858
+                ]
+              },
+              "h": {
+                "beta": 1.1164922236969028,
+                "reference_ci": [
+                  -1.225088285444217,
+                  3.4580727328380227
+                ]
+              }
+            }
+          }
+        }
+      },
+      "fruit": {
+        "cells": 11,
+        "sites": 9,
+        "apiaries": 6,
+        "strata": 4,
+        "species": 3,
+        "status": "exploratory",
+        "models": {
+          "v": {
+            "status": "estimated",
+            "df": 6,
+            "coefficients": {
+              "v": {
+                "beta": 0.004285631691217169,
+                "reference_ci": [
+                  -0.028132006166235433,
+                  0.03670326954866977
+                ]
+              }
+            }
+          },
+          "z": {
+            "status": "estimated",
+            "df": 6,
+            "coefficients": {
+              "z": {
+                "beta": 0.04897520625423579,
+                "reference_ci": [
+                  -0.2719846927743529,
+                  0.3699351052828245
+                ]
+              }
+            }
+          },
+          "v+z": {
+            "status": "estimated",
+            "df": 5,
+            "coefficients": {
+              "v": {
+                "beta": 0.016229846485765847,
+                "reference_ci": [
+                  -0.054025573255950365,
+                  0.08648526622748207
+                ]
+              },
+              "z": {
+                "beta": 0.06401004790993402,
+                "reference_ci": [
+                  -0.3431082736337032,
+                  0.4711283694535713
+                ]
+              }
+            }
+          },
+          "v+z+h": {
+            "status": "estimated",
+            "df": 4,
+            "coefficients": {
+              "v": {
+                "beta": 0.008371089034880552,
+                "reference_ci": [
+                  -0.04937229776660909,
+                  0.0661144758363702
+                ]
+              },
+              "z": {
+                "beta": -0.06951797761206965,
+                "reference_ci": [
+                  -0.5689034415870599,
+                  0.4298674863629205
+                ]
+              },
+              "h": {
+                "beta": -0.3987132621383588,
+                "reference_ci": [
+                  -0.6198180343120253,
+                  -0.17760848996469222
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "REDUNDANCY_rich5_exact1_strict1": {
+      "seed": {
+        "cells": 0,
+        "sites": 0,
+        "apiaries": 0,
+        "strata": 0,
+        "species": 0,
+        "status": "support_stop"
+      },
+      "fruit": {
+        "cells": 0,
+        "sites": 0,
+        "apiaries": 0,
+        "strata": 0,
+        "species": 0,
+        "status": "support_stop"
+      }
+    },
+    "REDUNDANCY_rich10_exact0_strict0": {
+      "seed": {
+        "cells": 10,
+        "sites": 8,
+        "apiaries": 5,
+        "strata": 4,
+        "species": 3,
+        "status": "exploratory",
+        "models": {
+          "v": {
+            "status": "estimated",
+            "df": 5,
+            "coefficients": {
+              "v": {
+                "beta": 0.24819165355421915,
+                "reference_ci": [
+                  -0.5524094125768719,
+                  1.0487927196853102
+                ]
+              }
+            }
+          },
+          "z": {
+            "status": "estimated",
+            "df": 5,
+            "coefficients": {
+              "z": {
+                "beta": -0.3288088658780843,
+                "reference_ci": [
+                  -1.3866509769748627,
+                  0.7290332452186941
+                ]
+              }
+            }
+          },
+          "v+z": {
+            "status": "estimated",
+            "df": 4,
+            "coefficients": {
+              "v": {
+                "beta": 0.17443176274833652,
+                "reference_ci": [
+                  -0.25626229215456653,
+                  0.6051258176512396
+                ]
+              },
+              "z": {
+                "beta": -0.2606220498319726,
+                "reference_ci": [
+                  -1.3089824887533403,
+                  0.787738389089395
+                ]
+              }
+            }
+          },
+          "v+z+h": {
+            "status": "estimated",
+            "df": 3,
+            "coefficients": {
+              "v": {
+                "beta": 0.14005700688571765,
+                "reference_ci": [
+                  -0.19038450010941255,
+                  0.47049851388084785
+                ]
+              },
+              "z": {
+                "beta": -0.05311662247506879,
+                "reference_ci": [
+                  -1.0979361612379486,
+                  0.991702916287811
+                ]
+              },
+              "h": {
+                "beta": 0.993551383921506,
+                "reference_ci": [
+                  -1.5942688003356065,
+                  3.5813715681786187
+                ]
+              }
+            }
+          }
+        }
+      },
+      "fruit": {
+        "cells": 10,
+        "sites": 8,
+        "apiaries": 5,
+        "strata": 4,
+        "species": 3,
+        "status": "exploratory",
+        "models": {
+          "v": {
+            "status": "estimated",
+            "df": 5,
+            "coefficients": {
+              "v": {
+                "beta": -0.005442504165764145,
+                "reference_ci": [
+                  -0.058070630882780985,
+                  0.04718562255125269
+                ]
+              }
+            }
+          },
+          "z": {
+            "status": "estimated",
+            "df": 5,
+            "coefficients": {
+              "z": {
+                "beta": 0.04652211970709135,
+                "reference_ci": [
+                  -0.18734800992166423,
+                  0.28039224933584694
+                ]
+              }
+            }
+          },
+          "v+z": {
+            "status": "estimated",
+            "df": 4,
+            "coefficients": {
+              "v": {
+                "beta": 0.008684762808453568,
+                "reference_ci": [
+                  -0.08252981206974017,
+                  0.0998993376866473
+                ]
+              },
+              "z": {
+                "beta": 0.0499170651843008,
+                "reference_ci": [
+                  -0.24438963843624303,
+                  0.3442237688048446
+                ]
+              }
+            }
+          },
+          "v+z+h": {
+            "status": "estimated",
+            "df": 3,
+            "coefficients": {
+              "v": {
+                "beta": 0.021471258095839853,
+                "reference_ci": [
+                  -0.005968121032194292,
+                  0.048910637223873996
+                ]
+              },
+              "z": {
+                "beta": -0.027269437015455852,
+                "reference_ci": [
+                  -0.401937037320779,
+                  0.3473981632898673
+                ]
+              },
+              "h": {
+                "beta": -0.3695747000811017,
+                "reference_ci": [
+                  -0.7526281092982017,
+                  0.01347870913599819
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "REDUNDANCY_rich10_exact0_strict1": {
+      "seed": {
+        "cells": 0,
+        "sites": 0,
+        "apiaries": 0,
+        "strata": 0,
+        "species": 0,
+        "status": "support_stop"
+      },
+      "fruit": {
+        "cells": 0,
+        "sites": 0,
+        "apiaries": 0,
+        "strata": 0,
+        "species": 0,
+        "status": "support_stop"
+      }
+    },
+    "REDUNDANCY_rich10_exact1_strict0": {
+      "seed": {
+        "cells": 10,
+        "sites": 8,
+        "apiaries": 5,
+        "strata": 4,
+        "species": 3,
+        "status": "exploratory",
+        "models": {
+          "v": {
+            "status": "estimated",
+            "df": 5,
+            "coefficients": {
+              "v": {
+                "beta": 0.24819165355421915,
+                "reference_ci": [
+                  -0.5524094125768719,
+                  1.0487927196853102
+                ]
+              }
+            }
+          },
+          "z": {
+            "status": "estimated",
+            "df": 5,
+            "coefficients": {
+              "z": {
+                "beta": -0.3288088658780843,
+                "reference_ci": [
+                  -1.3866509769748627,
+                  0.7290332452186941
+                ]
+              }
+            }
+          },
+          "v+z": {
+            "status": "estimated",
+            "df": 4,
+            "coefficients": {
+              "v": {
+                "beta": 0.17443176274833652,
+                "reference_ci": [
+                  -0.25626229215456653,
+                  0.6051258176512396
+                ]
+              },
+              "z": {
+                "beta": -0.2606220498319726,
+                "reference_ci": [
+                  -1.3089824887533403,
+                  0.787738389089395
+                ]
+              }
+            }
+          },
+          "v+z+h": {
+            "status": "estimated",
+            "df": 3,
+            "coefficients": {
+              "v": {
+                "beta": 0.14005700688571765,
+                "reference_ci": [
+                  -0.19038450010941255,
+                  0.47049851388084785
+                ]
+              },
+              "z": {
+                "beta": -0.05311662247506879,
+                "reference_ci": [
+                  -1.0979361612379486,
+                  0.991702916287811
+                ]
+              },
+              "h": {
+                "beta": 0.993551383921506,
+                "reference_ci": [
+                  -1.5942688003356065,
+                  3.5813715681786187
+                ]
+              }
+            }
+          }
+        }
+      },
+      "fruit": {
+        "cells": 10,
+        "sites": 8,
+        "apiaries": 5,
+        "strata": 4,
+        "species": 3,
+        "status": "exploratory",
+        "models": {
+          "v": {
+            "status": "estimated",
+            "df": 5,
+            "coefficients": {
+              "v": {
+                "beta": -0.005442504165764145,
+                "reference_ci": [
+                  -0.058070630882780985,
+                  0.04718562255125269
+                ]
+              }
+            }
+          },
+          "z": {
+            "status": "estimated",
+            "df": 5,
+            "coefficients": {
+              "z": {
+                "beta": 0.04652211970709135,
+                "reference_ci": [
+                  -0.18734800992166423,
+                  0.28039224933584694
+                ]
+              }
+            }
+          },
+          "v+z": {
+            "status": "estimated",
+            "df": 4,
+            "coefficients": {
+              "v": {
+                "beta": 0.008684762808453568,
+                "reference_ci": [
+                  -0.08252981206974017,
+                  0.0998993376866473
+                ]
+              },
+              "z": {
+                "beta": 0.0499170651843008,
+                "reference_ci": [
+                  -0.24438963843624303,
+                  0.3442237688048446
+                ]
+              }
+            }
+          },
+          "v+z+h": {
+            "status": "estimated",
+            "df": 3,
+            "coefficients": {
+              "v": {
+                "beta": 0.021471258095839853,
+                "reference_ci": [
+                  -0.005968121032194292,
+                  0.048910637223873996
+                ]
+              },
+              "z": {
+                "beta": -0.027269437015455852,
+                "reference_ci": [
+                  -0.401937037320779,
+                  0.3473981632898673
+                ]
+              },
+              "h": {
+                "beta": -0.3695747000811017,
+                "reference_ci": [
+                  -0.7526281092982017,
+                  0.01347870913599819
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "REDUNDANCY_rich10_exact1_strict1": {
+      "seed": {
+        "cells": 0,
+        "sites": 0,
+        "apiaries": 0,
+        "strata": 0,
+        "species": 0,
+        "status": "support_stop"
+      },
+      "fruit": {
+        "cells": 0,
+        "sites": 0,
+        "apiaries": 0,
+        "strata": 0,
+        "species": 0,
+        "status": "support_stop"
+      }
+    },
+    "REDUNDANCY_rich20_exact0_strict0": {
+      "seed": {
+        "cells": 6,
+        "sites": 6,
+        "apiaries": 5,
+        "strata": 2,
+        "species": 2,
+        "status": "support_stop"
+      },
+      "fruit": {
+        "cells": 6,
+        "sites": 6,
+        "apiaries": 5,
+        "strata": 2,
+        "species": 2,
+        "status": "support_stop"
+      }
+    },
+    "REDUNDANCY_rich20_exact0_strict1": {
+      "seed": {
+        "cells": 0,
+        "sites": 0,
+        "apiaries": 0,
+        "strata": 0,
+        "species": 0,
+        "status": "support_stop"
+      },
+      "fruit": {
+        "cells": 0,
+        "sites": 0,
+        "apiaries": 0,
+        "strata": 0,
+        "species": 0,
+        "status": "support_stop"
+      }
+    },
+    "REDUNDANCY_rich20_exact1_strict0": {
+      "seed": {
+        "cells": 6,
+        "sites": 6,
+        "apiaries": 5,
+        "strata": 2,
+        "species": 2,
+        "status": "support_stop"
+      },
+      "fruit": {
+        "cells": 6,
+        "sites": 6,
+        "apiaries": 5,
+        "strata": 2,
+        "species": 2,
+        "status": "support_stop"
+      }
+    },
+    "REDUNDANCY_rich20_exact1_strict1": {
+      "seed": {
+        "cells": 0,
+        "sites": 0,
+        "apiaries": 0,
+        "strata": 0,
+        "species": 0,
+        "status": "support_stop"
+      },
+      "fruit": {
+        "cells": 0,
+        "sites": 0,
+        "apiaries": 0,
+        "strata": 0,
+        "species": 0,
+        "status": "support_stop"
+      }
+    }
+  }
+}
