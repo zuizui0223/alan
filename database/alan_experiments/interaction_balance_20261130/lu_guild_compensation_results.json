@@ -1,0 +1,2087 @@
+{
+  "source_blob": "e2d28d9ba7e5e374fac98b85b53f9b687cf62813",
+  "source_rows": 400,
+  "unique_session_keys": 397,
+  "duplicated_sessions": 3,
+  "rows_in_duplicate_sessions": 6,
+  "guild_inconsistent_rows": 23,
+  "scope": "Visit counts, not pollination function. Unit: 5 spatial treatment-control pairs. All modes retained. Threshold r = -(sum of other guild count changes)/(fly count change), under hypothetical equal weight 1 for each non-Diptera visit. Not an empirically estimated per-visit functional weight, not causal compensation; residual between total and guild sums reported separately. Row standardization to nominal 20 sessions not proof of equal effort; duplicate rules are alternative data-quality sensitivities.",
+  "results": {
+    "all_nominal_totals": {
+      "phase": {
+        "Diurnal": {
+          "blocks": [
+            {
+              "block": "1",
+              "n": [
+                20,
+                20
+              ],
+              "diff": {
+                "abundance": 68,
+                "D_abundance": 81,
+                "H_abundance": -8,
+                "L_abundance": 1,
+                "C_abundance": -31,
+                "O_abundance": 24
+              },
+              "residual": 1,
+              "fly": 81,
+              "other": -14,
+              "grossLoss": 39,
+              "grossGain": 25,
+              "fly_threshold": 0.1728395061728395
+            },
+            {
+              "block": "2",
+              "n": [
+                20,
+                20
+              ],
+              "diff": {
+                "abundance": -31,
+                "D_abundance": 35,
+                "H_abundance": -35,
+                "L_abundance": -23,
+                "C_abundance": -28,
+                "O_abundance": 21
+              },
+              "residual": -1,
+              "fly": 35,
+              "other": -65,
+              "grossLoss": 86,
+              "grossGain": 21,
+              "fly_threshold": 1.8571428571428572
+            },
+            {
+              "block": "3",
+              "n": [
+                20,
+                20
+              ],
+              "diff": {
+                "abundance": 39,
+                "D_abundance": 66,
+                "H_abundance": -7,
+                "L_abundance": -15,
+                "C_abundance": -1,
+                "O_abundance": -10
+              },
+              "residual": 6,
+              "fly": 66,
+              "other": -33,
+              "grossLoss": 33,
+              "grossGain": 0,
+              "fly_threshold": 0.5
+            },
+            {
+              "block": "4",
+              "n": [
+                20,
+                20
+              ],
+              "diff": {
+                "abundance": -73,
+                "D_abundance": 30,
+                "H_abundance": -53,
+                "L_abundance": -10,
+                "C_abundance": -30,
+                "O_abundance": -12
+              },
+              "residual": 2,
+              "fly": 30,
+              "other": -105,
+              "grossLoss": 105,
+              "grossGain": 0,
+              "fly_threshold": 3.5
+            },
+            {
+              "block": "5",
+              "n": [
+                20,
+                20
+              ],
+              "diff": {
+                "abundance": -68,
+                "D_abundance": 32,
+                "H_abundance": -43,
+                "L_abundance": 4,
+                "C_abundance": -13,
+                "O_abundance": -46
+              },
+              "residual": -2,
+              "fly": 32,
+              "other": -98,
+              "grossLoss": 102,
+              "grossGain": 4,
+              "fly_threshold": 3.0625
+            }
+          ],
+          "mean_changes": {
+            "abundance": -13,
+            "D_abundance": 48.8,
+            "H_abundance": -29.2,
+            "L_abundance": -8.6,
+            "C_abundance": -20.6,
+            "O_abundance": -4.6
+          },
+          "mean_residual": 1.2,
+          "fly_gain": {
+            "mean": 48.8,
+            "ci": [
+              19.95435210036416,
+              77.64564789963583
+            ],
+            "values": [
+              81,
+              35,
+              66,
+              30,
+              32
+            ]
+          },
+          "nonfly_change": {
+            "mean": -63,
+            "ci": [
+              -112.25354143367808,
+              -13.74645856632192
+            ],
+            "values": [
+              -14,
+              -65,
+              -33,
+              -105,
+              -98
+            ]
+          },
+          "gross_nonfly_loss": 73,
+          "gross_nonfly_gain": 10,
+          "fly_gain_over_gross_nonfly_loss": 0.6684931506849314,
+          "fly_gain_over_net_nonfly_loss": 0.7746031746031745,
+          "threshold_relative_fly_weight": 1.2909836065573772,
+          "threshold_reference_ci": [
+            -0.4592115412894837,
+            3.041178754404238
+          ],
+          "threshold_bootstrap_reference": [
+            0.4832826747720365,
+            2.9622641509433962
+          ],
+          "threshold_block_range": [
+            0.1728395061728395,
+            3.5
+          ],
+          "all_five_fly_increase": true,
+          "negative_nonfly_change_blocks": 5
+        },
+        "Nocturnal": {
+          "blocks": [
+            {
+              "block": "1",
+              "n": [
+                20,
+                20
+              ],
+              "diff": {
+                "abundance": -70,
+                "D_abundance": 20,
+                "H_abundance": 8,
+                "L_abundance": -88,
+                "C_abundance": -12,
+                "O_abundance": -1
+              },
+              "residual": 3,
+              "fly": 20,
+              "other": -93,
+              "grossLoss": 101,
+              "grossGain": 8,
+              "fly_threshold": 4.65
+            },
+            {
+              "block": "2",
+              "n": [
+                20,
+                18
+              ],
+              "diff": {
+                "abundance": -76,
+                "D_abundance": 17,
+                "H_abundance": -5,
+                "L_abundance": -100,
+                "C_abundance": 4,
+                "O_abundance": 1
+              },
+              "residual": 7,
+              "fly": 17,
+              "other": -100,
+              "grossLoss": 105,
+              "grossGain": 5,
+              "fly_threshold": 5.882352941176471
+            },
+            {
+              "block": "3",
+              "n": [
+                20,
+                20
+              ],
+              "diff": {
+                "abundance": -72,
+                "D_abundance": 27,
+                "H_abundance": 4,
+                "L_abundance": -74,
+                "C_abundance": -12,
+                "O_abundance": -17
+              },
+              "residual": 0,
+              "fly": 27,
+              "other": -99,
+              "grossLoss": 103,
+              "grossGain": 4,
+              "fly_threshold": 3.6666666666666665
+            },
+            {
+              "block": "4",
+              "n": [
+                19,
+                22
+              ],
+              "diff": {
+                "abundance": -165,
+                "D_abundance": 16,
+                "H_abundance": 0,
+                "L_abundance": -139,
+                "C_abundance": -3,
+                "O_abundance": -39
+              },
+              "residual": 0,
+              "fly": 16,
+              "other": -181,
+              "grossLoss": 181,
+              "grossGain": 0,
+              "fly_threshold": 11.3125
+            },
+            {
+              "block": "5",
+              "n": [
+                21,
+                20
+              ],
+              "diff": {
+                "abundance": -81,
+                "D_abundance": 17,
+                "H_abundance": -10,
+                "L_abundance": -80,
+                "C_abundance": -16,
+                "O_abundance": 10
+              },
+              "residual": -2,
+              "fly": 17,
+              "other": -96,
+              "grossLoss": 106,
+              "grossGain": 10,
+              "fly_threshold": 5.647058823529412
+            }
+          ],
+          "mean_changes": {
+            "abundance": -92.8,
+            "D_abundance": 19.4,
+            "H_abundance": -0.6,
+            "L_abundance": -96.2,
+            "C_abundance": -7.8,
+            "O_abundance": -9.2
+          },
+          "mean_residual": 1.6,
+          "fly_gain": {
+            "mean": 19.4,
+            "ci": [
+              13.805618127617862,
+              24.994381872382135
+            ],
+            "values": [
+              20,
+              17,
+              27,
+              16,
+              17
+            ]
+          },
+          "nonfly_change": {
+            "mean": -113.8,
+            "ci": [
+              -160.56806196079168,
+              -67.03193803920831
+            ],
+            "values": [
+              -93,
+              -100,
+              -99,
+              -181,
+              -96
+            ]
+          },
+          "gross_nonfly_loss": 119.2,
+          "gross_nonfly_gain": 5.4,
+          "fly_gain_over_gross_nonfly_loss": 0.16275167785234898,
+          "fly_gain_over_net_nonfly_loss": 0.1704745166959578,
+          "threshold_relative_fly_weight": 5.8659793814432994,
+          "threshold_reference_ci": [
+            2.4006779182547735,
+            9.331280844631825
+          ],
+          "threshold_bootstrap_reference": [
+            4.252173913043478,
+            8.658823529411764
+          ],
+          "threshold_block_range": [
+            3.6666666666666665,
+            11.3125
+          ],
+          "all_five_fly_increase": true,
+          "negative_nonfly_change_blocks": 5
+        }
+      },
+      "night_minus_day_threshold": 4.574995774885922,
+      "leave_one_block_night_minus_day_range": [
+        3.8088150455751704,
+        5.1300160513643664
+      ],
+      "per_block_threshold_differences": [
+        4.477160493827161,
+        4.025210084033613,
+        3.1666666666666665,
+        7.8125,
+        2.584558823529412
+      ]
+    },
+    "all_row_standardized": {
+      "phase": {
+        "Diurnal": {
+          "blocks": [
+            {
+              "block": "1",
+              "n": [
+                20,
+                20
+              ],
+              "diff": {
+                "abundance": 68,
+                "D_abundance": 81,
+                "H_abundance": -8,
+                "L_abundance": 1,
+                "C_abundance": -31,
+                "O_abundance": 24
+              },
+              "residual": 1,
+              "fly": 81,
+              "other": -14,
+              "grossLoss": 39,
+              "grossGain": 25,
+              "fly_threshold": 0.1728395061728395
+            },
+            {
+              "block": "2",
+              "n": [
+                20,
+                20
+              ],
+              "diff": {
+                "abundance": -31,
+                "D_abundance": 35,
+                "H_abundance": -35,
+                "L_abundance": -23,
+                "C_abundance": -28,
+                "O_abundance": 21
+              },
+              "residual": -1,
+              "fly": 35,
+              "other": -65,
+              "grossLoss": 86,
+              "grossGain": 21,
+              "fly_threshold": 1.8571428571428572
+            },
+            {
+              "block": "3",
+              "n": [
+                20,
+                20
+              ],
+              "diff": {
+                "abundance": 39,
+                "D_abundance": 66,
+                "H_abundance": -7,
+                "L_abundance": -15,
+                "C_abundance": -1,
+                "O_abundance": -10
+              },
+              "residual": 6,
+              "fly": 66,
+              "other": -33,
+              "grossLoss": 33,
+              "grossGain": 0,
+              "fly_threshold": 0.5
+            },
+            {
+              "block": "4",
+              "n": [
+                20,
+                20
+              ],
+              "diff": {
+                "abundance": -73,
+                "D_abundance": 30,
+                "H_abundance": -53,
+                "L_abundance": -10,
+                "C_abundance": -30,
+                "O_abundance": -12
+              },
+              "residual": 2,
+              "fly": 30,
+              "other": -105,
+              "grossLoss": 105,
+              "grossGain": 0,
+              "fly_threshold": 3.5
+            },
+            {
+              "block": "5",
+              "n": [
+                20,
+                20
+              ],
+              "diff": {
+                "abundance": -68,
+                "D_abundance": 32,
+                "H_abundance": -43,
+                "L_abundance": 4,
+                "C_abundance": -13,
+                "O_abundance": -46
+              },
+              "residual": -2,
+              "fly": 32,
+              "other": -98,
+              "grossLoss": 102,
+              "grossGain": 4,
+              "fly_threshold": 3.0625
+            }
+          ],
+          "mean_changes": {
+            "abundance": -13,
+            "D_abundance": 48.8,
+            "H_abundance": -29.2,
+            "L_abundance": -8.6,
+            "C_abundance": -20.6,
+            "O_abundance": -4.6
+          },
+          "mean_residual": 1.2,
+          "fly_gain": {
+            "mean": 48.8,
+            "ci": [
+              19.95435210036416,
+              77.64564789963583
+            ],
+            "values": [
+              81,
+              35,
+              66,
+              30,
+              32
+            ]
+          },
+          "nonfly_change": {
+            "mean": -63,
+            "ci": [
+              -112.25354143367808,
+              -13.74645856632192
+            ],
+            "values": [
+              -14,
+              -65,
+              -33,
+              -105,
+              -98
+            ]
+          },
+          "gross_nonfly_loss": 73,
+          "gross_nonfly_gain": 10,
+          "fly_gain_over_gross_nonfly_loss": 0.6684931506849314,
+          "fly_gain_over_net_nonfly_loss": 0.7746031746031745,
+          "threshold_relative_fly_weight": 1.2909836065573772,
+          "threshold_reference_ci": [
+            -0.4592115412894837,
+            3.041178754404238
+          ],
+          "threshold_bootstrap_reference": [
+            0.4832826747720365,
+            2.9622641509433962
+          ],
+          "threshold_block_range": [
+            0.1728395061728395,
+            3.5
+          ],
+          "all_five_fly_increase": true,
+          "negative_nonfly_change_blocks": 5
+        },
+        "Nocturnal": {
+          "blocks": [
+            {
+              "block": "1",
+              "n": [
+                20,
+                20
+              ],
+              "diff": {
+                "abundance": -70,
+                "D_abundance": 20,
+                "H_abundance": 8,
+                "L_abundance": -88,
+                "C_abundance": -12,
+                "O_abundance": -1
+              },
+              "residual": 3,
+              "fly": 20,
+              "other": -93,
+              "grossLoss": 101,
+              "grossGain": 8,
+              "fly_threshold": 4.65
+            },
+            {
+              "block": "2",
+              "n": [
+                20,
+                18
+              ],
+              "diff": {
+                "abundance": -103.11111111111114,
+                "D_abundance": 16,
+                "H_abundance": -5.777777777777779,
+                "L_abundance": -117.88888888888889,
+                "C_abundance": 1.3333333333333321,
+                "O_abundance": -3.7777777777777786
+              },
+              "residual": 6.999999999999972,
+              "fly": 16,
+              "other": -126.11111111111111,
+              "grossLoss": 127.44444444444443,
+              "grossGain": 1.3333333333333321,
+              "fly_threshold": 7.881944444444445
+            },
+            {
+              "block": "3",
+              "n": [
+                20,
+                20
+              ],
+              "diff": {
+                "abundance": -72,
+                "D_abundance": 27,
+                "H_abundance": 4,
+                "L_abundance": -74,
+                "C_abundance": -12,
+                "O_abundance": -17
+              },
+              "residual": 0,
+              "fly": 27,
+              "other": -99,
+              "grossLoss": 103,
+              "grossGain": 4,
+              "fly_threshold": 3.6666666666666665
+            },
+            {
+              "block": "4",
+              "n": [
+                19,
+                22
+              ],
+              "diff": {
+                "abundance": -133.2057416267943,
+                "D_abundance": 18.421052631578945,
+                "H_abundance": 0.2870813397129186,
+                "L_abundance": -119.33014354066987,
+                "C_abundance": 0.8612440191387556,
+                "O_abundance": -33.44497607655502
+              },
+              "residual": 0,
+              "fly": 18.421052631578945,
+              "other": -151.62679425837322,
+              "grossLoss": 152.7751196172249,
+              "grossGain": 1.1483253588516742,
+              "fly_threshold": 8.231168831168834
+            },
+            {
+              "block": "5",
+              "n": [
+                21,
+                20
+              ],
+              "diff": {
+                "abundance": -90.2857142857143,
+                "D_abundance": 15.619047619047617,
+                "H_abundance": -10,
+                "L_abundance": -84.71428571428572,
+                "C_abundance": -16.714285714285715,
+                "O_abundance": 7.523809523809518
+              },
+              "residual": -2,
+              "fly": 15.619047619047617,
+              "other": -103.90476190476193,
+              "grossLoss": 111.42857142857144,
+              "grossGain": 7.523809523809518,
+              "fly_threshold": 6.6524390243902465
+            }
+          ],
+          "mean_changes": {
+            "abundance": -93.72051340472395,
+            "D_abundance": 19.408020050125312,
+            "H_abundance": -0.698139287612972,
+            "L_abundance": -96.78666362876889,
+            "C_abundance": -7.703941672362726,
+            "O_abundance": -9.539788866104656
+          },
+          "mean_residual": 1.5999999999999943,
+          "fly_gain": {
+            "mean": 19.408020050125312,
+            "ci": [
+              13.686467333951084,
+              25.12957276629954
+            ],
+            "values": [
+              20,
+              16,
+              27,
+              18.421052631578945,
+              15.619047619047617
+            ]
+          },
+          "nonfly_change": {
+            "mean": -114.72853345484926,
+            "ci": [
+              -144.68143966755156,
+              -84.77562724214695
+            ],
+            "values": [
+              -93,
+              -126.11111111111111,
+              -99,
+              -151.62679425837322,
+              -103.90476190476193
+            ]
+          },
+          "gross_nonfly_loss": 119.12962709804815,
+          "gross_nonfly_gain": 4.401093643198905,
+          "fly_gain_over_gross_nonfly_loss": 0.16291514145470953,
+          "fly_gain_over_net_nonfly_loss": 0.1691647183633113,
+          "threshold_relative_fly_weight": 5.911398131212693,
+          "threshold_reference_ci": [
+            3.1850808844488525,
+            8.637715377976534
+          ],
+          "threshold_bootstrap_reference": [
+            4.411206077872745,
+            7.806909450588977
+          ],
+          "threshold_block_range": [
+            3.6666666666666665,
+            8.231168831168834
+          ],
+          "all_five_fly_increase": true,
+          "negative_nonfly_change_blocks": 5
+        }
+      },
+      "night_minus_day_threshold": 4.620414524655316,
+      "leave_one_block_night_minus_day_range": [
+        4.326174771734008,
+        5.192457748601742
+      ],
+      "per_block_threshold_differences": [
+        4.477160493827161,
+        6.024801587301587,
+        3.1666666666666665,
+        4.731168831168834,
+        3.5899390243902465
+      ]
+    },
+    "keep_first_duplicate": {
+      "phase": {
+        "Diurnal": {
+          "blocks": [
+            {
+              "block": "1",
+              "n": [
+                20,
+                20
+              ],
+              "diff": {
+                "abundance": 68,
+                "D_abundance": 81,
+                "H_abundance": -8,
+                "L_abundance": 1,
+                "C_abundance": -31,
+                "O_abundance": 24
+              },
+              "residual": 1,
+              "fly": 81,
+              "other": -14,
+              "grossLoss": 39,
+              "grossGain": 25,
+              "fly_threshold": 0.1728395061728395
+            },
+            {
+              "block": "2",
+              "n": [
+                20,
+                20
+              ],
+              "diff": {
+                "abundance": -31,
+                "D_abundance": 35,
+                "H_abundance": -35,
+                "L_abundance": -23,
+                "C_abundance": -28,
+                "O_abundance": 21
+              },
+              "residual": -1,
+              "fly": 35,
+              "other": -65,
+              "grossLoss": 86,
+              "grossGain": 21,
+              "fly_threshold": 1.8571428571428572
+            },
+            {
+              "block": "3",
+              "n": [
+                20,
+                20
+              ],
+              "diff": {
+                "abundance": 39,
+                "D_abundance": 66,
+                "H_abundance": -7,
+                "L_abundance": -15,
+                "C_abundance": -1,
+                "O_abundance": -10
+              },
+              "residual": 6,
+              "fly": 66,
+              "other": -33,
+              "grossLoss": 33,
+              "grossGain": 0,
+              "fly_threshold": 0.5
+            },
+            {
+              "block": "4",
+              "n": [
+                20,
+                20
+              ],
+              "diff": {
+                "abundance": -73,
+                "D_abundance": 30,
+                "H_abundance": -53,
+                "L_abundance": -10,
+                "C_abundance": -30,
+                "O_abundance": -12
+              },
+              "residual": 2,
+              "fly": 30,
+              "other": -105,
+              "grossLoss": 105,
+              "grossGain": 0,
+              "fly_threshold": 3.5
+            },
+            {
+              "block": "5",
+              "n": [
+                20,
+                20
+              ],
+              "diff": {
+                "abundance": -68,
+                "D_abundance": 32,
+                "H_abundance": -43,
+                "L_abundance": 4,
+                "C_abundance": -13,
+                "O_abundance": -46
+              },
+              "residual": -2,
+              "fly": 32,
+              "other": -98,
+              "grossLoss": 102,
+              "grossGain": 4,
+              "fly_threshold": 3.0625
+            }
+          ],
+          "mean_changes": {
+            "abundance": -13,
+            "D_abundance": 48.8,
+            "H_abundance": -29.2,
+            "L_abundance": -8.6,
+            "C_abundance": -20.6,
+            "O_abundance": -4.6
+          },
+          "mean_residual": 1.2,
+          "fly_gain": {
+            "mean": 48.8,
+            "ci": [
+              19.95435210036416,
+              77.64564789963583
+            ],
+            "values": [
+              81,
+              35,
+              66,
+              30,
+              32
+            ]
+          },
+          "nonfly_change": {
+            "mean": -63,
+            "ci": [
+              -112.25354143367808,
+              -13.74645856632192
+            ],
+            "values": [
+              -14,
+              -65,
+              -33,
+              -105,
+              -98
+            ]
+          },
+          "gross_nonfly_loss": 73,
+          "gross_nonfly_gain": 10,
+          "fly_gain_over_gross_nonfly_loss": 0.6684931506849314,
+          "fly_gain_over_net_nonfly_loss": 0.7746031746031745,
+          "threshold_relative_fly_weight": 1.2909836065573772,
+          "threshold_reference_ci": [
+            -0.4592115412894837,
+            3.041178754404238
+          ],
+          "threshold_bootstrap_reference": [
+            0.4832826747720365,
+            2.9622641509433962
+          ],
+          "threshold_block_range": [
+            0.1728395061728395,
+            3.5
+          ],
+          "all_five_fly_increase": true,
+          "negative_nonfly_change_blocks": 5
+        },
+        "Nocturnal": {
+          "blocks": [
+            {
+              "block": "1",
+              "n": [
+                20,
+                20
+              ],
+              "diff": {
+                "abundance": -70,
+                "D_abundance": 20,
+                "H_abundance": 8,
+                "L_abundance": -88,
+                "C_abundance": -12,
+                "O_abundance": -1
+              },
+              "residual": 3,
+              "fly": 20,
+              "other": -93,
+              "grossLoss": 101,
+              "grossGain": 8,
+              "fly_threshold": 4.65
+            },
+            {
+              "block": "2",
+              "n": [
+                20,
+                18
+              ],
+              "diff": {
+                "abundance": -103.11111111111114,
+                "D_abundance": 16,
+                "H_abundance": -5.777777777777779,
+                "L_abundance": -117.88888888888889,
+                "C_abundance": 1.3333333333333321,
+                "O_abundance": -3.7777777777777786
+              },
+              "residual": 6.999999999999972,
+              "fly": 16,
+              "other": -126.11111111111111,
+              "grossLoss": 127.44444444444443,
+              "grossGain": 1.3333333333333321,
+              "fly_threshold": 7.881944444444445
+            },
+            {
+              "block": "3",
+              "n": [
+                20,
+                20
+              ],
+              "diff": {
+                "abundance": -72,
+                "D_abundance": 27,
+                "H_abundance": 4,
+                "L_abundance": -74,
+                "C_abundance": -12,
+                "O_abundance": -17
+              },
+              "residual": 0,
+              "fly": 27,
+              "other": -99,
+              "grossLoss": 103,
+              "grossGain": 4,
+              "fly_threshold": 3.6666666666666665
+            },
+            {
+              "block": "4",
+              "n": [
+                19,
+                20
+              ],
+              "diff": {
+                "abundance": -149.84210526315792,
+                "D_abundance": 18.421052631578945,
+                "H_abundance": 0.10526315789473673,
+                "L_abundance": -131.42105263157896,
+                "C_abundance": -0.6842105263157912,
+                "O_abundance": -36.26315789473684
+              },
+              "residual": 0,
+              "fly": 18.421052631578945,
+              "other": -168.26315789473685,
+              "grossLoss": 168.3684210526316,
+              "grossGain": 0.10526315789473673,
+              "fly_threshold": 9.134285714285715
+            },
+            {
+              "block": "5",
+              "n": [
+                20,
+                20
+              ],
+              "diff": {
+                "abundance": -87,
+                "D_abundance": 14,
+                "H_abundance": -10,
+                "L_abundance": -80,
+                "C_abundance": -18,
+                "O_abundance": 9
+              },
+              "residual": -2,
+              "fly": 14,
+              "other": -99,
+              "grossLoss": 108,
+              "grossGain": 9,
+              "fly_threshold": 7.071428571428571
+            }
+          ],
+          "mean_changes": {
+            "abundance": -96.39064327485382,
+            "D_abundance": 19.08421052631579,
+            "H_abundance": -0.7345029239766084,
+            "L_abundance": -98.26198830409358,
+            "C_abundance": -8.270175438596493,
+            "O_abundance": -9.808187134502925
+          },
+          "mean_residual": 1.5999999999999943,
+          "fly_gain": {
+            "mean": 19.08421052631579,
+            "ci": [
+              12.8976664439433,
+              25.27075460868828
+            ],
+            "values": [
+              20,
+              16,
+              27,
+              18.421052631578945,
+              14
+            ]
+          },
+          "nonfly_change": {
+            "mean": -117.0748538011696,
+            "ci": [
+              -156.01886713984553,
+              -78.13084046249367
+            ],
+            "values": [
+              -93,
+              -126.11111111111111,
+              -99,
+              -168.26315789473685,
+              -99
+            ]
+          },
+          "gross_nonfly_loss": 121.5625730994152,
+          "gross_nonfly_gain": 4.487719298245613,
+          "fly_gain_over_gross_nonfly_loss": 0.15699084051724138,
+          "fly_gain_over_net_nonfly_loss": 0.1630086214647499,
+          "threshold_relative_fly_weight": 6.134644848930564,
+          "threshold_reference_ci": [
+            2.992594304649252,
+            9.276695393211876
+          ],
+          "threshold_bootstrap_reference": [
+            4.411206077872745,
+            8.301920090357195
+          ],
+          "threshold_block_range": [
+            3.6666666666666665,
+            9.134285714285715
+          ],
+          "all_five_fly_increase": true,
+          "negative_nonfly_change_blocks": 5
+        }
+      },
+      "night_minus_day_threshold": 4.843661242373186,
+      "leave_one_block_night_minus_day_range": [
+        4.435719005812464,
+        5.524277345625661
+      ],
+      "per_block_threshold_differences": [
+        4.477160493827161,
+        6.024801587301587,
+        3.1666666666666665,
+        5.634285714285715,
+        4.008928571428571
+      ]
+    },
+    "keep_last_duplicate": {
+      "phase": {
+        "Diurnal": {
+          "blocks": [
+            {
+              "block": "1",
+              "n": [
+                20,
+                20
+              ],
+              "diff": {
+                "abundance": 68,
+                "D_abundance": 81,
+                "H_abundance": -8,
+                "L_abundance": 1,
+                "C_abundance": -31,
+                "O_abundance": 24
+              },
+              "residual": 1,
+              "fly": 81,
+              "other": -14,
+              "grossLoss": 39,
+              "grossGain": 25,
+              "fly_threshold": 0.1728395061728395
+            },
+            {
+              "block": "2",
+              "n": [
+                20,
+                20
+              ],
+              "diff": {
+                "abundance": -31,
+                "D_abundance": 35,
+                "H_abundance": -35,
+                "L_abundance": -23,
+                "C_abundance": -28,
+                "O_abundance": 21
+              },
+              "residual": -1,
+              "fly": 35,
+              "other": -65,
+              "grossLoss": 86,
+              "grossGain": 21,
+              "fly_threshold": 1.8571428571428572
+            },
+            {
+              "block": "3",
+              "n": [
+                20,
+                20
+              ],
+              "diff": {
+                "abundance": 39,
+                "D_abundance": 66,
+                "H_abundance": -7,
+                "L_abundance": -15,
+                "C_abundance": -1,
+                "O_abundance": -10
+              },
+              "residual": 6,
+              "fly": 66,
+              "other": -33,
+              "grossLoss": 33,
+              "grossGain": 0,
+              "fly_threshold": 0.5
+            },
+            {
+              "block": "4",
+              "n": [
+                20,
+                20
+              ],
+              "diff": {
+                "abundance": -73,
+                "D_abundance": 30,
+                "H_abundance": -53,
+                "L_abundance": -10,
+                "C_abundance": -30,
+                "O_abundance": -12
+              },
+              "residual": 2,
+              "fly": 30,
+              "other": -105,
+              "grossLoss": 105,
+              "grossGain": 0,
+              "fly_threshold": 3.5
+            },
+            {
+              "block": "5",
+              "n": [
+                20,
+                20
+              ],
+              "diff": {
+                "abundance": -68,
+                "D_abundance": 32,
+                "H_abundance": -43,
+                "L_abundance": 4,
+                "C_abundance": -13,
+                "O_abundance": -46
+              },
+              "residual": -2,
+              "fly": 32,
+              "other": -98,
+              "grossLoss": 102,
+              "grossGain": 4,
+              "fly_threshold": 3.0625
+            }
+          ],
+          "mean_changes": {
+            "abundance": -13,
+            "D_abundance": 48.8,
+            "H_abundance": -29.2,
+            "L_abundance": -8.6,
+            "C_abundance": -20.6,
+            "O_abundance": -4.6
+          },
+          "mean_residual": 1.2,
+          "fly_gain": {
+            "mean": 48.8,
+            "ci": [
+              19.95435210036416,
+              77.64564789963583
+            ],
+            "values": [
+              81,
+              35,
+              66,
+              30,
+              32
+            ]
+          },
+          "nonfly_change": {
+            "mean": -63,
+            "ci": [
+              -112.25354143367808,
+              -13.74645856632192
+            ],
+            "values": [
+              -14,
+              -65,
+              -33,
+              -105,
+              -98
+            ]
+          },
+          "gross_nonfly_loss": 73,
+          "gross_nonfly_gain": 10,
+          "fly_gain_over_gross_nonfly_loss": 0.6684931506849314,
+          "fly_gain_over_net_nonfly_loss": 0.7746031746031745,
+          "threshold_relative_fly_weight": 1.2909836065573772,
+          "threshold_reference_ci": [
+            -0.4592115412894837,
+            3.041178754404238
+          ],
+          "threshold_bootstrap_reference": [
+            0.4832826747720365,
+            2.9622641509433962
+          ],
+          "threshold_block_range": [
+            0.1728395061728395,
+            3.5
+          ],
+          "all_five_fly_increase": true,
+          "negative_nonfly_change_blocks": 5
+        },
+        "Nocturnal": {
+          "blocks": [
+            {
+              "block": "1",
+              "n": [
+                20,
+                20
+              ],
+              "diff": {
+                "abundance": -70,
+                "D_abundance": 20,
+                "H_abundance": 8,
+                "L_abundance": -88,
+                "C_abundance": -12,
+                "O_abundance": -1
+              },
+              "residual": 3,
+              "fly": 20,
+              "other": -93,
+              "grossLoss": 101,
+              "grossGain": 8,
+              "fly_threshold": 4.65
+            },
+            {
+              "block": "2",
+              "n": [
+                20,
+                18
+              ],
+              "diff": {
+                "abundance": -103.11111111111114,
+                "D_abundance": 16,
+                "H_abundance": -5.777777777777779,
+                "L_abundance": -117.88888888888889,
+                "C_abundance": 1.3333333333333321,
+                "O_abundance": -3.7777777777777786
+              },
+              "residual": 6.999999999999972,
+              "fly": 16,
+              "other": -126.11111111111111,
+              "grossLoss": 127.44444444444443,
+              "grossGain": 1.3333333333333321,
+              "fly_threshold": 7.881944444444445
+            },
+            {
+              "block": "3",
+              "n": [
+                20,
+                20
+              ],
+              "diff": {
+                "abundance": -72,
+                "D_abundance": 27,
+                "H_abundance": 4,
+                "L_abundance": -74,
+                "C_abundance": -12,
+                "O_abundance": -17
+              },
+              "residual": 0,
+              "fly": 27,
+              "other": -99,
+              "grossLoss": 103,
+              "grossGain": 4,
+              "fly_threshold": 3.6666666666666665
+            },
+            {
+              "block": "4",
+              "n": [
+                19,
+                20
+              ],
+              "diff": {
+                "abundance": -133.84210526315792,
+                "D_abundance": 18.421052631578945,
+                "H_abundance": 0.10526315789473673,
+                "L_abundance": -126.42105263157896,
+                "C_abundance": 2.315789473684209,
+                "O_abundance": -28.263157894736842
+              },
+              "residual": 0,
+              "fly": 18.421052631578945,
+              "other": -152.26315789473685,
+              "grossLoss": 154.6842105263158,
+              "grossGain": 2.4210526315789456,
+              "fly_threshold": 8.265714285714287
+            },
+            {
+              "block": "5",
+              "n": [
+                20,
+                20
+              ],
+              "diff": {
+                "abundance": -84,
+                "D_abundance": 17,
+                "H_abundance": -10,
+                "L_abundance": -81,
+                "C_abundance": -17,
+                "O_abundance": 9
+              },
+              "residual": -2,
+              "fly": 17,
+              "other": -99,
+              "grossLoss": 108,
+              "grossGain": 9,
+              "fly_threshold": 5.823529411764706
+            }
+          ],
+          "mean_changes": {
+            "abundance": -92.59064327485382,
+            "D_abundance": 19.684210526315788,
+            "H_abundance": -0.7345029239766084,
+            "L_abundance": -97.46198830409358,
+            "C_abundance": -7.470175438596492,
+            "O_abundance": -8.208187134502925
+          },
+          "mean_residual": 1.5999999999999943,
+          "fly_gain": {
+            "mean": 19.684210526315788,
+            "ci": [
+              14.272119909476933,
+              25.09630114315464
+            ],
+            "values": [
+              20,
+              16,
+              27,
+              18.421052631578945,
+              17
+            ]
+          },
+          "nonfly_change": {
+            "mean": -113.87485380116959,
+            "ci": [
+              -144.9268196502377,
+              -82.82288795210151
+            ],
+            "values": [
+              -93,
+              -126.11111111111111,
+              -99,
+              -152.26315789473685,
+              -99
+            ]
+          },
+          "gross_nonfly_loss": 118.82573099415205,
+          "gross_nonfly_gain": 4.950877192982455,
+          "fly_gain_over_gross_nonfly_loss": 0.16565612819402337,
+          "fly_gain_over_net_nonfly_loss": 0.17285827264977455,
+          "threshold_relative_fly_weight": 5.785086155674391,
+          "threshold_reference_ci": [
+            3.1461024820871444,
+            8.424069829261638
+          ],
+          "threshold_bootstrap_reference": [
+            4.351351351351351,
+            7.639008106819266
+          ],
+          "threshold_block_range": [
+            3.6666666666666665,
+            8.265714285714287
+          ],
+          "all_five_fly_increase": true,
+          "negative_nonfly_change_blocks": 5
+        }
+      },
+      "night_minus_day_threshold": 4.494102549117014,
+      "leave_one_block_night_minus_day_range": [
+        4.181860956815585,
+        5.001663359268122
+      ],
+      "per_block_threshold_differences": [
+        4.477160493827161,
+        6.024801587301587,
+        3.1666666666666665,
+        4.765714285714287,
+        2.7610294117647056
+      ]
+    },
+    "drop_all_duplicate_sessions": {
+      "phase": {
+        "Diurnal": {
+          "blocks": [
+            {
+              "block": "1",
+              "n": [
+                20,
+                20
+              ],
+              "diff": {
+                "abundance": 68,
+                "D_abundance": 81,
+                "H_abundance": -8,
+                "L_abundance": 1,
+                "C_abundance": -31,
+                "O_abundance": 24
+              },
+              "residual": 1,
+              "fly": 81,
+              "other": -14,
+              "grossLoss": 39,
+              "grossGain": 25,
+              "fly_threshold": 0.1728395061728395
+            },
+            {
+              "block": "2",
+              "n": [
+                20,
+                20
+              ],
+              "diff": {
+                "abundance": -31,
+                "D_abundance": 35,
+                "H_abundance": -35,
+                "L_abundance": -23,
+                "C_abundance": -28,
+                "O_abundance": 21
+              },
+              "residual": -1,
+              "fly": 35,
+              "other": -65,
+              "grossLoss": 86,
+              "grossGain": 21,
+              "fly_threshold": 1.8571428571428572
+            },
+            {
+              "block": "3",
+              "n": [
+                20,
+                20
+              ],
+              "diff": {
+                "abundance": 39,
+                "D_abundance": 66,
+                "H_abundance": -7,
+                "L_abundance": -15,
+                "C_abundance": -1,
+                "O_abundance": -10
+              },
+              "residual": 6,
+              "fly": 66,
+              "other": -33,
+              "grossLoss": 33,
+              "grossGain": 0,
+              "fly_threshold": 0.5
+            },
+            {
+              "block": "4",
+              "n": [
+                20,
+                20
+              ],
+              "diff": {
+                "abundance": -73,
+                "D_abundance": 30,
+                "H_abundance": -53,
+                "L_abundance": -10,
+                "C_abundance": -30,
+                "O_abundance": -12
+              },
+              "residual": 2,
+              "fly": 30,
+              "other": -105,
+              "grossLoss": 105,
+              "grossGain": 0,
+              "fly_threshold": 3.5
+            },
+            {
+              "block": "5",
+              "n": [
+                20,
+                20
+              ],
+              "diff": {
+                "abundance": -68,
+                "D_abundance": 32,
+                "H_abundance": -43,
+                "L_abundance": 4,
+                "C_abundance": -13,
+                "O_abundance": -46
+              },
+              "residual": -2,
+              "fly": 32,
+              "other": -98,
+              "grossLoss": 102,
+              "grossGain": 4,
+              "fly_threshold": 3.0625
+            }
+          ],
+          "mean_changes": {
+            "abundance": -13,
+            "D_abundance": 48.8,
+            "H_abundance": -29.2,
+            "L_abundance": -8.6,
+            "C_abundance": -20.6,
+            "O_abundance": -4.6
+          },
+          "mean_residual": 1.2,
+          "fly_gain": {
+            "mean": 48.8,
+            "ci": [
+              19.95435210036416,
+              77.64564789963583
+            ],
+            "values": [
+              81,
+              35,
+              66,
+              30,
+              32
+            ]
+          },
+          "nonfly_change": {
+            "mean": -63,
+            "ci": [
+              -112.25354143367808,
+              -13.74645856632192
+            ],
+            "values": [
+              -14,
+              -65,
+              -33,
+              -105,
+              -98
+            ]
+          },
+          "gross_nonfly_loss": 73,
+          "gross_nonfly_gain": 10,
+          "fly_gain_over_gross_nonfly_loss": 0.6684931506849314,
+          "fly_gain_over_net_nonfly_loss": 0.7746031746031745,
+          "threshold_relative_fly_weight": 1.2909836065573772,
+          "threshold_reference_ci": [
+            -0.4592115412894837,
+            3.041178754404238
+          ],
+          "threshold_bootstrap_reference": [
+            0.4832826747720365,
+            2.9622641509433962
+          ],
+          "threshold_block_range": [
+            0.1728395061728395,
+            3.5
+          ],
+          "all_five_fly_increase": true,
+          "negative_nonfly_change_blocks": 5
+        },
+        "Nocturnal": {
+          "blocks": [
+            {
+              "block": "1",
+              "n": [
+                20,
+                20
+              ],
+              "diff": {
+                "abundance": -70,
+                "D_abundance": 20,
+                "H_abundance": 8,
+                "L_abundance": -88,
+                "C_abundance": -12,
+                "O_abundance": -1
+              },
+              "residual": 3,
+              "fly": 20,
+              "other": -93,
+              "grossLoss": 101,
+              "grossGain": 8,
+              "fly_threshold": 4.65
+            },
+            {
+              "block": "2",
+              "n": [
+                20,
+                18
+              ],
+              "diff": {
+                "abundance": -103.11111111111114,
+                "D_abundance": 16,
+                "H_abundance": -5.777777777777779,
+                "L_abundance": -117.88888888888889,
+                "C_abundance": 1.3333333333333321,
+                "O_abundance": -3.7777777777777786
+              },
+              "residual": 6.999999999999972,
+              "fly": 16,
+              "other": -126.11111111111111,
+              "grossLoss": 127.44444444444443,
+              "grossGain": 1.3333333333333321,
+              "fly_threshold": 7.881944444444445
+            },
+            {
+              "block": "3",
+              "n": [
+                20,
+                20
+              ],
+              "diff": {
+                "abundance": -72,
+                "D_abundance": 27,
+                "H_abundance": 4,
+                "L_abundance": -74,
+                "C_abundance": -12,
+                "O_abundance": -17
+              },
+              "residual": 0,
+              "fly": 27,
+              "other": -99,
+              "grossLoss": 103,
+              "grossGain": 4,
+              "fly_threshold": 3.6666666666666665
+            },
+            {
+              "block": "4",
+              "n": [
+                19,
+                18
+              ],
+              "diff": {
+                "abundance": -152.39766081871346,
+                "D_abundance": 18.421052631578945,
+                "H_abundance": -0.1169590643274856,
+                "L_abundance": -140.6432748538012,
+                "C_abundance": 0.7602339181286517,
+                "O_abundance": -30.8187134502924
+              },
+              "residual": 2.842170943040401e-14,
+              "fly": 18.421052631578945,
+              "other": -170.81871345029242,
+              "grossLoss": 171.57894736842107,
+              "grossGain": 0.7602339181286517,
+              "fly_threshold": 9.273015873015876
+            },
+            {
+              "block": "5",
+              "n": [
+                19,
+                20
+              ],
+              "diff": {
+                "abundance": -80.21052631578948,
+                "D_abundance": 15.368421052631579,
+                "H_abundance": -10,
+                "L_abundance": -75.8421052631579,
+                "C_abundance": -18.36842105263158,
+                "O_abundance": 10.631578947368418
+              },
+              "residual": -2,
+              "fly": 15.368421052631579,
+              "other": -93.57894736842107,
+              "grossLoss": 104.21052631578948,
+              "grossGain": 10.631578947368418,
+              "fly_threshold": 6.089041095890412
+            }
+          ],
+          "mean_changes": {
+            "abundance": -95.54385964912282,
+            "D_abundance": 19.357894736842105,
+            "H_abundance": -0.7789473684210527,
+            "L_abundance": -99.2748538011696,
+            "C_abundance": -8.05497076023392,
+            "O_abundance": -8.392982456140352
+          },
+          "mean_residual": 1.6,
+          "fly_gain": {
+            "mean": 19.357894736842105,
+            "ci": [
+              13.571051019996258,
+              25.144738453687953
+            ],
+            "values": [
+              20,
+              16,
+              27,
+              18.421052631578945,
+              15.368421052631579
+            ]
+          },
+          "nonfly_change": {
+            "mean": -116.50175438596492,
+            "ci": [
+              -157.80817927714878,
+              -75.19532949478103
+            ],
+            "values": [
+              -93,
+              -126.11111111111111,
+              -99,
+              -170.81871345029242,
+              -93.57894736842107
+            ]
+          },
+          "gross_nonfly_loss": 121.446783625731,
+          "gross_nonfly_gain": 4.945029239766081,
+          "fly_gain_over_gross_nonfly_loss": 0.1593940502903589,
+          "fly_gain_over_net_nonfly_loss": 0.16615968436587056,
+          "threshold_relative_fly_weight": 6.018307050933479,
+          "threshold_reference_ci": [
+            2.9312326982349908,
+            9.105381403631966
+          ],
+          "threshold_bootstrap_reference": [
+            4.366698748796921,
+            8.163333333333334
+          ],
+          "threshold_block_range": [
+            3.6666666666666665,
+            9.273015873015876
+          ],
+          "all_five_fly_increase": true,
+          "negative_nonfly_change_blocks": 5
+        }
+      },
+      "night_minus_day_threshold": 4.727323444376101,
+      "leave_one_block_night_minus_day_range": [
+        4.271956270525215,
+        5.34383491224205
+      ],
+      "per_block_threshold_differences": [
+        4.477160493827161,
+        6.024801587301587,
+        3.1666666666666665,
+        5.773015873015876,
+        3.026541095890412
+      ]
+    },
+    "average_duplicate_sessions": {
+      "phase": {
+        "Diurnal": {
+          "blocks": [
+            {
+              "block": "1",
+              "n": [
+                20,
+                20
+              ],
+              "diff": {
+                "abundance": 68,
+                "D_abundance": 81,
+                "H_abundance": -8,
+                "L_abundance": 1,
+                "C_abundance": -31,
+                "O_abundance": 24
+              },
+              "residual": 1,
+              "fly": 81,
+              "other": -14,
+              "grossLoss": 39,
+              "grossGain": 25,
+              "fly_threshold": 0.1728395061728395
+            },
+            {
+              "block": "2",
+              "n": [
+                20,
+                20
+              ],
+              "diff": {
+                "abundance": -31,
+                "D_abundance": 35,
+                "H_abundance": -35,
+                "L_abundance": -23,
+                "C_abundance": -28,
+                "O_abundance": 21
+              },
+              "residual": -1,
+              "fly": 35,
+              "other": -65,
+              "grossLoss": 86,
+              "grossGain": 21,
+              "fly_threshold": 1.8571428571428572
+            },
+            {
+              "block": "3",
+              "n": [
+                20,
+                20
+              ],
+              "diff": {
+                "abundance": 39,
+                "D_abundance": 66,
+                "H_abundance": -7,
+                "L_abundance": -15,
+                "C_abundance": -1,
+                "O_abundance": -10
+              },
+              "residual": 6,
+              "fly": 66,
+              "other": -33,
+              "grossLoss": 33,
+              "grossGain": 0,
+              "fly_threshold": 0.5
+            },
+            {
+              "block": "4",
+              "n": [
+                20,
+                20
+              ],
+              "diff": {
+                "abundance": -73,
+                "D_abundance": 30,
+                "H_abundance": -53,
+                "L_abundance": -10,
+                "C_abundance": -30,
+                "O_abundance": -12
+              },
+              "residual": 2,
+              "fly": 30,
+              "other": -105,
+              "grossLoss": 105,
+              "grossGain": 0,
+              "fly_threshold": 3.5
+            },
+            {
+              "block": "5",
+              "n": [
+                20,
+                20
+              ],
+              "diff": {
+                "abundance": -68,
+                "D_abundance": 32,
+                "H_abundance": -43,
+                "L_abundance": 4,
+                "C_abundance": -13,
+                "O_abundance": -46
+              },
+              "residual": -2,
+              "fly": 32,
+              "other": -98,
+              "grossLoss": 102,
+              "grossGain": 4,
+              "fly_threshold": 3.0625
+            }
+          ],
+          "mean_changes": {
+            "abundance": -13,
+            "D_abundance": 48.8,
+            "H_abundance": -29.2,
+            "L_abundance": -8.6,
+            "C_abundance": -20.6,
+            "O_abundance": -4.6
+          },
+          "mean_residual": 1.2,
+          "fly_gain": {
+            "mean": 48.8,
+            "ci": [
+              19.95435210036416,
+              77.64564789963583
+            ],
+            "values": [
+              81,
+              35,
+              66,
+              30,
+              32
+            ]
+          },
+          "nonfly_change": {
+            "mean": -63,
+            "ci": [
+              -112.25354143367808,
+              -13.74645856632192
+            ],
+            "values": [
+              -14,
+              -65,
+              -33,
+              -105,
+              -98
+            ]
+          },
+          "gross_nonfly_loss": 73,
+          "gross_nonfly_gain": 10,
+          "fly_gain_over_gross_nonfly_loss": 0.6684931506849314,
+          "fly_gain_over_net_nonfly_loss": 0.7746031746031745,
+          "threshold_relative_fly_weight": 1.2909836065573772,
+          "threshold_reference_ci": [
+            -0.4592115412894837,
+            3.041178754404238
+          ],
+          "threshold_bootstrap_reference": [
+            0.4832826747720365,
+            2.9622641509433962
+          ],
+          "threshold_block_range": [
+            0.1728395061728395,
+            3.5
+          ],
+          "all_five_fly_increase": true,
+          "negative_nonfly_change_blocks": 5
+        },
+        "Nocturnal": {
+          "blocks": [
+            {
+              "block": "1",
+              "n": [
+                20,
+                20
+              ],
+              "diff": {
+                "abundance": -70,
+                "D_abundance": 20,
+                "H_abundance": 8,
+                "L_abundance": -88,
+                "C_abundance": -12,
+                "O_abundance": -1
+              },
+              "residual": 3,
+              "fly": 20,
+              "other": -93,
+              "grossLoss": 101,
+              "grossGain": 8,
+              "fly_threshold": 4.65
+            },
+            {
+              "block": "2",
+              "n": [
+                20,
+                18
+              ],
+              "diff": {
+                "abundance": -103.11111111111114,
+                "D_abundance": 16,
+                "H_abundance": -5.777777777777779,
+                "L_abundance": -117.88888888888889,
+                "C_abundance": 1.3333333333333321,
+                "O_abundance": -3.7777777777777786
+              },
+              "residual": 6.999999999999972,
+              "fly": 16,
+              "other": -126.11111111111111,
+              "grossLoss": 127.44444444444443,
+              "grossGain": 1.3333333333333321,
+              "fly_threshold": 7.881944444444445
+            },
+            {
+              "block": "3",
+              "n": [
+                20,
+                20
+              ],
+              "diff": {
+                "abundance": -72,
+                "D_abundance": 27,
+                "H_abundance": 4,
+                "L_abundance": -74,
+                "C_abundance": -12,
+                "O_abundance": -17
+              },
+              "residual": 0,
+              "fly": 27,
+              "other": -99,
+              "grossLoss": 103,
+              "grossGain": 4,
+              "fly_threshold": 3.6666666666666665
+            },
+            {
+              "block": "4",
+              "n": [
+                19,
+                20
+              ],
+              "diff": {
+                "abundance": -141.84210526315792,
+                "D_abundance": 18.421052631578945,
+                "H_abundance": 0.10526315789473673,
+                "L_abundance": -128.92105263157896,
+                "C_abundance": 0.8157894736842088,
+                "O_abundance": -32.26315789473684
+              },
+              "residual": 0,
+              "fly": 18.421052631578945,
+              "other": -160.26315789473685,
+              "grossLoss": 161.1842105263158,
+              "grossGain": 0.9210526315789456,
+              "fly_threshold": 8.700000000000001
+            },
+            {
+              "block": "5",
+              "n": [
+                20,
+                20
+              ],
+              "diff": {
+                "abundance": -85.5,
+                "D_abundance": 15.5,
+                "H_abundance": -10,
+                "L_abundance": -80.5,
+                "C_abundance": -17.5,
+                "O_abundance": 9
+              },
+              "residual": -2,
+              "fly": 15.5,
+              "other": -99,
+              "grossLoss": 108,
+              "grossGain": 9,
+              "fly_threshold": 6.387096774193548
+            }
+          ],
+          "mean_changes": {
+            "abundance": -94.49064327485381,
+            "D_abundance": 19.38421052631579,
+            "H_abundance": -0.7345029239766084,
+            "L_abundance": -97.86198830409357,
+            "C_abundance": -7.870175438596492,
+            "O_abundance": -9.008187134502924
+          },
+          "mean_residual": 1.5999999999999943,
+          "fly_gain": {
+            "mean": 19.38421052631579,
+            "ci": [
+              13.631972005877795,
+              25.136449046753786
+            ],
+            "values": [
+              20,
+              16,
+              27,
+              18.421052631578945,
+              15.5
+            ]
+          },
+          "nonfly_change": {
+            "mean": -115.47485380116959,
+            "ci": [
+              -150.41331744235674,
+              -80.53639015998243
+            ],
+            "values": [
+              -93,
+              -126.11111111111111,
+              -99,
+              -160.26315789473685,
+              -99
+            ]
+          },
+          "gross_nonfly_loss": 120.12573099415206,
+          "gross_nonfly_gain": 4.650877192982455,
+          "fly_gain_over_gross_nonfly_loss": 0.16136601514008225,
+          "fly_gain_over_net_nonfly_loss": 0.16786520950866496,
+          "threshold_relative_fly_weight": 5.957160527347874,
+          "threshold_reference_ci": [
+            3.0829023078939954,
+            8.831418746801752
+          ],
+          "threshold_bootstrap_reference": [
+            4.410958904109589,
+            7.964569249436644
+          ],
+          "threshold_block_range": [
+            3.6666666666666665,
+            8.700000000000001
+          ],
+          "all_five_fly_increase": true,
+          "negative_nonfly_change_blocks": 5
+        }
+      },
+      "night_minus_day_threshold": 4.666176920790496,
+      "leave_one_block_night_minus_day_range": [
+        4.332208927780092,
+        5.257364594595483
+      ],
+      "per_block_threshold_differences": [
+        4.477160493827161,
+        6.024801587301587,
+        3.1666666666666665,
+        5.200000000000001,
+        3.324596774193548
+      ]
+    }
+  }
+}
