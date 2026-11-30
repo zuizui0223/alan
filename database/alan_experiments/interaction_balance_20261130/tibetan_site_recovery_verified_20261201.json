@@ -1,0 +1,2273 @@
+{
+  "run_id": 46453044260,
+  "job_id": 141968444125,
+  "head": "0444fc949470e3dfb62ac6953207c3d5ce67e7ac",
+  "old_sources": [
+    {
+      "tag": "OLD_META",
+      "value": {
+        "id": 23685879,
+        "title": "<strong>Honey bees enhance pollination network stability and function</strong>",
+        "doi": "10.6084/m9.figshare.23685879.v2",
+        "version": 2,
+        "license": {
+          "value": 1,
+          "name": "CC BY 4.0",
+          "url": "https://creativecommons.org/licenses/by/4.0/"
+        }
+      }
+    },
+    {
+      "tag": "OLD_FILE",
+      "value": {
+        "id": 41564979,
+        "name": "48 network.zip",
+        "size": 38004,
+        "download_url": "https://ndownloader.figshare.com/files/41564979",
+        "supplied_md5": "1c01264d7623315032ddaf3bf6d1867c",
+        "bytes": 38004,
+        "sha256": "15c5c502c07d52c6e553dfd47531ae8f38f617279691e0d84d9dbaa34b058814",
+        "members": [
+          {
+            "name": "48 network/BDK.txt",
+            "bytes": 6282
+          },
+          {
+            "name": "48 network/BG.txt",
+            "bytes": 8347
+          },
+          {
+            "name": "48 network/BHXZXXX.txt",
+            "bytes": 8356
+          },
+          {
+            "name": "48 network/BYC.txt",
+            "bytes": 6610
+          },
+          {
+            "name": "48 network/CHSC.txt",
+            "bytes": 10760
+          },
+          {
+            "name": "48 network/DKEC.txt",
+            "bytes": 7309
+          },
+          {
+            "name": "48 network/DT.txt",
+            "bytes": 5930
+          },
+          {
+            "name": "48 network/DYC.txt",
+            "bytes": 8356
+          },
+          {
+            "name": "48 network/ELJ.txt",
+            "bytes": 5918
+          },
+          {
+            "name": "48 network/ET.txt",
+            "bytes": 8350
+          },
+          {
+            "name": "48 network/FXK.txt",
+            "bytes": 7719
+          },
+          {
+            "name": "48 network/GZH.txt",
+            "bytes": 7305
+          },
+          {
+            "name": "48 network/HCX.txt",
+            "bytes": 9746
+          },
+          {
+            "name": "48 network/HCXSK.txt",
+            "bytes": 3508
+          },
+          {
+            "name": "48 network/HEG.txt",
+            "bytes": 5571
+          },
+          {
+            "name": "48 network/HKZ.txt",
+            "bytes": 7678
+          },
+          {
+            "name": "48 network/HMYDJ.txt",
+            "bytes": 6639
+          },
+          {
+            "name": "48 network/HMYDY.txt",
+            "bytes": 5587
+          },
+          {
+            "name": "48 network/HSW.txt",
+            "bytes": 6657
+          },
+          {
+            "name": "48 network/JFWJ.txt",
+            "bytes": 11473
+          },
+          {
+            "name": "48 network/JFWY.txt",
+            "bytes": 5927
+          },
+          {
+            "name": "48 network/LHC.txt",
+            "bytes": 5925
+          },
+          {
+            "name": "48 network/MCTC.txt",
+            "bytes": 8004
+          },
+          {
+            "name": "48 network/MDJ.txt",
+            "bytes": 7312
+          },
+          {
+            "name": "48 network/MJWC.txt",
+            "bytes": 9760
+          },
+          {
+            "name": "48 network/MQCC.txt",
+            "bytes": 7676
+          },
+          {
+            "name": "48 network/NGZ.txt",
+            "bytes": 8007
+          },
+          {
+            "name": "48 network/QHHLB.txt",
+            "bytes": 5584
+          },
+          {
+            "name": "48 network/QHHMSKZ.txt",
+            "bytes": 6954
+          },
+          {
+            "name": "48 network/QJK.txt",
+            "bytes": 8069
+          },
+          {
+            "name": "48 network/QSZFLZ.txt",
+            "bytes": 6640
+          },
+          {
+            "name": "48 network/RYS.txt",
+            "bytes": 7305
+          },
+          {
+            "name": "48 network/SJC.txt",
+            "bytes": 7662
+          },
+          {
+            "name": "48 network/STL.txt",
+            "bytes": 7310
+          },
+          {
+            "name": "48 network/STMC.txt",
+            "bytes": 10772
+          },
+          {
+            "name": "48 network/STMXG.txt",
+            "bytes": 6664
+          },
+          {
+            "name": "48 network/TET.txt",
+            "bytes": 10084
+          },
+          {
+            "name": "48 network/TETC.txt",
+            "bytes": 7011
+          },
+          {
+            "name": "48 network/XGJ.txt",
+            "bytes": 6277
+          },
+          {
+            "name": "48 network/XGL.txt",
+            "bytes": 8698
+          },
+          {
+            "name": "48 network/XGLJ.txt",
+            "bytes": 8068
+          },
+          {
+            "name": "48 network/XLWTC.txt",
+            "bytes": 9389
+          },
+          {
+            "name": "48 network/XLWTY.txt",
+            "bytes": 5267
+          },
+          {
+            "name": "48 network/XQC.txt",
+            "bytes": 9043
+          },
+          {
+            "name": "48 network/XZC.txt",
+            "bytes": 4543
+          },
+          {
+            "name": "48 network/YGZ.txt",
+            "bytes": 6286
+          },
+          {
+            "name": "48 network/YLMDD.txt",
+            "bytes": 9205
+          },
+          {
+            "name": "48 network/ZLDS.txt",
+            "bytes": 6967
+          }
+        ],
+        "hash_verified": true,
+        "selected_members": []
+      }
+    },
+    {
+      "tag": "OLD_FILE",
+      "value": {
+        "id": 41565051,
+        "name": "seed21species.csv",
+        "size": 674299,
+        "download_url": "https://ndownloader.figshare.com/files/41565051",
+        "supplied_md5": "77adbbdd408a929e0b8b5b7de9b74610",
+        "bytes": 674299,
+        "sha256": "a397fbb08afab3fda02bb6379f7a2cf01b8a759d31bb84c77a2e61923ff4ddec",
+        "rows": 11749,
+        "columns": [
+          "year",
+          "sites",
+          "species",
+          "plants",
+          "seed",
+          "logseed",
+          "ratesbee",
+          "rsp",
+          "mfc",
+          "distance",
+          "Unnamed: 10",
+          "Unnamed: 11"
+        ],
+        "hash_verified": true
+      }
+    },
+    {
+      "tag": "OLD_FILE",
+      "value": {
+        "id": 41598954,
+        "name": "qinghai2021.R",
+        "size": 175719,
+        "download_url": "https://ndownloader.figshare.com/files/41598954",
+        "supplied_md5": "cf1414f0652863696510ac339f95955c",
+        "bytes": 175719,
+        "sha256": "bd172a62872fd800e1fdae2e42a2fe875d19f30b6fd028504f2d8b5d0779e74a",
+        "source_relevant_lines": [
+          "#net<-read.table(file = \"huizhong.txt\", header = TRUE)",
+          "net1<-read.table(file = \"BDK.txt\", header = TRUE)",
+          "#remove no links of species",
+          "d2<-specieslevel(net1, index=\"ALLBUTD\", level=\"both\", logbase=exp(1), low.abun=NULL, ",
+          "write.csv(d2$`higher level`,file = \"BDK-species-highlevel.csv\")",
+          "write.csv(d2$`lower level`,file = \"BDK-species-lowlevel.csv\")",
+          "net2<-read.table(file = \"BG.txt\", header = TRUE)",
+          "#remove no links of species",
+          "d2<-specieslevel(net2, index=\"ALLBUTD\", level=\"both\", logbase=exp(1), low.abun=NULL, ",
+          "write.csv(d2$`higher level`,file = \"BG-species-highlevel.csv\")",
+          "write.csv(d2$`lower level`,file = \"BG-species-lowlevel.csv\")",
+          "net3<-read.table(file = \"BYC.txt\", header = TRUE)",
+          "#remove no links of species",
+          "d2<-specieslevel(net, index=\"ALLBUTD\", level=\"both\", logbase=exp(1), low.abun=NULL, ",
+          "write.csv(d2$`higher level`,file = \"BYC-species-highlevel.csv\")",
+          "write.csv(d2$`lower level`,file = \"BYC-species-lowlevel.csv\")",
+          "net4<-read.table(file = \"CHSC.txt\", header = TRUE)",
+          "#remove no links of species",
+          "d2<-specieslevel(net, index=\"ALLBUTD\", level=\"both\", logbase=exp(1), low.abun=NULL, ",
+          "write.csv(d2$`higher level`,file = \"CHSC-species-highlevel.csv\")",
+          "write.csv(d2$`lower level`,file = \"CHSC-species-lowlevel.csv\")",
+          "net5<-read.table(file = \"DYC.txt\", header = TRUE)",
+          "#remove no links of species",
+          "d2<-specieslevel(net, index=\"ALLBUTD\", level=\"both\", logbase=exp(1), low.abun=NULL, ",
+          "write.csv(d2$`higher level`,file = \"DYC-species-highlevel.csv\")",
+          "write.csv(d2$`lower level`,file = \"DYC-species-lowlevel.csv\")",
+          "net6<-read.table(file = \"ELJ.txt\", header = TRUE)",
+          "#remove no links of species",
+          "d2<-specieslevel(net, index=\"ALLBUTD\", level=\"both\", logbase=exp(1), low.abun=NULL, ",
+          "write.csv(d2$`higher level`,file = \"ELJ-species-highlevel.csv\")",
+          "write.csv(d2$`lower level`,file = \"ELJ-species-lowlevel.csv\")",
+          "net7<-read.table(file = \"GZH.txt\", header = TRUE)",
+          "#remove no links of species",
+          "d2<-specieslevel(net, index=\"ALLBUTD\", level=\"both\", logbase=exp(1), low.abun=NULL, ",
+          "write.csv(d2$`higher level`,file = \"GZH-species-highlevel.csv\")",
+          "write.csv(d2$`lower level`,file = \"GZH-species-lowlevel.csv\")",
+          "net8<-read.table(file = \"HCX.txt\", header = TRUE)",
+          "#remove no links of species",
+          "d2<-specieslevel(net, index=\"ALLBUTD\", level=\"both\", logbase=exp(1), low.abun=NULL, ",
+          "write.csv(d2$`higher level`,file = \"HCX-species-highlevel.csv\")",
+          "write.csv(d2$`lower level`,file = \"HCX-species-lowlevel.csv\")",
+          "net9<-read.table(file = \"HEG.txt\", header = TRUE)",
+          "#remove no links of species",
+          "d2<-specieslevel(net, index=\"ALLBUTD\", level=\"both\", logbase=exp(1), low.abun=NULL, ",
+          "write.csv(d2$`higher level`,file = \"HEG-species-highlevel.csv\")",
+          "write.csv(d2$`lower level`,file = \"HEG-species-lowlevel.csv\")",
+          "net10<-read.table(file = \"HKZ.txt\", header = TRUE)",
+          "#remove no links of species",
+          "d2<-specieslevel(net, index=\"ALLBUTD\", level=\"both\", logbase=exp(1), low.abun=NULL, ",
+          "write.csv(d2$`higher level`,file = \"HKZ-species-highlevel.csv\")",
+          "write.csv(d2$`lower level`,file = \"HKZ-species-lowlevel.csv\")",
+          "net11<-read.table(file = \"MCTC.txt\", header = TRUE)",
+          "#remove no links of species",
+          "d2<-specieslevel(net, index=\"ALLBUTD\", level=\"both\", logbase=exp(1), low.abun=NULL, ",
+          "write.csv(d2$`higher level`,file = \"MCTC-species-highlevel.csv\")",
+          "write.csv(d2$`lower level`,file = \"MCTC-species-lowlevel.csv\")",
+          "net12<-read.table(file = \"MDJ.txt\", header = TRUE)",
+          "#remove no links of species",
+          "d2<-specieslevel(net, index=\"ALLBUTD\", level=\"both\", logbase=exp(1), low.abun=NULL, ",
+          "write.csv(d2$`higher level`,file = \"MDJ-species-highlevel.csv\")",
+          "write.csv(d2$`lower level`,file = \"MDJ-species-lowlevel.csv\")",
+          "net13<-read.table(file = \"MQCC.txt\", header = TRUE)",
+          "#remove no links of species",
+          "d2<-specieslevel(net, index=\"ALLBUTD\", level=\"both\", logbase=exp(1), low.abun=NULL, ",
+          "write.csv(d2$`higher level`,file = \"MQCC-species-highlevel.csv\")",
+          "write.csv(d2$`lower level`,file = \"MQCC-species-lowlevel.csv\")",
+          "net14<-read.table(file = \"NGZ.txt\", header = TRUE)",
+          "#remove no links of species",
+          "d2<-specieslevel(net, index=\"ALLBUTD\", level=\"both\", logbase=exp(1), low.abun=NULL, ",
+          "write.csv(d2$`higher level`,file = \"NGZ-species-highlevel.csv\")",
+          "write.csv(d2$`lower level`,file = \"NGZ-species-lowlevel.csv\")",
+          "net15<-read.table(file = \"QHHLB.txt\", header = TRUE)",
+          "#remove no links of species",
+          "d2<-specieslevel(net, index=\"ALLBUTD\", level=\"both\", logbase=exp(1), low.abun=NULL, ",
+          "write.csv(d2$`higher level`,file = \"QHHLB-species-highlevel.csv\")",
+          "write.csv(d2$`lower level`,file = \"QHHLB-species-lowlevel.csv\")",
+          "net16<-read.table(file = \"QHHMSKZ.txt\", header = TRUE)",
+          "#remove no links of species",
+          "d2<-specieslevel(net, index=\"ALLBUTD\", level=\"both\", logbase=exp(1), low.abun=NULL, ",
+          "write.csv(d2$`higher level`,file = \"QHHMSKZ-species-highlevel.csv\")",
+          "write.csv(d2$`lower level`,file = \"QHHMSKZ-species-lowlevel.csv\")",
+          "net17<-read.table(file = \"RYS.txt\", header = TRUE)",
+          "#remove no links of species",
+          "d2<-specieslevel(net, index=\"ALLBUTD\", level=\"both\", logbase=exp(1), low.abun=NULL, ",
+          "write.csv(d2$`higher level`,file = \"RYS-species-highlevel.csv\")",
+          "write.csv(d2$`lower level`,file = \"RYS-species-lowlevel.csv\")",
+          "net18<-read.table(file = \"SJC.txt\", header = TRUE)",
+          "#remove no links of species",
+          "d2<-specieslevel(net, index=\"ALLBUTD\", level=\"both\", logbase=exp(1), low.abun=NULL, ",
+          "write.csv(d2$`higher level`,file = \"SJC-species-highlevel.csv\")",
+          "write.csv(d2$`lower level`,file = \"SJC-species-lowlevel.csv\")",
+          "net19<-read.table(file = \"STL.txt\", header = TRUE)",
+          "#remove no links of species",
+          "d2<-specieslevel(net, index=\"ALLBUTD\", level=\"both\", logbase=exp(1), low.abun=NULL, ",
+          "write.csv(d2$`higher level`,file = \"STL-species-highlevel.csv\")",
+          "write.csv(d2$`lower level`,file = \"STL-species-lowlevel.csv\")",
+          "net20<-read.table(file = \"STMC.txt\", header = TRUE)",
+          "#remove no links of species",
+          "d2<-specieslevel(net, index=\"ALLBUTD\", level=\"both\", logbase=exp(1), low.abun=NULL, ",
+          "write.csv(d2$`higher level`,file = \"STMC-species-highlevel.csv\")"
+        ],
+        "hash_verified": true
+      }
+    },
+    {
+      "tag": "OLD_FILE",
+      "value": {
+        "id": 41598978,
+        "name": "bees.csv",
+        "size": 9725,
+        "download_url": "https://ndownloader.figshare.com/files/41598978",
+        "supplied_md5": "505bcee8afdfe11529d65fecd4046dfc",
+        "bytes": 9725,
+        "sha256": "b80633448ce60421a6b708e399d355ad96d32e97ec5e4478021ffe2c378eeaa5",
+        "rows": 48,
+        "columns": [
+          "year",
+          "ID",
+          "latitude",
+          "longitude",
+          "elevation",
+          "mfc",
+          "distance",
+          "apiary",
+          "codes",
+          "modularity",
+          "mean-dpollinator",
+          "mean-dplant",
+          "hbeevisits",
+          "totalvisits",
+          "rate",
+          "narate",
+          "flowernumbers",
+          "interactions",
+          "weighted.nestedness",
+          "Shannon.diversity",
+          "interaction.evenness",
+          "H2",
+          "number.of.pollinator",
+          "number.of.plants",
+          "niche.overlap",
+          "functional.complementarity",
+          "generality",
+          "vulnerability"
+        ],
+        "hash_verified": true
+      }
+    },
+    {
+      "tag": "OA_RESULT",
+      "value": {
+        "api": "https://www.ncbi.nlm.nih.gov/pmc/utils/oa/oa.fcgi?id=PMC11408732",
+        "error": "HTTPError('404 Client Error: Not Found for url: https://www.ncbi.nlm.nih.gov/pmc/utils/oa/oa.fcgi?id=PMC11408732')"
+      }
+    }
+  ],
+  "prior_failed_category_mapping": {
+    "RECOVERY_MAPPING": {
+      "literal_matches": 8328,
+      "rate_matches": 8328,
+      "year_matches": 8328,
+      "category_maps": {
+        "mfc": {
+          "pairs": [
+            [
+              "n",
+              [
+                "low"
+              ]
+            ],
+            [
+              "y",
+              [
+                "high",
+                "low"
+              ]
+            ]
+          ],
+          "map": {}
+        },
+        "distance": {
+          "pairs": [
+            [
+              "c",
+              [
+                "close"
+              ]
+            ],
+            [
+              "f",
+              [
+                "close",
+                "far"
+              ]
+            ]
+          ],
+          "map": {}
+        }
+      },
+      "all_exposure_matches": 0,
+      "sites": 0,
+      "old_site_summary": [
+        {
+          "label": "BG",
+          "n": 273,
+          "years": [
+            "2021"
+          ],
+          "mfc": [
+            "y"
+          ],
+          "distance": [
+            "f"
+          ],
+          "rates": [
+            30.87855297
+          ],
+          "literal_site_match_rows": 273,
+          "verified_rows": 0
+        },
+        {
+          "label": "CHSC",
+          "n": 527,
+          "years": [
+            "2021"
+          ],
+          "mfc": [
+            "n"
+          ],
+          "distance": [
+            "c"
+          ],
+          "rates": [
+            58.89453621
+          ],
+          "literal_site_match_rows": 527,
+          "verified_rows": 0
+        },
+        {
+          "label": "CK",
+          "n": 223,
+          "years": [
+            "2021"
+          ],
+          "mfc": [
+            "y"
+          ],
+          "distance": [
+            "f"
+          ],
+          "rates": [
+            0
+          ],
+          "literal_site_match_rows": 0,
+          "verified_rows": 0
+        },
+        {
+          "label": "DYC",
+          "n": 714,
+          "years": [
+            "2021"
+          ],
+          "mfc": [
+            "y"
+          ],
+          "distance": [
+            "c"
+          ],
+          "rates": [
+            58.53064067
+          ],
+          "literal_site_match_rows": 714,
+          "verified_rows": 0
+        },
+        {
+          "label": "ELJ",
+          "n": 212,
+          "years": [
+            "2021"
+          ],
+          "mfc": [
+            "y"
+          ],
+          "distance": [
+            "f"
+          ],
+          "rates": [
+            72.70742358
+          ],
+          "literal_site_match_rows": 212,
+          "verified_rows": 0
+        },
+        {
+          "label": "FXK",
+          "n": 329,
+          "years": [
+            "2022"
+          ],
+          "mfc": [
+            "n"
+          ],
+          "distance": [
+            "f"
+          ],
+          "rates": [
+            11.17
+          ],
+          "literal_site_match_rows": 329,
+          "verified_rows": 0
+        },
+        {
+          "label": "GZH",
+          "n": 129,
+          "years": [
+            "2021"
+          ],
+          "mfc": [
+            "n"
+          ],
+          "distance": [
+            "c"
+          ],
+          "rates": [
+            85.09852217
+          ],
+          "literal_site_match_rows": 129,
+          "verified_rows": 0
+        },
+        {
+          "label": "HBZ",
+          "n": 838,
+          "years": [
+            "2021",
+            "2022"
+          ],
+          "mfc": [
+            "y"
+          ],
+          "distance": [
+            "f"
+          ],
+          "rates": [
+            4.72,
+            45.37,
+            79.34705465
+          ],
+          "literal_site_match_rows": 0,
+          "verified_rows": 0
+        },
+        {
+          "label": "HCX",
+          "n": 273,
+          "years": [
+            "2021"
+          ],
+          "mfc": [
+            "n"
+          ],
+          "distance": [
+            "c"
+          ],
+          "rates": [
+            79.15451895
+          ],
+          "literal_site_match_rows": 273,
+          "verified_rows": 0
+        },
+        {
+          "label": "HCXSK",
+          "n": 647,
+          "years": [
+            "2022"
+          ],
+          "mfc": [
+            "n"
+          ],
+          "distance": [
+            "c"
+          ],
+          "rates": [
+            29.32
+          ],
+          "literal_site_match_rows": 647,
+          "verified_rows": 0
+        },
+        {
+          "label": "HEG",
+          "n": 512,
+          "years": [
+            "2021"
+          ],
+          "mfc": [
+            "n"
+          ],
+          "distance": [
+            "f"
+          ],
+          "rates": [
+            9.60960961
+          ],
+          "literal_site_match_rows": 512,
+          "verified_rows": 0
+        },
+        {
+          "label": "HKZ",
+          "n": 635,
+          "years": [
+            "2021"
+          ],
+          "mfc": [
+            "y"
+          ],
+          "distance": [
+            "c"
+          ],
+          "rates": [
+            54.5094713
+          ],
+          "literal_site_match_rows": 635,
+          "verified_rows": 0
+        },
+        {
+          "label": "HSW",
+          "n": 310,
+          "years": [
+            "2022"
+          ],
+          "mfc": [
+            "n"
+          ],
+          "distance": [
+            "f"
+          ],
+          "rates": [
+            4.22
+          ],
+          "literal_site_match_rows": 310,
+          "verified_rows": 0
+        },
+        {
+          "label": "JFW",
+          "n": 770,
+          "years": [
+            "2021"
+          ],
+          "mfc": [
+            "y"
+          ],
+          "distance": [
+            "f"
+          ],
+          "rates": [
+            50.47814208
+          ],
+          "literal_site_match_rows": 0,
+          "verified_rows": 0
+        },
+        {
+          "label": "MDJ",
+          "n": 333,
+          "years": [
+            "2021"
+          ],
+          "mfc": [
+            "y"
+          ],
+          "distance": [
+            "f"
+          ],
+          "rates": [
+            35.90021692
+          ],
+          "literal_site_match_rows": 333,
+          "verified_rows": 0
+        },
+        {
+          "label": "MLXX",
+          "n": 384,
+          "years": [
+            "2021"
+          ],
+          "mfc": [
+            "y"
+          ],
+          "distance": [
+            "f"
+          ],
+          "rates": [
+            43.43955014
+          ],
+          "literal_site_match_rows": 0,
+          "verified_rows": 0
+        },
+        {
+          "label": "MQC",
+          "n": 542,
+          "years": [
+            "2021"
+          ],
+          "mfc": [
+            "y"
+          ],
+          "distance": [
+            "f"
+          ],
+          "rates": [
+            53.98230088
+          ],
+          "literal_site_match_rows": 0,
+          "verified_rows": 0
+        },
+        {
+          "label": "PDK",
+          "n": 449,
+          "years": [
+            "2021"
+          ],
+          "mfc": [
+            "y"
+          ],
+          "distance": [
+            "f"
+          ],
+          "rates": [
+            39.2239119
+          ],
+          "literal_site_match_rows": 0,
+          "verified_rows": 0
+        },
+        {
+          "label": "QSZFLZ",
+          "n": 735,
+          "years": [
+            "2022"
+          ],
+          "mfc": [
+            "n"
+          ],
+          "distance": [
+            "f"
+          ],
+          "rates": [
+            3.11
+          ],
+          "literal_site_match_rows": 735,
+          "verified_rows": 0
+        },
+        {
+          "label": "RYS",
+          "n": 586,
+          "years": [
+            "2021"
+          ],
+          "mfc": [
+            "n"
+          ],
+          "distance": [
+            "f"
+          ],
+          "rates": [
+            35.23573201
+          ],
+          "literal_site_match_rows": 586,
+          "verified_rows": 0
+        },
+        {
+          "label": "SJC",
+          "n": 634,
+          "years": [
+            "2021"
+          ],
+          "mfc": [
+            "y"
+          ],
+          "distance": [
+            "c"
+          ],
+          "rates": [
+            93.34608031
+          ],
+          "literal_site_match_rows": 634,
+          "verified_rows": 0
+        },
+        {
+          "label": "STMXG",
+          "n": 345,
+          "years": [
+            "2022"
+          ],
+          "mfc": [
+            "n"
+          ],
+          "distance": [
+            "f"
+          ],
+          "rates": [
+            5.26
+          ],
+          "literal_site_match_rows": 345,
+          "verified_rows": 0
+        },
+        {
+          "label": "TET",
+          "n": 376,
+          "years": [
+            "2021"
+          ],
+          "mfc": [
+            "n"
+          ],
+          "distance": [
+            "c"
+          ],
+          "rates": [
+            77.42090125
+          ],
+          "literal_site_match_rows": 376,
+          "verified_rows": 0
+        },
+        {
+          "label": "WLX",
+          "n": 215,
+          "years": [
+            "2021"
+          ],
+          "mfc": [
+            "y"
+          ],
+          "distance": [
+            "f"
+          ],
+          "rates": [
+            54.77419355
+          ],
+          "literal_site_match_rows": 0,
+          "verified_rows": 0
+        },
+        {
+          "label": "XGL",
+          "n": 125,
+          "years": [
+            "2021"
+          ],
+          "mfc": [
+            "n"
+          ],
+          "distance": [
+            "c"
+          ],
+          "rates": [
+            70.62146893
+          ],
+          "literal_site_match_rows": 125,
+          "verified_rows": 0
+        },
+        {
+          "label": "ZLDS",
+          "n": 633,
+          "years": [
+            "2021"
+          ],
+          "mfc": [
+            "y"
+          ],
+          "distance": [
+            "c"
+          ],
+          "rates": [
+            64.26811237
+          ],
+          "literal_site_match_rows": 633,
+          "verified_rows": 0
+        }
+      ]
+    },
+    "RECOVERY_VERSION": {
+      "fieldwise_row_order_agreement": {
+        "year": 11749,
+        "species": 11749,
+        "plants": 11749,
+        "seed": 11747,
+        "mfc": 0,
+        "distance": 0
+      },
+      "common_without_seed": 0,
+      "complete_common_rows": 0,
+      "old_missing_seed": 2
+    }
+  },
+  "results": {
+    "RECOVERY_QA": {
+      "old_rows": 11749,
+      "new_rows": 11749,
+      "common_fields": [
+        "year",
+        "species",
+        "plants",
+        "seed",
+        "mfc",
+        "distance"
+      ],
+      "common_multiset_rows": 0,
+      "old_only_rows": 11749,
+      "new_only_rows": 11749,
+      "same_order": false,
+      "old_columns": [
+        "year",
+        "sites",
+        "species",
+        "plants",
+        "seed",
+        "logseed",
+        "ratesbee",
+        "rsp",
+        "mfc",
+        "distance",
+        "Unnamed: 10",
+        "Unnamed: 11"
+      ],
+      "old_nonmissing": {
+        "year": 11749,
+        "sites": 11749,
+        "species": 11749,
+        "plants": 11749,
+        "seed": 11747,
+        "logseed": 11749,
+        "ratesbee": 11749,
+        "rsp": 11749,
+        "mfc": 11749,
+        "distance": 11749,
+        "Unnamed: 10": 0,
+        "Unnamed: 11": 0
+      },
+      "old_unique": {
+        "year": 2,
+        "sites": 26,
+        "species": 21,
+        "plants": 147,
+        "seed": 245,
+        "logseed": 245,
+        "ratesbee": 28,
+        "rsp": 968,
+        "mfc": 2,
+        "distance": 2,
+        "Unnamed: 10": 0,
+        "Unnamed: 11": 0
+      },
+      "site_labels": [
+        "BG",
+        "CHSC",
+        "CK",
+        "DYC",
+        "ELJ",
+        "FXK",
+        "GZH",
+        "HBZ",
+        "HCX",
+        "HCXSK",
+        "HEG",
+        "HKZ",
+        "HSW",
+        "JFW",
+        "MDJ",
+        "MLXX",
+        "MQC",
+        "PDK",
+        "QSZFLZ",
+        "RYS",
+        "SJC",
+        "STMXG",
+        "TET",
+        "WLX",
+        "XGL",
+        "ZLDS"
+      ],
+      "rsp_zero": 1292,
+      "old_categories": {
+        "year": [
+          "2021",
+          "2022"
+        ],
+        "mfc": [
+          "n",
+          "y"
+        ],
+        "distance": [
+          "c",
+          "f"
+        ]
+      },
+      "new_categories": {
+        "year": [
+          "2021",
+          "2022"
+        ],
+        "mfc": [
+          "High",
+          "Low"
+        ],
+        "distance": [
+          "Close",
+          "Far"
+        ]
+      },
+      "old_species": [
+        "BHZ",
+        "CMLD",
+        "CMX",
+        "FMJ",
+        "GLZ",
+        "GSJ",
+        "GSM",
+        "GWH",
+        "HHJD",
+        "JYTW",
+        "LCQ",
+        "MEJ",
+        "MHJ",
+        "MHXR",
+        "MLC",
+        "PPN",
+        "SZLGC",
+        "XMC",
+        "ZC",
+        "ZJ",
+        "ZMSWC"
+      ],
+      "new_species": [
+        "BHZ",
+        "CMLD",
+        "CMX",
+        "FMJ",
+        "GLZ",
+        "GSJ",
+        "GSM",
+        "GWH",
+        "HHJD",
+        "JYTW",
+        "LCQ",
+        "MEJ",
+        "MHJ",
+        "MHXR",
+        "MLC",
+        "PPN",
+        "SZLGC",
+        "XMC",
+        "ZC",
+        "ZJ",
+        "ZMSWC"
+      ],
+      "rcode_relevant_lines": []
+    },
+    "RECOVERY_VERSION": {
+      "row_identity_agree": 11749,
+      "observed_seed_agree": 11747,
+      "old_seed_missing": 2,
+      "new_seed_for_old_missing": [
+        0,
+        0
+      ]
+    },
+    "RECOVERY_MAPPING": {
+      "literal_matches": 8328,
+      "rate_and_year_matches": 8328,
+      "published_categories_match": 7402,
+      "verified_observed_rows": 7400,
+      "verified_sites": 17,
+      "per_old_site": [
+        {
+          "label": "BG",
+          "n": 273,
+          "literal_rows": 273,
+          "updated_category_agreement": 273,
+          "verified": 273,
+          "old_categories": [
+            [
+              "y",
+              "f"
+            ]
+          ],
+          "new_categories": [
+            [
+              "High",
+              "Far"
+            ]
+          ],
+          "site_categories": [
+            [
+              "High",
+              "Far"
+            ]
+          ]
+        },
+        {
+          "label": "CHSC",
+          "n": 527,
+          "literal_rows": 527,
+          "updated_category_agreement": 527,
+          "verified": 527,
+          "old_categories": [
+            [
+              "n",
+              "c"
+            ]
+          ],
+          "new_categories": [
+            [
+              "Low",
+              "Close"
+            ]
+          ],
+          "site_categories": [
+            [
+              "Low",
+              "Close"
+            ]
+          ]
+        },
+        {
+          "label": "CK",
+          "n": 223,
+          "literal_rows": 0,
+          "updated_category_agreement": 0,
+          "verified": 0,
+          "old_categories": [
+            [
+              "y",
+              "f"
+            ]
+          ],
+          "new_categories": [
+            [
+              "High",
+              "Far"
+            ]
+          ],
+          "site_categories": [
+            [
+              null,
+              null
+            ]
+          ]
+        },
+        {
+          "label": "DYC",
+          "n": 714,
+          "literal_rows": 714,
+          "updated_category_agreement": 0,
+          "verified": 0,
+          "old_categories": [
+            [
+              "y",
+              "c"
+            ]
+          ],
+          "new_categories": [
+            [
+              "High",
+              "Close"
+            ]
+          ],
+          "site_categories": [
+            [
+              "Low",
+              "Close"
+            ]
+          ]
+        },
+        {
+          "label": "ELJ",
+          "n": 212,
+          "literal_rows": 212,
+          "updated_category_agreement": 0,
+          "verified": 0,
+          "old_categories": [
+            [
+              "y",
+              "f"
+            ]
+          ],
+          "new_categories": [
+            [
+              "High",
+              "Far"
+            ]
+          ],
+          "site_categories": [
+            [
+              "High",
+              "Close"
+            ]
+          ]
+        },
+        {
+          "label": "FXK",
+          "n": 329,
+          "literal_rows": 329,
+          "updated_category_agreement": 329,
+          "verified": 329,
+          "old_categories": [
+            [
+              "n",
+              "f"
+            ]
+          ],
+          "new_categories": [
+            [
+              "Low",
+              "Far"
+            ]
+          ],
+          "site_categories": [
+            [
+              "Low",
+              "Far"
+            ]
+          ]
+        },
+        {
+          "label": "GZH",
+          "n": 129,
+          "literal_rows": 129,
+          "updated_category_agreement": 129,
+          "verified": 129,
+          "old_categories": [
+            [
+              "n",
+              "c"
+            ]
+          ],
+          "new_categories": [
+            [
+              "Low",
+              "Close"
+            ]
+          ],
+          "site_categories": [
+            [
+              "Low",
+              "Close"
+            ]
+          ]
+        },
+        {
+          "label": "HBZ",
+          "n": 838,
+          "literal_rows": 0,
+          "updated_category_agreement": 0,
+          "verified": 0,
+          "old_categories": [
+            [
+              "y",
+              "f"
+            ]
+          ],
+          "new_categories": [
+            [
+              "High",
+              "Far"
+            ],
+            [
+              "High",
+              "Close"
+            ]
+          ],
+          "site_categories": [
+            [
+              null,
+              null
+            ]
+          ]
+        },
+        {
+          "label": "HCX",
+          "n": 273,
+          "literal_rows": 273,
+          "updated_category_agreement": 273,
+          "verified": 273,
+          "old_categories": [
+            [
+              "n",
+              "c"
+            ]
+          ],
+          "new_categories": [
+            [
+              "Low",
+              "Close"
+            ]
+          ],
+          "site_categories": [
+            [
+              "Low",
+              "Close"
+            ]
+          ]
+        },
+        {
+          "label": "HCXSK",
+          "n": 647,
+          "literal_rows": 647,
+          "updated_category_agreement": 647,
+          "verified": 647,
+          "old_categories": [
+            [
+              "n",
+              "c"
+            ]
+          ],
+          "new_categories": [
+            [
+              "Low",
+              "Close"
+            ]
+          ],
+          "site_categories": [
+            [
+              "Low",
+              "Close"
+            ]
+          ]
+        },
+        {
+          "label": "HEG",
+          "n": 512,
+          "literal_rows": 512,
+          "updated_category_agreement": 512,
+          "verified": 512,
+          "old_categories": [
+            [
+              "n",
+              "f"
+            ]
+          ],
+          "new_categories": [
+            [
+              "Low",
+              "Far"
+            ]
+          ],
+          "site_categories": [
+            [
+              "Low",
+              "Far"
+            ]
+          ]
+        },
+        {
+          "label": "HKZ",
+          "n": 635,
+          "literal_rows": 635,
+          "updated_category_agreement": 635,
+          "verified": 635,
+          "old_categories": [
+            [
+              "y",
+              "c"
+            ]
+          ],
+          "new_categories": [
+            [
+              "High",
+              "Close"
+            ]
+          ],
+          "site_categories": [
+            [
+              "High",
+              "Close"
+            ]
+          ]
+        },
+        {
+          "label": "HSW",
+          "n": 310,
+          "literal_rows": 310,
+          "updated_category_agreement": 310,
+          "verified": 310,
+          "old_categories": [
+            [
+              "n",
+              "f"
+            ]
+          ],
+          "new_categories": [
+            [
+              "Low",
+              "Far"
+            ]
+          ],
+          "site_categories": [
+            [
+              "Low",
+              "Far"
+            ]
+          ]
+        },
+        {
+          "label": "JFW",
+          "n": 770,
+          "literal_rows": 0,
+          "updated_category_agreement": 0,
+          "verified": 0,
+          "old_categories": [
+            [
+              "y",
+              "f"
+            ]
+          ],
+          "new_categories": [
+            [
+              "High",
+              "Far"
+            ]
+          ],
+          "site_categories": [
+            [
+              null,
+              null
+            ]
+          ]
+        },
+        {
+          "label": "MDJ",
+          "n": 333,
+          "literal_rows": 333,
+          "updated_category_agreement": 333,
+          "verified": 333,
+          "old_categories": [
+            [
+              "y",
+              "f"
+            ]
+          ],
+          "new_categories": [
+            [
+              "High",
+              "Far"
+            ]
+          ],
+          "site_categories": [
+            [
+              "High",
+              "Far"
+            ]
+          ]
+        },
+        {
+          "label": "MLXX",
+          "n": 384,
+          "literal_rows": 0,
+          "updated_category_agreement": 0,
+          "verified": 0,
+          "old_categories": [
+            [
+              "y",
+              "f"
+            ]
+          ],
+          "new_categories": [
+            [
+              "High",
+              "Far"
+            ]
+          ],
+          "site_categories": [
+            [
+              null,
+              null
+            ]
+          ]
+        },
+        {
+          "label": "MQC",
+          "n": 542,
+          "literal_rows": 0,
+          "updated_category_agreement": 0,
+          "verified": 0,
+          "old_categories": [
+            [
+              "y",
+              "f"
+            ]
+          ],
+          "new_categories": [
+            [
+              "High",
+              "Far"
+            ]
+          ],
+          "site_categories": [
+            [
+              null,
+              null
+            ]
+          ]
+        },
+        {
+          "label": "PDK",
+          "n": 449,
+          "literal_rows": 0,
+          "updated_category_agreement": 0,
+          "verified": 0,
+          "old_categories": [
+            [
+              "y",
+              "f"
+            ]
+          ],
+          "new_categories": [
+            [
+              "High",
+              "Far"
+            ]
+          ],
+          "site_categories": [
+            [
+              null,
+              null
+            ]
+          ]
+        },
+        {
+          "label": "QSZFLZ",
+          "n": 735,
+          "literal_rows": 735,
+          "updated_category_agreement": 735,
+          "verified": 733,
+          "old_categories": [
+            [
+              "n",
+              "f"
+            ]
+          ],
+          "new_categories": [
+            [
+              "Low",
+              "Far"
+            ]
+          ],
+          "site_categories": [
+            [
+              "Low",
+              "Far"
+            ]
+          ]
+        },
+        {
+          "label": "RYS",
+          "n": 586,
+          "literal_rows": 586,
+          "updated_category_agreement": 586,
+          "verified": 586,
+          "old_categories": [
+            [
+              "n",
+              "f"
+            ]
+          ],
+          "new_categories": [
+            [
+              "Low",
+              "Far"
+            ]
+          ],
+          "site_categories": [
+            [
+              "Low",
+              "Far"
+            ]
+          ]
+        },
+        {
+          "label": "SJC",
+          "n": 634,
+          "literal_rows": 634,
+          "updated_category_agreement": 634,
+          "verified": 634,
+          "old_categories": [
+            [
+              "y",
+              "c"
+            ]
+          ],
+          "new_categories": [
+            [
+              "High",
+              "Close"
+            ]
+          ],
+          "site_categories": [
+            [
+              "High",
+              "Close"
+            ]
+          ]
+        },
+        {
+          "label": "STMXG",
+          "n": 345,
+          "literal_rows": 345,
+          "updated_category_agreement": 345,
+          "verified": 345,
+          "old_categories": [
+            [
+              "n",
+              "f"
+            ]
+          ],
+          "new_categories": [
+            [
+              "Low",
+              "Far"
+            ]
+          ],
+          "site_categories": [
+            [
+              "Low",
+              "Far"
+            ]
+          ]
+        },
+        {
+          "label": "TET",
+          "n": 376,
+          "literal_rows": 376,
+          "updated_category_agreement": 376,
+          "verified": 376,
+          "old_categories": [
+            [
+              "n",
+              "c"
+            ]
+          ],
+          "new_categories": [
+            [
+              "Low",
+              "Close"
+            ]
+          ],
+          "site_categories": [
+            [
+              "Low",
+              "Close"
+            ]
+          ]
+        },
+        {
+          "label": "WLX",
+          "n": 215,
+          "literal_rows": 0,
+          "updated_category_agreement": 0,
+          "verified": 0,
+          "old_categories": [
+            [
+              "y",
+              "f"
+            ]
+          ],
+          "new_categories": [
+            [
+              "High",
+              "Far"
+            ]
+          ],
+          "site_categories": [
+            [
+              null,
+              null
+            ]
+          ]
+        },
+        {
+          "label": "XGL",
+          "n": 125,
+          "literal_rows": 125,
+          "updated_category_agreement": 125,
+          "verified": 125,
+          "old_categories": [
+            [
+              "n",
+              "c"
+            ]
+          ],
+          "new_categories": [
+            [
+              "Low",
+              "Close"
+            ]
+          ],
+          "site_categories": [
+            [
+              "Low",
+              "Close"
+            ]
+          ]
+        },
+        {
+          "label": "ZLDS",
+          "n": 633,
+          "literal_rows": 633,
+          "updated_category_agreement": 633,
+          "verified": 633,
+          "old_categories": [
+            [
+              "y",
+              "c"
+            ]
+          ],
+          "new_categories": [
+            [
+              "High",
+              "Close"
+            ]
+          ],
+          "site_categories": [
+            [
+              "High",
+              "Close"
+            ]
+          ]
+        }
+      ]
+    },
+    "RECOVERY_RECOVERED_SUPPORT": {
+      "old_observed_rows": 7400,
+      "sites": 17,
+      "apiaries": 9,
+      "plant_site_species_keys": 2632,
+      "species_site_cells": 93,
+      "species": 20,
+      "rate_per_site_unique": 1
+    },
+    "RECOVERY_JOINT_SUPPORT": {
+      "seed_cells": 93,
+      "matched_cells": 38,
+      "matched_sites": 15,
+      "matched_species": 13,
+      "matched_apiaries": 9,
+      "zero_visit_cells": 8,
+      "exact_total_cells": 35,
+      "exact_total_sites": 13,
+      "species_code_mapping_not_full_binomial": true
+    },
+    "RECOVERY_COMPARISON": {
+      "all": {
+        "strata": [
+          {
+            "sp": "szlgc",
+            "year": 2021,
+            "mfc": "High",
+            "sites": [
+              2,
+              2
+            ],
+            "apiaries": [
+              2,
+              2
+            ],
+            "visits": {
+              "means": [
+                33.5,
+                0
+              ],
+              "rr": null,
+              "symmetric": 2
+            },
+            "seed": {
+              "means": [
+                4.302619555284801,
+                3.0799620733249053
+              ],
+              "rr": 1.396971603173023,
+              "symmetric": 0.3312276229284708
+            },
+            "fruit": {
+              "means": [
+                0.9701492537313433,
+                1
+              ],
+              "rr": 0.9701492537313433,
+              "symmetric": -0.03030303030303028
+            },
+            "conditional_seed": {
+              "means": [
+                4.431972789115647,
+                3.0799620733249053
+              ],
+              "rr": 1.4389699235261062,
+              "symmetric": 0.35996337576108495
+            },
+            "community_honey_share_diff_pp": 45.42
+          }
+        ],
+        "species": [
+          {
+            "sp": "szlgc",
+            "strata": 1,
+            "visits": 2,
+            "seed": 0.3312276229284708,
+            "fruit": -0.03030303030303028
+          }
+        ],
+        "summary": {
+          "matched_strata": 1,
+          "species_with_defined_visit_seed": 1,
+          "opposite_sign": 0,
+          "visits_up_seeds_down": 0,
+          "visits_down_seeds_up": 0
+        }
+      },
+      "exact_network_total": {
+        "strata": [
+          {
+            "sp": "szlgc",
+            "year": 2021,
+            "mfc": "High",
+            "sites": [
+              2,
+              2
+            ],
+            "apiaries": [
+              2,
+              2
+            ],
+            "visits": {
+              "means": [
+                33.5,
+                0
+              ],
+              "rr": null,
+              "symmetric": 2
+            },
+            "seed": {
+              "means": [
+                4.302619555284801,
+                3.0799620733249053
+              ],
+              "rr": 1.396971603173023,
+              "symmetric": 0.3312276229284708
+            },
+            "fruit": {
+              "means": [
+                0.9701492537313433,
+                1
+              ],
+              "rr": 0.9701492537313433,
+              "symmetric": -0.03030303030303028
+            },
+            "conditional_seed": {
+              "means": [
+                4.431972789115647,
+                3.0799620733249053
+              ],
+              "rr": 1.4389699235261062,
+              "symmetric": 0.35996337576108495
+            },
+            "community_honey_share_diff_pp": 45.42
+          }
+        ],
+        "species": [
+          {
+            "sp": "szlgc",
+            "strata": 1,
+            "visits": 2,
+            "seed": 0.3312276229284708,
+            "fruit": -0.03030303030303028
+          }
+        ],
+        "summary": {
+          "matched_strata": 1,
+          "species_with_defined_visit_seed": 1,
+          "opposite_sign": 0,
+          "visits_up_seeds_down": 0,
+          "visits_down_seeds_up": 0
+        }
+      }
+    },
+    "RECOVERY_EXPLORATORY_MODELS": {
+      "all": {
+        "seed": {
+          "h": {
+            "site_species_cells": 25,
+            "sites": 15,
+            "apiaries": 9,
+            "species": 5,
+            "strata": 8,
+            "rank": 1,
+            "df": 16,
+            "status": "estimated",
+            "coefficients": {
+              "h": {
+                "beta": 0.7767633134577733,
+                "reference_ci": [
+                  -0.08716551605667255,
+                  1.640692142972219
+                ]
+              }
+            }
+          },
+          "v": {
+            "site_species_cells": 25,
+            "sites": 15,
+            "apiaries": 9,
+            "species": 5,
+            "strata": 8,
+            "rank": 1,
+            "df": 16,
+            "status": "estimated",
+            "coefficients": {
+              "v": {
+                "beta": 0.10289897421180602,
+                "reference_ci": [
+                  -0.0017798159717492407,
+                  0.2075777643953613
+                ]
+              }
+            }
+          },
+          "h+v+f+close": {
+            "site_species_cells": 25,
+            "sites": 15,
+            "apiaries": 9,
+            "species": 5,
+            "strata": 8,
+            "rank": 4,
+            "df": 13,
+            "status": "estimated",
+            "coefficients": {
+              "h": {
+                "beta": 1.977160625187722,
+                "reference_ci": [
+                  0.663141193777109,
+                  3.291180056598335
+                ]
+              },
+              "v": {
+                "beta": 0.009453313686107995,
+                "reference_ci": [
+                  -0.05281470686149824,
+                  0.07172133423371423
+                ]
+              },
+              "f": {
+                "beta": -0.0029631688168337417,
+                "reference_ci": [
+                  -0.29561977268963374,
+                  0.2896934350559663
+                ]
+              },
+              "close": {
+                "beta": -0.6044588750079021,
+                "reference_ci": [
+                  -1.4750129825805147,
+                  0.26609523256471057
+                ]
+              }
+            }
+          }
+        },
+        "fruit": {
+          "h": {
+            "site_species_cells": 25,
+            "sites": 15,
+            "apiaries": 9,
+            "species": 5,
+            "strata": 8,
+            "rank": 1,
+            "df": 16,
+            "status": "estimated",
+            "coefficients": {
+              "h": {
+                "beta": 0.08999407411305159,
+                "reference_ci": [
+                  -0.288501663206473,
+                  0.46848981143257623
+                ]
+              }
+            }
+          },
+          "v": {
+            "site_species_cells": 25,
+            "sites": 15,
+            "apiaries": 9,
+            "species": 5,
+            "strata": 8,
+            "rank": 1,
+            "df": 16,
+            "status": "estimated",
+            "coefficients": {
+              "v": {
+                "beta": 0.027086812023973304,
+                "reference_ci": [
+                  0.00019007764745846908,
+                  0.053983546400488136
+                ]
+              }
+            }
+          },
+          "h+v+f+close": {
+            "site_species_cells": 25,
+            "sites": 15,
+            "apiaries": 9,
+            "species": 5,
+            "strata": 8,
+            "rank": 4,
+            "df": 13,
+            "status": "estimated",
+            "coefficients": {
+              "h": {
+                "beta": 0.5248681439540571,
+                "reference_ci": [
+                  0.05490789905115517,
+                  0.9948283888569591
+                ]
+              },
+              "v": {
+                "beta": 0.007193039204666643,
+                "reference_ci": [
+                  -0.024599669467712124,
+                  0.03898574787704541
+                ]
+              },
+              "f": {
+                "beta": 0.05071713783024097,
+                "reference_ci": [
+                  -0.16044785806263073,
+                  0.26188213372311264
+                ]
+              },
+              "close": {
+                "beta": -0.2472623776873304,
+                "reference_ci": [
+                  -0.5072755264807827,
+                  0.012750771106121828
+                ]
+              }
+            }
+          }
+        }
+      },
+      "exact_network_total": {
+        "seed": {
+          "h": {
+            "site_species_cells": 21,
+            "sites": 13,
+            "apiaries": 9,
+            "species": 5,
+            "strata": 7,
+            "rank": 1,
+            "df": 13,
+            "status": "estimated",
+            "coefficients": {
+              "h": {
+                "beta": 0.942845154607975,
+                "reference_ci": [
+                  0.0847009276504892,
+                  1.800989381565461
+                ]
+              }
+            }
+          },
+          "v": {
+            "site_species_cells": 21,
+            "sites": 13,
+            "apiaries": 9,
+            "species": 5,
+            "strata": 7,
+            "rank": 1,
+            "df": 13,
+            "status": "estimated",
+            "coefficients": {
+              "v": {
+                "beta": 0.11614061952908432,
+                "reference_ci": [
+                  0.027930923585474332,
+                  0.2043503154726943
+                ]
+              }
+            }
+          },
+          "h+v+f+close": {
+            "site_species_cells": 21,
+            "sites": 13,
+            "apiaries": 9,
+            "species": 5,
+            "strata": 7,
+            "rank": 4,
+            "df": 10,
+            "status": "estimated",
+            "coefficients": {
+              "h": {
+                "beta": 1.8453753515284141,
+                "reference_ci": [
+                  0.406384114558636,
+                  3.2843665884981923
+                ]
+              },
+              "v": {
+                "beta": 0.010950012499885364,
+                "reference_ci": [
+                  -0.08363099848605891,
+                  0.10553102348582964
+                ]
+              },
+              "f": {
+                "beta": 0.053464692892581794,
+                "reference_ci": [
+                  -0.3682586283028322,
+                  0.4751880140879957
+                ]
+              },
+              "close": {
+                "beta": -0.50563539948581,
+                "reference_ci": [
+                  -1.5115537502709542,
+                  0.5002829512993341
+                ]
+              }
+            }
+          }
+        },
+        "fruit": {
+          "h": {
+            "site_species_cells": 21,
+            "sites": 13,
+            "apiaries": 9,
+            "species": 5,
+            "strata": 7,
+            "rank": 1,
+            "df": 13,
+            "status": "estimated",
+            "coefficients": {
+              "h": {
+                "beta": 0.11143394431656967,
+                "reference_ci": [
+                  -0.29650798455473626,
+                  0.5193758731878756
+                ]
+              }
+            }
+          },
+          "v": {
+            "site_species_cells": 21,
+            "sites": 13,
+            "apiaries": 9,
+            "species": 5,
+            "strata": 7,
+            "rank": 1,
+            "df": 13,
+            "status": "estimated",
+            "coefficients": {
+              "v": {
+                "beta": 0.031693611904742,
+                "reference_ci": [
+                  0.01245576058777684,
+                  0.05093146322170716
+                ]
+              }
+            }
+          },
+          "h+v+f+close": {
+            "site_species_cells": 21,
+            "sites": 13,
+            "apiaries": 9,
+            "species": 5,
+            "strata": 7,
+            "rank": 4,
+            "df": 10,
+            "status": "estimated",
+            "coefficients": {
+              "h": {
+                "beta": 0.45739789606058434,
+                "reference_ci": [
+                  -0.0563365575794339,
+                  0.9711323497006026
+                ]
+              },
+              "v": {
+                "beta": 0.0196459336120981,
+                "reference_ci": [
+                  -0.029128486246434063,
+                  0.06842035347063026
+                ]
+              },
+              "f": {
+                "beta": 0.036542522711855666,
+                "reference_ci": [
+                  -0.16726220370722267,
+                  0.24034724913093397
+                ]
+              },
+              "close": {
+                "beta": -0.23981041999640934,
+                "reference_ci": [
+                  -0.5028502712888226,
+                  0.023229431296003966
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "RECOVERY_STATUS": "verified_literal_site_subset_version_aligned"
+  }
+}
