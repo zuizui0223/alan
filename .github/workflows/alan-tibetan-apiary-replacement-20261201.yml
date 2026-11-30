@@ -1,0 +1,39 @@
+name: ALAN Tibetan archived code and apiary replacement
+on:
+  push:
+    branches: [analysis/alan-evidence-map-robustness-20261129]
+    paths:
+      - 'database/alan_experiments/interaction_balance_20261130/tibetan_apiary_replacement_replay.py'
+      - 'database/alan_experiments/interaction_balance_20261130/tibetan_old_version_and_oa_gate.py'
+      - '.github/workflows/alan-tibetan-apiary-replacement-20261201.yml'
+permissions:
+  contents: read
+jobs:
+  apiary:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Reconstruct matched apiary contrasts
+        run: pip install pandas numpy scipy requests && python database/alan_experiments/interaction_balance_20261130/tibetan_apiary_replacement_replay.py results/tibet_apiary
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: tibetan-apiary-contrasts
+          path: results/tibet_apiary
+  sources:
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Inspect author-linked older data and public OA archive
+        run: pip install pandas openpyxl requests && python database/alan_experiments/interaction_balance_20261130/tibetan_old_version_and_oa_gate.py results/tibet_old_sources
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: tibetan-old-source-audit
+          path: results/tibet_old_sources
