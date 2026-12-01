@@ -1,0 +1,113 @@
+# Plants declining in recording frequency at brightening sites have higher moisture affinities
+
+**Keywords** artificial light at night, Ellenberg indicator values, habitat affinity, long-term change, plant occurrence, vegetation resurvey
+
+## Abstract
+
+**Questions** Which habitat affinities distinguish plants whose recording frequencies declined at brightening sites? Does the difference persist when the comparison is restricted to other declining species, and is it detectable in cover changes on revisited wetland plots?
+
+**Location** A worldwide occurrence archive with long-term sampling concentrated in Europe, and an independent survey design in the United Kingdom.
+
+**Methods** We reconstructed annual recording frequencies from vascular-plant observations at 5,360 coordinates spanning at least 20 years during 1992–2024. We screened species using observed recording trends and spatially validated predictions. We compared moisture indicator values between candidates and matched reference species, then assessed relative changes in recorded cover using repeated inventories.
+
+**Results** Of 3,901 evaluable species, 283 met the decline-screen criteria. Among 158 candidates and 1,419 matched references, 35.4% and 22.3%, respectively, had moisture values above seven. The adjusted mean difference was +0.53 indicator units (approximate 95% interval +0.16 to +0.91). Against other declining species the matched difference was smaller (+0.35, permutation *p* = 0.083). Candidate cover change fell below reference cover change on five of six consistently brightening UK wetland plots. Across all 37 wetland plots the relative cover response had little association with the magnitude of brightening (−0.009 percentage points per satellite digital number, 95% interval −1.83 to +1.81).
+
+**Conclusions** An exploratory screen of long-term recording trends identified a moisture-affinity bias. Its magnitude depended on the reference flora. The resurvey provides limited support for extending the compositional finding to a within-wetland cover response.
+
+## Introduction
+
+Expansion of artificial night lighting changes the environment experienced by plant communities. In an experimental grassland, lighting altered species composition and phenology over several growing seasons (Bennie et al. 2018). A complementary question concerns which plants repeatedly lose representation in floristic records as landscapes brighten. The response may reflect changes in habitat, changes in recording, or biological responses to light. Discovering whether the species involved share an ecological affinity can narrow the range of explanations worth pursuing.
+
+Large vegetation databases can reveal changes in species recording frequencies and relate them to habitat requirements (Jandt, von Wehrden, and Bruelheide 2011). One difficulty is that botanists return to some places and species more often than others. A second is that drying, urban development and illumination can occur in the same landscapes. Wetland drainage has a long and geographically uneven history (Fluet-Chouinard et al. 2023). A moisture-affinity difference among species associated with brightening could therefore reflect a broader tendency for wet-habitat plants to decline. Comparing them with plants already declining in the same exposure context offers a more demanding test of specificity.
+
+We first screened vascular plants for a decline in recording frequency at brightening sites accompanied by a negative predictive response to increasing light. We then compared the habitat affinities of candidate and reference species with similar geographical and sampling support. Moisture affinity emerged in this exploratory comparison. We asked how much of the difference remained after accounting for environmental change and after restricting the reference flora to other declining plants. Finally, we tested a distinct prediction in UK inventories. Among wet-affinity species already present together, would candidates lose more recorded cover than reference species where night light increased more strongly?
+
+## Methods
+
+### Reconstructing recording histories
+
+We used a worldwide GBIF occurrence snapshot and restricted the analysis to 1992–2024. We retained present vascular-plant records with a species key, complete date and coordinates, reported positional uncertainty of at most 1 km, and eligible observation or preserved-specimen status. We excluded flagged coordinate errors and 1 January records, for which an assigned date can obscure the actual collection day. The resulting archive comprised 134,288,599 records and 148,786 species keys. A source station had constant dataset identity, basis of record and coordinates. A survey day required at least five distinct vascular-plant species at that station. We required surveys in at least five different years spanning at least 20 years and sampled the satellite series at the station coordinates. These criteria yielded 5,392 source stations at 5,360 distinct coordinates (Figure 1).
+
+For each species recorded at least once at a station, annual frequency was the percentage of qualifying survey days on which it was recorded. A surveyed year with no record of that species contributed zero, including years after its last detection. Years without a qualifying survey contributed no observation. We estimated the linear trend in frequency, expressed in percentage points per decade, and averaged source-specific slopes where multiple sources shared coordinates. This design keeps the opportunity to record the species in the denominator. A five-species day is an operational proxy for plant recording effort and does not guarantee a complete inventory.
+
+![Geographical distribution of long-term survey coordinates](fig1_sampling.png)
+
+**Figure 1.** Locations contributing long-term vascular-plant recording histories. Each point is one coordinate with qualifying surveys spanning at least 20 years. Points overlap in densely sampled areas. Of 5,360 coordinates, 4,825 were in Europe. Country boundaries are from Natural Earth.
+
+### Species screening and exposure
+
+We calculated decadal trends in harmonized DMSP–VIIRS night-light digital numbers (DN, range 0–63) for the years surveyed. We aligned annual mean air temperature and precipitation rate from NOAA/NCEP with the same years. Change in built surface came from the JRC Global Human Settlement Layer for 1990 and 2020. Satellite light measures landscape brightness at pixel scale. It provides no direct measurement of the light spectrum or illuminance at individual plants.
+
+We fitted a separate random-forest regression for each evaluable species to predict its recording-frequency trend across coordinates. The initial forests contained 24 trees. Predictors included changes in night light, climate and built surface, initial light and built surface, average climate, survey start year, span and number of years, island status, and changes in survey effort, richness and seasonal distribution. We held out complete 100-km spatial blocks in up to five folds and weighted blocks equally when scoring predictions. Our broad candidate screen required all four of the following: a negative mean observed frequency trend at brightening coordinates, a negative average local predictive response to light change, better held-out prediction than a training-mean baseline, and better held-out prediction when light change was included than when it was omitted. The local response compared predictions at adjacent training-data light quintiles while holding other predictors fixed. The four criteria pick out a descriptive group. They do not constitute species-level significance tests.
+
+### Comparing species and reference floras
+
+We harmonized names using the World Checklist of Vascular Plants, retaining unique accepted-name matches. We used the European Ellenberg-type moisture values of Tichý et al. (2023). Larger values denote affinity for wetter growing conditions. We treated unresolved or conflicting values as missing. We compared candidates against other evaluable species within strata defined by the most frequently sampled 5° cell for each species, its proportion of island coordinates (cut points 25% and 75%), and its number of sampled coordinates (cut points 10, 30, 100, 300 and 1,000). Within each stratum, reference weights summed to the number of candidates. We gave each supported candidate equal weight.
+
+The discovery analysis evaluated 17 estimable indicators using 3,999 within-stratum label permutations and Benjamini–Hochberg adjustment across indicators. For moisture, we estimated an environmentally adjusted difference using a weighted linear model with stratum fixed effects and species-level median changes in light, temperature, precipitation and built surface across sampled coordinates. We used a leave-one-primary-region-out jackknife and a *t* reference with 11 degrees of freedom. This interval conditions on the selected candidates and does not propagate uncertainty in their selection or all phylogenetic and spatial dependence. In the declining-only comparison we repeated the matched permutation analysis among species with a negative mean observed trend at brightening coordinates. Its estimand is a matched, environmentally unadjusted contrast in a narrower flora. We also inspected within-family comparisons and regional differences.
+
+### Recorded cover in UK wetland resurveys
+
+We used the National Plant Monitoring Scheme (NPMS) 2015–2025 release to test whether a species identified by the occurrence screen also lost cover relative to co-occurring wet-affinity plants. The starting roster comprised 58 wet-affinity candidates and 305 wet-affinity references (indicator >7). For eligible repeated plots we compared surveys at the same plot, grid reference, survey level and calendar month at least five years apart. We selected the longest interval per plot, resolving ties by the earliest baseline, before requiring both species groups at baseline. We retained Inventory surveys targeting all vascular plants at both visits and required plant records at revisit. For wetland inference we required the same broad habitat at both visits, in freshwater, marsh and fen, or bog and wet heath.
+
+We fixed the species cohort at baseline, linked records by taxon key, and converted DOMIN cover classes using the published NPMS midpoint table. A baseline taxon unrecorded on a complete-list revisit contributed zero *recorded* cover. A recorded taxon with a missing or conflicting score made the plot incomplete for the full-cohort comparison. New arrivals were outside this estimand. At each plot, we averaged cover change over baseline taxa separately within each group and subtracted reference change from candidate change. We related this difference to the change in centre-pixel light between the years preceding the two surveys. Each plot had equal weight. We used a linear regression with a satellite-pixel-clustered *t* interval. For a descriptive subset we required all pixels intersecting a window extending 500 m in each cardinal direction to brighten. This spatial check and the continuous centre-pixel analysis answer different questions.
+
+## Results
+
+### Moisture affinity distinguished the candidate flora
+
+Of 3,901 evaluable species, 283 met the broad decline criteria. Of these, 160 had moisture values and 158 had matched references. Across 49 strata, the candidate mean was 6.09 compared with a weighted reference mean of 5.50 (difference +0.592, permutation *p* = 0.00175, adjusted *q* = 0.030). The greatest separation occurred in the >7 to 9 class (22.8% of candidates and 12.8% of references). The corresponding percentages above 9 were 12.7% and 9.4%. Thus, much of the difference arose among plants of wet soils, before the wettest end of the indicator scale (Figure 2a).
+
+Adjustment for the four environmental changes gave a difference of +0.534 units (approximate 95% interval +0.158 to +0.910) across 158 candidates and 1,419 references. Restricting the comparison to other declining species reduced the matched difference to +0.355 (152 supported candidates, 43 strata, nominal *p* = 0.083, adjusted *q* = 0.881; Figure 2b). Restricting comparisons within families gave +0.563 (*n* = 85 candidates, nominal *p* = 0.031, adjusted *q* = 0.527). Regional differences were positive in seven primary regions and negative in five. Two regions contributed 94 of the 158 candidates. Omitting both left a weighted difference of +0.335 in the remaining 64 candidates.
+
+![Moisture class composition and reference-group contrasts](fig2_moisture.png)
+
+**Figure 2.** (a) Percentage distribution across moisture indicator classes in candidates and stratum-weighted references. (b) Candidate minus reference mean moisture indicator. The full matched and environmentally adjusted analyses use the same 158 candidates. The declining-only comparison uses 152 candidates with support in that reference flora. The horizontal interval is the approximate 95% regional jackknife interval for the adjusted model. The other points are matched permutation estimates, shown without intervals. Compare the two unadjusted points to assess how the choice of reference flora changes the contrast.
+
+### UK wetland cover did not track the magnitude of brightening consistently
+
+Both wet-affinity groups were present at baseline on 129 plots. Of these, 97 had inventory-level resurveys with species records and 39 had the same inland wetland habitat at both visits. Cover change was measurable for the full baseline cohort on 37 wetland plots in 31 centre pixels. The slope of relative recorded cover change against change in light was −0.009 percentage points per DN (95% interval −1.83 to +1.81; Figure 3a). Across all habitats, the analogous estimate was +0.014 (−0.76 to +0.78; 90 plots, 69 pixels).
+
+Seven wetland inventory plots brightened throughout their surrounding pixel window. Six had complete cover information. Candidate cover change fell below reference change on five and exceeded it on one (mean difference −10.14 percentage points; Figure 3b). At 20 wetland plots with no change across the window, the mean was −1.60 points. At the two consistently dimming plots it was −7.52 points. The six-plot result describes a subset of the continuous comparison and cannot establish a gradient across wetlands.
+
+![Relative cover change and satellite light change at UK wetland plots](fig3_uk.png)
+
+**Figure 3.** (a) Each point is one wetland plot. The vertical axis is the mean change in candidate recorded cover minus that in co-occurring reference species. Negative values include both lower gains and greater losses by candidates. The line uses all 37 plots. Highlighted plots had increases at every pixel in the surrounding window. (b) The six highlighted plots individually, on the same cover-difference scale. The cluster interval for the slope uses the 31 distinct centre pixels.
+
+## Discussion
+
+Moisture affinity distinguished species selected by a long-term screen for declining recording frequency at brightening sites. The size of the difference is ecologically more informative when expressed as a distribution. Roughly one in three candidates scored above seven, compared with just over one in five matched references. The largest separation occurred among species of moist to wet soils. A mechanism confined to open-water shorelines would have to explain why the pattern also includes plants away from standing water. Indicator values describe the habitats a species typically occupies across its range. They cannot establish the water regime at the place and time it was recorded.
+
+**How specific is the pattern to brightening?** Restricting the reference group to plants already declining at brightening sites substantially reduced the contrast. Part of the affinity difference is therefore shared with a broader declining flora. Drainage, changes in mowing or grazing, nutrient inputs and hydrological alteration can accompany settlement and road development. Adjusting for built surface and regional climate does not measure these local changes. Conversely, a smaller difference within the narrower flora is compatible with a further light-related component. The current observations cannot apportion those contributions. The mixed regional signs and concentration of sampling in Europe also limit geographic transfer. European indicator coverage may preferentially retain species from the best-recorded parts of the archive.
+
+**What did the resurvey test?** The GBIF result compares the habitat affinities of species selected across many sites. The UK result compares cover among co-occurring wet-affinity species already present on the same plot. A species can lose occurrences across landscapes while retaining cover at the subset of wet plots that still supports it. Conversely, a detectable species can lose cover well before it disappears from a list. Five of six consistently brightening plots had a negative relative change, yet there was little overall association with the magnitude of light change. Six plots are few, and the broad interval for the continuous slope allows changes of either sign. The design also omits recruitment into previously unoccupied plots and may miss surviving plants at revisit. These differences in scale and observation explain why the UK estimates qualify the scope of the main result.
+
+**Could food-web changes contribute?** At the aquatic–terrestrial boundary, illuminated mesocosms have supported more spiders and more prey retained in their webs (Parkinson, Lawson, and Tiegs 2020). Light could concentrate flying insects near a shoreline or alter where spiders build webs. A larger standing stock of prey could arise solely because more insects arrive. It does not measure the probability that an arriving flower visitor is consumed. Field studies of moths have documented changes in nocturnal activity and pollen transport around street lights (Macgregor et al. 2016), and lighting experiments have linked disrupted nocturnal visitation with lower reproductive output in a focal plant (Knop et al. 2017). These observations motivate two separable predictions: reduced pollen delivery to wet-habitat plants under illumination, and a further reduction where predators intercept their effective visitors. Neither the occurrence series nor the UK inventories measured visitor-specific attack probability, pollen receipt or seed production. Site-level hydrological change remains an equally relevant explanation for the plant pattern. A test of biological mediation would need measurements of water regime, light, visitor encounters and reproductive success at the same populations.
+
+**Limits of inference.** Reconstructing a survey day from five species affords a denominator but gives no guarantee that each focal plant was sought. Visit timing, observer interests and taxonomic expertise can change through time. Restricting the screen to previously recorded station–species combinations, controlling survey characteristics and testing predictions across spatial blocks reduce some biases. Shared recording histories, satellite saturation and the mismatch between pixel brightness and illumination at a plant remain. The trait comparison was exploratory, only 158 of the 283 candidates supported its primary contrast, and the same data informed candidate selection. An independent inventory approach with a stronger spread of light changes would provide a more discriminating test of transferability.
+
+## Conclusions
+
+Among plants with long recording histories, the group showing declining recording frequencies associated with brightening was enriched in wet-habitat species. The enrichment weakened when other declining species served as the reference, and cover changes in revisited UK wetlands did not scale consistently with brightening. These results identify moisture affinity as a useful axis for investigating floristic change in brightening landscapes while leaving the relative roles of lighting, hydrology and biotic interactions open.
+
+## Data and code availability
+
+Occurrence records were derived from the [GBIF snapshot](https://doi.org/10.15468/dl.jeesns). Environmental sources include the [harmonized annual night-light rasters, version 10](https://doi.org/10.6084/m9.figshare.9828827.v10), NOAA/NCEP reanalysis and JRC GHS-BUILT-S R2023A. Survey and species-screening code, source documentation and the GBIF contributing dataset citations are linked from the [annual panel](https://github.com/zuizui0223/alan/tree/b780370/results/global_gbif_annual) and [species screen](https://github.com/zuizui0223/alan/tree/b780370/results/all_species_forest). UK observations and the DOMIN lookup are from the [NPMS 2015–2025 release](https://doi.org/10.5285/64caeed0-160f-48f1-b182-cd24a1d7dca8). The manuscript figure script reads the source tables for the indicator distribution, trait contrasts, adjusted model and UK plot results.
+
+## References
+
+Bennie, J., T. W. Davies, D. Cruse, et al. 2018. Artificial light at night alters grassland vegetation species composition and phenology. *Journal of Applied Ecology*. [Article](https://doi.org/10.1111/1365-2664.12927).
+
+Fluet-Chouinard, E., B. D. Stocker, Z. Zhang, et al. 2023. Extensive global wetland loss over the past three centuries. *Nature*. [Article](https://doi.org/10.1038/s41586-022-05572-6).
+
+Jandt, U., H. von Wehrden, and H. Bruelheide. 2011. Exploring large vegetation databases to detect temporal trends in species occurrences. *Journal of Vegetation Science*. [Article](https://doi.org/10.1111/j.1654-1103.2011.01318.x).
+
+Knop, E., L. Zoller, R. Ryser, et al. 2017. Artificial light at night as a new threat to pollination. *Nature*. [Article](https://doi.org/10.1038/nature23288).
+
+Macgregor, C. J., D. M. Evans, R. Fox, and M. J. O. Pocock. 2016. The dark side of street lighting: impacts on moths and evidence for the disruption of nocturnal pollen transport. *Global Change Biology*. [Article](https://doi.org/10.1111/gcb.13371).
+
+National Plant Monitoring Scheme. 2026. National Plant Monitoring Scheme survey data (2015–2025). NERC Environmental Information Data Centre. [Dataset](https://doi.org/10.5285/64caeed0-160f-48f1-b182-cd24a1d7dca8).
+
+Parkinson, E., J. Lawson, and S. D. Tiegs. 2020. Artificial light at night at the terrestrial-aquatic interface: effects on predators and fluxes of insect prey. *PLOS ONE*. [Article](https://doi.org/10.1371/journal.pone.0240138).
+
+Tichý, L., I. Axmanová, J. Dengler, et al. 2023. Ellenberg-type indicator values for European vascular plant species. *Journal of Vegetation Science*. [Article](https://doi.org/10.1111/jvs.13168).
