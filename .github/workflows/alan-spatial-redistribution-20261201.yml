@@ -1,0 +1,28 @@
+name: ALAN spatial redistribution source audit
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'database/alan_experiments/spatial_redistribution_20261201/**'
+      - '.github/workflows/alan-spatial-redistribution-20261201.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify published model contrast replay
+        run: |
+          d=database/alan_experiments/spatial_redistribution_20261201
+          node "$d/replay.mjs" > /tmp/published_contrasts.json
+          python -c 'import json,sys; assert json.load(open(sys.argv[1])) == json.load(open(sys.argv[2]))' /tmp/published_contrasts.json "$d/published_contrasts.json"
+      - name: Retrieve and inspect official EIDC packages
+        run: python database/alan_experiments/spatial_redistribution_20261201/acquire_eidc.py --out /tmp/eidc
+      - uses: actions/upload-artifact@v4
+        with:
+          name: alan-eidc-spatial-source
+          path: /tmp/eidc/
+          if-no-files-found: error
