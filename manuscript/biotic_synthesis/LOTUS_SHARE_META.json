@@ -1,0 +1,70 @@
+{
+  "all_installed": {
+    "Penryn": [
+      -9.268758029937137,
+      27.8745910110964
+    ],
+    "Lizard": [
+      -0.6912173950931378,
+      0.6488032629295046
+    ],
+    "effect_variance_order": [
+      "percentage_point_difference",
+      "sampling_variance"
+    ],
+    "pooled": {
+      "difference_pp": -3.3929484370863907,
+      "interval": [
+        -54.018615909924,
+        47.232719035751224
+      ],
+      "tau2": 22.52540453418704,
+      "weights": [
+        0.3149773527178854,
+        0.6850226472821145
+      ],
+      "equal_programme_mean": -4.979987712515138
+    }
+  },
+  "amber_only": {
+    "Penryn": [
+      -6.255299786893863,
+      31.260576069653958
+    ],
+    "Lizard": [
+      -0.7983296487349545,
+      0.6373302280492757
+    ],
+    "effect_variance_order": [
+      "percentage_point_difference",
+      "sampling_variance"
+    ],
+    "pooled": {
+      "difference_pp": -0.907361633159002,
+      "interval": [
+        -10.949252725234919,
+        9.134529458916914
+      ],
+      "tau2": 0.0,
+      "weights": [
+        0.01998031538813461,
+        0.9800196846118654
+      ],
+      "equal_programme_mean": -3.5268147178144087
+    }
+  },
+  "positive_plots_by_arm": {
+    "Penryn": {
+      "L1": 18,
+      "L2": 18,
+      "L3": 18
+    },
+    "Lizard": {
+      "A": 0,
+      "CON": 1,
+      "HIW": 1,
+      "LIW": 0,
+      "LIWT": 0
+    }
+  }
+}
