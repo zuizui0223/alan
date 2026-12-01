@@ -1,0 +1,555 @@
+{
+  "source_run": 46577429428,
+  "source_job": 142403321414,
+  "large_run": 46577765040,
+  "large_job": 142404449481,
+  "candidates": {
+    "status": "ranked_not_adjudicated",
+    "union_reports": 553,
+    "records_with_title": 539,
+    "priority_reports": 59,
+    "pollination_priority": 6,
+    "pollination_titles": [
+      {
+        "report_key": "doi:10.1002/ece3.74368",
+        "titles": "Artificial Light at Night Alters Both of Nocturnal and Diurnal Pollination Networks in Alpine Meadows Artificial Light at Night Alters Both of Nocturnal and Diurnal Pollination Networks in Alpine Meadows.",
+        "coverage_status": "primary_read_not_final_eligibility"
+      },
+      {
+        "report_key": "doi:10.1038/nature23288",
+        "titles": "Artificial light at night as a new threat to pollination.",
+        "coverage_status": "primary_read_not_final_eligibility"
+      },
+      {
+        "report_key": "doi:10.1038/s41467-021-22011-8",
+        "titles": "Impact of artificial light at night on diurnal plant-pollinator interactions.",
+        "coverage_status": "primary_read_not_final_eligibility"
+      },
+      {
+        "report_key": "doi:10.1038/s41467-021-24394-0",
+        "titles": "Artificial nighttime lighting impacts visual ecology links between flowers, pollinators and predators.",
+        "coverage_status": "primary_read_not_final_eligibility"
+      },
+      {
+        "report_key": "doi:10.1111/gcb.13371",
+        "titles": "The dark side of street lighting: impacts on moths and evidence for the disruption of nocturnal pollen transport The dark side of street lighting: impacts on moths and evidence for the disruption of nocturnal pollen transport.",
+        "coverage_status": "no_fulltext_requirement_in_joined_records_not_final_exclusion"
+      },
+      {
+        "report_key": "doi:10.64898/2026.07.10.737511",
+        "titles": "Pollination responses to artificial light at night may vary with lighting arrangement",
+        "coverage_status": "primary_read_not_final_eligibility"
+      }
+    ]
+  },
+  "guenat": {
+    "doi": "10.1002/ece3.9990",
+    "pmcid": "PMC10111172",
+    "supplements": [],
+    "xml_sha256": "e437b308cfb30892404cd10bd2420a7eab0714a7b494309dec0ce4032644b375",
+    "availability": [
+      "DATA AVAILABILITY STATEMENTData sharing is not applicable to this article as no new data were created in this study.",
+      "Data Availability StatementData sharing is not applicable to this article as no new data were created in this study."
+    ],
+    "links": [
+      {
+        "href": "10.5281/zenodo.3831881",
+        "text": ""
+      },
+      {
+        "href": "10.5281/zenodo.3402856",
+        "text": ""
+      },
+      {
+        "href": "journal=Medicine (Baltimore)&title=The trim‐and‐fill method for publication bias: Practical guidelines and recommendations based on a large database of meta‐analyses&author=L. Shi&author=L. Lin&volume=98&publication_year=2019&pages=e15987&pmid=31169736&doi=10.1097/MD.0000000000015987&",
+        "text": ""
+      },
+      {
+        "href": "https://data.worldbank.org/indicator/SL.AGR.EMPL.ZS?view=chart",
+        "text": "https://data.worldbank.org/indicator/SL.AGR.EMPL.ZS?view=chart"
+      }
+    ],
+    "light_reference_candidates": [
+      {
+        "text": "Altermatt, F. , & Ebert, D. (2016). Reduced flight‐to‐light behaviour of moth populations exposed to long‐term urban light pollution. Biology Letters, 12, 20160111. 10.1098/rsbl.2016.0111",
+        "doi": []
+      },
+      {
+        "text": "Bennie, J. , Davies, T. W. , Cruse, D. , & Gaston, K. J. (2016). Ecological effects of artificial light at night on wild plants. Journal of Ecology, 104, 611–620. 10.1111/1365-2745.12551",
+        "doi": []
+      },
+      {
+        "text": "Boyes, D. H. , Evans, D. M. , Fox, R. , Parsons, M. S. , & Pocock, M. J. O. (2021). Is light pollution driving moth population declines? A review of causal mechanisms across the life cycle. Insect Conservation and Diversity, 14, 167–187. 10.1111/ICAD.12447",
+        "doi": []
+      },
+      {
+        "text": "Dzul‐Cauich, H. F. , & Munguía‐Rosas, M. A. (2022). Negative effects of light pollution on pollinator visits are outweighed by positive effects on the reproductive success of a bat‐pollinated tree. Sci Nat, 109, 12. 10.1007/s00114-021-01783-5",
+        "doi": []
+      },
+      {
+        "text": "Gaston, K. J. , Davies, T. W. , Nedelec, S. L. , & Holt, L. A. (2017). Impacts of artificial light at night on biological timings. Annual Review of Ecology, Evolution, and Systematics, 48, 49–68. 10.1146/annurev-ecolsys-110316-022745",
+        "doi": []
+      },
+      {
+        "text": "Giavi, S. , Fontaine, C. , & Knop, E. (2021). Impact of artificial light at night on diurnal plant‐pollinator interactions. Nature Communications, 12, 1690. 10.1038/s41467-021-22011-8",
+        "doi": []
+      },
+      {
+        "text": "Grubisic, M. , van Grunsven, R. H. A. , Kyba, C. C. M. , Manfrin, A. , & Hölker, F. (2018). Insect declines and agroecosystems: Does light pollution matter? Annals of Applied Biology, 173, 180–189. 10.1111/aab.12440",
+        "doi": []
+      },
+      {
+        "text": "Hölker, F. , Moss, T. , Griefahn, B. , Kloas, W. , Voigt, C. C. , Henckel, D. , Hänel, A. , Kappeler, P. M. , Völker, S. , Schwobe, A. , Franke, S. , Uhrlandt, D. , Fischer, J. , Klenke, R. , Wolter, C. , & Tockner, K. (2010). The dark side of light: A transdisciplinary research agenda for light pollution policy. Ecology and Society, 15, 13.",
+        "doi": []
+      },
+      {
+        "text": "Irwin, A. (2018). The dark side of light: How artificial lighting is harming the natural world. Nature, 553, 268–270. 10.1038/d41586-018-00665-7",
+        "doi": []
+      },
+      {
+        "text": "Knop, E. , Zoller, L. , Ryser, R. , Gerpe, C. , Hörler, M. , & Fontaine, C. (2017). Artificial light at night as a new threat to pollination. Nature, 548, 206–209. 10.1038/nature23288",
+        "doi": []
+      },
+      {
+        "text": "Kyba, C. C. M. (2018). Is light pollution getting better or worse? Nature Astronomy, 2, 267–269. 10.1038/s41550-018-0402-7",
+        "doi": []
+      },
+      {
+        "text": "Longcore, T. , & Rich, C. (2004). Ecological light pollution. Frontiers in Ecology and the Environment, 2, 191–198. 10.1890/1540-9295(2004)002[0191:ELP]2.0.CO;2",
+        "doi": []
+      },
+      {
+        "text": "Macgregor, C. J. , Pocock, M. J. O. O. , Fox, R. , & Evans, D. M. (2015). Pollination by nocturnal Lepidoptera, and the effects of light pollution: A review. Ecological Entomology, 40, 187–198. 10.1111/een.12174",
+        "doi": []
+      },
+      {
+        "text": "Owens, A. C. S. , Cochard, P. , Durrant, J. , Farnworth, B. , Perkin, E. K. , & Seymoure, B. (2020). Light pollution is a driver of insect declines. Biological Conservation, 241, 108259. 10.1016/j.biocon.2019.108259",
+        "doi": []
+      },
+      {
+        "text": "Sanders, D. , Frago, E. , Kehoe, R. , Patterson, C. , & Gaston, K. J. (2021). A meta‐analysis of biological impacts of artificial light at night. Nature Ecology and Evolution, 5, 74–81. 10.1038/s41559-020-01322-x",
+        "doi": []
+      },
+      {
+        "text": "Singhal, R. K. , Kumar, M. , & Bose, B. (2019). Eco‐physiological responses of artificial night light pollution in plants. Russian Journal of Plant Physiology, 66, 190–202. 10.1134/S1021443719020134",
+        "doi": []
+      }
+    ]
+  },
+  "guenat_supplement_error": "HTTPError('503 Server Error: Service Temporarily Unavailable for url: https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10111172/supplementaryFiles')",
+  "buddendorf_inventory": [
+    {
+      "id": 453962,
+      "name": "00_main.R",
+      "size": 2585,
+      "checksum": {
+        "type": "SHA-1",
+        "value": "08167007ebf53129d5dd1b15a5c76d1571e4ca80"
+      },
+      "restricted": true,
+      "error": "ValueError('restricted file; no access attempted')"
+    },
+    {
+      "id": 478265,
+      "name": "00_main.R",
+      "size": 3332,
+      "checksum": {
+        "type": "SHA-1",
+        "value": "c04f3aee157ec3c571cf56205e5ad9edc2c59010"
+      },
+      "restricted": false,
+      "sha256": "ac93f48e4373628dc1b45e0c3cf09117a64f9d0da05f546d1636b0a9cae98b1b"
+    },
+    {
+      "id": 453963,
+      "name": "01_prelims.R",
+      "size": 2238,
+      "checksum": {
+        "type": "SHA-1",
+        "value": "f9b68263fb593ccb857cee4b52d1f622081a03b6"
+      },
+      "restricted": true,
+      "error": "ValueError('restricted file; no access attempted')"
+    },
+    {
+      "id": 478274,
+      "name": "01_prelims.R",
+      "size": 2248,
+      "checksum": {
+        "type": "SHA-1",
+        "value": "d658d43ec5c741fe9f77c466c92c872f1d4be371"
+      },
+      "restricted": false,
+      "sha256": "63ad0b1aab128b41d02113a7569284c2e0c43245c2872e651316c0c78bbef2ef"
+    },
+    {
+      "id": 478263,
+      "name": "02_load_and_clean_raw_data.R",
+      "size": 34323,
+      "checksum": {
+        "type": "SHA-1",
+        "value": "65c8d821caf5cfe05d98f74dbdf1aee5e747338d"
+      },
+      "restricted": false,
+      "sha256": "c232d58b02b7e682d85d443782e0a75f5fe3bf54850addd5f6753b3811144caa"
+    },
+    {
+      "id": 453969,
+      "name": "02_load_raw_data.R",
+      "size": 24232,
+      "checksum": {
+        "type": "SHA-1",
+        "value": "ad9cdc3983f8e9d840e6cec7fc5f4a7311fc96bb"
+      },
+      "restricted": true,
+      "error": "ValueError('restricted file; no access attempted')"
+    },
+    {
+      "id": 453973,
+      "name": "03_RandomForest_analysis.R",
+      "size": 2445,
+      "checksum": {
+        "type": "SHA-1",
+        "value": "d261d7a926625e9f6276958262012c9f0d5648b4"
+      },
+      "restricted": true,
+      "error": "ValueError('restricted file; no access attempted')"
+    },
+    {
+      "id": 478266,
+      "name": "03_RandomForest_analysis.R",
+      "size": 2445,
+      "checksum": {
+        "type": "SHA-1",
+        "value": "d261d7a926625e9f6276958262012c9f0d5648b4"
+      },
+      "restricted": false,
+      "sha256": "ee91488692ac3b5e5584c5e46cb96eb97ab66d2a519cc789cf4de979ab74c0ec"
+    },
+    {
+      "id": 453971,
+      "name": "04_GLMM_total_activity.R",
+      "size": 3881,
+      "checksum": {
+        "type": "SHA-1",
+        "value": "722a30ef31ab8cbd77419957d219e2e755e491e7"
+      },
+      "restricted": true,
+      "error": "ValueError('restricted file; no access attempted')"
+    },
+    {
+      "id": 478275,
+      "name": "04_GLMM_total_activity.R",
+      "size": 4018,
+      "checksum": {
+        "type": "SHA-1",
+        "value": "9baca909fdd2d10c510f25bd680099d8e65ef431"
+      },
+      "restricted": false,
+      "sha256": "1c1161a5abeb8282568b181c9c4e35211ff1bbcdcfb4ae18dbe91fdfbe225ee9"
+    },
+    {
+      "id": 453967,
+      "name": "05_GLMM_centre_activity.R",
+      "size": 3461,
+      "checksum": {
+        "type": "SHA-1",
+        "value": "e1e667f053bf1e022774b3cd6a5ae8d925220943"
+      },
+      "restricted": true,
+      "error": "ValueError('restricted file; no access attempted')"
+    },
+    {
+      "id": 478269,
+      "name": "05_LMM_centre_activity.R",
+      "size": 3625,
+      "checksum": {
+        "type": "SHA-1",
+        "value": "da4a55dc6e8abb61993ddd7b6fcf31490059cc5e"
+      },
+      "restricted": false,
+      "sha256": "c4c7a0c1bb8b9bd1291b41d64e164b69683ed6f4ab4891d7fe7f52fb342371b2"
+    },
+    {
+      "id": 478270,
+      "name": "06_GLMM_total_feeding_buzz_activity.R",
+      "size": 3856,
+      "checksum": {
+        "type": "SHA-1",
+        "value": "2042ebc933d53ee829ac31aa915feea5a51b9b22"
+      },
+      "restricted": false,
+      "sha256": "1865e4faefa43c6e7a80556f0b728bc38339437f7354a6329ca89b6893d4c9a4"
+    },
+    {
+      "id": 453966,
+      "name": "06_plot_activity_patterns.R",
+      "size": 6767,
+      "checksum": {
+        "type": "SHA-1",
+        "value": "6cf7ec2af5f891ad4b8d8bbbaf5bd7372662870f"
+      },
+      "restricted": true,
+      "error": "ValueError('restricted file; no access attempted')"
+    },
+    {
+      "id": 478268,
+      "name": "07_LMM_centre_feeding_buzz_activity.R",
+      "size": 3439,
+      "checksum": {
+        "type": "SHA-1",
+        "value": "c19b4d70e30e16722f92d8f5b1a517ce2bac5c7e"
+      },
+      "restricted": false,
+      "sha256": "36f246eae65c69e7e4d117f0899b41809fda67ce8d7bd0e3611232ec3f944f35"
+    },
+    {
+      "id": 453964,
+      "name": "07_plot_weather_batactivity.R",
+      "size": 8433,
+      "checksum": {
+        "type": "SHA-1",
+        "value": "9017bcb3a7b7a57b3b6defdf2716b386547fd05d"
+      },
+      "restricted": true,
+      "error": "ValueError('restricted file; no access attempted')"
+    },
+    {
+      "id": 478277,
+      "name": "08_plot_activity_patterns.R",
+      "size": 12973,
+      "checksum": {
+        "type": "SHA-1",
+        "value": "9c875ba98bdc5cdc49d94dd3e9c919c946081001"
+      },
+      "restricted": false,
+      "sha256": "5d4c3f1df1258620adba1ff918569b2462a098b6779dba24d22c55c8dd11bccc"
+    },
+    {
+      "id": 478271,
+      "name": "09_plot_weather_batactivity.R",
+      "size": 8433,
+      "checksum": {
+        "type": "SHA-1",
+        "value": "9017bcb3a7b7a57b3b6defdf2716b386547fd05d"
+      },
+      "restricted": false,
+      "sha256": "2af29b5bdcd9aae5c77347c633186b3f8eb8bca803ef3c90c067da504f01c9e9"
+    },
+    {
+      "id": 478273,
+      "name": "df_bat_buzzes_raw.csv",
+      "size": 137683673,
+      "checksum": {
+        "type": "SHA-1",
+        "value": "9c8209749febf14494021a79d9e91dd557d939ac"
+      },
+      "restricted": false,
+      "error": "ValueError('size gate')"
+    },
+    {
+      "id": 453975,
+      "name": "KNMI_stations.csv",
+      "size": 136,
+      "checksum": {
+        "type": "SHA-1",
+        "value": "cf1a608932be45d4dea6871721b0d2d7ad89fedd"
+      },
+      "restricted": true,
+      "error": "ValueError('restricted file; no access attempted')"
+    },
+    {
+      "id": 478262,
+      "name": "KNMI_stations.csv",
+      "size": 136,
+      "checksum": {
+        "type": "SHA-1",
+        "value": "cf1a608932be45d4dea6871721b0d2d7ad89fedd"
+      },
+      "restricted": false,
+      "sha256": "2ca9ddd15b9e944a0f73896b1976a9a5670d19bb1a0d919cfd1b8545122234ab"
+    },
+    {
+      "id": 453965,
+      "name": "loglightsoff.xlsx",
+      "size": 31459,
+      "checksum": {
+        "type": "SHA-1",
+        "value": "9f0672d3fcf929a4ea125f1b87ed05b7ac430319"
+      },
+      "restricted": true,
+      "error": "ValueError('restricted file; no access attempted')"
+    },
+    {
+      "id": 478264,
+      "name": "loglightsoff.xlsx",
+      "size": 31459,
+      "checksum": {
+        "type": "SHA-1",
+        "value": "9f0672d3fcf929a4ea125f1b87ed05b7ac430319"
+      },
+      "restricted": false,
+      "sha256": "08d17a1549198dcb080f2622fea32f79b5c08ca24bca2444b3b5f32115d90511"
+    },
+    {
+      "id": 453972,
+      "name": "LoN_species.csv",
+      "size": 304388360,
+      "checksum": {
+        "type": "SHA-1",
+        "value": "1004a6bc6e7bd86294f07c3dbcf10cc75daf0a74"
+      },
+      "restricted": true,
+      "error": "ValueError('restricted file; no access attempted')"
+    },
+    {
+      "id": 478278,
+      "name": "LoN_species.csv",
+      "size": 304388360,
+      "checksum": {
+        "type": "SHA-1",
+        "value": "1004a6bc6e7bd86294f07c3dbcf10cc75daf0a74"
+      },
+      "restricted": false,
+      "error": "ValueError('size gate')"
+    },
+    {
+      "id": 453968,
+      "name": "project.Rproj",
+      "size": 218,
+      "checksum": {
+        "type": "SHA-1",
+        "value": "83dd3e0843418ceb5a1797c21fe41129935ffe68"
+      },
+      "restricted": true,
+      "error": "ValueError('restricted file; no access attempted')"
+    },
+    {
+      "id": 478272,
+      "name": "project.Rproj",
+      "size": 218,
+      "checksum": {
+        "type": "SHA-1",
+        "value": "83dd3e0843418ceb5a1797c21fe41129935ffe68"
+      },
+      "restricted": false,
+      "sha256": "aa1bb6b4e0ed0325d1e781f5b6eacf7549b809566866accf8ca605331d136816"
+    },
+    {
+      "id": 478276,
+      "name": "Site_col.xlsx",
+      "size": 9603,
+      "checksum": {
+        "type": "SHA-1",
+        "value": "9ce8a70e794bc5f56b8a4c88cc5734a44bc80987"
+      },
+      "restricted": false,
+      "sha256": "53e494e30a2eabbfe5d9df964054ea8d6a6a13219de8206a81ea7a06c62c819d"
+    },
+    {
+      "id": 453970,
+      "name": "Site_col.xlsx",
+      "size": 9603,
+      "checksum": {
+        "type": "SHA-1",
+        "value": "9ce8a70e794bc5f56b8a4c88cc5734a44bc80987"
+      },
+      "restricted": true,
+      "error": "ValueError('restricted file; no access attempted')"
+    },
+    {
+      "id": 453974,
+      "name": "weatherdata_2012_2017.csv",
+      "size": 10461304,
+      "checksum": {
+        "type": "SHA-1",
+        "value": "6704b09625acb315025dd49d11d0b161be72b352"
+      },
+      "restricted": true,
+      "error": "ValueError('restricted file; no access attempted')"
+    },
+    {
+      "id": 478267,
+      "name": "weatherdata_2012_2017.csv",
+      "size": 10461304,
+      "checksum": {
+        "type": "SHA-1",
+        "value": "6704b09625acb315025dd49d11d0b161be72b352"
+      },
+      "restricted": false,
+      "sha256": "434ca799c86472ef6af1af5c3d9356c042daa988a051576193afe4cf03cef3bd"
+    }
+  ],
+  "large_files": [
+    {
+      "name": "02_load_and_clean_raw_data.R",
+      "id": 478263,
+      "bytes": 34323,
+      "sha1": "65c8d821caf5cfe05d98f74dbdf1aee5e747338d",
+      "sha256": "c232d58b02b7e682d85d443782e0a75f5fe3bf54850addd5f6753b3811144caa"
+    },
+    {
+      "name": "06_GLMM_total_feeding_buzz_activity.R",
+      "id": 478270,
+      "bytes": 3856,
+      "sha1": "2042ebc933d53ee829ac31aa915feea5a51b9b22",
+      "sha256": "1865e4faefa43c6e7a80556f0b728bc38339437f7354a6329ca89b6893d4c9a4"
+    },
+    {
+      "name": "df_bat_buzzes_raw.csv",
+      "id": 478273,
+      "bytes": 137683673,
+      "sha1": "9c8209749febf14494021a79d9e91dd557d939ac",
+      "sha256": "1012bf39567b5a7f387c15d229c557aaab328512b727f720bd2b82b1f830a7e6",
+      "rows": 541319,
+      "columns": [
+        "filename",
+        "filepath",
+        "category",
+        "confidence",
+        "start_time_ms",
+        "end_time_ms",
+        "freq_min",
+        "freq_max"
+      ],
+      "category_levels": {
+        "category": 1,
+        "confidence": 499625
+      }
+    },
+    {
+      "name": "LoN_species.csv",
+      "id": 478278,
+      "bytes": 304388360,
+      "sha1": "1004a6bc6e7bd86294f07c3dbcf10cc75daf0a74",
+      "sha256": "fe4c85e4dd56fa0517e3fb06164c1be062456a7a9c9fbc7352af718d91324181",
+      "rows": 2551843,
+      "columns": [
+        "Group.1",
+        "Tstart",
+        "Tend",
+        "NbCris",
+        "DurMed",
+        "Dur90",
+        "Ampm50",
+        "Ampm90",
+        "AmpSMd",
+        "DiffME",
+        "SR",
+        "Order",
+        "Ind",
+        "SpMaxF2",
+        "Version",
+        "OrderNum",
+        "Duree",
+        "VersionD",
+        "VersionC",
+        "SuccessProb"
+      ],
+      "category_levels": {
+        "Order": 5,
+        "OrderNum": 5
+      }
+    }
+  ]
+}

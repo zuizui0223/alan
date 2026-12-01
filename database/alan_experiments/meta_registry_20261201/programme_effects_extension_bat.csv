@@ -1,0 +1,3 @@
+lane,programme,lineage,doi,y,v,ratio,physical_units,status,source,note
+"buzz_containing_pass_probability","Rowse","Rowse","10.1098/rsos.180205","0.1827314768652815","0.17608149503648415","1.2004920049200487","21","working_exploratory","bat_conditional_meta_results_20261201.json","site-equal conditional buzz-positive pass proportions; no final adjudication"
+"buzz_containing_pass_probability","Robert","Robert","10.1002/ecs2.70291","0.058154453321843956","0.059294673159690274","1.0598786848524233","4","working_exploratory","bat_conditional_meta_results_20261201.json","site-equal conditional buzz-positive pass proportions; no final adjudication"
