@@ -1,0 +1,54 @@
+name: ALAN functional compensation source replay
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'database/alan_experiments/functional_compensation_20261201/**'
+      - '.github/workflows/alan-functional-compensation-20261201.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Replay committed source-table diagnostics
+        shell: bash
+        run: |
+          set -euo pipefail
+          d=database/alan_experiments/functional_compensation_20261201
+          node "$d/replay.mjs" > /tmp/alan_day.json
+          node "$d/diel_sensitivity.mjs" > /tmp/alan_diel.json
+          node "$d/moth_only_sensitivity.mjs" > /tmp/alan_moth.json
+          python - <<'PY'
+          import json, math
+          from pathlib import Path
+          d=Path("database/alan_experiments/functional_compensation_20261201")
+          def same(a,b,path=""):
+              if isinstance(a,dict) and isinstance(b,dict):
+                  assert a.keys()==b.keys(), path
+                  for k in a: same(a[k],b[k],path+"/"+k)
+              elif isinstance(a,list) and isinstance(b,list):
+                  assert len(a)==len(b),path
+                  for i,(x,y) in enumerate(zip(a,b)): same(x,y,path+"/"+str(i))
+              elif isinstance(a,(float,int)) and isinstance(b,(float,int)) and not isinstance(a,bool) and not isinstance(b,bool):
+                  assert math.isclose(a,b,rel_tol=1e-10,abs_tol=1e-11),(path,a,b)
+              else:
+                  assert a==b,(path,a,b)
+          for stem,expected in [("day","results.json"),("diel","diel_sensitivity.json"),("moth","moth_only_sensitivity.json")]:
+              same(json.loads(Path("/tmp/alan_"+stem+".json").read_text()),json.loads((d/expected).read_text()))
+          print("ALAN three committed diagnostic replays match.")
+          PY
+      - name: Download checksum-locked Page CSV and compare within-plant efficacy
+        run: |
+          python database/alan_experiments/functional_compensation_20261201/page_guild_plausibility.py --out /tmp/page_guild_plausibility.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: alan-functional-compensation-source-replay
+          path: |
+            /tmp/alan_day.json
+            /tmp/alan_diel.json
+            /tmp/alan_moth.json
+            /tmp/page_guild_plausibility.json
