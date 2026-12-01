@@ -16,7 +16,10 @@ HASHES={
 def read(z,name):
     b=z.read("data/"+name)
     assert hashlib.sha256(b).hexdigest()==HASHES[name], name
-    return list(csv.DictReader(io.StringIO(b.decode("utf-8-sig",errors="strict"))))
+    rows=list(csv.DictReader(io.StringIO(b.decode("utf-8-sig",errors="strict"))))
+    records=[r for r in rows if any(str(x or "").strip() for x in r.values())]
+    print("EIDC_CSV_ROW_AUDIT",name,"parsed",len(rows),"nonblank",len(records),flush=True)
+    return records
 def txt(v): return str(v).strip()
 def treatment(x):
     s=txt(x).casefold()
@@ -51,7 +54,7 @@ def main():
     p=argparse.ArgumentParser();p.add_argument("--zip",required=True);p.add_argument("--out",required=True);a=p.parse_args()
     with zipfile.ZipFile(a.zip) as z:
         site,moth,over,pollen=[read(z,n) for n in HASHES]
-    assert [len(site),len(moth),len(over),len(pollen)]==[20,1599,90,361]
+    assert [len(site),len(moth),len(over),len(pollen)]==[20,1599,90,361], [len(site),len(moth),len(over),len(pollen)]
     # Log observed coding before normalization.
     audit={"moth_treatments":dict(C.Counter(txt(r["Treatment"]) for r in moth)),"overhead_treatments":dict(C.Counter(txt(r["Treatment"]) for r in over)),"moth_methods":dict(C.Counter(txt(r["Method"]) for r in moth)),"moth_reference_unique":len({txt(r["Reference"]) for r in moth}),"pollen_reference_unique":len({txt(r["MothReference"]) for r in pollen}),"moth_site_labels":sorted({txt(r["Site"]) for r in moth}),"overhead_site_labels":sorted({txt(r["Site"]) for r in over}),"overhead_raw_first_rows":over[:2]}
     print("EIDC_RAW_CODE_AUDIT",json.dumps(audit,ensure_ascii=False),flush=True)
