@@ -1,0 +1,3639 @@
+{
+  "inputs": {
+    "matched": [
+      "database/alan_experiments/stage_discordance_20261125/diel_matched_fruit_seed_stage_20261126.json",
+      "94e0feb60ded07ae7b673e790be7de69fbad9028"
+    ],
+    "four": [
+      "database/alan_experiments/stage_discordance_20261125/global_diel_fourarm_20261129.json",
+      "cf25f471469e17c2af9ec8ac1216b579af15c0a7"
+    ]
+  },
+  "source": "Kendall & Nicholson 2025 DOI 10.1111/ele.70036, archived source-derived summaries. Reuses prior matched count-label panel; not primary individual flower data.",
+  "definition": "O, D, N ordered open/day-only/night-only. G=(O-max(D,N))/max(O,D,N), bounded signed gap. For matched fruit proportion F and conditional seeds/fruit C, Y=F*C proxy if the two means refer to same target flower population and representative fruit; not direct total yield or independent endpoint. Compare G_Y-G_F and ranking. Equal weight study after plant within study then cell means; publication-label bootstrap descriptive, does not propagate arm uncertainty, clustering, product covariance, primary study overlap. Four-arm additive diagnostic on normalized outputs only, not probability union on seed counts. If F=0 and conditional n=0, Y=0 structural, not imputed conditional seed number; F>0 and missing C stop. No ALAN or actual recruitment effect.",
+  "rows": [
+    {
+      "study": "Borbon-Palomares_2018",
+      "plant": "Agave colorata",
+      "source_key": "[\"Borbon-Palomares_2018\",\"Mexico\",\"Sonora\",\"NA\",\"28.29722222\",\"-111.43333333\",\"2015\",\"NA\",\"May\",\"May\",\"Agave colorata\",\"NA\",\"NA\"]",
+      "source_ids": {
+        "fruit": [
+          "101",
+          "103",
+          "102"
+        ],
+        "seed": [
+          "105",
+          "107",
+          "106"
+        ]
+      },
+      "source_comments": [
+        "CCN calc'd SS N as prop FS * N"
+      ],
+      "noncrop": true,
+      "fruit": {
+        "values": [
+          0.324590163934426,
+          0.0950819672131147,
+          0.498360655737704
+        ],
+        "day_only_over_open": 0.29292929292929293,
+        "night_only_over_open": 1.5353535353535335,
+        "dominant_diel": -1,
+        "gap": -0.348684210526315,
+        "open_superior": false,
+        "night_removal_loss": 0.7070707070707071,
+        "day_removal_loss": -0.348684210526315
+      },
+      "conditional": {
+        "values": [
+          339.869281045751,
+          375.816993464052,
+          388.888888888888
+        ],
+        "day_only_over_open": 1.105769230769232,
+        "night_only_over_open": 1.1442307692307687,
+        "dominant_diel": -1,
+        "gap": -0.1260504201680669,
+        "open_superior": false,
+        "night_removal_loss": -0.09565217391304454,
+        "day_removal_loss": -0.1260504201680669
+      },
+      "product": {
+        "values": [
+          110.31822565091582,
+          35.73341905068033,
+          193.80692167577334
+        ],
+        "day_only_over_open": 0.3239121989121993,
+        "night_only_over_open": 1.7567987567987542,
+        "dominant_diel": -1,
+        "gap": -0.4307828394515692,
+        "open_superior": false,
+        "night_removal_loss": 0.6760878010878006,
+        "day_removal_loss": -0.4307828394515692
+      },
+      "gap_product_minus_fruit": -0.08209862892525421,
+      "rank_reversal_fruit_conditional": false,
+      "rank_reversal_fruit_product": false,
+      "open_superior_product_only": false,
+      "open_superior_fruit_only": false,
+      "night_loss_product_minus_fruit": -0.030982905982906428,
+      "day_loss_product_minus_fruit": -0.08209862892525421
+    },
+    {
+      "study": "Aguilar-Rodriguez_2016",
+      "plant": "Tillandsia heterophylla",
+      "source_key": "[\"Aguilar-Rodriguez_2016\",\"Mexico\",\"Veracruz\",\"NA\",\"19.53147222\",\"-96.97780556\",\"2011\",\"NA\",\"March\",\"April\",\"Tillandsia heterophylla\",\"NA\",\"NA\"]",
+      "source_ids": {
+        "fruit": [
+          "136",
+          "134",
+          "135"
+        ],
+        "seed": [
+          "140",
+          "138",
+          "139"
+        ]
+      },
+      "source_comments": [
+        "seed set N is reported as number of fruits from table 2"
+      ],
+      "noncrop": true,
+      "fruit": {
+        "values": [
+          0.8181,
+          0.9487,
+          0.9062
+        ],
+        "day_only_over_open": 1.1596381860408262,
+        "night_only_over_open": 1.1076885466324409,
+        "dominant_diel": 1,
+        "gap": -0.1376620638768841,
+        "open_superior": false,
+        "night_removal_loss": -0.1376620638768841,
+        "day_removal_loss": -0.09721915691900238
+      },
+      "conditional": {
+        "values": [
+          485.39,
+          552.17,
+          526.28
+        ],
+        "day_only_over_open": 1.1375800902367168,
+        "night_only_over_open": 1.084241537732545,
+        "dominant_diel": 1,
+        "gap": -0.1209410145426227,
+        "open_superior": false,
+        "night_removal_loss": -0.1209410145426227,
+        "day_removal_loss": -0.0776962833472676
+      },
+      "product": {
+        "values": [
+          397.097559,
+          523.843679,
+          476.91493599999995
+        ],
+        "day_only_over_open": 1.3191813123182659,
+        "night_only_over_open": 1.2010019331294857,
+        "dominant_diel": 1,
+        "gap": -0.24195408875020513,
+        "open_superior": false,
+        "night_removal_loss": -0.24195408875020513,
+        "day_removal_loss": -0.1673618731035087
+      },
+      "gap_product_minus_fruit": -0.10429202487332104,
+      "rank_reversal_fruit_conditional": false,
+      "rank_reversal_fruit_product": false,
+      "open_superior_product_only": false,
+      "open_superior_fruit_only": false,
+      "night_loss_product_minus_fruit": -0.10429202487332104,
+      "day_loss_product_minus_fruit": -0.07014271618450632
+    },
+    {
+      "study": "Hove_2007",
+      "plant": "Silene lemmonii",
+      "source_key": "[\"Hove_2007\",\"United States\",\"California\",\"NA\",\"40.383886\",\"-123.146353\",\"2000\",\"NA\",\"June\",\"July\",\"Silene lemmonii\",\"NA\",\"NA\"]",
+      "source_ids": {
+        "fruit": [
+          "414",
+          "412",
+          "413"
+        ],
+        "seed": [
+          "421",
+          "419",
+          "420"
+        ]
+      },
+      "source_comments": [
+        "NA"
+      ],
+      "noncrop": true,
+      "fruit": {
+        "values": [
+          0.61,
+          0.23,
+          0.34
+        ],
+        "day_only_over_open": 0.3770491803278689,
+        "night_only_over_open": 0.5573770491803279,
+        "dominant_diel": -1,
+        "gap": 0.44262295081967207,
+        "open_superior": true,
+        "night_removal_loss": 0.6229508196721312,
+        "day_removal_loss": 0.44262295081967207
+      },
+      "conditional": {
+        "values": [
+          12.71,
+          6.89,
+          9.22
+        ],
+        "day_only_over_open": 0.5420928402832415,
+        "night_only_over_open": 0.7254130605822188,
+        "dominant_diel": -1,
+        "gap": 0.2745869394177813,
+        "open_superior": true,
+        "night_removal_loss": 0.4579071597167585,
+        "day_removal_loss": 0.2745869394177813
+      },
+      "product": {
+        "values": [
+          7.753100000000001,
+          1.5847,
+          3.1348000000000003
+        ],
+        "day_only_over_open": 0.20439566109040253,
+        "night_only_over_open": 0.40432859114418745,
+        "dominant_diel": -1,
+        "gap": 0.5956714088558125,
+        "open_superior": true,
+        "night_removal_loss": 0.7956043389095975,
+        "day_removal_loss": 0.5956714088558125
+      },
+      "gap_product_minus_fruit": 0.15304845803614042,
+      "rank_reversal_fruit_conditional": false,
+      "rank_reversal_fruit_product": false,
+      "open_superior_product_only": false,
+      "open_superior_fruit_only": false,
+      "night_loss_product_minus_fruit": 0.1726535192374663,
+      "day_loss_product_minus_fruit": 0.15304845803614042
+    },
+    {
+      "study": "Larrea-Alcázar_2011",
+      "plant": "Oreocereus celsianus",
+      "source_key": "[\"Larrea-Alcázar_2011\",\"Bolivia\",\"Prepuna\",\"NA\",\"-20.75027778\",\"-65.62527778\",\"2009\",\"NA\",\"December\",\"February\",\"Oreocereus celsianus\",\"NA\",\"NA\"]",
+      "source_ids": {
+        "fruit": [
+          "472",
+          "470",
+          "471"
+        ],
+        "seed": [
+          "477",
+          "475",
+          "476"
+        ]
+      },
+      "source_comments": [
+        "CCN calc'd SS N as FS prop * N"
+      ],
+      "noncrop": true,
+      "fruit": {
+        "values": [
+          0.73,
+          0.71,
+          0.21
+        ],
+        "day_only_over_open": 0.9726027397260274,
+        "night_only_over_open": 0.2876712328767123,
+        "dominant_diel": 1,
+        "gap": 0.02739726027397263,
+        "open_superior": true,
+        "night_removal_loss": 0.02739726027397263,
+        "day_removal_loss": 0.7123287671232877
+      },
+      "conditional": {
+        "values": [
+          970,
+          976,
+          255
+        ],
+        "day_only_over_open": 1.0061855670103093,
+        "night_only_over_open": 0.26288659793814434,
+        "dominant_diel": 1,
+        "gap": -0.006147540983606557,
+        "open_superior": false,
+        "night_removal_loss": -0.006147540983606557,
+        "day_removal_loss": 0.7371134020618557
+      },
+      "product": {
+        "values": [
+          708.1,
+          692.9599999999999,
+          53.55
+        ],
+        "day_only_over_open": 0.978618839147013,
+        "night_only_over_open": 0.07562491173563056,
+        "dominant_diel": 1,
+        "gap": 0.021381160852987007,
+        "open_superior": true,
+        "night_removal_loss": 0.021381160852987007,
+        "day_removal_loss": 0.9243750882643695
+      },
+      "gap_product_minus_fruit": -0.006016099420985622,
+      "rank_reversal_fruit_conditional": false,
+      "rank_reversal_fruit_product": false,
+      "open_superior_product_only": false,
+      "open_superior_fruit_only": false,
+      "night_loss_product_minus_fruit": -0.006016099420985622,
+      "day_loss_product_minus_fruit": 0.2120463211410818
+    },
+    {
+      "study": "Luo_2011",
+      "plant": "Jatropha curcas",
+      "source_key": "[\"Luo_2011\",\"China\",\"Yunnan\",\"NA\",\"24.36694444\",\"101.65027778\",\"2009\",\"NA\",\"May\",\"May\",\"Jatropha curcas\",\"NA\",\"NA\"]",
+      "source_ids": {
+        "fruit": [
+          "523",
+          "522",
+          "521"
+        ],
+        "seed": [
+          "527",
+          "526",
+          "525"
+        ]
+      },
+      "source_comments": [
+        "NA"
+      ],
+      "noncrop": false,
+      "fruit": {
+        "values": [
+          0.626200873362445,
+          0.601746724890829,
+          0.479475982532751
+        ],
+        "day_only_over_open": 0.9609483960948392,
+        "night_only_over_open": 0.7656903765690379,
+        "dominant_diel": 1,
+        "gap": 0.039051603905160825,
+        "open_superior": true,
+        "night_removal_loss": 0.039051603905160825,
+        "day_removal_loss": 0.23430962343096204
+      },
+      "conditional": {
+        "values": [
+          2.71428571428571,
+          2.67281105990783,
+          2.31336405529953
+        ],
+        "day_only_over_open": 0.9847198641765705,
+        "night_only_over_open": 0.8522920203735124,
+        "dominant_diel": 1,
+        "gap": 0.015280135823429459,
+        "open_superior": true,
+        "night_removal_loss": 0.015280135823429459,
+        "day_removal_loss": 0.14770797962648766
+      },
+      "product": {
+        "values": [
+          1.6996880848409195,
+          1.6083553015515222,
+          1.1092025033706914
+        ],
+        "day_only_over_open": 0.9462649740832033,
+        "night_only_over_open": 0.6525917980265808,
+        "dominant_diel": 1,
+        "gap": 0.05373502591679667,
+        "open_superior": true,
+        "night_removal_loss": 0.05373502591679667,
+        "day_removal_loss": 0.34740820197341915
+      },
+      "gap_product_minus_fruit": 0.014683422011635847,
+      "rank_reversal_fruit_conditional": false,
+      "rank_reversal_fruit_product": false,
+      "open_superior_product_only": false,
+      "open_superior_fruit_only": false,
+      "night_loss_product_minus_fruit": 0.014683422011635847,
+      "day_loss_product_minus_fruit": 0.11309857854245711
+    },
+    {
+      "study": "McMullen_2009",
+      "plant": "Ipomoea habeliana",
+      "source_key": "[\"McMullen_2009\",\"Ecuador\",\"Galapagos\",\"NA\",\"0.554473\",\"-90.73136\",\"1993\",\"NA\",\"June\",\"July\",\"Ipomoea habeliana\",\"NA\",\"NA\"]",
+      "source_ids": {
+        "fruit": [
+          "528",
+          "531",
+          "532"
+        ],
+        "seed": [
+          "533",
+          "536",
+          "537"
+        ]
+      },
+      "source_comments": [
+        "sampel size is number of plants"
+      ],
+      "noncrop": true,
+      "fruit": {
+        "values": [
+          0.557225433526011,
+          0.603468208092485,
+          0.598843930635838
+        ],
+        "day_only_over_open": 1.08298755186722,
+        "night_only_over_open": 1.0746887966804988,
+        "dominant_diel": 1,
+        "gap": -0.07662835249042167,
+        "open_superior": false,
+        "night_removal_loss": -0.07662835249042167,
+        "day_removal_loss": -0.06949806949807023
+      },
+      "conditional": {
+        "values": [
+          2.4438877755511,
+          2.24549098196392,
+          2.1192384769539
+        ],
+        "day_only_over_open": 0.9188191881918796,
+        "night_only_over_open": 0.8671586715867136,
+        "dominant_diel": 1,
+        "gap": 0.08118081180812037,
+        "open_superior": true,
+        "night_removal_loss": 0.08118081180812037,
+        "day_removal_loss": 0.13284132841328647
+      },
+      "product": {
+        "values": [
+          1.3617964252203802,
+          1.3550824191736015,
+          1.2690930994937804
+        ],
+        "day_only_over_open": 0.9950697432285504,
+        "night_only_over_open": 0.931925709298585,
+        "dominant_diel": 1,
+        "gap": 0.004930256771449676,
+        "open_superior": true,
+        "night_removal_loss": 0.004930256771449676,
+        "day_removal_loss": 0.06807429070141498
+      },
+      "gap_product_minus_fruit": 0.08155860926187135,
+      "rank_reversal_fruit_conditional": false,
+      "rank_reversal_fruit_product": false,
+      "open_superior_product_only": true,
+      "open_superior_fruit_only": false,
+      "night_loss_product_minus_fruit": 0.08155860926187135,
+      "day_loss_product_minus_fruit": 0.1375723601994852
+    },
+    {
+      "study": "Cruz-Neto_2015",
+      "plant": "Inga vera",
+      "source_key": "[\"Cruz-Neto_2015\",\"Brazil\",\"Alagoas\",\"NA\",\"-9.00002778\",\"-35.86669444\",\"2006\",\"NA\",\"November\",\"December\",\"Inga vera\",\"NA\",\"NA\"]",
+      "source_ids": {
+        "fruit": [
+          "112",
+          "110",
+          "111"
+        ],
+        "seed": [
+          "126",
+          "124",
+          "125"
+        ]
+      },
+      "source_comments": [
+        "CCN calc'd SS N as prop FS * N"
+      ],
+      "noncrop": true,
+      "fruit": {
+        "values": [
+          0.019,
+          0.003,
+          0.014
+        ],
+        "day_only_over_open": 0.15789473684210528,
+        "night_only_over_open": 0.736842105263158,
+        "dominant_diel": -1,
+        "gap": 0.2631578947368421,
+        "open_superior": true,
+        "night_removal_loss": 0.8421052631578948,
+        "day_removal_loss": 0.2631578947368421
+      },
+      "conditional": {
+        "values": [
+          8.8,
+          3.3,
+          8.2
+        ],
+        "day_only_over_open": 0.37499999999999994,
+        "night_only_over_open": 0.9318181818181817,
+        "dominant_diel": -1,
+        "gap": 0.06818181818181834,
+        "open_superior": true,
+        "night_removal_loss": 0.625,
+        "day_removal_loss": 0.06818181818181834
+      },
+      "product": {
+        "values": [
+          0.16720000000000002,
+          0.009899999999999999,
+          0.1148
+        ],
+        "day_only_over_open": 0.05921052631578946,
+        "night_only_over_open": 0.6866028708133971,
+        "dominant_diel": -1,
+        "gap": 0.31339712918660295,
+        "open_superior": true,
+        "night_removal_loss": 0.9407894736842106,
+        "day_removal_loss": 0.31339712918660295
+      },
+      "gap_product_minus_fruit": 0.05023923444976086,
+      "rank_reversal_fruit_conditional": false,
+      "rank_reversal_fruit_product": false,
+      "open_superior_product_only": false,
+      "open_superior_fruit_only": false,
+      "night_loss_product_minus_fruit": 0.09868421052631582,
+      "day_loss_product_minus_fruit": 0.05023923444976086
+    },
+    {
+      "study": "Cruz-Neto_2015",
+      "plant": "Inga striata",
+      "source_key": "[\"Cruz-Neto_2015\",\"Brazil\",\"Alagoas\",\"NA\",\"-9.00002778\",\"-35.86669444\",\"2006\",\"NA\",\"November\",\"December\",\"Inga striata\",\"NA\",\"NA\"]",
+      "source_ids": {
+        "fruit": [
+          "117",
+          "115",
+          "116"
+        ],
+        "seed": [
+          "129",
+          "127",
+          "128"
+        ]
+      },
+      "source_comments": [
+        "CCN calc'd SS N as prop FS * N"
+      ],
+      "noncrop": true,
+      "fruit": {
+        "values": [
+          0.011,
+          0.002,
+          0.01
+        ],
+        "day_only_over_open": 0.18181818181818182,
+        "night_only_over_open": 0.9090909090909092,
+        "dominant_diel": -1,
+        "gap": 0.09090909090909084,
+        "open_superior": true,
+        "night_removal_loss": 0.8181818181818181,
+        "day_removal_loss": 0.09090909090909084
+      },
+      "conditional": {
+        "values": [
+          8.8,
+          6.5,
+          10.8
+        ],
+        "day_only_over_open": 0.7386363636363635,
+        "night_only_over_open": 1.2272727272727273,
+        "dominant_diel": -1,
+        "gap": -0.18518518518518517,
+        "open_superior": false,
+        "night_removal_loss": 0.2613636363636364,
+        "day_removal_loss": -0.18518518518518517
+      },
+      "product": {
+        "values": [
+          0.0968,
+          0.013000000000000001,
+          0.10800000000000001
+        ],
+        "day_only_over_open": 0.13429752066115705,
+        "night_only_over_open": 1.115702479338843,
+        "dominant_diel": -1,
+        "gap": -0.10370370370370384,
+        "open_superior": false,
+        "night_removal_loss": 0.865702479338843,
+        "day_removal_loss": -0.10370370370370384
+      },
+      "gap_product_minus_fruit": -0.19461279461279468,
+      "rank_reversal_fruit_conditional": false,
+      "rank_reversal_fruit_product": false,
+      "open_superior_product_only": false,
+      "open_superior_fruit_only": true,
+      "night_loss_product_minus_fruit": 0.04752066115702491,
+      "day_loss_product_minus_fruit": -0.19461279461279468
+    },
+    {
+      "study": "Cruz-Neto_2015",
+      "plant": "Inga ingoides",
+      "source_key": "[\"Cruz-Neto_2015\",\"Brazil\",\"Alagoas\",\"NA\",\"-9.00002778\",\"-35.86669444\",\"2006\",\"NA\",\"November\",\"December\",\"Inga ingoides\",\"NA\",\"NA\"]",
+      "source_ids": {
+        "fruit": [
+          "122",
+          "120",
+          "121"
+        ],
+        "seed": [
+          "132",
+          "130",
+          "131"
+        ]
+      },
+      "source_comments": [
+        "CCN calc'd SS N as prop FS * N"
+      ],
+      "noncrop": true,
+      "fruit": {
+        "values": [
+          0.015,
+          0.002,
+          0.0136
+        ],
+        "day_only_over_open": 0.13333333333333333,
+        "night_only_over_open": 0.9066666666666666,
+        "dominant_diel": -1,
+        "gap": 0.09333333333333335,
+        "open_superior": true,
+        "night_removal_loss": 0.8666666666666667,
+        "day_removal_loss": 0.09333333333333335
+      },
+      "conditional": {
+        "values": [
+          7.1,
+          5,
+          8.4
+        ],
+        "day_only_over_open": 0.7042253521126761,
+        "night_only_over_open": 1.183098591549296,
+        "dominant_diel": -1,
+        "gap": -0.15476190476190485,
+        "open_superior": false,
+        "night_removal_loss": 0.2957746478873239,
+        "day_removal_loss": -0.15476190476190485
+      },
+      "product": {
+        "values": [
+          0.1065,
+          0.01,
+          0.11424
+        ],
+        "day_only_over_open": 0.09389671361502348,
+        "night_only_over_open": 1.0726760563380282,
+        "dominant_diel": -1,
+        "gap": -0.06775210084033612,
+        "open_superior": false,
+        "night_removal_loss": 0.9061032863849766,
+        "day_removal_loss": -0.06775210084033612
+      },
+      "gap_product_minus_fruit": -0.16108543417366947,
+      "rank_reversal_fruit_conditional": false,
+      "rank_reversal_fruit_product": false,
+      "open_superior_product_only": false,
+      "open_superior_fruit_only": true,
+      "night_loss_product_minus_fruit": 0.03943661971830992,
+      "day_loss_product_minus_fruit": -0.16108543417366947
+    },
+    {
+      "study": "de Avila_2011",
+      "plant": "Randia itatiaiae",
+      "source_key": "[\"de Avila_2011\",\"Brazil\",\"Rio de Janeiro\",\"NA\",\"-22.50027778\",\"-42.25027778\",\"2005\",\"NA\",\"August\",\"September\",\"Randia itatiaiae\",\"NA\",\"NA\"]",
+      "source_ids": {
+        "fruit": [
+          "349",
+          "347",
+          "348"
+        ],
+        "seed": [
+          "352",
+          "350",
+          "351"
+        ]
+      },
+      "source_comments": [
+        "CNN calc'd SS N as FS*N"
+      ],
+      "noncrop": true,
+      "fruit": {
+        "values": [
+          0.85,
+          0.25,
+          0.44
+        ],
+        "day_only_over_open": 0.29411764705882354,
+        "night_only_over_open": 0.5176470588235295,
+        "dominant_diel": -1,
+        "gap": 0.4823529411764706,
+        "open_superior": true,
+        "night_removal_loss": 0.7058823529411765,
+        "day_removal_loss": 0.4823529411764706
+      },
+      "conditional": {
+        "values": [
+          22.23,
+          16.17,
+          22.7
+        ],
+        "day_only_over_open": 0.727395411605938,
+        "night_only_over_open": 1.0211426000899684,
+        "dominant_diel": -1,
+        "gap": -0.020704845814977925,
+        "open_superior": false,
+        "night_removal_loss": 0.27260458839406204,
+        "day_removal_loss": -0.020704845814977925
+      },
+      "product": {
+        "values": [
+          18.8955,
+          4.0425,
+          9.988
+        ],
+        "day_only_over_open": 0.21393982694292296,
+        "night_only_over_open": 0.5285914635759837,
+        "dominant_diel": -1,
+        "gap": 0.47140853642401626,
+        "open_superior": true,
+        "night_removal_loss": 0.7860601730570771,
+        "day_removal_loss": 0.47140853642401626
+      },
+      "gap_product_minus_fruit": -0.01094440475245434,
+      "rank_reversal_fruit_conditional": false,
+      "rank_reversal_fruit_product": false,
+      "open_superior_product_only": false,
+      "open_superior_fruit_only": false,
+      "night_loss_product_minus_fruit": 0.08017782011590058,
+      "day_loss_product_minus_fruit": -0.01094440475245434
+    },
+    {
+      "study": "Hove_2007",
+      "plant": "Silene lemmonii",
+      "source_key": "[\"Hove_2007\",\"United States\",\"California\",\"NA\",\"40.383886\",\"-123.146353\",\"1999\",\"NA\",\"June\",\"July\",\"Silene lemmonii\",\"NA\",\"NA\"]",
+      "source_ids": {
+        "fruit": [
+          "410",
+          "408",
+          "409"
+        ],
+        "seed": [
+          "417",
+          "415",
+          "416"
+        ]
+      },
+      "source_comments": [
+        "NA"
+      ],
+      "noncrop": true,
+      "fruit": {
+        "values": [
+          0.4,
+          0.09,
+          0.17
+        ],
+        "day_only_over_open": 0.22499999999999998,
+        "night_only_over_open": 0.425,
+        "dominant_diel": -1,
+        "gap": 0.575,
+        "open_superior": true,
+        "night_removal_loss": 0.7750000000000001,
+        "day_removal_loss": 0.575
+      },
+      "conditional": {
+        "values": [
+          6.78,
+          6.15,
+          6.88
+        ],
+        "day_only_over_open": 0.9070796460176991,
+        "night_only_over_open": 1.014749262536873,
+        "dominant_diel": -1,
+        "gap": -0.01453488372093018,
+        "open_superior": false,
+        "night_removal_loss": 0.09292035398230086,
+        "day_removal_loss": -0.01453488372093018
+      },
+      "product": {
+        "values": [
+          2.712,
+          0.5535,
+          1.1696
+        ],
+        "day_only_over_open": 0.20409292035398227,
+        "night_only_over_open": 0.43126843657817104,
+        "dominant_diel": -1,
+        "gap": 0.568731563421829,
+        "open_superior": true,
+        "night_removal_loss": 0.7959070796460177,
+        "day_removal_loss": 0.568731563421829
+      },
+      "gap_product_minus_fruit": -0.006268436578170999,
+      "rank_reversal_fruit_conditional": false,
+      "rank_reversal_fruit_product": false,
+      "open_superior_product_only": false,
+      "open_superior_fruit_only": false,
+      "night_loss_product_minus_fruit": 0.020907079646017568,
+      "day_loss_product_minus_fruit": -0.006268436578170999
+    },
+    {
+      "study": "Lemaitre_2014",
+      "plant": "Echinopsis chiloensis",
+      "source_key": "[\"Lemaitre_2014\",\"Chile\",\"Reserva Nacional Rio Clarillo\",\"NA\",\"-33.68361111\",\"-70.40861111\",\"2013\",\"NA\",\"November\",\"February\",\"Echinopsis chiloensis\",\"ssp. chiloensis\",\"NA\"]",
+      "source_ids": {
+        "fruit": [
+          "479",
+          "480",
+          "481"
+        ],
+        "seed": [
+          "483",
+          "484",
+          "485"
+        ]
+      },
+      "source_comments": [
+        "CCN calc'd SS N as FS prop * N"
+      ],
+      "noncrop": true,
+      "fruit": {
+        "values": [
+          0.8,
+          0.48,
+          0.2
+        ],
+        "day_only_over_open": 0.6,
+        "night_only_over_open": 0.25,
+        "dominant_diel": 1,
+        "gap": 0.4000000000000001,
+        "open_superior": true,
+        "night_removal_loss": 0.4000000000000001,
+        "day_removal_loss": 0.7500000000000001
+      },
+      "conditional": {
+        "values": [
+          2850.2,
+          764.8,
+          1599
+        ],
+        "day_only_over_open": 0.2683320468739036,
+        "night_only_over_open": 0.5610132622272122,
+        "dominant_diel": -1,
+        "gap": 0.43898673777278785,
+        "open_superior": true,
+        "night_removal_loss": 0.7316679531260963,
+        "day_removal_loss": 0.43898673777278785
+      },
+      "product": {
+        "values": [
+          2280.16,
+          367.104,
+          319.8
+        ],
+        "day_only_over_open": 0.16099922812434214,
+        "night_only_over_open": 0.14025331555680304,
+        "dominant_diel": 1,
+        "gap": 0.8390007718756578,
+        "open_superior": true,
+        "night_removal_loss": 0.8390007718756578,
+        "day_removal_loss": 0.859746684443197
+      },
+      "gap_product_minus_fruit": 0.4390007718756577,
+      "rank_reversal_fruit_conditional": true,
+      "rank_reversal_fruit_product": false,
+      "open_superior_product_only": false,
+      "open_superior_fruit_only": false,
+      "night_loss_product_minus_fruit": 0.4390007718756577,
+      "day_loss_product_minus_fruit": 0.1097466844431969
+    },
+    {
+      "study": "Molina-Freaner_2003",
+      "plant": "Agave subsimplex",
+      "source_key": "[\"Molina-Freaner_2003\",\"Mexico\",\"Sonora\",\"NA\",\"28.90027778\",\"-112.01694444\",\"2002\",\"NA\",\"May\",\"May\",\"Agave subsimplex\",\"NA\",\"NA\"]",
+      "source_ids": {
+        "fruit": [
+          "561",
+          "559",
+          "558"
+        ],
+        "seed": [
+          "565",
+          "564",
+          "563"
+        ]
+      },
+      "source_comments": [
+        "CCN calc'd SS N as FS * N"
+      ],
+      "noncrop": true,
+      "fruit": {
+        "values": [
+          0.221818181818181,
+          0.178181818181818,
+          0.0872727272727273
+        ],
+        "day_only_over_open": 0.8032786885245923,
+        "night_only_over_open": 0.3934426229508212,
+        "dominant_diel": 1,
+        "gap": 0.1967213114754077,
+        "open_superior": true,
+        "night_removal_loss": 0.1967213114754077,
+        "day_removal_loss": 0.6065573770491787
+      },
+      "conditional": {
+        "values": [
+          0.512915129151291,
+          0.276752767527675,
+          0.280442804428044
+        ],
+        "day_only_over_open": 0.5395683453237411,
+        "night_only_over_open": 0.5467625899280575,
+        "dominant_diel": -1,
+        "gap": 0.4532374100719425,
+        "open_superior": true,
+        "night_removal_loss": 0.46043165467625896,
+        "day_removal_loss": 0.4532374100719425
+      },
+      "product": {
+        "values": [
+          0.11377390137537685,
+          0.04931231130493113,
+          0.02447500838644748
+        ],
+        "day_only_over_open": 0.43342375280103906,
+        "night_only_over_open": 0.21511970751267923,
+        "dominant_diel": 1,
+        "gap": 0.5665762471989609,
+        "open_superior": true,
+        "night_removal_loss": 0.5665762471989609,
+        "day_removal_loss": 0.7848802924873208
+      },
+      "gap_product_minus_fruit": 0.3698549357235532,
+      "rank_reversal_fruit_conditional": true,
+      "rank_reversal_fruit_product": false,
+      "open_superior_product_only": false,
+      "open_superior_fruit_only": false,
+      "night_loss_product_minus_fruit": 0.3698549357235532,
+      "day_loss_product_minus_fruit": 0.17832291543814216
+    },
+    {
+      "study": "Molina-Freaner_2004",
+      "plant": "Pachycereus pecten-aboriginum",
+      "source_key": "[\"Molina-Freaner_2004\",\"Mexico\",\"Sonora\",\"NA\",\"28.68361111\",\"-110.26694444\",\"1998\",\"NA\",\"January\",\"February\",\"Pachycereus pecten-aboriginum\",\"NA\",\"NA\"]",
+      "source_ids": {
+        "fruit": [
+          "569",
+          "567",
+          "568"
+        ],
+        "seed": [
+          "574",
+          "572",
+          "573"
+        ]
+      },
+      "source_comments": [
+        "CCN calc'd SS N as FS * N"
+      ],
+      "noncrop": true,
+      "fruit": {
+        "values": [
+          0.26,
+          0.18,
+          0.04
+        ],
+        "day_only_over_open": 0.6923076923076923,
+        "night_only_over_open": 0.15384615384615385,
+        "dominant_diel": 1,
+        "gap": 0.30769230769230776,
+        "open_superior": true,
+        "night_removal_loss": 0.30769230769230776,
+        "day_removal_loss": 0.8461538461538461
+      },
+      "conditional": {
+        "values": [
+          235.9,
+          120.1,
+          100
+        ],
+        "day_only_over_open": 0.5091140313692242,
+        "night_only_over_open": 0.42390843577787196,
+        "dominant_diel": 1,
+        "gap": 0.49088596863077577,
+        "open_superior": true,
+        "night_removal_loss": 0.49088596863077577,
+        "day_removal_loss": 0.576091564222128
+      },
+      "product": {
+        "values": [
+          61.334,
+          21.618,
+          4
+        ],
+        "day_only_over_open": 0.3524635601786937,
+        "night_only_over_open": 0.06521668242736492,
+        "dominant_diel": 1,
+        "gap": 0.6475364398213064,
+        "open_superior": true,
+        "night_removal_loss": 0.6475364398213064,
+        "day_removal_loss": 0.9347833175726351
+      },
+      "gap_product_minus_fruit": 0.3398441321289986,
+      "rank_reversal_fruit_conditional": false,
+      "rank_reversal_fruit_product": false,
+      "open_superior_product_only": false,
+      "open_superior_fruit_only": false,
+      "night_loss_product_minus_fruit": 0.3398441321289986,
+      "day_loss_product_minus_fruit": 0.08862947141878896
+    },
+    {
+      "study": "Payne_2016",
+      "plant": "Aloe peglerae",
+      "source_key": "[\"Payne_2016\",\"South Africa\",\"Pretoria\",\"NA\",\"-25.68361111\",\"27.98361111\",\"2013\",\"NA\",\"July\",\"August\",\"Aloe peglerae\",\"NA\",\"NA\"]",
+      "source_ids": {
+        "fruit": [
+          "653",
+          "652",
+          "651"
+        ],
+        "seed": [
+          "657",
+          "656",
+          "655"
+        ]
+      },
+      "source_comments": [
+        "CCN calc'd SS N as FS * N",
+        "CCN calc'd SS N as FS * N, but strange that the authors provide an error when N = 1, following up"
+      ],
+      "noncrop": true,
+      "fruit": {
+        "values": [
+          0.22,
+          0.233,
+          0.09
+        ],
+        "day_only_over_open": 1.059090909090909,
+        "night_only_over_open": 0.40909090909090906,
+        "dominant_diel": 1,
+        "gap": -0.05579399141630906,
+        "open_superior": false,
+        "night_removal_loss": -0.05579399141630906,
+        "day_removal_loss": 0.5909090909090909
+      },
+      "conditional": {
+        "values": [
+          43,
+          43,
+          24
+        ],
+        "day_only_over_open": 1,
+        "night_only_over_open": 0.5581395348837209,
+        "dominant_diel": 1,
+        "gap": 0,
+        "open_superior": false,
+        "night_removal_loss": 0,
+        "day_removal_loss": 0.4418604651162791
+      },
+      "product": {
+        "values": [
+          9.46,
+          10.019,
+          2.16
+        ],
+        "day_only_over_open": 1.059090909090909,
+        "night_only_over_open": 0.22832980972515857,
+        "dominant_diel": 1,
+        "gap": -0.05579399141630894,
+        "open_superior": false,
+        "night_removal_loss": -0.05579399141630894,
+        "day_removal_loss": 0.7716701902748414
+      },
+      "gap_product_minus_fruit": 1.1796119636642288e-16,
+      "rank_reversal_fruit_conditional": false,
+      "rank_reversal_fruit_product": false,
+      "open_superior_product_only": false,
+      "open_superior_fruit_only": false,
+      "night_loss_product_minus_fruit": 1.1796119636642288e-16,
+      "day_loss_product_minus_fruit": 0.18076109936575047
+    },
+    {
+      "study": "Bustamente_2010",
+      "plant": "Stenocereus thurberi",
+      "source_key": "[\"Bustamente_2010\",\"Mexico\",\"Sonora\",\"Central45061\",\"29.56833333\",\"-111.09138889\",\"2003\",\"NA\",\"May\",\"May\",\"Stenocereus thurberi\",\"NA\",\"NA\"]",
+      "source_ids": {
+        "fruit": [
+          "730",
+          "732",
+          "731"
+        ],
+        "seed": [
+          "216",
+          "218",
+          "219"
+        ]
+      },
+      "source_comments": [
+        "NA"
+      ],
+      "noncrop": true,
+      "fruit": {
+        "values": [
+          0.787065673162271,
+          0.429919899245415,
+          0.684578831650866
+        ],
+        "day_only_over_open": 0.5462312916253654,
+        "night_only_over_open": 0.8697861626976645,
+        "dominant_diel": -1,
+        "gap": 0.13021383730233543,
+        "open_superior": true,
+        "night_removal_loss": 0.45376870837463457,
+        "day_removal_loss": 0.13021383730233543
+      },
+      "conditional": {
+        "values": [
+          0.67,
+          0.22,
+          0.49
+        ],
+        "day_only_over_open": 0.3283582089552239,
+        "night_only_over_open": 0.7313432835820894,
+        "dominant_diel": -1,
+        "gap": 0.2686567164179105,
+        "open_superior": true,
+        "night_removal_loss": 0.6716417910447762,
+        "day_removal_loss": 0.2686567164179105
+      },
+      "product": {
+        "values": [
+          0.5273340010187216,
+          0.0945823778339913,
+          0.3354436275089243
+        ],
+        "day_only_over_open": 0.17935952859340357,
+        "night_only_over_open": 0.6361122682415755,
+        "dominant_diel": -1,
+        "gap": 0.3638877317584245,
+        "open_superior": true,
+        "night_removal_loss": 0.8206404714065965,
+        "day_removal_loss": 0.3638877317584245
+      },
+      "gap_product_minus_fruit": 0.23367389445608905,
+      "rank_reversal_fruit_conditional": false,
+      "rank_reversal_fruit_product": false,
+      "open_superior_product_only": false,
+      "open_superior_fruit_only": false,
+      "night_loss_product_minus_fruit": 0.3668717630319619,
+      "day_loss_product_minus_fruit": 0.23367389445608905
+    },
+    {
+      "study": "Bustamente_2010",
+      "plant": "Stenocereus thurberi",
+      "source_key": "[\"Bustamente_2010\",\"Mexico\",\"Sonora\",\"North45078\",\"31.80472222\",\"-112.86555556\",\"2003\",\"NA\",\"June\",\"June\",\"Stenocereus thurberi\",\"NA\",\"NA\"]",
+      "source_ids": {
+        "fruit": [
+          "735",
+          "737",
+          "736"
+        ],
+        "seed": [
+          "196",
+          "198",
+          "199"
+        ]
+      },
+      "source_comments": [
+        "NA"
+      ],
+      "noncrop": true,
+      "fruit": {
+        "values": [
+          0.798591842919131,
+          0.096726980435815,
+          0.637098663411342
+        ],
+        "day_only_over_open": 0.12112192391327745,
+        "night_only_over_open": 0.7977775744396847,
+        "dominant_diel": -1,
+        "gap": 0.20222242556031528,
+        "open_superior": true,
+        "night_removal_loss": 0.8788780760867226,
+        "day_removal_loss": 0.20222242556031528
+      },
+      "conditional": {
+        "values": [
+          0.96,
+          0.64,
+          1.2
+        ],
+        "day_only_over_open": 0.6666666666666667,
+        "night_only_over_open": 1.25,
+        "dominant_diel": -1,
+        "gap": -0.2,
+        "open_superior": false,
+        "night_removal_loss": 0.3333333333333333,
+        "day_removal_loss": -0.2
+      },
+      "product": {
+        "values": [
+          0.7666481692023657,
+          0.061905267478921604,
+          0.7645183960936104
+        ],
+        "day_only_over_open": 0.08074794927551832,
+        "night_only_over_open": 0.997221968049606,
+        "dominant_diel": -1,
+        "gap": 0.002778031950394061,
+        "open_superior": true,
+        "night_removal_loss": 0.9192520507244818,
+        "day_removal_loss": 0.002778031950394061
+      },
+      "gap_product_minus_fruit": -0.19944439360992122,
+      "rank_reversal_fruit_conditional": false,
+      "rank_reversal_fruit_product": false,
+      "open_superior_product_only": false,
+      "open_superior_fruit_only": false,
+      "night_loss_product_minus_fruit": 0.04037397463775916,
+      "day_loss_product_minus_fruit": -0.19944439360992122
+    },
+    {
+      "study": "Bustamente_2010",
+      "plant": "Stenocereus thurberi",
+      "source_key": "[\"Bustamente_2010\",\"Mexico\",\"Sonora\",\"South45086\",\"26.63666667\",\"-109.31083333\",\"2003\",\"NA\",\"June\",\"June\",\"Stenocereus thurberi\",\"NA\",\"NA\"]",
+      "source_ids": {
+        "fruit": [
+          "745",
+          "747",
+          "746"
+        ],
+        "seed": [
+          "248",
+          "250",
+          "251"
+        ]
+      },
+      "source_comments": [
+        "NA"
+      ],
+      "noncrop": true,
+      "fruit": {
+        "values": [
+          0.567786902333818,
+          0.499465923329371,
+          0.2013264874089
+        ],
+        "day_only_over_open": 0.8796714423604665,
+        "night_only_over_open": 0.3545810700834632,
+        "dominant_diel": 1,
+        "gap": 0.12032855763953351,
+        "open_superior": true,
+        "night_removal_loss": 0.12032855763953351,
+        "day_removal_loss": 0.6454189299165367
+      },
+      "conditional": {
+        "values": [
+          0.1,
+          0.02,
+          0.04
+        ],
+        "day_only_over_open": 0.19999999999999998,
+        "night_only_over_open": 0.39999999999999997,
+        "dominant_diel": -1,
+        "gap": 0.6,
+        "open_superior": true,
+        "night_removal_loss": 0.7999999999999999,
+        "day_removal_loss": 0.6
+      },
+      "product": {
+        "values": [
+          0.05677869023338181,
+          0.00998931846658742,
+          0.008053059496356
+        ],
+        "day_only_over_open": 0.17593428847209328,
+        "night_only_over_open": 0.14183242803338525,
+        "dominant_diel": 1,
+        "gap": 0.8240657115279068,
+        "open_superior": true,
+        "night_removal_loss": 0.8240657115279068,
+        "day_removal_loss": 0.8581675719666148
+      },
+      "gap_product_minus_fruit": 0.7037371538883732,
+      "rank_reversal_fruit_conditional": true,
+      "rank_reversal_fruit_product": false,
+      "open_superior_product_only": false,
+      "open_superior_fruit_only": false,
+      "night_loss_product_minus_fruit": 0.7037371538883732,
+      "day_loss_product_minus_fruit": 0.21274864205007804
+    },
+    {
+      "study": "Bustamente_2010",
+      "plant": "Stenocereus thurberi",
+      "source_key": "[\"Bustamente_2010\",\"Mexico\",\"Sonora\",\"Central45062\",\"29.56833333\",\"-111.09138889\",\"2004\",\"NA\",\"May\",\"May\",\"Stenocereus thurberi\",\"NA\",\"NA\"]",
+      "source_ids": {
+        "fruit": [
+          "760",
+          "762",
+          "761"
+        ],
+        "seed": [
+          "224",
+          "226",
+          "227"
+        ]
+      },
+      "source_comments": [
+        "NA"
+      ],
+      "noncrop": true,
+      "fruit": {
+        "values": [
+          0.693009118541033,
+          0.480243161094225,
+          0.869300911854103
+        ],
+        "day_only_over_open": 0.6929824561403515,
+        "night_only_over_open": 1.254385964912281,
+        "dominant_diel": -1,
+        "gap": -0.20279720279720298,
+        "open_superior": false,
+        "night_removal_loss": 0.3070175438596486,
+        "day_removal_loss": -0.20279720279720298
+      },
+      "conditional": {
+        "values": [
+          0.57,
+          0.28,
+          0.81
+        ],
+        "day_only_over_open": 0.4912280701754387,
+        "night_only_over_open": 1.4210526315789476,
+        "dominant_diel": -1,
+        "gap": -0.2962962962962964,
+        "open_superior": false,
+        "night_removal_loss": 0.5087719298245613,
+        "day_removal_loss": -0.2962962962962964
+      },
+      "product": {
+        "values": [
+          0.39501519756838877,
+          0.134468085106383,
+          0.7041337386018235
+        ],
+        "day_only_over_open": 0.3404124345952604,
+        "night_only_over_open": 1.7825484764542945,
+        "dominant_diel": -1,
+        "gap": -0.43900543900543926,
+        "open_superior": false,
+        "night_removal_loss": 0.6595875654047397,
+        "day_removal_loss": -0.43900543900543926
+      },
+      "gap_product_minus_fruit": -0.23620823620823628,
+      "rank_reversal_fruit_conditional": false,
+      "rank_reversal_fruit_product": false,
+      "open_superior_product_only": false,
+      "open_superior_fruit_only": false,
+      "night_loss_product_minus_fruit": 0.35257002154509115,
+      "day_loss_product_minus_fruit": -0.23620823620823628
+    },
+    {
+      "study": "Bustamente_2010",
+      "plant": "Stenocereus thurberi",
+      "source_key": "[\"Bustamente_2010\",\"Mexico\",\"Sonora\",\"Central45077\",\"29.56833333\",\"-111.09138889\",\"2004\",\"NA\",\"May\",\"May\",\"Stenocereus thurberi\",\"NA\",\"NA\"]",
+      "source_ids": {
+        "fruit": [
+          "765",
+          "767",
+          "766"
+        ],
+        "seed": [
+          "228",
+          "230",
+          "231"
+        ]
+      },
+      "source_comments": [
+        "NA"
+      ],
+      "noncrop": true,
+      "fruit": {
+        "values": [
+          0.735562310030395,
+          0.458966565349543,
+          0.717325227963525
+        ],
+        "day_only_over_open": 0.623966942148759,
+        "night_only_over_open": 0.9752066115702471,
+        "dominant_diel": -1,
+        "gap": 0.024793388429752906,
+        "open_superior": true,
+        "night_removal_loss": 0.37603305785124097,
+        "day_removal_loss": 0.024793388429752906
+      },
+      "conditional": {
+        "values": [
+          0.43,
+          0.21,
+          0.54
+        ],
+        "day_only_over_open": 0.4883720930232558,
+        "night_only_over_open": 1.255813953488372,
+        "dominant_diel": -1,
+        "gap": -0.20370370370370378,
+        "open_superior": false,
+        "night_removal_loss": 0.5116279069767442,
+        "day_removal_loss": -0.20370370370370378
+      },
+      "product": {
+        "values": [
+          0.31629179331306984,
+          0.09638297872340403,
+          0.3873556231003035
+        ],
+        "day_only_over_open": 0.3047280415145102,
+        "night_only_over_open": 1.2246780703440312,
+        "dominant_diel": -1,
+        "gap": -0.18345888261142426,
+        "open_superior": false,
+        "night_removal_loss": 0.6952719584854898,
+        "day_removal_loss": -0.18345888261142426
+      },
+      "gap_product_minus_fruit": -0.20825227104117716,
+      "rank_reversal_fruit_conditional": false,
+      "rank_reversal_fruit_product": false,
+      "open_superior_product_only": false,
+      "open_superior_fruit_only": true,
+      "night_loss_product_minus_fruit": 0.31923890063424887,
+      "day_loss_product_minus_fruit": -0.20825227104117716
+    },
+    {
+      "study": "Bustamente_2010",
+      "plant": "Stenocereus thurberi",
+      "source_key": "[\"Bustamente_2010\",\"Mexico\",\"Sonora\",\"Central45097\",\"29.56833333\",\"-111.09138889\",\"2004\",\"NA\",\"June\",\"June\",\"Stenocereus thurberi\",\"NA\",\"NA\"]",
+      "source_ids": {
+        "fruit": [
+          "770",
+          "772",
+          "771"
+        ],
+        "seed": [
+          "232",
+          "234",
+          "235"
+        ]
+      },
+      "source_comments": [
+        "NA"
+      ],
+      "noncrop": true,
+      "fruit": {
+        "values": [
+          0.762917933130699,
+          0.267477203647416,
+          0.954407294832826
+        ],
+        "day_only_over_open": 0.3505976095617525,
+        "night_only_over_open": 1.2509960159362543,
+        "dominant_diel": -1,
+        "gap": -0.20063694267515875,
+        "open_superior": false,
+        "night_removal_loss": 0.6494023904382475,
+        "day_removal_loss": -0.20063694267515875
+      },
+      "conditional": {
+        "values": [
+          0.39,
+          0.09,
+          0.55
+        ],
+        "day_only_over_open": 0.23076923076923075,
+        "night_only_over_open": 1.4102564102564104,
+        "dominant_diel": -1,
+        "gap": -0.29090909090909095,
+        "open_superior": false,
+        "night_removal_loss": 0.7692307692307693,
+        "day_removal_loss": -0.29090909090909095
+      },
+      "product": {
+        "values": [
+          0.29753799392097263,
+          0.02407294832826744,
+          0.5249240121580544
+        ],
+        "day_only_over_open": 0.08090714066809672,
+        "night_only_over_open": 1.764225150679333,
+        "dominant_diel": -1,
+        "gap": -0.4331789229878399,
+        "open_superior": false,
+        "night_removal_loss": 0.9190928593319032,
+        "day_removal_loss": -0.4331789229878399
+      },
+      "gap_product_minus_fruit": -0.23254198031268114,
+      "rank_reversal_fruit_conditional": false,
+      "rank_reversal_fruit_product": false,
+      "open_superior_product_only": false,
+      "open_superior_fruit_only": false,
+      "night_loss_product_minus_fruit": 0.26969046889365567,
+      "day_loss_product_minus_fruit": -0.23254198031268114
+    },
+    {
+      "study": "Bustamente_2010",
+      "plant": "Stenocereus thurberi",
+      "source_key": "[\"Bustamente_2010\",\"Mexico\",\"Sonora\",\"North45092\",\"31.80472222\",\"-112.86555556\",\"2004\",\"NA\",\"June\",\"June\",\"Stenocereus thurberi\",\"NA\",\"NA\"]",
+      "source_ids": {
+        "fruit": [
+          "784",
+          "786",
+          "785"
+        ],
+        "seed": [
+          "204",
+          "206",
+          "207"
+        ]
+      },
+      "source_comments": [
+        "NA"
+      ],
+      "noncrop": true,
+      "fruit": {
+        "values": [
+          0.66869300911854,
+          0.389057750759878,
+          0.693009118541033
+        ],
+        "day_only_over_open": 0.581818181818182,
+        "night_only_over_open": 1.0363636363636373,
+        "dominant_diel": -1,
+        "gap": -0.035087719298246445,
+        "open_superior": false,
+        "night_removal_loss": 0.418181818181818,
+        "day_removal_loss": -0.035087719298246445
+      },
+      "conditional": {
+        "values": [
+          0.66,
+          0.07,
+          0.72
+        ],
+        "day_only_over_open": 0.10606060606060606,
+        "night_only_over_open": 1.0909090909090908,
+        "dominant_diel": -1,
+        "gap": -0.08333333333333326,
+        "open_superior": false,
+        "night_removal_loss": 0.893939393939394,
+        "day_removal_loss": -0.08333333333333326
+      },
+      "product": {
+        "values": [
+          0.4413373860182364,
+          0.02723404255319146,
+          0.4989665653495437
+        ],
+        "day_only_over_open": 0.061707988980716284,
+        "night_only_over_open": 1.1305785123966952,
+        "dominant_diel": -1,
+        "gap": -0.1154970760233925,
+        "open_superior": false,
+        "night_removal_loss": 0.9382920110192837,
+        "day_removal_loss": -0.1154970760233925
+      },
+      "gap_product_minus_fruit": -0.08040935672514606,
+      "rank_reversal_fruit_conditional": false,
+      "rank_reversal_fruit_product": false,
+      "open_superior_product_only": false,
+      "open_superior_fruit_only": false,
+      "night_loss_product_minus_fruit": 0.5201101928374657,
+      "day_loss_product_minus_fruit": -0.08040935672514606
+    },
+    {
+      "study": "Bustamente_2010",
+      "plant": "Stenocereus thurberi",
+      "source_key": "[\"Bustamente_2010\",\"Mexico\",\"Sonora\",\"South45070\",\"26.63666667\",\"-109.31083333\",\"2004\",\"NA\",\"May\",\"May\",\"Stenocereus thurberi\",\"NA\",\"NA\"]",
+      "source_ids": {
+        "fruit": [
+          "803",
+          "805",
+          "804"
+        ],
+        "seed": [
+          "264",
+          "266",
+          "267"
+        ]
+      },
+      "source_comments": [
+        "NA"
+      ],
+      "noncrop": true,
+      "fruit": {
+        "values": [
+          0.346504559270516,
+          0.264437689969604,
+          0.164133738601823
+        ],
+        "day_only_over_open": 0.7631578947368411,
+        "night_only_over_open": 0.47368421052631476,
+        "dominant_diel": 1,
+        "gap": 0.23684210526315883,
+        "open_superior": true,
+        "night_removal_loss": 0.23684210526315883,
+        "day_removal_loss": 0.5263157894736852
+      },
+      "conditional": {
+        "values": [
+          0.24,
+          0.3,
+          0.14
+        ],
+        "day_only_over_open": 1.25,
+        "night_only_over_open": 0.5833333333333334,
+        "dominant_diel": 1,
+        "gap": -0.2,
+        "open_superior": false,
+        "night_removal_loss": -0.2,
+        "day_removal_loss": 0.4166666666666666
+      },
+      "product": {
+        "values": [
+          0.08316109422492383,
+          0.07933130699088119,
+          0.022978723404255223
+        ],
+        "day_only_over_open": 0.9539473684210514,
+        "night_only_over_open": 0.2763157894736836,
+        "dominant_diel": 1,
+        "gap": 0.0460526315789486,
+        "open_superior": true,
+        "night_removal_loss": 0.0460526315789486,
+        "day_removal_loss": 0.7236842105263164
+      },
+      "gap_product_minus_fruit": -0.19078947368421023,
+      "rank_reversal_fruit_conditional": false,
+      "rank_reversal_fruit_product": false,
+      "open_superior_product_only": false,
+      "open_superior_fruit_only": false,
+      "night_loss_product_minus_fruit": -0.19078947368421023,
+      "day_loss_product_minus_fruit": 0.1973684210526312
+    },
+    {
+      "study": "Bustamente_2010",
+      "plant": "Stenocereus thurberi",
+      "source_key": "[\"Bustamente_2010\",\"Mexico\",\"Sonora\",\"South45120\",\"26.63666667\",\"-109.31083333\",\"2004\",\"NA\",\"July\",\"July\",\"Stenocereus thurberi\",\"NA\",\"NA\"]",
+      "source_ids": {
+        "fruit": [
+          "815",
+          "817",
+          "816"
+        ],
+        "seed": [
+          "276",
+          "278",
+          "279"
+        ]
+      },
+      "source_comments": [
+        "NA"
+      ],
+      "noncrop": true,
+      "fruit": {
+        "values": [
+          0.29483282674772,
+          0.392097264437689,
+          0.0638297872340425
+        ],
+        "day_only_over_open": 1.3298969072164932,
+        "night_only_over_open": 0.21649484536082486,
+        "dominant_diel": 1,
+        "gap": -0.24806201550387505,
+        "open_superior": false,
+        "night_removal_loss": -0.24806201550387505,
+        "day_removal_loss": 0.7835051546391751
+      },
+      "conditional": {
+        "values": [
+          0.03,
+          0.06,
+          0.1
+        ],
+        "day_only_over_open": 2,
+        "night_only_over_open": 3.3333333333333335,
+        "dominant_diel": -1,
+        "gap": -0.7000000000000001,
+        "open_superior": false,
+        "night_removal_loss": -0.5,
+        "day_removal_loss": -0.7000000000000001
+      },
+      "product": {
+        "values": [
+          0.008844984802431599,
+          0.02352583586626134,
+          0.006382978723404251
+        ],
+        "day_only_over_open": 2.6597938144329865,
+        "night_only_over_open": 0.7216494845360829,
+        "dominant_diel": 1,
+        "gap": -0.6240310077519375,
+        "open_superior": false,
+        "night_removal_loss": -0.6240310077519375,
+        "day_removal_loss": 0.27835051546391704
+      },
+      "gap_product_minus_fruit": -0.37596899224806246,
+      "rank_reversal_fruit_conditional": true,
+      "rank_reversal_fruit_product": false,
+      "open_superior_product_only": false,
+      "open_superior_fruit_only": false,
+      "night_loss_product_minus_fruit": -0.37596899224806246,
+      "day_loss_product_minus_fruit": -0.5051546391752582
+    },
+    {
+      "study": "Bustamente_2010",
+      "plant": "Stenocereus thurberi",
+      "source_key": "[\"Bustamente_2010\",\"Mexico\",\"Sonora\",\"South45152\",\"26.63666667\",\"-109.31083333\",\"2004\",\"NA\",\"August\",\"August\",\"Stenocereus thurberi\",\"NA\",\"NA\"]",
+      "source_ids": {
+        "fruit": [
+          "823",
+          "825",
+          "824"
+        ],
+        "seed": [
+          "284",
+          "286",
+          "287"
+        ]
+      },
+      "source_comments": [
+        "NA"
+      ],
+      "noncrop": true,
+      "fruit": {
+        "values": [
+          0.635258358662613,
+          0.252279635258358,
+          0.729483282674771
+        ],
+        "day_only_over_open": 0.3971291866028704,
+        "night_only_over_open": 1.1483253588516749,
+        "dominant_diel": -1,
+        "gap": -0.12916666666666676,
+        "open_superior": false,
+        "night_removal_loss": 0.6028708133971297,
+        "day_removal_loss": -0.12916666666666676
+      },
+      "conditional": {
+        "values": [
+          0.41,
+          0.06,
+          0.42
+        ],
+        "day_only_over_open": 0.14634146341463414,
+        "night_only_over_open": 1.024390243902439,
+        "dominant_diel": -1,
+        "gap": -0.023809523809523832,
+        "open_superior": false,
+        "night_removal_loss": 0.8536585365853658,
+        "day_removal_loss": -0.023809523809523832
+      },
+      "product": {
+        "values": [
+          0.2604559270516713,
+          0.01513677811550148,
+          0.3063829787234038
+        ],
+        "day_only_over_open": 0.05811646633212738,
+        "night_only_over_open": 1.176333294433423,
+        "dominant_diel": -1,
+        "gap": -0.14990079365079378,
+        "open_superior": false,
+        "night_removal_loss": 0.9418835336678726,
+        "day_removal_loss": -0.14990079365079378
+      },
+      "gap_product_minus_fruit": -0.02073412698412702,
+      "rank_reversal_fruit_conditional": false,
+      "rank_reversal_fruit_product": false,
+      "open_superior_product_only": false,
+      "open_superior_fruit_only": false,
+      "night_loss_product_minus_fruit": 0.3390127202707429,
+      "day_loss_product_minus_fruit": -0.02073412698412702
+    }
+  ],
+  "panels": {
+    "all": {
+      "cells": 25,
+      "studies": 13,
+      "plants": 15,
+      "counts": {
+        "fruit_open_superior": 16,
+        "conditional_open_superior": 9,
+        "product_open_superior": 14,
+        "product_only": 1,
+        "fruit_only": 3,
+        "fruit_conditional_reversal": 4,
+        "fruit_product_reversal": 0,
+        "product_gap_larger": 9,
+        "product_gap_smaller": 15
+      },
+      "metrics": {
+        "gap_fruit": {
+          "cell_mean": 0.08792479373065097,
+          "study_equal": 0.1140197460006443,
+          "bootstrap95": [
+            -0.018303909878175657,
+            0.24972749698341165
+          ],
+          "study_LOO": [
+            0.081120435216545,
+            0.15257840904455758
+          ]
+        },
+        "gap_conditional": {
+          "cell_mean": 0.002584751795812945,
+          "study_equal": 0.08709425564315741,
+          "bootstrap95": [
+            -0.023406772688209995,
+            0.20914029405559964
+          ],
+          "study_LOO": [
+            0.053444946227522556,
+            0.10485631196075944
+          ]
+        },
+        "gap_product": {
+          "cell_mean": 0.09896375203792573,
+          "study_equal": 0.18728645990317316,
+          "bootstrap95": [
+            -0.011977382861796169,
+            0.39058989346338063
+          ],
+          "study_LOO": [
+            0.1329769339054661,
+            0.2387922348494017
+          ]
+        },
+        "gap_product_minus_fruit": {
+          "cell_mean": 0.01103895830727474,
+          "study_equal": 0.0732667139025289,
+          "bootstrap95": [
+            -0.017363987010317324,
+            0.17429204107758683
+          ],
+          "study_LOO": [
+            0.042788875738101466,
+            0.08806327546718305
+          ]
+        },
+        "rank_reversal_fruit_conditional": {
+          "cell_mean": 0.16,
+          "study_equal": 0.16923076923076924,
+          "bootstrap95": [
+            0,
+            0.38461538461538464
+          ],
+          "study_LOO": [
+            0.09999999999999999,
+            0.18333333333333335
+          ]
+        },
+        "rank_reversal_fruit_product": {
+          "cell_mean": 0,
+          "study_equal": 0,
+          "bootstrap95": [
+            0,
+            0
+          ],
+          "study_LOO": [
+            0,
+            0
+          ]
+        },
+        "open_superior_fruit": {
+          "cell_mean": 0.64,
+          "study_equal": 0.6538461538461539,
+          "bootstrap95": [
+            0.38461538461538464,
+            0.8846153846153846
+          ],
+          "study_LOO": [
+            0.625,
+            0.7083333333333334
+          ]
+        },
+        "open_superior_conditional": {
+          "cell_mean": 0.36,
+          "study_equal": 0.4641025641025642,
+          "bootstrap95": [
+            0.23076923076923078,
+            0.7076923076923076
+          ],
+          "study_LOO": [
+            0.41944444444444445,
+            0.5027777777777779
+          ]
+        },
+        "open_superior_product": {
+          "cell_mean": 0.56,
+          "study_equal": 0.6717948717948717,
+          "bootstrap95": [
+            0.43589743589743585,
+            0.8974358974358976
+          ],
+          "study_LOO": [
+            0.6444444444444445,
+            0.7277777777777777
+          ]
+        },
+        "open_superior_product_only": {
+          "cell_mean": 0.04,
+          "study_equal": 0.07692307692307693,
+          "bootstrap95": [
+            0,
+            0.23076923076923078
+          ],
+          "study_LOO": [
+            0,
+            0.08333333333333333
+          ]
+        },
+        "open_superior_fruit_only": {
+          "cell_mean": 0.12,
+          "study_equal": 0.05897435897435897,
+          "bootstrap95": [
+            0,
+            0.1692307692307692
+          ],
+          "study_LOO": [
+            0.008333333333333333,
+            0.06388888888888888
+          ]
+        },
+        "night_loss_product_minus_fruit": {
+          "cell_mean": 0.1563150992373026,
+          "study_equal": 0.1213057023382102,
+          "bootstrap95": [
+            0.03683878251655346,
+            0.2119110542857127
+          ],
+          "study_LOO": [
+            0.09483111321008957,
+            0.14010551293917115
+          ]
+        },
+        "day_loss_product_minus_fruit": {
+          "cell_mean": -0.005625653547591791,
+          "study_equal": 0.057282047845153575,
+          "bootstrap95": [
+            -0.0017800308599460967,
+            0.11474448482814385
+          ],
+          "study_LOO": [
+            0.04438502507049289,
+            0.07054052389715813
+          ]
+        }
+      }
+    },
+    "omit_Bustamente": {
+      "cells": 15,
+      "studies": 12,
+      "plants": 14,
+      "counts": {
+        "fruit_open_superior": 11,
+        "conditional_open_superior": 7,
+        "product_open_superior": 10,
+        "product_only": 1,
+        "fruit_only": 2,
+        "fruit_conditional_reversal": 2,
+        "fruit_product_reversal": 0,
+        "product_gap_larger": 7,
+        "product_gap_smaller": 7
+      },
+      "metrics": {
+        "gap_fruit": {
+          "cell_mean": 0.15329800506748856,
+          "study_equal": 0.12436597677358176,
+          "bootstrap95": [
+            -0.01795723663234019,
+            0.2648369271499301
+          ],
+          "study_LOO": [
+            0.08941638598846775,
+            0.16737053925539055
+          ]
+        },
+        "gap_conditional": {
+          "cell_mean": 0.07960093510195741,
+          "study_equal": 0.10376373721037085,
+          "bootstrap95": [
+            -0.01260950306295936,
+            0.23584366377154892
+          ],
+          "study_LOO": [
+            0.06857080708124313,
+            0.12465593333568337
+          ]
+        },
+        "gap_product": {
+          "cell_mean": 0.21215878774421973,
+          "study_equal": 0.2087960650218972,
+          "bootstrap95": [
+            -0.0036594194641221957,
+            0.42358999036224937
+          ],
+          "study_LOO": [
+            0.1515047280351917,
+            0.2669396017922124
+          ]
+        },
+        "gap_product_minus_fruit": {
+          "cell_mean": 0.058860782676731185,
+          "study_equal": 0.08443008824831545,
+          "bootstrap95": [
+            -0.01133328405339208,
+            0.1957434709044537
+          ],
+          "study_LOO": [
+            0.05219638973673886,
+            0.10158664398664605
+          ]
+        },
+        "rank_reversal_fruit_conditional": {
+          "cell_mean": 0.13333333333333333,
+          "study_equal": 0.16666666666666666,
+          "bootstrap95": [
+            0,
+            0.4166666666666667
+          ],
+          "study_LOO": [
+            0.09090909090909091,
+            0.18181818181818182
+          ]
+        },
+        "rank_reversal_fruit_product": {
+          "cell_mean": 0,
+          "study_equal": 0,
+          "bootstrap95": [
+            0,
+            0
+          ],
+          "study_LOO": [
+            0,
+            0
+          ]
+        },
+        "open_superior_fruit": {
+          "cell_mean": 0.7333333333333333,
+          "study_equal": 0.6666666666666666,
+          "bootstrap95": [
+            0.4166666666666667,
+            0.9166666666666666
+          ],
+          "study_LOO": [
+            0.6363636363636364,
+            0.7272727272727273
+          ]
+        },
+        "open_superior_conditional": {
+          "cell_mean": 0.4666666666666667,
+          "study_equal": 0.48611111111111116,
+          "bootstrap95": [
+            0.23611111111111108,
+            0.75
+          ],
+          "study_LOO": [
+            0.4393939393939394,
+            0.5303030303030304
+          ]
+        },
+        "open_superior_product": {
+          "cell_mean": 0.6666666666666666,
+          "study_equal": 0.6944444444444443,
+          "bootstrap95": [
+            0.4444444444444444,
+            0.9166666666666666
+          ],
+          "study_LOO": [
+            0.6666666666666666,
+            0.7575757575757575
+          ]
+        },
+        "open_superior_product_only": {
+          "cell_mean": 0.06666666666666667,
+          "study_equal": 0.08333333333333333,
+          "bootstrap95": [
+            0,
+            0.25
+          ],
+          "study_LOO": [
+            0,
+            0.09090909090909091
+          ]
+        },
+        "open_superior_fruit_only": {
+          "cell_mean": 0.13333333333333333,
+          "study_equal": 0.05555555555555555,
+          "bootstrap95": [
+            0,
+            0.16666666666666666
+          ],
+          "study_LOO": [
+            0,
+            0.0606060606060606
+          ]
+        },
+        "night_loss_product_minus_fruit": {
+          "cell_mean": 0.10420205007503594,
+          "study_equal": 0.11187412145133584,
+          "bootstrap95": [
+            0.02453673306216463,
+            0.21127036240754055
+          ],
+          "study_LOO": [
+            0.08213533504912475,
+            0.1315255892990319
+          ]
+        },
+        "day_loss_product_minus_fruit": {
+          "cell_mean": 0.046554180520530265,
+          "study_equal": 0.06904683555306428,
+          "bootstrap95": [
+            0.009220949354629245,
+            0.1269016088812326
+          ],
+          "study_LOO": [
+            0.05604688231778996,
+            0.08458015376506113
+          ]
+        }
+      }
+    },
+    "noncrop": {
+      "cells": 24,
+      "studies": 12,
+      "plants": 14,
+      "counts": {
+        "fruit_open_superior": 15,
+        "conditional_open_superior": 8,
+        "product_open_superior": 13,
+        "product_only": 1,
+        "fruit_only": 3,
+        "fruit_conditional_reversal": 4,
+        "fruit_product_reversal": 0,
+        "product_gap_larger": 8,
+        "product_gap_smaller": 15
+      },
+      "metrics": {
+        "gap_fruit": {
+          "cell_mean": 0.0899611766400464,
+          "study_equal": 0.1202670911752679,
+          "bootstrap95": [
+            -0.024078204107029596,
+            0.2650210181578936
+          ],
+          "study_LOO": [
+            0.08494487442667081,
+            0.16289902769359366
+          ]
+        },
+        "gap_conditional": {
+          "cell_mean": 0.0020557774613289372,
+          "study_equal": 0.09307876562813473,
+          "bootstrap95": [
+            -0.024796591931325943,
+            0.22677876094455449
+          ],
+          "study_LOO": [
+            0.056914474446076474,
+            0.11299960070051672
+          ]
+        },
+        "gap_product": {
+          "cell_mean": 0.10084828229297278,
+          "study_equal": 0.1984157460687045,
+          "bootstrap95": [
+            -0.013257670477373362,
+            0.4181158896663715
+          ],
+          "study_LOO": [
+            0.14018074372261788,
+            0.25561561747963846
+          ]
+        },
+        "gap_product_minus_fruit": {
+          "cell_mean": 0.01088710565292636,
+          "study_equal": 0.07814865489343663,
+          "bootstrap95": [
+            -0.019520269063300014,
+            0.18863876863115464
+          ],
+          "study_LOO": [
+            0.04534391698596197,
+            0.09473417123586915
+          ]
+        },
+        "rank_reversal_fruit_conditional": {
+          "cell_mean": 0.16666666666666666,
+          "study_equal": 0.18333333333333335,
+          "bootstrap95": [
+            0,
+            0.4166666666666667
+          ],
+          "study_LOO": [
+            0.10909090909090909,
+            0.2
+          ]
+        },
+        "rank_reversal_fruit_product": {
+          "cell_mean": 0,
+          "study_equal": 0,
+          "bootstrap95": [
+            0,
+            0
+          ],
+          "study_LOO": [
+            0,
+            0
+          ]
+        },
+        "open_superior_fruit": {
+          "cell_mean": 0.625,
+          "study_equal": 0.625,
+          "bootstrap95": [
+            0.3333333333333333,
+            0.875
+          ],
+          "study_LOO": [
+            0.5909090909090909,
+            0.6818181818181818
+          ]
+        },
+        "open_superior_conditional": {
+          "cell_mean": 0.3333333333333333,
+          "study_equal": 0.41944444444444445,
+          "bootstrap95": [
+            0.18611111111111112,
+            0.6666666666666666
+          ],
+          "study_LOO": [
+            0.36666666666666664,
+            0.4575757575757576
+          ]
+        },
+        "open_superior_product": {
+          "cell_mean": 0.5416666666666666,
+          "study_equal": 0.6444444444444445,
+          "bootstrap95": [
+            0.3944444444444444,
+            0.8666666666666667
+          ],
+          "study_LOO": [
+            0.6121212121212122,
+            0.7030303030303031
+          ]
+        },
+        "open_superior_product_only": {
+          "cell_mean": 0.041666666666666664,
+          "study_equal": 0.08333333333333333,
+          "bootstrap95": [
+            0,
+            0.25
+          ],
+          "study_LOO": [
+            0,
+            0.09090909090909091
+          ]
+        },
+        "open_superior_fruit_only": {
+          "cell_mean": 0.125,
+          "study_equal": 0.06388888888888888,
+          "bootstrap95": [
+            0,
+            0.18333333333333332
+          ],
+          "study_LOO": [
+            0.009090909090909092,
+            0.06969696969696969
+          ]
+        },
+        "night_loss_product_minus_fruit": {
+          "cell_mean": 0.1622164191217054,
+          "study_equal": 0.13019089236542472,
+          "bootstrap95": [
+            0.04183471749906681,
+            0.22774802426497556
+          ],
+          "study_LOO": [
+            0.10211726695540353,
+            0.15150752120531072
+          ]
+        },
+        "day_loss_product_minus_fruit": {
+          "cell_mean": -0.010572496551343832,
+          "study_equal": 0.052630670287044955,
+          "bootstrap95": [
+            -0.011058191085063269,
+            0.11436660149197651
+          ],
+          "study_LOO": [
+            0.03813833839122341,
+            0.0666716098384946
+          ]
+        }
+      }
+    },
+    "fruit_open_ge_0_2": {
+      "cells": 22,
+      "studies": 12,
+      "plants": 12,
+      "counts": {
+        "fruit_open_superior": 13,
+        "conditional_open_superior": 8,
+        "product_open_superior": 13,
+        "product_only": 1,
+        "fruit_only": 1,
+        "fruit_conditional_reversal": 4,
+        "fruit_product_reversal": 0,
+        "product_gap_larger": 8,
+        "product_gap_smaller": 13
+      },
+      "metrics": {
+        "gap_fruit": {
+          "cell_mean": 0.07957816019486398,
+          "study_equal": 0.11109360486238502,
+          "bootstrap95": [
+            -0.03377930688626179,
+            0.25614184618143654
+          ],
+          "study_LOO": [
+            0.07493743481261678,
+            0.1528915880795396
+          ]
+        },
+        "gap_conditional": {
+          "cell_mean": 0.015290184848208887,
+          "study_equal": 0.10190114560690029,
+          "bootstrap95": [
+            -0.013063155108857825,
+            0.23246353697035016
+          ],
+          "study_LOO": [
+            0.06653888896836618,
+            0.12262401522280642
+          ]
+        },
+        "gap_product": {
+          "cell_mean": 0.10600693074116276,
+          "study_equal": 0.1989508503216997,
+          "bootstrap95": [
+            -0.01505165466294062,
+            0.41883675462562064
+          ],
+          "study_LOO": [
+            0.14076449381679446,
+            0.25619936757381506
+          ]
+        },
+        "gap_product_minus_fruit": {
+          "cell_mean": 0.026428770546298722,
+          "study_equal": 0.08785724545931471,
+          "bootstrap95": [
+            -0.005161707281767128,
+            0.19516701086203625
+          ],
+          "study_LOO": [
+            0.05593510669419261,
+            0.10532536094409978
+          ]
+        },
+        "rank_reversal_fruit_conditional": {
+          "cell_mean": 0.18181818181818182,
+          "study_equal": 0.18333333333333335,
+          "bootstrap95": [
+            0,
+            0.4166666666666667
+          ],
+          "study_LOO": [
+            0.10909090909090909,
+            0.2
+          ]
+        },
+        "rank_reversal_fruit_product": {
+          "cell_mean": 0,
+          "study_equal": 0,
+          "bootstrap95": [
+            0,
+            0
+          ],
+          "study_LOO": [
+            0,
+            0
+          ]
+        },
+        "open_superior_fruit": {
+          "cell_mean": 0.5909090909090909,
+          "study_equal": 0.625,
+          "bootstrap95": [
+            0.3333333333333333,
+            0.875
+          ],
+          "study_LOO": [
+            0.5909090909090909,
+            0.6818181818181818
+          ]
+        },
+        "open_superior_conditional": {
+          "cell_mean": 0.36363636363636365,
+          "study_equal": 0.47500000000000003,
+          "bootstrap95": [
+            0.21666666666666667,
+            0.75
+          ],
+          "study_LOO": [
+            0.4272727272727273,
+            0.5181818181818182
+          ]
+        },
+        "open_superior_product": {
+          "cell_mean": 0.5909090909090909,
+          "study_equal": 0.7000000000000001,
+          "bootstrap95": [
+            0.45,
+            0.9166666666666666
+          ],
+          "study_LOO": [
+            0.6727272727272727,
+            0.7636363636363637
+          ]
+        },
+        "open_superior_product_only": {
+          "cell_mean": 0.045454545454545456,
+          "study_equal": 0.08333333333333333,
+          "bootstrap95": [
+            0,
+            0.25
+          ],
+          "study_LOO": [
+            0,
+            0.09090909090909091
+          ]
+        },
+        "open_superior_fruit_only": {
+          "cell_mean": 0.045454545454545456,
+          "study_equal": 0.008333333333333333,
+          "bootstrap95": [
+            0,
+            0.025000000000000005
+          ],
+          "study_LOO": [
+            0,
+            0.009090909090909092
+          ]
+        },
+        "night_loss_product_minus_fruit": {
+          "cell_mean": 0.16919254497867794,
+          "study_equal": 0.1262578027719041,
+          "bootstrap95": [
+            0.03566685974809824,
+            0.2261074104523639
+          ],
+          "study_LOO": [
+            0.09782662376247192,
+            0.1472168780123791
+          ]
+        },
+        "day_loss_product_minus_fruit": {
+          "cell_mean": 0.007491711620314014,
+          "study_equal": 0.07054052389715813,
+          "bootstrap95": [
+            0.012014764707830429,
+            0.1266704162850986
+          ],
+          "study_LOO": [
+            0.0576763605113469,
+            0.08458015376506113
+          ]
+        }
+      }
+    }
+  },
+  "fourarm": {
+    "rows": [
+      {
+        "study": "Dar_2006",
+        "plant": "Marginatocereus marginatus",
+        "meta": {
+          "study_ID": "Dar_2006",
+          "DOI": "https://doi.org/10.1093/aob/mcj045",
+          "country": "Mexico",
+          "locality": "Puebla",
+          "Site_period": "NA",
+          "coordinates_lat": "18.33333336",
+          "coordinates_lon": "-97.46666669",
+          "year_start": "1997",
+          "year_end": "NA",
+          "month_start": "March",
+          "month_end": "April",
+          "plant_species": "Marginatocereus marginatus",
+          "plant_cultivar": "NA",
+          "additional_treatment": "NA",
+          "treatment_effectiveness_metric": "fruit set",
+          "effectiveness_units": "proportion"
+        },
+        "fruit": [
+          0.454,
+          0.028,
+          0.0833,
+          0
+        ],
+        "seed_conditional": [
+          102,
+          159,
+          94.5,
+          0
+        ],
+        "product": [
+          46.308,
+          4.452,
+          7.87185,
+          0
+        ],
+        "zero_fruit_structural_product_arms": [
+          "B"
+        ],
+        "source_ids": {
+          "fruit": {
+            "B": {
+              "id": "33",
+              "n": 24,
+              "error": null,
+              "error_unit": "NA",
+              "extraction": "table 2",
+              "comment": "NA"
+            },
+            "D": {
+              "id": "30",
+              "n": 37,
+              "error": null,
+              "error_unit": "NA",
+              "extraction": "table 2",
+              "comment": "NA"
+            },
+            "N": {
+              "id": "31",
+              "n": 24,
+              "error": null,
+              "error_unit": "NA",
+              "extraction": "table 2",
+              "comment": "NA"
+            },
+            "O": {
+              "id": "32",
+              "n": 55,
+              "error": null,
+              "error_unit": "NA",
+              "extraction": "table 2",
+              "comment": "NA"
+            }
+          },
+          "seed": {
+            "B": {
+              "id": "38",
+              "n": 0,
+              "error": 0,
+              "error_unit": "SE",
+              "extraction": "table 2",
+              "comment": "no fruit produced"
+            },
+            "D": {
+              "id": "35",
+              "n": 1,
+              "error": 0,
+              "error_unit": "SE",
+              "extraction": "table 2",
+              "comment": "only one fruit occurred, hence no error units"
+            },
+            "N": {
+              "id": "36",
+              "n": 2,
+              "error": 20.56,
+              "error_unit": "SE",
+              "extraction": "table 2",
+              "comment": "NA"
+            },
+            "O": {
+              "id": "37",
+              "n": 25,
+              "error": 9.21,
+              "error_unit": "SE",
+              "extraction": "table 2",
+              "comment": "NA"
+            }
+          }
+        },
+        "fruit_relative_additivity": 0.7548458149779735,
+        "product_relative_additivity": 0.7338721171287899,
+        "additivity_direction_switch": false
+      },
+      {
+        "study": "Borbon-Palomares_2018",
+        "plant": "Agave colorata",
+        "meta": {
+          "study_ID": "Borbon-Palomares_2018",
+          "DOI": "https://doi.org/10.1007/s11258-018-0847-x",
+          "country": "Mexico",
+          "locality": "Sonora",
+          "Site_period": "NA",
+          "coordinates_lat": "28.29722222",
+          "coordinates_lon": "-111.43333333",
+          "year_start": "2015",
+          "year_end": "NA",
+          "month_start": "May",
+          "month_end": "May",
+          "plant_species": "Agave colorata",
+          "plant_cultivar": "NA",
+          "additional_treatment": "NA",
+          "treatment_effectiveness_metric": "fruit set",
+          "effectiveness_units": "proportion"
+        },
+        "fruit": [
+          0.324590163934426,
+          0.0950819672131147,
+          0.498360655737704,
+          0.0327868852459017
+        ],
+        "seed_conditional": [
+          339.869281045751,
+          375.816993464052,
+          388.888888888888,
+          356.209150326797
+        ],
+        "product": [
+          110.31822565091582,
+          35.73341905068033,
+          193.80692167577334,
+          11.678988535304839
+        ],
+        "zero_fruit_structural_product_arms": [],
+        "source_ids": {
+          "fruit": {
+            "B": {
+              "id": "104",
+              "n": 172,
+              "error": 0.0688524590163933,
+              "error_unit": "SD",
+              "extraction": "WPD Fig. 5",
+              "comment": "Authors call this self-pollination"
+            },
+            "D": {
+              "id": "103",
+              "n": 30,
+              "error": 0.150819672131147,
+              "error_unit": "SD",
+              "extraction": "WPD Fig. 5",
+              "comment": "NA"
+            },
+            "N": {
+              "id": "102",
+              "n": 30,
+              "error": 0.422950819672131,
+              "error_unit": "SD",
+              "extraction": "WPD Fig. 5",
+              "comment": "NA"
+            },
+            "O": {
+              "id": "101",
+              "n": 40,
+              "error": 0.41311475409836,
+              "error_unit": "SD",
+              "extraction": "WPD Fig. 5",
+              "comment": "NA"
+            }
+          },
+          "seed": {
+            "B": {
+              "id": "108",
+              "n": 6,
+              "error": 65.359477124183,
+              "error_unit": "SD",
+              "extraction": "WPD Fig. 5",
+              "comment": "Authors call this self-pollination"
+            },
+            "D": {
+              "id": "107",
+              "n": 3,
+              "error": 44.117647058823,
+              "error_unit": "SD",
+              "extraction": "WPD Fig. 5",
+              "comment": "NA"
+            },
+            "N": {
+              "id": "106",
+              "n": 15,
+              "error": 76.797385620916,
+              "error_unit": "SD",
+              "extraction": "WPD Fig. 5",
+              "comment": "NA"
+            },
+            "O": {
+              "id": "105",
+              "n": 13,
+              "error": 63.725490196079,
+              "error_unit": "SD",
+              "extraction": "WPD Fig. 5",
+              "comment": "NA"
+            }
+          }
+        },
+        "fruit_relative_additivity": -0.7272727272727251,
+        "product_relative_additivity": -0.9748445998445973,
+        "additivity_direction_switch": false
+      },
+      {
+        "study": "Aguilar-Rodriguez_2016",
+        "plant": "Tillandsia heterophylla",
+        "meta": {
+          "study_ID": "Aguilar-Rodriguez_2016",
+          "DOI": "https://doi.org/10.1111/plb.12319",
+          "country": "Mexico",
+          "locality": "Veracruz",
+          "Site_period": "NA",
+          "coordinates_lat": "19.53147222",
+          "coordinates_lon": "-96.97780556",
+          "year_start": "2011",
+          "year_end": "NA",
+          "month_start": "March",
+          "month_end": "April",
+          "plant_species": "Tillandsia heterophylla",
+          "plant_cultivar": "NA",
+          "additional_treatment": "NA",
+          "treatment_effectiveness_metric": "fruit set",
+          "effectiveness_units": "proportion converted (orig: percent)"
+        },
+        "fruit": [
+          0.8181,
+          0.9487,
+          0.9062,
+          0.611
+        ],
+        "seed_conditional": [
+          485.39,
+          552.17,
+          526.28,
+          315.72
+        ],
+        "product": [
+          397.097559,
+          523.843679,
+          476.91493599999995,
+          192.90492
+        ],
+        "zero_fruit_structural_product_arms": [],
+        "source_ids": {
+          "fruit": {
+            "B": {
+              "id": "133",
+              "n": 18,
+              "error": null,
+              "error_unit": "NA",
+              "extraction": "Table 1",
+              "comment": "NA"
+            },
+            "D": {
+              "id": "134",
+              "n": 39,
+              "error": null,
+              "error_unit": "NA",
+              "extraction": "Table 2",
+              "comment": "NA"
+            },
+            "N": {
+              "id": "135",
+              "n": 32,
+              "error": null,
+              "error_unit": "NA",
+              "extraction": "Table 2",
+              "comment": "NA"
+            },
+            "O": {
+              "id": "136",
+              "n": 33,
+              "error": null,
+              "error_unit": "NA",
+              "extraction": "Table 2",
+              "comment": "NA"
+            }
+          },
+          "seed": {
+            "B": {
+              "id": "137",
+              "n": 11,
+              "error": 247.29,
+              "error_unit": "SD",
+              "extraction": "Table 1",
+              "comment": "NA"
+            },
+            "D": {
+              "id": "138",
+              "n": 37,
+              "error": 171.72,
+              "error_unit": "SD",
+              "extraction": "Table 2",
+              "comment": "NA"
+            },
+            "N": {
+              "id": "139",
+              "n": 29,
+              "error": 201.63,
+              "error_unit": "SD",
+              "extraction": "Table 2",
+              "comment": "NA"
+            },
+            "O": {
+              "id": "140",
+              "n": 27,
+              "error": 246.18,
+              "error_unit": "SD",
+              "extraction": "Table 2",
+              "comment": "NA"
+            }
+          }
+        },
+        "fruit_relative_additivity": -0.5204742696491871,
+        "product_relative_additivity": -1.0343960235726353,
+        "additivity_direction_switch": false
+      },
+      {
+        "study": "Hove_2007",
+        "plant": "Silene lemmonii",
+        "meta": {
+          "study_ID": "Hove_2007",
+          "DOI": "10.3120/0024-9637(2007)54[293:PBOSLC]2.0.CO;2",
+          "country": "United States",
+          "locality": "California",
+          "Site_period": "NA",
+          "coordinates_lat": "40.383886",
+          "coordinates_lon": "-123.146353",
+          "year_start": "2000",
+          "year_end": "NA",
+          "month_start": "June",
+          "month_end": "July",
+          "plant_species": "Silene lemmonii",
+          "plant_cultivar": "NA",
+          "additional_treatment": "NA",
+          "treatment_effectiveness_metric": "fruit set",
+          "effectiveness_units": "proportion fruits/flowers"
+        },
+        "fruit": [
+          0.61,
+          0.23,
+          0.34,
+          0.125
+        ],
+        "seed_conditional": [
+          12.71,
+          6.89,
+          9.22,
+          4.4
+        ],
+        "product": [
+          7.753100000000001,
+          1.5847,
+          3.1348000000000003,
+          0.55
+        ],
+        "zero_fruit_structural_product_arms": [],
+        "source_ids": {
+          "fruit": {
+            "B": {
+              "id": "411",
+              "n": 24,
+              "error": 0.06895966,
+              "error_unit": "SE",
+              "extraction": "Table 3",
+              "comment": "NA"
+            },
+            "D": {
+              "id": "412",
+              "n": 19,
+              "error": 0.031,
+              "error_unit": "SE",
+              "extraction": "Table 3",
+              "comment": "NA"
+            },
+            "N": {
+              "id": "413",
+              "n": 24,
+              "error": 0.037,
+              "error_unit": "SE",
+              "extraction": "Table 3",
+              "comment": "NA"
+            },
+            "O": {
+              "id": "414",
+              "n": 30,
+              "error": 0.032,
+              "error_unit": "SE",
+              "extraction": "Table 3",
+              "comment": "NA"
+            }
+          },
+          "seed": {
+            "B": {
+              "id": "418",
+              "n": 3,
+              "error": 1.97,
+              "error_unit": "SE",
+              "extraction": "Table 3",
+              "comment": "NA"
+            },
+            "D": {
+              "id": "419",
+              "n": 18,
+              "error": 0.58,
+              "error_unit": "SE",
+              "extraction": "Table 3",
+              "comment": "NA"
+            },
+            "N": {
+              "id": "420",
+              "n": 22,
+              "error": 0.43,
+              "error_unit": "SE",
+              "extraction": "Table 3",
+              "comment": "NA"
+            },
+            "O": {
+              "id": "421",
+              "n": 30,
+              "error": 0.26,
+              "error_unit": "SE",
+              "extraction": "Table 3",
+              "comment": "NA"
+            }
+          }
+        },
+        "fruit_relative_additivity": 0.2704918032786885,
+        "product_relative_additivity": 0.4622151139544183,
+        "additivity_direction_switch": false
+      },
+      {
+        "study": "Larrea-Alcázar_2011",
+        "plant": "Oreocereus celsianus",
+        "meta": {
+          "study_ID": "Larrea-Alcázar_2011",
+          "DOI": "10.1007/s00606-011-0485-4",
+          "country": "Bolivia",
+          "locality": "Prepuna",
+          "Site_period": "NA",
+          "coordinates_lat": "-20.75027778",
+          "coordinates_lon": "-65.62527778",
+          "year_start": "2009",
+          "year_end": "NA",
+          "month_start": "December",
+          "month_end": "February",
+          "plant_species": "Oreocereus celsianus",
+          "plant_cultivar": "NA",
+          "additional_treatment": "NA",
+          "treatment_effectiveness_metric": "fruit set",
+          "effectiveness_units": "proportion"
+        },
+        "fruit": [
+          0.73,
+          0.71,
+          0.21,
+          0.32
+        ],
+        "seed_conditional": [
+          970,
+          976,
+          255,
+          723
+        ],
+        "product": [
+          708.1,
+          692.9599999999999,
+          53.55,
+          231.36
+        ],
+        "zero_fruit_structural_product_arms": [],
+        "source_ids": {
+          "fruit": {
+            "B": {
+              "id": "468",
+              "n": 19,
+              "error": null,
+              "error_unit": "NA",
+              "extraction": "Table 2",
+              "comment": "\"autogamy\". Authors also report \"apomixis\""
+            },
+            "D": {
+              "id": "470",
+              "n": 21,
+              "error": null,
+              "error_unit": "NA",
+              "extraction": "Table 2",
+              "comment": "NA"
+            },
+            "N": {
+              "id": "471",
+              "n": 14,
+              "error": null,
+              "error_unit": "NA",
+              "extraction": "Table 2",
+              "comment": "NA"
+            },
+            "O": {
+              "id": "472",
+              "n": 22,
+              "error": null,
+              "error_unit": "NA",
+              "extraction": "Table 2",
+              "comment": "NA"
+            }
+          },
+          "seed": {
+            "B": {
+              "id": "473",
+              "n": 6,
+              "error": null,
+              "error_unit": "min-max",
+              "extraction": "Table 2",
+              "comment": "\"autogamy\". Authors also report \"apomixis\""
+            },
+            "D": {
+              "id": "475",
+              "n": 15,
+              "error": null,
+              "error_unit": "min-max",
+              "extraction": "Table 2",
+              "comment": "NA"
+            },
+            "N": {
+              "id": "476",
+              "n": 3,
+              "error": null,
+              "error_unit": "min-max",
+              "extraction": "Table 2",
+              "comment": "NA"
+            },
+            "O": {
+              "id": "477",
+              "n": 16,
+              "error": null,
+              "error_unit": "min-max",
+              "extraction": "Table 2",
+              "comment": "NA"
+            }
+          }
+        },
+        "fruit_relative_additivity": 0.17808219178082196,
+        "product_relative_additivity": 0.2724897613331452,
+        "additivity_direction_switch": false
+      },
+      {
+        "study": "Lemaitre_2014",
+        "plant": "Echinopsis chiloensis",
+        "meta": {
+          "study_ID": "Lemaitre_2014",
+          "DOI": "10.1007/s11829-014-9308-1",
+          "country": "Chile",
+          "locality": "Reserva Nacional Rio Clarillo",
+          "Site_period": "NA",
+          "coordinates_lat": "-33.68361111",
+          "coordinates_lon": "-70.40861111",
+          "year_start": "2013",
+          "year_end": "NA",
+          "month_start": "November",
+          "month_end": "February",
+          "plant_species": "Echinopsis chiloensis",
+          "plant_cultivar": "ssp. chiloensis",
+          "additional_treatment": "NA",
+          "treatment_effectiveness_metric": "fruit set",
+          "effectiveness_units": "proportion"
+        },
+        "fruit": [
+          0.8,
+          0.48,
+          0.2,
+          0
+        ],
+        "seed_conditional": [
+          2850.2,
+          764.8,
+          1599,
+          0
+        ],
+        "product": [
+          2280.16,
+          367.104,
+          319.8,
+          0
+        ],
+        "zero_fruit_structural_product_arms": [
+          "B"
+        ],
+        "source_ids": {
+          "fruit": {
+            "B": {
+              "id": "478",
+              "n": 25,
+              "error": null,
+              "error_unit": "NA",
+              "extraction": "Table 3",
+              "comment": "NA"
+            },
+            "D": {
+              "id": "480",
+              "n": 25,
+              "error": null,
+              "error_unit": "NA",
+              "extraction": "Table 3",
+              "comment": "NA"
+            },
+            "N": {
+              "id": "481",
+              "n": 25,
+              "error": null,
+              "error_unit": "NA",
+              "extraction": "Table 3",
+              "comment": "NA"
+            },
+            "O": {
+              "id": "479",
+              "n": 25,
+              "error": null,
+              "error_unit": "NA",
+              "extraction": "Table 3",
+              "comment": "NA"
+            }
+          },
+          "seed": {
+            "B": {
+              "id": "482",
+              "n": 0,
+              "error": 0,
+              "error_unit": "SE",
+              "extraction": "Table 3",
+              "comment": "NA"
+            },
+            "D": {
+              "id": "484",
+              "n": 12,
+              "error": 221.1,
+              "error_unit": "SE",
+              "extraction": "Table 3",
+              "comment": "NA"
+            },
+            "N": {
+              "id": "485",
+              "n": 5,
+              "error": 376.8,
+              "error_unit": "SE",
+              "extraction": "Table 3",
+              "comment": "NA"
+            },
+            "O": {
+              "id": "483",
+              "n": 20,
+              "error": 393.8,
+              "error_unit": "SE",
+              "extraction": "Table 3",
+              "comment": "NA"
+            }
+          }
+        },
+        "fruit_relative_additivity": 0.15000000000000005,
+        "product_relative_additivity": 0.6987474563188548,
+        "additivity_direction_switch": false
+      },
+      {
+        "study": "Luo_2011",
+        "plant": "Jatropha curcas",
+        "meta": {
+          "study_ID": "Luo_2011",
+          "DOI": "10.1603/EC10265",
+          "country": "China",
+          "locality": "Yunnan",
+          "Site_period": "NA",
+          "coordinates_lat": "24.36694444",
+          "coordinates_lon": "101.65027778",
+          "year_start": "2009",
+          "year_end": "NA",
+          "month_start": "May",
+          "month_end": "May",
+          "plant_species": "Jatropha curcas",
+          "plant_cultivar": "NA",
+          "additional_treatment": "NA",
+          "treatment_effectiveness_metric": "fruit set",
+          "effectiveness_units": "proportion"
+        },
+        "fruit": [
+          0.626200873362445,
+          0.601746724890829,
+          0.479475982532751,
+          0.0777292576419214
+        ],
+        "seed_conditional": [
+          2.71428571428571,
+          2.67281105990783,
+          2.31336405529953,
+          2.13364055299539
+        ],
+        "product": [
+          1.6996880848409195,
+          1.6083553015515222,
+          1.1092025033706914,
+          0.16584629625903033
+        ],
+        "zero_fruit_structural_product_arms": [],
+        "source_ids": {
+          "fruit": {
+            "B": {
+              "id": "520",
+              "n": 90,
+              "error": 0.0558951965065496,
+              "error_unit": "SE",
+              "extraction": "Fig. 3",
+              "comment": "NA"
+            },
+            "D": {
+              "id": "522",
+              "n": 92,
+              "error": 0.108296943231441,
+              "error_unit": "SE",
+              "extraction": "Fig. 3",
+              "comment": "NA"
+            },
+            "N": {
+              "id": "521",
+              "n": 100,
+              "error": 0.076855895196506,
+              "error_unit": "SE",
+              "extraction": "Fig. 3",
+              "comment": "NA"
+            },
+            "O": {
+              "id": "523",
+              "n": 95,
+              "error": 0.0558951965065499,
+              "error_unit": "SE",
+              "extraction": "Fig. 3",
+              "comment": "NA"
+            }
+          },
+          "seed": {
+            "B": {
+              "id": "524",
+              "n": 7,
+              "error": 0.69124423963133,
+              "error_unit": "SE",
+              "extraction": "Fig. 3",
+              "comment": "NA"
+            },
+            "D": {
+              "id": "526",
+              "n": 55,
+              "error": 0.13824884792627,
+              "error_unit": "SE",
+              "extraction": "Fig. 3",
+              "comment": "NA"
+            },
+            "N": {
+              "id": "525",
+              "n": 48,
+              "error": 0.33179723502305,
+              "error_unit": "SE",
+              "extraction": "Fig. 3",
+              "comment": "NA"
+            },
+            "O": {
+              "id": "527",
+              "n": 60,
+              "error": 0.16589861751152,
+              "error_unit": "SE",
+              "extraction": "Fig. 3",
+              "comment": "NA"
+            }
+          }
+        },
+        "fruit_relative_additivity": -0.6025104602510458,
+        "product_relative_additivity": -0.5012822243217689,
+        "additivity_direction_switch": false
+      },
+      {
+        "study": "McMullen_2009",
+        "plant": "Ipomoea habeliana",
+        "meta": {
+          "study_ID": "McMullen_2009",
+          "DOI": "10.1111/j.1095-8339.2009.00963.x",
+          "country": "Ecuador",
+          "locality": "Galapagos",
+          "Site_period": "NA",
+          "coordinates_lat": "0.554473",
+          "coordinates_lon": "-90.73136",
+          "year_start": "1993",
+          "year_end": "NA",
+          "month_start": "June",
+          "month_end": "July",
+          "plant_species": "Ipomoea habeliana",
+          "plant_cultivar": "NA",
+          "additional_treatment": "NA",
+          "treatment_effectiveness_metric": "fruit set",
+          "effectiveness_units": "proportion"
+        },
+        "fruit": [
+          0.557225433526011,
+          0.603468208092485,
+          0.598843930635838,
+          0.513294797687861
+        ],
+        "seed_conditional": [
+          2.4438877755511,
+          2.24549098196392,
+          2.1192384769539,
+          2.56112224448897
+        ],
+        "product": [
+          1.3617964252203802,
+          1.3550824191736015,
+          1.2690930994937804,
+          1.3146107243388465
+        ],
+        "zero_fruit_structural_product_arms": [],
+        "source_ids": {
+          "fruit": {
+            "B": {
+              "id": "529",
+              "n": 10,
+              "error": 0.184971098265896,
+              "error_unit": "CI95",
+              "extraction": "Fig. 3",
+              "comment": "\"AA\""
+            },
+            "D": {
+              "id": "531",
+              "n": 13,
+              "error": 0.219653179190752,
+              "error_unit": "CI95",
+              "extraction": "Fig. 3",
+              "comment": "\"DP\""
+            },
+            "N": {
+              "id": "532",
+              "n": 11,
+              "error": 0.198843930635838,
+              "error_unit": "CI95",
+              "extraction": "Fig. 3",
+              "comment": "\"NP\""
+            },
+            "O": {
+              "id": "528",
+              "n": 14,
+              "error": 0.161849710982659,
+              "error_unit": "CI95",
+              "extraction": "Fig. 3",
+              "comment": "\"OP\""
+            }
+          },
+          "seed": {
+            "B": {
+              "id": "534",
+              "n": 10,
+              "error": 0.7124248496994,
+              "error_unit": "CI95",
+              "extraction": "Fig. 4",
+              "comment": "\"AA\""
+            },
+            "D": {
+              "id": "536",
+              "n": 13,
+              "error": 0.78456913827656,
+              "error_unit": "CI95",
+              "extraction": "Fig. 4",
+              "comment": "\"DP\""
+            },
+            "N": {
+              "id": "537",
+              "n": 11,
+              "error": 0.67635270541083,
+              "error_unit": "CI95",
+              "extraction": "Fig. 4",
+              "comment": "\"NP\""
+            },
+            "O": {
+              "id": "533",
+              "n": 14,
+              "error": 0.64028056112224,
+              "error_unit": "CI95",
+              "extraction": "Fig. 4",
+              "comment": "\"OP\""
+            }
+          }
+        },
+        "fruit_relative_additivity": -0.2365145228215773,
+        "product_relative_additivity": 0.038354947864833934,
+        "additivity_direction_switch": true
+      },
+      {
+        "study": "Molina-Freaner_2004",
+        "plant": "Pachycereus pecten-aboriginum",
+        "meta": {
+          "study_ID": "Molina-Freaner_2004",
+          "DOI": "10.1016/S0140-1963(02)00323-3",
+          "country": "Mexico",
+          "locality": "Sonora",
+          "Site_period": "NA",
+          "coordinates_lat": "28.68361111",
+          "coordinates_lon": "-110.26694444",
+          "year_start": "1998",
+          "year_end": "NA",
+          "month_start": "January",
+          "month_end": "February",
+          "plant_species": "Pachycereus pecten-aboriginum",
+          "plant_cultivar": "NA",
+          "additional_treatment": "NA",
+          "treatment_effectiveness_metric": "fruit set",
+          "effectiveness_units": "fruit/flower"
+        },
+        "fruit": [
+          0.26,
+          0.18,
+          0.04,
+          0
+        ],
+        "seed_conditional": [
+          235.9,
+          120.1,
+          100,
+          0
+        ],
+        "product": [
+          61.334,
+          21.618,
+          4,
+          0
+        ],
+        "zero_fruit_structural_product_arms": [
+          "B"
+        ],
+        "source_ids": {
+          "fruit": {
+            "B": {
+              "id": "566",
+              "n": 40,
+              "error": 0,
+              "error_unit": "SD",
+              "extraction": "Table 1",
+              "comment": "NA"
+            },
+            "D": {
+              "id": "567",
+              "n": 44,
+              "error": 0.08,
+              "error_unit": "SD",
+              "extraction": "Table 1",
+              "comment": "NA"
+            },
+            "N": {
+              "id": "568",
+              "n": 48,
+              "error": 0.03,
+              "error_unit": "SD",
+              "extraction": "Table 1",
+              "comment": "NA"
+            },
+            "O": {
+              "id": "569",
+              "n": 132,
+              "error": 0.35,
+              "error_unit": "SD",
+              "extraction": "Table 1",
+              "comment": "NA"
+            }
+          },
+          "seed": {
+            "B": {
+              "id": "571",
+              "n": 0,
+              "error": 0,
+              "error_unit": "SD",
+              "extraction": "Table 1",
+              "comment": "NA"
+            },
+            "D": {
+              "id": "572",
+              "n": 8,
+              "error": 85.9,
+              "error_unit": "SD",
+              "extraction": "Table 1",
+              "comment": "NA"
+            },
+            "N": {
+              "id": "573",
+              "n": 2,
+              "error": 0,
+              "error_unit": "SD",
+              "extraction": "Table 1",
+              "comment": "NA"
+            },
+            "O": {
+              "id": "574",
+              "n": 34,
+              "error": 167.3,
+              "error_unit": "SD",
+              "extraction": "Table 1",
+              "comment": "NA"
+            }
+          }
+        },
+        "fruit_relative_additivity": 0.1538461538461539,
+        "product_relative_additivity": 0.5823197573939415,
+        "additivity_direction_switch": false
+      },
+      {
+        "study": "Payne_2016",
+        "plant": "Aloe peglerae",
+        "meta": {
+          "study_ID": "Payne_2016",
+          "DOI": "10.1111/aec.12387",
+          "country": "South Africa",
+          "locality": "Pretoria",
+          "Site_period": "NA",
+          "coordinates_lat": "-25.68361111",
+          "coordinates_lon": "27.98361111",
+          "year_start": "2013",
+          "year_end": "NA",
+          "month_start": "July",
+          "month_end": "August",
+          "plant_species": "Aloe peglerae",
+          "plant_cultivar": "NA",
+          "additional_treatment": "NA",
+          "treatment_effectiveness_metric": "fruit set",
+          "effectiveness_units": "proportion converted (orig: percent)"
+        },
+        "fruit": [
+          0.22,
+          0.233,
+          0.09,
+          0
+        ],
+        "seed_conditional": [
+          43,
+          43,
+          24,
+          0
+        ],
+        "product": [
+          9.46,
+          10.019,
+          2.16,
+          0
+        ],
+        "zero_fruit_structural_product_arms": [
+          "B"
+        ],
+        "source_ids": {
+          "fruit": {
+            "B": {
+              "id": "650",
+              "n": 12,
+              "error": null,
+              "error_unit": "NA",
+              "extraction": "text",
+              "comment": "NA"
+            },
+            "D": {
+              "id": "652",
+              "n": 12,
+              "error": null,
+              "error_unit": "NA",
+              "extraction": "text",
+              "comment": "DIURtrt"
+            },
+            "N": {
+              "id": "651",
+              "n": 12,
+              "error": null,
+              "error_unit": "NA",
+              "extraction": "text",
+              "comment": "NOCTtrt"
+            },
+            "O": {
+              "id": "653",
+              "n": 12,
+              "error": null,
+              "error_unit": "NA",
+              "extraction": "Fig. 2",
+              "comment": "NA"
+            }
+          },
+          "seed": {
+            "B": {
+              "id": "654",
+              "n": 0,
+              "error": 0,
+              "error_unit": "SE",
+              "extraction": "text",
+              "comment": "NA"
+            },
+            "D": {
+              "id": "656",
+              "n": 55,
+              "error": 5,
+              "error_unit": "SE",
+              "extraction": "text",
+              "comment": "DIURtrt"
+            },
+            "N": {
+              "id": "655",
+              "n": 39,
+              "error": 19,
+              "error_unit": "SE",
+              "extraction": "text",
+              "comment": "NOCTtrt"
+            },
+            "O": {
+              "id": "657",
+              "n": 50,
+              "error": 6,
+              "error_unit": "SE",
+              "extraction": "text",
+              "comment": "NA"
+            }
+          }
+        },
+        "fruit_relative_additivity": -0.4681818181818182,
+        "product_relative_additivity": -0.28742071881606757,
+        "additivity_direction_switch": false
+      }
+    ],
+    "stops": [
+      {
+        "study": "Arizaga_2000",
+        "plant": "Agave macroacantha",
+        "reason": "missing or inconsistent positive-fruit conditional seed support",
+        "fruit": [
+          0.239673913043478,
+          0.0179347826086956,
+          0.242119565217391,
+          0.0138586956521739
+        ],
+        "seed": [
+          140.46,
+          0,
+          150.22,
+          0
+        ]
+      }
+    ],
+    "n": 10,
+    "studies": 10,
+    "direction_switch": 1
+  }
+}
