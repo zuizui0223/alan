@@ -1,0 +1,35 @@
+{
+  "checked_date": "2026-12-01",
+  "main": "db82976f834cc048e76e69e6f621ba11e3ef33e5",
+  "pr_heads": {
+    "101": "437011edd2de22904535d648d47e56d94ff48ad2",
+    "100": "12fc9cc40202b17384fa28bc787ca637c88d330e",
+    "99": "b2d6e047ec5dc0d87bede7ad171dbbf8d124c7aa",
+    "96": "948340f52d4b7e2db112a768fa4a3e8c0fd06a18"
+  },
+  "scope": "Recalculation from saved study effects and SE only; not fresh raw-source replay or final eligibility audit",
+  "checks": {
+    "emergence": {
+      "source_path": "database/alan_experiments/arthropod_expansion_20261122/chironomid_emergence_20261124/chironomid_emergence_k2_frozen_20261124.json",
+      "source_sha256": "059e8c3d5c249f194ac8e51ca59ce66d4670579bc7d91075e77f7dbb3e319a42",
+      "k": 2,
+      "RR": 1.4062321732688763,
+      "mKH95": [
+        0.0009009415455300588,
+        2194.9136821890843
+      ],
+      "tau2": 0.5971612986872729
+    },
+    "drift": {
+      "source_path": "database/alan_experiments/arthropod_expansion_20261122/stream_drift_20261124/two_programme_four_order_source_estimates_20261124.json",
+      "source_sha256": "fd7249a02677587894d2095a5ccc89e592e6afdfac3af2af828694bd1a7a71e0",
+      "k": 2,
+      "RR": 1.2159960467857396,
+      "mKH95": [
+        0.6398196602507326,
+        2.3110361835694366
+      ],
+      "tau2": 0.001359904329136968
+    }
+  }
+}
