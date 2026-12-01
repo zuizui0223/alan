@@ -1,0 +1,31 @@
+openalex_id,screen_stage,note
+W2117166074,other_exposure_or_endpoint_title,
+W2163896961,stream_flux,"Meyer and Sullivan, Ohio stream-riparian invertebrate flux and assemblages. Compare the associated Meyer thesis before counting reports."
+W2203913137,context_or_secondary_title,
+W2222875811,thesis_summary_checked,Bat assemblages and echolocation at Kwalata; a paired water-margin insect capture contrast was not verified.
+W2229664085,context_or_secondary_title,
+W2594423333,other_exposure_or_endpoint_title,
+W2604679636,related_thesis,Ohio State thesis by Meyer. Linked to the Ohio stream-flux research. No independent predator capture contrast established here.
+W2618512289,other_exposure_or_endpoint_title,
+W2621750504,context_primary_endpoint_checked,"Polarizing traps caught mayflies at different distances from a creek bridge. Oviposition and road-following study, without a predator outcome."
+W2624887706,related_thesis,Manfrin doctoral thesis on the ditch programme. Do not count as an independent replicate of the associated isotope report.
+W2774900007,isotope_diet_context,"Drainage ditch, 2013. Tables A2 and A3 provide seasonal isotope diet estimates and insect availability; one illuminated and one comparison site."
+W2955574183,context_primary_endpoint_checked,Eight river sites. Authors used bat passes as an activity proxy. Insects sampled separately on adhesive plates. No observed captures per arriving insect or per hour.
+W3011271725,already_extracted_web_stock,
+W3092606382,already_extracted_web_stock,
+W3136530327,context_or_secondary_title,
+W3148724572,other_exposure_or_endpoint_title,
+W3206528609,context_or_secondary_title,
+W4225556999,context_or_secondary_title,
+W4251927559,context_or_secondary_title,
+W4320729832,context_primary_endpoint_checked,Urban peat bog plant and moth community associations; no paired direct attack or feeding endpoint in the reported study.
+W4385637967,context_or_secondary_title,
+W4390887036,context_or_secondary_title,
+W4396514036,secondary_report_original_checked,"Schoen summarizes Gomes et al. (10.1016/j.anbehav.2024.01.025). Primary lifetime light exposure of Venturia canescens at 0, 0.7 or 20 lx measured feeding, egg laying and reproductive success. No waterside flying-insect capture outcome."
+W4403348857,context_or_secondary_title,
+W4409257133,shared_landau_flumes,Same 2022 Landau 16-flume programme as Ogbeide et al.; spider abundance and emergence endpoints.
+W4413035025,context_or_secondary_title,
+W4415503446,other_exposure_or_endpoint_title,
+W7128910052,prey_quality_context,Fatty acid/food-quality experiment. Associated figshare collection is data for the report.
+W7131235253,linked_data,Data collection associated with W7128910052. No additional programme.
+W7157148704,isotope_diet_context,"Landau flumes. Fig 3a, light alone versus control, posterior contrast in aquatic dietary share +8.7 pp (95% HDI -8 to +25)."
