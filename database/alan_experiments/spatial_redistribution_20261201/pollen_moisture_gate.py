@@ -43,6 +43,7 @@ def main():
     counts=C.Counter(txt(r["MothReference"]) for r in pol)
     sample=C.defaultdict(list); audit=C.Counter()
     source_grains=C.Counter(); source_occurrence=C.Counter()
+    explicit_positive=C.Counter(); positive_profiles=C.Counter(); observed_cells=C.Counter(); blanks=C.Counter()
     for r in pol:
         key=txt(r["MothReference"])
         if len(ref[key])!=1 or counts[key]!=1:
@@ -51,6 +52,11 @@ def main():
         if txt(m["BinomialName"])!=txt(r["BinomialName"]):
             audit["name_mismatch"]+=1;continue
         v={k:num(r[k]) for k in cols}
+        for k,q in v.items():
+            if q is None: blanks[k]+=1
+            else:
+                observed_cells[k]+=1
+                if q>0: explicit_positive[k]+=q; positive_profiles[k]+=1
         if any(q is None for q in v.values()):
             audit["incomplete_profile"]+=1;continue
         sample[(txt(m["Method"]),txt(m["Site"]),txt(m["Date"]),treatment(m["Treatment"]))].append(v)
@@ -72,7 +78,7 @@ def main():
             per_group[g]={"morphotypes":len(labels),"conditional_grains_per_complete_profile":boot(pairs)}
         support[method]=per_group
     receipt={"source_doi":"10.5285/31cc5cec-d33b-4dd6-a932-061ff947e708","eiv_sha256":EIV_SHA,"source_hashes":HASHES,
-      "pollen_columns":len(cols),"metadata":[{"label":k,**v,"grains_in_valid_profiles":source_grains[k],"positive_profiles":source_occurrence[k]} for k,v in meta.items()],
+      "pollen_columns":len(cols),"metadata":[{"label":k,**v,"grains_in_valid_profiles":source_grains[k],"positive_profiles":source_occurrence[k],"explicit_positive_grains":explicit_positive[k],"explicit_positive_profiles":positive_profiles[k],"observed_numeric_cells":observed_cells[k],"blank_cells":blanks[k]} for k,v in meta.items()],
       "class_counts":{g:len(v) for g,v in group_cols.items()},"join_audit":dict(audit),"conditional_profile_results":support,
       "wet_moderator_supported":False,"scope":"Taxon resolution gate: exact named morphotypes only; no wet label inferred for unknowns. Even supported carrier-level composition would not establish delivered pollen, plant reproductive effects, or wet-habitat causality."}
     Path(a.out).write_text(json.dumps(receipt,indent=2,ensure_ascii=False,allow_nan=False)+"\n")
