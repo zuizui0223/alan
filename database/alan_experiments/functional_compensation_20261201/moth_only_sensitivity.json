@@ -1,0 +1,260 @@
+{
+  "base_commit": "107475e6ff6b25ffebc06d2114f32e8f9dddbd3c",
+  "inputs": [
+    {
+      "path": "database/alan_experiments/functional_compensation_20261201/diel_sensitivity.json",
+      "git_blob_sha": "070cfb8fac2eaa5ecd120971316559297990d1da"
+    },
+    {
+      "path": "results/all_species_forest/biotic_interactions/page2021_original_moth_fly_sameplant_function_20261118.json",
+      "git_blob_sha": "a5c6259e5f31e5e62bb018ed950254ab22f48549"
+    }
+  ],
+  "thresholds": {
+    "all_rows": {
+      "day": {
+        "fly_gain": 2.4400000000000004,
+        "lepidoptera_loss": 0.43000000000000005,
+        "moth_only_break_even": 0.1762295081967213
+      },
+      "night": {
+        "fly_gain": 0.9704010025062656,
+        "lepidoptera_loss": 4.839333181438444,
+        "moth_only_break_even": 4.986941654985767
+      },
+      "equal_survey_window": {
+        "fly_gain": 1.7052005012531328,
+        "lepidoptera_loss": 2.634666590719222,
+        "moth_only_break_even": 1.5450773025125404
+      }
+    },
+    "unique_pairs": {
+      "day": {
+        "fly_gain": 2.4400000000000004,
+        "lepidoptera_loss": 0.43000000000000005,
+        "moth_only_break_even": 0.1762295081967213
+      },
+      "night": {
+        "fly_gain": 1.065734434124527,
+        "lepidoptera_loss": 4.942153422772618,
+        "moth_only_break_even": 4.637321704663196
+      },
+      "equal_survey_window": {
+        "fly_gain": 1.7528672170622634,
+        "lepidoptera_loss": 2.686076711386309,
+        "moth_only_break_even": 1.5323902947355408
+      }
+    },
+    "clean_pairs": {
+      "day": {
+        "fly_gain": 3.0202941176470586,
+        "lepidoptera_loss": 0.43014705882352944,
+        "moth_only_break_even": 0.14241893076248907
+      },
+      "night": {
+        "fly_gain": 1.0739215686274508,
+        "lepidoptera_loss": 4.90016511867905,
+        "moth_only_break_even": 4.56287056879006
+      },
+      "equal_survey_window": {
+        "fly_gain": 2.0471078431372547,
+        "lepidoptera_loss": 2.66515608875129,
+        "moth_only_break_even": 1.3019128902690624
+      }
+    },
+    "clean_common_diel_keys": {
+      "day": {
+        "fly_gain": 2.948571428571428,
+        "lepidoptera_loss": 0.43428571428571433,
+        "moth_only_break_even": 0.1472868217054264
+      },
+      "night": {
+        "fly_gain": 1.0857142857142859,
+        "lepidoptera_loss": 5.424761904761905,
+        "moth_only_break_even": 4.996491228070175
+      },
+      "equal_survey_window": {
+        "fly_gain": 2.017142857142857,
+        "lepidoptera_loss": 2.92952380952381,
+        "moth_only_break_even": 1.452313503305005
+      }
+    }
+  },
+  "cases": [
+    {
+      "study": "Castro_2013_1",
+      "plant": "Polygaloides_vayredae",
+      "fly_q": 0,
+      "moth_q": 0,
+      "ratio": null,
+      "visit_unit": "number of visits per unit time per unit area",
+      "passes_scenario": {
+        "all_rows": {
+          "day": null,
+          "night": null,
+          "equal_survey_window": null
+        },
+        "unique_pairs": {
+          "day": null,
+          "night": null,
+          "equal_survey_window": null
+        },
+        "clean_pairs": {
+          "day": null,
+          "night": null,
+          "equal_survey_window": null
+        },
+        "clean_common_diel_keys": {
+          "day": null,
+          "night": null,
+          "equal_survey_window": null
+        }
+      }
+    },
+    {
+      "study": "Kishore_2012_1",
+      "plant": "Amomum_subulatum",
+      "fly_q": 32,
+      "moth_q": 78,
+      "ratio": 0.41025641025641024,
+      "visit_unit": "number of visits per unit time per unit area",
+      "passes_scenario": {
+        "all_rows": {
+          "day": true,
+          "night": false,
+          "equal_survey_window": false
+        },
+        "unique_pairs": {
+          "day": true,
+          "night": false,
+          "equal_survey_window": false
+        },
+        "clean_pairs": {
+          "day": true,
+          "night": false,
+          "equal_survey_window": false
+        },
+        "clean_common_diel_keys": {
+          "day": true,
+          "night": false,
+          "equal_survey_window": false
+        }
+      }
+    },
+    {
+      "study": "Medel_2018_1",
+      "plant": "Erythranthe_lutea",
+      "fly_q": 4,
+      "moth_q": 1.3,
+      "ratio": 3.0769230769230766,
+      "visit_unit": "number of flowers visited per unit time per unit area",
+      "passes_scenario": {
+        "all_rows": {
+          "day": true,
+          "night": false,
+          "equal_survey_window": true
+        },
+        "unique_pairs": {
+          "day": true,
+          "night": false,
+          "equal_survey_window": true
+        },
+        "clean_pairs": {
+          "day": true,
+          "night": false,
+          "equal_survey_window": true
+        },
+        "clean_common_diel_keys": {
+          "day": true,
+          "night": false,
+          "equal_survey_window": true
+        }
+      }
+    },
+    {
+      "study": "Reynolds_2008_1",
+      "plant": "Silene_caroliniana",
+      "fly_q": 43.3,
+      "moth_q": 249,
+      "ratio": 0.17389558232931726,
+      "visit_unit": "number of flowers visited per unit time per unit area",
+      "passes_scenario": {
+        "all_rows": {
+          "day": false,
+          "night": false,
+          "equal_survey_window": false
+        },
+        "unique_pairs": {
+          "day": false,
+          "night": false,
+          "equal_survey_window": false
+        },
+        "clean_pairs": {
+          "day": true,
+          "night": false,
+          "equal_survey_window": false
+        },
+        "clean_common_diel_keys": {
+          "day": true,
+          "night": false,
+          "equal_survey_window": false
+        }
+      }
+    },
+    {
+      "study": "Wester_2017_1",
+      "plant": "Syncolostemon_densiflorus",
+      "fly_q": 1.8,
+      "moth_q": 0.6,
+      "ratio": 3,
+      "visit_unit": "other",
+      "passes_scenario": {
+        "all_rows": {
+          "day": true,
+          "night": false,
+          "equal_survey_window": true
+        },
+        "unique_pairs": {
+          "day": true,
+          "night": false,
+          "equal_survey_window": true
+        },
+        "clean_pairs": {
+          "day": true,
+          "night": false,
+          "equal_survey_window": true
+        },
+        "clean_common_diel_keys": {
+          "day": true,
+          "night": false,
+          "equal_survey_window": true
+        }
+      }
+    }
+  ],
+  "finite_case_n": 4,
+  "zero_zero_case_n": 1,
+  "counts_passing_by_spec": {
+    "all_rows": {
+      "day": 3,
+      "night": 0,
+      "equal_survey_window": 2
+    },
+    "unique_pairs": {
+      "day": 3,
+      "night": 0,
+      "equal_survey_window": 2
+    },
+    "clean_pairs": {
+      "day": 4,
+      "night": 0,
+      "equal_survey_window": 2
+    },
+    "clean_common_diel_keys": {
+      "day": 4,
+      "night": 0,
+      "equal_survey_window": 2
+    }
+  },
+  "scope": "Conditional comparison of Lu Lepidoptera losses to independent Page moth single-visit q; no cross-plant causal effect or meta-analysis."
+}
