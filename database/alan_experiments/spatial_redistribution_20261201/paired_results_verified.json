@@ -1,0 +1,228 @@
+{
+  "run_id": 46657634870,
+  "commit": "44382449ab7d4f335af6041bb67665ec026d1e0e",
+  "artifact_id": 15490904342,
+  "artifact_sha256": "08ed20bbf729fe874eef241db2759f0bcea794b035d0b88948658468bd220abe",
+  "result": {
+    "source_doi": "10.5285/31cc5cec-d33b-4dd6-a932-061ff947e708",
+    "source_hashes": {
+      "F1_sites.csv": "0584befa8a5068be620ba977f179d55238222ddecab492076ff8864d2238c6e6",
+      "F2_moths.csv": "6a460e3314a51a609523553b04248416aa4494afe411f70d63ab702991cadc11",
+      "F3_overhead.csv": "866e4257b8aed7652ee5b5738ed17e5023ad1aae8af2f4ef0d887e3bd4455b79",
+      "F4_pollen.csv": "e205e9d7320ec12e97e4d8bcbd1e31ed03fbde92d03dcf4688f520e595b9735b"
+    },
+    "audit": {
+      "moth_treatments": {
+        "Unlit": 902,
+        "Lit": 697
+      },
+      "overhead_treatments": {
+        "Lit": 45,
+        "Unlit": 45
+      },
+      "moth_methods": {
+        "Transect": 609,
+        "Trap": 990
+      },
+      "moth_reference_unique": 1599,
+      "pollen_reference_unique": 359,
+      "moth_site_labels": [
+        "1",
+        "12",
+        "17",
+        "21",
+        "22",
+        "29",
+        "30",
+        "32",
+        "38",
+        "41",
+        "44",
+        "55",
+        "59",
+        "60",
+        "61",
+        "62",
+        "63",
+        "64",
+        "67",
+        "69"
+      ],
+      "overhead_site_labels": [
+        "1",
+        "12",
+        "17",
+        "21",
+        "22",
+        "29",
+        "30",
+        "32",
+        "38",
+        "41",
+        "44",
+        "55",
+        "59",
+        "60",
+        "61",
+        "62",
+        "63",
+        "64",
+        "67",
+        "69"
+      ],
+      "overhead_raw_first_rows": [
+        {
+          "Date": "10/06/2014",
+          "Site": "1",
+          "Treatment": "Lit",
+          "FirstCount": "1",
+          "SecondCount": "0",
+          "ThirdCount": "0"
+        },
+        {
+          "Date": "10/06/2014",
+          "Site": "1",
+          "Treatment": "Unlit",
+          "FirstCount": "1",
+          "SecondCount": "4",
+          "ThirdCount": "0"
+        }
+      ]
+    },
+    "overhead_missing_count_rows": 0,
+    "overhead_sum_all_rows": 434,
+    "overhead_pairs": {
+      "n_pairs": 45,
+      "sites": 20,
+      "lit_site_mean": 6.4,
+      "dark_site_mean": 3.3833333333333333,
+      "ratio": 1.891625615763547,
+      "cluster_bootstrap95": [
+        1.5267857142857144,
+        2.5461254612546127
+      ],
+      "valid_bootstrap_draws": 3999
+    },
+    "moth_count_analysis": {
+      "Transect": {
+        "conditional_positive_catch_pairs": {
+          "n_pairs": 45,
+          "sites": 20,
+          "lit_site_mean": 5.341666666666667,
+          "dark_site_mean": 8.241666666666667,
+          "ratio": 0.6481294236602628,
+          "cluster_bootstrap95": [
+            0.5348837209302325,
+            0.782051282051282
+          ],
+          "valid_bootstrap_draws": 3999
+        },
+        "common_overhead_positive_catch_pairs": {
+          "n_pairs": 44,
+          "sites": 20,
+          "lit_site_mean": 5.35,
+          "dark_site_mean": 8.291666666666666,
+          "ratio": 0.6452261306532663,
+          "cluster_bootstrap95": [
+            0.5322415557830091,
+            0.7765108323831242
+          ],
+          "valid_bootstrap_draws": 3999
+        },
+        "common_overhead": {
+          "n_pairs": 44,
+          "sites": 20,
+          "lit_site_mean": 6.583333333333333,
+          "dark_site_mean": 3.45,
+          "ratio": 1.9082125603864732,
+          "cluster_bootstrap95": [
+            1.5348837209302326,
+            2.5567010309278353
+          ],
+          "valid_bootstrap_draws": 3999
+        },
+        "overhead_to_catch_response_ratio": 2.957432239228257,
+        "joint_site_bootstrap95": [
+          2.2306499701848534,
+          4.223624970990949
+        ]
+      },
+      "Trap": {
+        "conditional_positive_catch_pairs": {
+          "n_pairs": 40,
+          "sites": 20,
+          "lit_site_mean": 12.108333333333333,
+          "dark_site_mean": 14.025,
+          "ratio": 0.8633392751039809,
+          "cluster_bootstrap95": [
+            0.6880252100840335,
+            1.13662604233483
+          ],
+          "valid_bootstrap_draws": 3999
+        },
+        "common_overhead_positive_catch_pairs": {
+          "n_pairs": 1,
+          "sites": 1,
+          "lit_site_mean": 10,
+          "dark_site_mean": 4,
+          "ratio": 2.5,
+          "cluster_bootstrap95": [
+            2.5,
+            2.5
+          ],
+          "valid_bootstrap_draws": 3999
+        },
+        "common_overhead": {
+          "n_pairs": 1,
+          "sites": 1,
+          "lit_site_mean": 0,
+          "dark_site_mean": 0,
+          "ratio": null,
+          "cluster_bootstrap95": null,
+          "valid_bootstrap_draws": 0
+        },
+        "overhead_to_catch_response_ratio": null,
+        "joint_site_bootstrap95": null
+      }
+    },
+    "pollen_join_audit": {
+      "incomplete_pollen_profile": 356,
+      "ambiguous_or_unmatched_reference": 5
+    },
+    "pollen_recorded_complete_unique_profiles": 0,
+    "pollen_profiles_analysis": {
+      "Transect": {
+        "conditional_grains_per_profile": {
+          "n_pairs": 0,
+          "sites": 0,
+          "ratio": null
+        },
+        "conditional_morphotypes_per_profile": {
+          "n_pairs": 0,
+          "sites": 0,
+          "ratio": null
+        }
+      },
+      "Trap": {
+        "conditional_grains_per_profile": {
+          "n_pairs": 0,
+          "sites": 0,
+          "ratio": null
+        },
+        "conditional_morphotypes_per_profile": {
+          "n_pairs": 0,
+          "sites": 0,
+          "ratio": null
+        }
+      }
+    },
+    "scope": "Matched existing streetlights, observational; no true plant visitation, deposition or wetness measurement. Positive-catch/profile intersections are selected, not all effort. Site-level bootstrap descriptive."
+  },
+  "source_rows_from_CI": [
+    "F1_sites.csv parsed 22 nonblank 20",
+    "F2_moths.csv parsed 1599 nonblank 1599",
+    "F3_overhead.csv parsed 90 nonblank 90",
+    "F4_pollen.csv parsed 361 nonblank 361"
+  ],
+  "scope": "Source files SHA256-pinned. Joint site bootstrap uses 44 same-day complete positive-catch transect and overhead pairs from 20 matched observational sites. Zero- and unobserved effort not equated. Pollen source cell semantics unresolved in this run."
+}
