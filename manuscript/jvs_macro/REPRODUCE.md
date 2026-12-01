@@ -1,0 +1,15 @@
+# Rebuilding the UK figure
+
+The fixed cohort has 97 inventory plots at which candidate and reference wet-affinity species were present at baseline. Rebuild the table before reproducing the cover comparison. Use the [NPMS 2015–2025 ZIP](https://doi.org/10.5285/64caeed0-160f-48f1-b182-cd24a1d7dca8), the [harmonized night-light rasters v10](https://doi.org/10.6084/m9.figshare.9828827.v10) for 2014–2024, and the tracked species roster in results/all_species_forest/wet_reproduction/species.csv. The code reads the archive directly.
+
+From the repository root, using Python with pandas, numpy, rasterio, and statsmodels:
+
+    python scripts/npms_inventory_cohort.py NPMS.zip light_directory rebuilt_cohort.csv
+    python -c "import pandas as p; p.testing.assert_frame_equal(p.read_csv('rebuilt_cohort.csv'),p.read_csv('docs/ALAN_NPMS_INVENTORY_REDETECTION.csv'))"
+    python scripts/npms_inventory_recorded_cover.py NPMS.zip
+
+The comparison verifies baseline and revisit IDs, years, habitat, centre-pixel DN change, window classification, taxon denominators, redetections and pixel IDs. The cover script reconstructs docs/ALAN_NPMS_INVENTORY_RECORDED_COVER.csv from the verified cohort and reports the slope and clustered interval. See the manuscript caption for the interpretation of recorded zeros. To render all three main figures use the figure script with the acquisition directory containing annual.duckdb and countries.zip:
+
+    python manuscript/jvs_macro/figures.py path/to/gbif_annual
+
+The plots are observational units. This replay does not independently validate the biological process or establish absence of overlapping records across recording schemes.
