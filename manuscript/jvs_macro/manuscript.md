@@ -1,10 +1,8 @@
 # Plants declining in recording frequency at brightening sites have higher moisture affinities
 
-**Keywords** artificial light at night, Ellenberg indicator values, habitat affinity, long-term change, plant occurrence, vegetation resurvey
-
 ## Abstract
 
-**Questions** Which habitat affinities distinguish plants whose recording frequencies declined at brightening sites? Does the difference persist when the comparison is restricted to other declining species, and is it detectable in cover changes on revisited wetland plots?
+**Questions** Wetland conversion and increasing night light can coincide, making it difficult to identify which plants lose representation as landscapes brighten. Which habitat affinities distinguish plants whose recording frequencies declined at brightening sites? Does the difference persist when the comparison is restricted to other declining species, and is it detectable in cover changes on revisited wetland plots?
 
 **Location** A worldwide occurrence archive with long-term sampling concentrated in Europe, and an independent survey design in the United Kingdom.
 
@@ -13,6 +11,8 @@
 **Results** Of 3,901 evaluable species, 283 met the decline-screen criteria. Among 158 candidates and 1,419 matched references, 35.4% and 22.3%, respectively, had moisture values above seven. The adjusted mean difference was +0.53 indicator units (approximate 95% interval +0.16 to +0.91). Against other declining species the matched difference was smaller (+0.35, permutation *p* = 0.083). Candidate cover change fell below reference cover change on five of six consistently brightening UK wetland plots. Across all 37 wetland plots the relative cover response had little association with the magnitude of brightening (−0.009 percentage points per satellite digital number, 95% interval −1.83 to +1.81).
 
 **Conclusions** An exploratory screen of long-term recording trends identified a moisture-affinity bias. Its magnitude depended on the reference flora. The resurvey provides limited support for extending the compositional finding to a within-wetland cover response.
+
+**Keywords** artificial light at night, Ellenberg indicator values, habitat affinity, long-term change, plant occurrence, vegetation resurvey, wetland vegetation, recording frequency
 
 ## Introduction
 
