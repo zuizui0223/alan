@@ -1,0 +1,913 @@
+{
+  "sources": {
+    "table_S2.csv": "0c142d1c6356b3e6669589488e13efacb8761650",
+    "table_S4a.csv": "fc79c2c590e7d8ba923c2aa71ebd99f33bd5b859",
+    "table_S4b.csv": "c8dd4ebd618e0fa679a4686acfe4cb6a280c2f47"
+  },
+  "sourceDOI": "10.1093/jpe/rtag160",
+  "results": [
+    {
+      "species": "P. kansuensis",
+      "endpoint": "Pollen number",
+      "reported_light_contrasts_unlit_minus_lit": {
+        "Open": {
+          "est": 14.59,
+          "se": 4.87,
+          "df": 104,
+          "p": "0.0034"
+        },
+        "Diurnal": {
+          "est": -2.79,
+          "se": 3.73,
+          "df": 101,
+          "p": "0.457"
+        },
+        "Nocturnal": {
+          "est": 10.16,
+          "se": 4.48,
+          "df": 102,
+          "p": "0.026"
+        }
+      },
+      "reported_omnibus": {
+        "F": 4.83,
+        "p": "0.0099"
+      },
+      "contrasts": [
+        {
+          "contrast": "Open minus Diurnal",
+          "dark": {
+            "est": 41.06,
+            "se": 3.65
+          },
+          "change": {
+            "estimate": -17.38,
+            "se_min": 1.1400000000000006,
+            "se_max": 8.6,
+            "normal95": {
+              "narrow": [
+                -19.6144,
+                -15.145599999999998
+              ],
+              "wide": [
+                -34.236,
+                -0.5240000000000009
+              ]
+            },
+            "t4_reference": {
+              "narrow": [
+                -20.54514741992549,
+                -14.214852580074506
+              ],
+              "wide": [
+                -41.25742790470107,
+                6.49742790470107
+              ]
+            }
+          },
+          "light_implied_if_same_estimand": {
+            "estimate": 23.680000000000003,
+            "se_min": 0,
+            "se_max": 12.25,
+            "normal95": {
+              "narrow": [
+                23.680000000000003,
+                23.680000000000003
+              ],
+              "wide": [
+                -0.32999999999999474,
+                47.69
+              ]
+            },
+            "t4_reference": {
+              "narrow": [
+                23.680000000000003,
+                23.680000000000003
+              ],
+              "wide": [
+                -10.33145253867303,
+                57.69145253867303
+              ]
+            }
+          }
+        },
+        {
+          "contrast": "Open minus Nocturnal",
+          "dark": {
+            "est": 50.3,
+            "se": 3.66
+          },
+          "change": {
+            "estimate": -4.43,
+            "se_min": 0.3899999999999988,
+            "se_max": 9.350000000000001,
+            "normal95": {
+              "narrow": [
+                -5.194399999999997,
+                -3.665600000000002
+              ],
+              "wide": [
+                -22.756000000000004,
+                13.896000000000004
+              ]
+            },
+            "t4_reference": {
+              "narrow": [
+                -5.512813591027138,
+                -3.3471864089728616
+              ],
+              "wide": [
+                -30.38976173359942,
+                21.529761733599422
+              ]
+            }
+          },
+          "light_implied_if_same_estimand": {
+            "estimate": 45.87,
+            "se_min": 0,
+            "se_max": 13.010000000000002,
+            "normal95": {
+              "narrow": [
+                45.87,
+                45.87
+              ],
+              "wide": [
+                20.370399999999997,
+                71.36959999999999
+              ]
+            },
+            "t4_reference": {
+              "narrow": [
+                45.87,
+                45.87
+              ],
+              "wide": [
+                9.748449181376628,
+                81.99155081862337
+              ]
+            }
+          }
+        },
+        {
+          "contrast": "Diurnal minus Nocturnal",
+          "dark": {
+            "est": 9.24,
+            "se": 2.87
+          },
+          "change": {
+            "estimate": 12.95,
+            "se_min": 0.75,
+            "se_max": 8.21,
+            "normal95": {
+              "narrow": [
+                11.479999999999999,
+                14.42
+              ],
+              "wide": [
+                -3.1416000000000004,
+                29.0416
+              ]
+            },
+            "t4_reference": {
+              "narrow": [
+                10.86766617110165,
+                15.032333828898349
+              ],
+              "wide": [
+                -9.84461431367393,
+                35.74461431367393
+              ]
+            }
+          },
+          "light_implied_if_same_estimand": {
+            "estimate": 22.189999999999998,
+            "se_min": 0,
+            "se_max": 11.08,
+            "normal95": {
+              "narrow": [
+                22.189999999999998,
+                22.189999999999998
+              ],
+              "wide": [
+                0.4731999999999985,
+                43.9068
+              ]
+            },
+            "t4_reference": {
+              "narrow": [
+                22.189999999999998,
+                22.189999999999998
+              ],
+              "wide": [
+                -8.573011765591612,
+                52.95301176559161
+              ]
+            }
+          }
+        }
+      ],
+      "dark_reference": "Nocturnal",
+      "dark_covariance_contrasts_relative_to_reference": [
+        [
+          13.395600000000002,
+          4.155
+        ],
+        [
+          4.155,
+          8.2369
+        ]
+      ],
+      "determinant": 93.07419264000002,
+      "maxClosure": 7.105427357601002e-15,
+      "additivity": null,
+      "scope": "S2 pairwise SE identity assumes the reported contrasts originate from one common marginal mean vector and covariance. Rounded values. Implied light gaps combine separate S2/S4 model estimates conditionally; no verified common fitted model. Seed model scale unknown for S4."
+    },
+    {
+      "species": "P. kansuensis",
+      "endpoint": "Seed set",
+      "reported_light_contrasts_unlit_minus_lit": {
+        "Open": {
+          "est": 0.0445,
+          "se": 0.0319,
+          "df": 92.8,
+          "p": "0.166"
+        },
+        "Diurnal": {
+          "est": -0.0686,
+          "se": 0.0401,
+          "df": 96.8,
+          "p": "0.090"
+        },
+        "Nocturnal": {
+          "est": 0.1332,
+          "se": 0.0429,
+          "df": 95.5,
+          "p": "0.0025"
+        }
+      },
+      "reported_omnibus": {
+        "F": 6.11,
+        "p": "0.0031"
+      },
+      "contrasts": [
+        {
+          "contrast": "Open minus Diurnal",
+          "dark": {
+            "est": 0.261,
+            "se": 0.0375
+          },
+          "change": {
+            "estimate": -0.11309999999999999,
+            "se_min": 0.008199999999999999,
+            "se_max": 0.072,
+            "normal95": {
+              "narrow": [
+                -0.12917199999999998,
+                -0.097028
+              ],
+              "wide": [
+                -0.25422,
+                0.028020000000000003
+              ]
+            },
+            "t4_reference": {
+              "narrow": [
+                -0.13586684986262193,
+                -0.09033315013737804
+              ],
+              "wide": [
+                -0.3130040475742415,
+                0.0868040475742415
+              ]
+            }
+          },
+          "light_implied_if_same_estimand": {
+            "estimate": 0.14790000000000003,
+            "se_min": 0,
+            "se_max": 0.10949999999999999,
+            "normal95": {
+              "narrow": [
+                0.14790000000000003,
+                0.14790000000000003
+              ],
+              "wide": [
+                -0.06671999999999995,
+                0.36252
+              ]
+            },
+            "t4_reference": {
+              "narrow": [
+                0.14790000000000003,
+                0.14790000000000003
+              ],
+              "wide": [
+                -0.1561207390191589,
+                0.45192073901915897
+              ]
+            }
+          }
+        },
+        {
+          "contrast": "Open minus Nocturnal",
+          "dark": {
+            "est": 0.454,
+            "se": 0.0342
+          },
+          "change": {
+            "estimate": 0.08870000000000001,
+            "se_min": 0.010999999999999996,
+            "se_max": 0.0748,
+            "normal95": {
+              "narrow": [
+                0.06714000000000002,
+                0.11026000000000001
+              ],
+              "wide": [
+                -0.057908,
+                0.23530800000000002
+              ]
+            },
+            "t4_reference": {
+              "narrow": [
+                0.058159103842824245,
+                0.11924089615717579
+              ],
+              "wide": [
+                -0.11897809386879533,
+                0.2963780938687954
+              ]
+            }
+          },
+          "light_implied_if_same_estimand": {
+            "estimate": 0.5427000000000001,
+            "se_min": 0,
+            "se_max": 0.10899999999999999,
+            "normal95": {
+              "narrow": [
+                0.5427000000000001,
+                0.5427000000000001
+              ],
+              "wide": [
+                0.32906000000000013,
+                0.75634
+              ]
+            },
+            "t4_reference": {
+              "narrow": [
+                0.5427000000000001,
+                0.5427000000000001
+              ],
+              "wide": [
+                0.24006748353344004,
+                0.8453325164665602
+              ]
+            }
+          }
+        },
+        {
+          "contrast": "Diurnal minus Nocturnal",
+          "dark": {
+            "est": 0.193,
+            "se": 0.0403
+          },
+          "change": {
+            "estimate": 0.2018,
+            "se_min": 0.002800000000000011,
+            "se_max": 0.08299999999999999,
+            "normal95": {
+              "narrow": [
+                0.196312,
+                0.20728800000000003
+              ],
+              "wide": [
+                0.039120000000000016,
+                0.36448
+              ]
+            },
+            "t4_reference": {
+              "narrow": [
+                0.19402595370544615,
+                0.20957404629455387
+              ],
+              "wide": [
+                -0.028644943731417266,
+                0.4322449437314173
+              ]
+            }
+          },
+          "light_implied_if_same_estimand": {
+            "estimate": 0.39480000000000004,
+            "se_min": 0,
+            "se_max": 0.12329999999999999,
+            "normal95": {
+              "narrow": [
+                0.39480000000000004,
+                0.39480000000000004
+              ],
+              "wide": [
+                0.15313200000000005,
+                0.636468
+              ]
+            },
+            "t4_reference": {
+              "narrow": [
+                0.39480000000000004,
+                0.39480000000000004
+              ],
+              "wide": [
+                0.05246431852911149,
+                0.7371356814708886
+              ]
+            }
+          }
+        }
+      ],
+      "dark_reference": "Bagged",
+      "dark_covariance_contrasts_relative_to_reference": [
+        [
+          0.00116964,
+          0.0006816950000000002,
+          0.0006845
+        ],
+        [
+          0.0006816950000000002,
+          0.0016,
+          0.0006724549999999999
+        ],
+        [
+          0.0006845,
+          0.0006724549999999999,
+          0.0013689999999999998
+        ]
+      ],
+      "determinant": 1.2747857040382788e-9,
+      "maxClosure": 5.551115123125783e-17,
+      "additivity": {
+        "dark_difference_open_minus_day_minus_night_plus_bagged": 0.013999999999999957,
+        "se": 0.052451501408443964,
+        "normal95": [
+          -0.0888049427605502,
+          0.11680494276055012
+        ],
+        "t4_reference": [
+          -0.13162871434574974,
+          0.15962871434574966
+        ],
+        "light_additivity_not_identified_without_bagged_light_effect": true
+      },
+      "scope": "S2 pairwise SE identity assumes the reported contrasts originate from one common marginal mean vector and covariance. Rounded values. Implied light gaps combine separate S2/S4 model estimates conditionally; no verified common fitted model. Seed model scale unknown for S4."
+    },
+    {
+      "species": "E. regelii",
+      "endpoint": "Pollen number",
+      "reported_light_contrasts_unlit_minus_lit": {
+        "Open": {
+          "est": 0.303,
+          "se": 3.62,
+          "df": 100,
+          "p": "0.934"
+        },
+        "Diurnal": {
+          "est": -3.738,
+          "se": 3.81,
+          "df": 102,
+          "p": "0.329"
+        },
+        "Nocturnal": {
+          "est": 0.983,
+          "se": 3.57,
+          "df": 100,
+          "p": "0.784"
+        }
+      },
+      "reported_omnibus": {
+        "F": 0.47,
+        "p": "0.6270"
+      },
+      "contrasts": [
+        {
+          "contrast": "Open minus Diurnal",
+          "dark": {
+            "est": 0.525,
+            "se": 4.02
+          },
+          "change": {
+            "estimate": -4.041,
+            "se_min": 0.1900000000000004,
+            "se_max": 7.43,
+            "normal95": {
+              "narrow": [
+                -4.413400000000001,
+                -3.6685999999999996
+              ],
+              "wide": [
+                -18.6038,
+                10.521799999999999
+              ]
+            },
+            "t4_reference": {
+              "narrow": [
+                -4.568524569987583,
+                -3.5134754300124174
+              ],
+              "wide": [
+                -24.669987131619646,
+                16.587987131619645
+              ]
+            }
+          },
+          "light_implied_if_same_estimand": {
+            "estimate": -3.5160000000000005,
+            "se_min": 0,
+            "se_max": 11.45,
+            "normal95": {
+              "narrow": [
+                -3.5160000000000005,
+                -3.5160000000000005
+              ],
+              "wide": [
+                -25.958,
+                18.925999999999995
+              ]
+            },
+            "t4_reference": {
+              "narrow": [
+                -3.5160000000000005,
+                -3.5160000000000005
+              ],
+              "wide": [
+                -35.30629645451479,
+                28.274296454514793
+              ]
+            }
+          }
+        },
+        {
+          "contrast": "Open minus Nocturnal",
+          "dark": {
+            "est": 20.442,
+            "se": 4.02
+          },
+          "change": {
+            "estimate": 0.6799999999999999,
+            "se_min": 0.05000000000000071,
+            "se_max": 7.1899999999999995,
+            "normal95": {
+              "narrow": [
+                0.5819999999999985,
+                0.7780000000000014
+              ],
+              "wide": [
+                -13.4124,
+                14.7724
+              ]
+            },
+            "t4_reference": {
+              "narrow": [
+                0.541177744740108,
+                0.8188222552598918
+              ],
+              "wide": [
+                -19.282640306372173,
+                20.642640306372172
+              ]
+            }
+          },
+          "light_implied_if_same_estimand": {
+            "estimate": 21.122,
+            "se_min": 0,
+            "se_max": 11.209999999999999,
+            "normal95": {
+              "narrow": [
+                21.122,
+                21.122
+              ],
+              "wide": [
+                -0.8495999999999988,
+                43.093599999999995
+              ]
+            },
+            "t4_reference": {
+              "narrow": [
+                21.122,
+                21.122
+              ],
+              "wide": [
+                -10.001949629267322,
+                52.24594962926732
+              ]
+            }
+          }
+        },
+        {
+          "contrast": "Diurnal minus Nocturnal",
+          "dark": {
+            "est": 19.917,
+            "se": 4.02
+          },
+          "change": {
+            "estimate": 4.721,
+            "se_min": 0.2400000000000002,
+            "se_max": 7.38,
+            "normal95": {
+              "narrow": [
+                4.2505999999999995,
+                5.191400000000001
+              ],
+              "wide": [
+                -9.7438,
+                19.1858
+              ]
+            },
+            "t4_reference": {
+              "narrow": [
+                4.054653174752528,
+                5.387346825247472
+              ],
+              "wide": [
+                -15.769164876359753,
+                25.211164876359753
+              ]
+            }
+          },
+          "light_implied_if_same_estimand": {
+            "estimate": 24.638,
+            "se_min": 0,
+            "se_max": 11.4,
+            "normal95": {
+              "narrow": [
+                24.638,
+                24.638
+              ],
+              "wide": [
+                2.2940000000000005,
+                46.982
+              ]
+            },
+            "t4_reference": {
+              "narrow": [
+                24.638,
+                24.638
+              ],
+              "wide": [
+                -7.013474199254905,
+                56.28947419925491
+              ]
+            }
+          }
+        }
+      ],
+      "dark_reference": "Nocturnal",
+      "dark_covariance_contrasts_relative_to_reference": [
+        [
+          16.160399999999996,
+          8.080199999999998
+        ],
+        [
+          8.080199999999998,
+          16.160399999999996
+        ]
+      ],
+      "determinant": 195.86889611999987,
+      "maxClosure": 1.4432899320127035e-15,
+      "additivity": null,
+      "scope": "S2 pairwise SE identity assumes the reported contrasts originate from one common marginal mean vector and covariance. Rounded values. Implied light gaps combine separate S2/S4 model estimates conditionally; no verified common fitted model. Seed model scale unknown for S4."
+    },
+    {
+      "species": "E. regelii",
+      "endpoint": "Seed set",
+      "reported_light_contrasts_unlit_minus_lit": {
+        "Open": {
+          "est": -0.0094,
+          "se": 0.0308,
+          "df": 80.9,
+          "p": "0.761"
+        },
+        "Diurnal": {
+          "est": 0.0062,
+          "se": 0.0333,
+          "df": 81.5,
+          "p": "0.853"
+        },
+        "Nocturnal": {
+          "est": -0.004,
+          "se": 0.034,
+          "df": 80.9,
+          "p": "0.907"
+        }
+      },
+      "reported_omnibus": {
+        "F": 0.06,
+        "p": "0.9414"
+      },
+      "contrasts": [
+        {
+          "contrast": "Open minus Diurnal",
+          "dark": {
+            "est": 0.0086,
+            "se": 0.031
+          },
+          "change": {
+            "estimate": 0.0156,
+            "se_min": 0.0025000000000000022,
+            "se_max": 0.0641,
+            "normal95": {
+              "narrow": [
+                0.010699999999999994,
+                0.020500000000000004
+              ],
+              "wide": [
+                -0.110036,
+                0.141236
+              ]
+            },
+            "t4_reference": {
+              "narrow": [
+                0.008658887237005496,
+                0.022541112762994503
+              ],
+              "wide": [
+                -0.16237013124317892,
+                0.19357013124317893
+              ]
+            }
+          },
+          "light_implied_if_same_estimand": {
+            "estimate": 0.0242,
+            "se_min": 0,
+            "se_max": 0.0951,
+            "normal95": {
+              "narrow": [
+                0.0242,
+                0.0242
+              ],
+              "wide": [
+                -0.162196,
+                0.210596
+              ]
+            },
+            "t4_reference": {
+              "narrow": [
+                0.0242,
+                0.0242
+              ],
+              "wide": [
+                -0.23983992950431066,
+                0.28823992950431065
+              ]
+            }
+          }
+        },
+        {
+          "contrast": "Open minus Nocturnal",
+          "dark": {
+            "est": 0.1017,
+            "se": 0.0324
+          },
+          "change": {
+            "estimate": 0.0054,
+            "se_min": 0.0032000000000000084,
+            "se_max": 0.0648,
+            "normal95": {
+              "narrow": [
+                -0.000872000000000016,
+                0.011672000000000016
+              ],
+              "wide": [
+                -0.12160799999999998,
+                0.13240799999999997
+              ]
+            },
+            "t4_reference": {
+              "narrow": [
+                -0.003484624336632979,
+                0.01428462433663298
+              ],
+              "wide": [
+                -0.17451364281681736,
+                0.18531364281681734
+              ]
+            }
+          },
+          "light_implied_if_same_estimand": {
+            "estimate": 0.1071,
+            "se_min": 0,
+            "se_max": 0.09720000000000001,
+            "normal95": {
+              "narrow": [
+                0.1071,
+                0.1071
+              ],
+              "wide": [
+                -0.08341200000000001,
+                0.297612
+              ]
+            },
+            "t4_reference": {
+              "narrow": [
+                0.1071,
+                0.1071
+              ],
+              "wide": [
+                -0.16277046422522604,
+                0.37697046422522607
+              ]
+            }
+          }
+        },
+        {
+          "contrast": "Diurnal minus Nocturnal",
+          "dark": {
+            "est": 0.0931,
+            "se": 0.0337
+          },
+          "change": {
+            "estimate": -0.0102,
+            "se_min": 0.0007000000000000062,
+            "se_max": 0.0673,
+            "normal95": {
+              "narrow": [
+                -0.011572000000000013,
+                -0.008827999999999989
+              ],
+              "wide": [
+                -0.142108,
+                0.121708
+              ]
+            },
+            "t4_reference": {
+              "narrow": [
+                -0.012143511573638476,
+                -0.008256488426361525
+              ],
+              "wide": [
+                -0.19705475557981184,
+                0.17665475557981186
+              ]
+            }
+          },
+          "light_implied_if_same_estimand": {
+            "estimate": 0.0829,
+            "se_min": 0,
+            "se_max": 0.101,
+            "normal95": {
+              "narrow": [
+                0.0829,
+                0.0829
+              ],
+              "wide": [
+                -0.11506,
+                0.28086
+              ]
+            },
+            "t4_reference": {
+              "narrow": [
+                0.0829,
+                0.0829
+              ],
+              "wide": [
+                -0.1975209556249777,
+                0.3633209556249777
+              ]
+            }
+          }
+        }
+      ],
+      "dark_reference": "Bagged",
+      "dark_covariance_contrasts_relative_to_reference": [
+        [
+          0.00093025,
+          0.00049343,
+          0.0004946900000000001
+        ],
+        [
+          0.00049343,
+          0.00101761,
+          0.000495405
+        ],
+        [
+          0.0004946900000000001,
+          0.000495405,
+          0.0011088900000000002
+        ]
+      ],
+      "determinant": 5.442417993454135e-10,
+      "maxClosure": 3.469446951953614e-18,
+      "additivity": {
+        "dark_difference_open_minus_day_minus_night_plus_bagged": 0.023799999999999995,
+        "se": 0.04551175672285129,
+        "normal95": [
+          -0.06540304317678855,
+          0.11300304317678853
+        ],
+        "t4_reference": [
+          -0.1025608941821135,
+          0.15016089418211348
+        ],
+        "light_additivity_not_identified_without_bagged_light_effect": true
+      },
+      "scope": "S2 pairwise SE identity assumes the reported contrasts originate from one common marginal mean vector and covariance. Rounded values. Implied light gaps combine separate S2/S4 model estimates conditionally; no verified common fitted model. Seed model scale unknown for S4."
+    }
+  ],
+  "scope": "Exploratory arithmetic of published model-scale contrasts; no original observation-level data, no recovered S4 covariance, no physical replication inferred from df. Worst-case SE across arbitrary valid covariance for each linear contrast; t4 is a sensitivity reference, not verified degrees of freedom. No new independent programme or formal meta effect."
+}
