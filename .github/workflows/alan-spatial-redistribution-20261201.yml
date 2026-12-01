@@ -36,6 +36,8 @@ jobs:
           PY
       - name: Retrieve and inspect official EIDC packages
         run: python database/alan_experiments/spatial_redistribution_20261201/acquire_eidc.py --out /tmp/eidc
+      - name: Analyze checksum-locked matched original records
+        run: python database/alan_experiments/spatial_redistribution_20261201/analyze_eidc_pairs.py --zip /tmp/eidc/data.zip --out /tmp/eidc/paired_results.json
       - uses: actions/upload-artifact@v4
         with:
           name: alan-eidc-spatial-source
