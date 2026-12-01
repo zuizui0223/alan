@@ -5,7 +5,7 @@ from pathlib import Path
 
 ID="31cc5cec-d33b-4dd6-a932-061ff947e708"
 HOST="data-package.ceh.ac.uk"
-DATA=f"https://{HOST}/data/{ID}"
+DATA=f"https://{HOST}/data/{ID}.zip"
 SUPPORT=f"https://{HOST}/sd/{ID}.zip"
 LIMIT=50_000_000
 
