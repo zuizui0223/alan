@@ -181,6 +181,22 @@
       -0.725,
       0.639,
       0.247
+    ],
+    [
+      "ground",
+      "pollen_types_per_sample",
+      43,
+      -0.525,
+      0.211,
+      0.013
+    ],
+    [
+      "trap",
+      "pollen_types_per_sample",
+      37,
+      -0.055,
+      0.191,
+      0.773
     ]
   ],
   "table1_cols": [
@@ -199,6 +215,6 @@
     "se",
     "reported_p"
   ],
-  "table3_scope": "Selected endpoints: author model scales retained; not complete transcription. Samples not independent studies. Conditional load excludes noncarriers.",
+  "table3_scope": "All 12 Table 3 rows, independently checked against publisher HTML. Keep binary-model coefficients on reported scale, not risks. Conditional load excludes noncarriers. Reported N does not equal independent sites.",
   "notes": "Table 1 explicitly uses exp(beta) for lighting response. Published coefficients only, no source raw table yet; different samples, no covariance, repeated site-pairs. Not a randomized intervention."
 }
