@@ -1,0 +1,24 @@
+name: ALAN expand independent experiment sources
+on:
+  push:
+    branches: [analysis/alan-evidence-map-robustness-20261129]
+    paths:
+      - 'database/alan_experiments/meta_registry_20261201/candidate_source_gate_20261201.py'
+      - '.github/workflows/alan-meta-source-expansion-20261201.yml'
+permissions:
+  contents: read
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Retrieve prior synthesis sources and independent bat data
+        run: pip install pandas requests openpyxl && python database/alan_experiments/meta_registry_20261201/candidate_source_gate_20261201.py results/alan_meta_source_gate
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: alan-meta-source-gate
+          path: results/alan_meta_source_gate/gates.json
