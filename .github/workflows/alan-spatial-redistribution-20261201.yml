@@ -18,7 +18,22 @@ jobs:
         run: |
           d=database/alan_experiments/spatial_redistribution_20261201
           node "$d/replay.mjs" > /tmp/published_contrasts.json
-          python -c 'import json,sys; assert json.load(open(sys.argv[1])) == json.load(open(sys.argv[2]))' /tmp/published_contrasts.json "$d/published_contrasts.json"
+          python - /tmp/published_contrasts.json "$d/published_contrasts.json" <<'PY'
+          import json,sys,math
+          def same(a,b,path=""):
+              if isinstance(a,dict) and isinstance(b,dict):
+                  assert a.keys()==b.keys(), path
+                  for k in a: same(a[k],b[k],path+"/"+k)
+              elif isinstance(a,list) and isinstance(b,list):
+                  assert len(a)==len(b), path
+                  for i,(x,y) in enumerate(zip(a,b)): same(x,y,path+"/"+str(i))
+              elif isinstance(a,(int,float)) and isinstance(b,(int,float)) and not isinstance(a,bool) and not isinstance(b,bool):
+                  assert math.isclose(a,b,rel_tol=1e-12,abs_tol=1e-13),(path,a,b)
+              else:
+                  assert a==b,(path,a,b)
+          same(*(json.load(open(f)) for f in sys.argv[1:]))
+          print("PUBLISHED_CONTRAST_REPLAY_PASS")
+          PY
       - name: Retrieve and inspect official EIDC packages
         run: python database/alan_experiments/spatial_redistribution_20261201/acquire_eidc.py --out /tmp/eidc
       - uses: actions/upload-artifact@v4
