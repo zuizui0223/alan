@@ -1,0 +1,1644 @@
+{
+  "run_id": 46547151616,
+  "job_id": 142300799786,
+  "head": "297ac3ffe41ad7608d5bcf646235dc8639b43e64",
+  "results": {
+    "META_SUMMARY": {
+      "registry_rows": 46,
+      "working_programme_effect_rows": 17,
+      "working_lanes": 8,
+      "legacy_or_qualified_sensitivity_lanes": 3,
+      "unique_working_programmes": 9,
+      "all_legacy_rows": 108,
+      "legacy_disposition": {
+        "represented_in_aggregate_origin_lane": 18,
+        "retained_hold": 59,
+        "supplementary_or_source_hold": 3,
+        "represented_in_working_daytime_programme": 8,
+        "related_to_leaf_damage_lane": 2,
+        "related_to_derived_count_stage": 18
+      },
+      "reproductive_candidates_retained": 13,
+      "review_inventory": {
+        "reports": 553,
+        "primary_read": 173,
+        "pending_followup": 34,
+        "link_status": {
+          "unadjudicated_inventory_record": 503,
+          "working_lane_link": 7,
+          "sensitivity_or_context_link": 10,
+          "existing_extraction_or_candidate_hold": 33
+        }
+      },
+      "new_final_systematic_adjudications": 0,
+      "systematic_review_complete": false,
+      "night_sensitivity": {
+        "scenarios": 402,
+        "point_range": [
+          0.49033237457136747,
+          0.5849090097848654
+        ],
+        "all_include_one": true
+      },
+      "models": [
+        {
+          "lane": "capture_origin_family",
+          "status": "working",
+          "k": 2,
+          "lineages": 1,
+          "log_ratio": 1.9286555991679772,
+          "ratio": 6.88025420158834,
+          "lower": 0.037587740303064866,
+          "upper": 1259.3972794532197,
+          "tau2": 0.14339372310571677,
+          "Q": 1.0000000000000002,
+          "se_mKH": 0.41001487421805777,
+          "df": 1,
+          "equal_programme_ratio": 7.899489061564615,
+          "equal_lower": 0.032364886640853956,
+          "equal_upper": 1928.0749574759664,
+          "negative": 0,
+          "positive": 2,
+          "all_source_intervals_not_independent_evidence": true,
+          "note": "Both programmes from same Michigan research lineage; classification/source-total discrepancy, interference and cell sizes; water/land origin not wet/dry habitat."
+        },
+        {
+          "lane": "capture_origin_source_classification",
+          "status": "legacy_sensitivity",
+          "k": 2,
+          "lineages": 1,
+          "log_ratio": 1.9056337562727956,
+          "ratio": 6.723667444068547,
+          "lower": 0.04570230123487228,
+          "upper": 989.1778461241324,
+          "tau2": 0.1195706958402922,
+          "Q": 1,
+          "se_mKH": 0.39281913734347423,
+          "df": 1,
+          "equal_programme_ratio": 7.756238763539726,
+          "equal_lower": 0.038289154241270745,
+          "equal_upper": 1571.1822564153795,
+          "negative": 0,
+          "positive": 2,
+          "all_source_intervals_not_independent_evidence": true,
+          "note": "Both programmes from same Michigan research lineage; classification/source-total discrepancy, interference and cell sizes; water/land origin not wet/dry habitat."
+        },
+        {
+          "lane": "predator_modifies_aphids_first_report",
+          "status": "legacy_sensitivity",
+          "k": 2,
+          "lineages": 2,
+          "log_ratio": -0.4345990725932662,
+          "ratio": 0.6475242252509924,
+          "lower": 0.0019406933026135176,
+          "upper": 216.05042987588325,
+          "tau2": 0,
+          "Q": 0.11495940437365562,
+          "se_mKH": 0.4572656466122673,
+          "df": 1,
+          "equal_programme_ratio": 0.7368015652171741,
+          "equal_lower": 0.05673029621072602,
+          "equal_upper": 9.569429084063835,
+          "negative": 2,
+          "positive": 0,
+          "all_source_intervals_not_independent_evidence": true,
+          "note": "First-report terminal count, not final physical programme date; later Penryn dark zero. Strict terminal rule cannot pool."
+        },
+        {
+          "lane": "leaf_area_damage",
+          "status": "working",
+          "k": 3,
+          "lineages": 3,
+          "log_ratio": -0.07390974759275269,
+          "ratio": 0.9287555124795588,
+          "lower": 0.2373996621077927,
+          "upper": 3.6334794847749428,
+          "tau2": 0.2097977513133097,
+          "Q": 2.164791896385253,
+          "se_mKH": 0.31703708344539716,
+          "df": 2,
+          "equal_programme_ratio": 0.9771932699063175,
+          "equal_lower": 0.2311573443417084,
+          "equal_upper": 4.130981386161842,
+          "negative": 2,
+          "positive": 1,
+          "all_source_intervals_not_independent_evidence": true,
+          "note": "Retained leaf damage, not attack probability or population loss; Dutch/Swiss n2 cluster pairs; menus differ."
+        },
+        {
+          "lane": "chironomid_emergence",
+          "status": "working",
+          "k": 2,
+          "lineages": 2,
+          "log_ratio": 0.3409139101036652,
+          "ratio": 1.4062321732688763,
+          "lower": 0.0009009415456642597,
+          "upper": 2194.9136818621378,
+          "tau2": 0.5971612986872729,
+          "Q": 1,
+          "se_mKH": 0.5786923981168333,
+          "df": 1,
+          "equal_programme_ratio": 1.488365805927309,
+          "equal_lower": 0.0009204980382281347,
+          "equal_upper": 2406.5589281621346,
+          "negative": 1,
+          "positive": 1,
+          "all_source_intervals_not_independent_evidence": true,
+          "note": "Source-labelled family emergence traps, different observation windows; not aerial attraction."
+        },
+        {
+          "lane": "mummy_relative_host_final",
+          "status": "qualified_sensitivity",
+          "k": 2,
+          "lineages": 1,
+          "log_ratio": -0.6979147765881323,
+          "ratio": 0.49762187545902153,
+          "lower": 0.006203606940984551,
+          "upper": 39.91670221712239,
+          "tau2": 0,
+          "Q": 0.3138549445329594,
+          "se_mKH": 0.3450841306172395,
+          "df": 1,
+          "equal_programme_ratio": 0.5541113330713979,
+          "equal_lower": 0.03333312181466531,
+          "equal_upper": 9.211239533618357,
+          "negative": 2,
+          "positive": 0,
+          "all_source_intervals_not_independent_evidence": true,
+          "note": "Two physical programmes but one research lineage; 2017 final-source completeness and morph definition unresolved; count proxy, not parasitism rate."
+        },
+        {
+          "lane": "day_three_order_total",
+          "status": "working",
+          "k": 2,
+          "lineages": 2,
+          "log_ratio": 0.018436405916158954,
+          "ratio": 1.018607405705042,
+          "lower": 0.4844153221645418,
+          "upper": 2.1418832136047232,
+          "tau2": 0,
+          "Q": 0.20608851615062562,
+          "se_mKH": 0.05849496824022745,
+          "df": 1,
+          "equal_programme_ratio": 1.023798455467341,
+          "equal_lower": 0.7261350535954332,
+          "equal_upper": 1.4434825480843652,
+          "negative": 1,
+          "positive": 1,
+          "all_source_intervals_not_independent_evidence": true,
+          "note": "Selected plant/menu and observation opportunity differ by source; day 20 source rows/arm/block in Lu; no function, no all-day extrapolation."
+        },
+        {
+          "lane": "day_diptera",
+          "status": "working",
+          "k": 2,
+          "lineages": 2,
+          "log_ratio": 0.3096339741037723,
+          "ratio": 1.3629261565541062,
+          "lower": 0.21023291533210284,
+          "upper": 8.835760590985322,
+          "tau2": 0.019900507084538624,
+          "Q": 0.9999999999999998,
+          "se_mKH": 0.14710712247833477,
+          "df": 1,
+          "equal_programme_ratio": 1.212093009126148,
+          "equal_lower": 0.11100427435928888,
+          "equal_upper": 13.235251266245855,
+          "negative": 0,
+          "positive": 2,
+          "all_source_intervals_not_independent_evidence": true,
+          "note": "Selected plant/menu and observation opportunity differ by source; day 20 source rows/arm/block in Lu; no function, no all-day extrapolation."
+        },
+        {
+          "lane": "day_hymenoptera",
+          "status": "working",
+          "k": 2,
+          "lineages": 2,
+          "log_ratio": -0.2080662541187737,
+          "ratio": 0.8121532264330559,
+          "lower": 0.3158069901273096,
+          "upper": 2.0885948817653603,
+          "tau2": 0,
+          "Q": 0.7574174939360395,
+          "se_mKH": 0.07433831015899652,
+          "df": 1,
+          "equal_programme_ratio": 0.9260757615470345,
+          "equal_lower": 0.1442395069974712,
+          "equal_upper": 5.945779585477614,
+          "negative": 1,
+          "positive": 1,
+          "all_source_intervals_not_independent_evidence": true,
+          "note": "Selected plant/menu and observation opportunity differ by source; day 20 source rows/arm/block in Lu; no function, no all-day extrapolation."
+        },
+        {
+          "lane": "day_coleoptera",
+          "status": "working",
+          "k": 2,
+          "lineages": 2,
+          "log_ratio": -0.41279637489307897,
+          "ratio": 0.6617970275991785,
+          "lower": 0.0005089819680000209,
+          "upper": 860.4927743512718,
+          "tau2": 0.5521013806546502,
+          "Q": 1,
+          "se_mKH": 0.5643149738537084,
+          "df": 1,
+          "equal_programme_ratio": 0.6740175012137257,
+          "equal_lower": 0.0005164310057473512,
+          "equal_upper": 879.6907755082539,
+          "negative": 1,
+          "positive": 1,
+          "all_source_intervals_not_independent_evidence": true,
+          "note": "Selected plant/menu and observation opportunity differ by source; day 20 source rows/arm/block in Lu; no function, no all-day extrapolation."
+        },
+        {
+          "lane": "day_diptera_relative_HC",
+          "status": "working",
+          "k": 2,
+          "lineages": 2,
+          "log_ratio": 0.47507026832592186,
+          "ratio": 1.6081271939214874,
+          "lower": 0.01650321102124292,
+          "upper": 156.70120611685851,
+          "tau2": 0.17816813718772878,
+          "Q": 1,
+          "se_mKH": 0.36039641049933596,
+          "df": 1,
+          "equal_programme_ratio": 1.361674593787114,
+          "equal_lower": 0.008783706595610237,
+          "equal_upper": 211.09057767161076,
+          "negative": 1,
+          "positive": 1,
+          "all_source_intervals_not_independent_evidence": true,
+          "note": "Selected plant/menu and observation opportunity differ by source; day 20 source rows/arm/block in Lu; no function, no all-day extrapolation. Relative response of Diptera versus summed two non-Diptera orders, not a stage or efficiency contrast."
+        }
+      ],
+      "legacy_replay_validation": [
+        {
+          "lane": "capture_origin_family",
+          "log_scale_errors": {
+            "ratio": 0,
+            "lower": 1.0553868889928708e-10,
+            "upper": 1.0553868889928708e-10
+          }
+        },
+        {
+          "lane": "capture_origin_source_classification",
+          "log_scale_errors": {
+            "ratio": 4.440892098500626e-16,
+            "lower": 1.0111111947708196e-10,
+            "upper": 1.0111289583392136e-10
+          }
+        },
+        {
+          "lane": "predator_modifies_aphids_first_report",
+          "log_scale_errors": {
+            "ratio": 0,
+            "lower": 1.177005160002409e-10,
+            "upper": 1.177005160002409e-10
+          }
+        },
+        {
+          "lane": "leaf_area_damage",
+          "log_scale_errors": {
+            "ratio": 1.194361345935313e-9,
+            "lower": 9.244602861002704e-10,
+            "upper": 3.3131832832822283e-9
+          }
+        }
+      ],
+      "daytime_original_replay_validation": [
+        {
+          "programme": "Giavi2016",
+          "lane": "day_three_order_total",
+          "log_error": 6.938893903907228e-18,
+          "variance_error": 7.112366251504909e-17
+        },
+        {
+          "programme": "Giavi2016",
+          "lane": "day_diptera",
+          "log_error": 2.229119666630197e-16,
+          "variance_error": 1.5265566588595902e-16
+        },
+        {
+          "programme": "Giavi2016",
+          "lane": "day_hymenoptera",
+          "log_error": 6.245004513516506e-16,
+          "variance_error": 4.3021142204224816e-16
+        },
+        {
+          "programme": "Giavi2016",
+          "lane": "day_coleoptera",
+          "log_error": 3.0531133177191805e-16,
+          "variance_error": 2.7755575615628914e-17
+        },
+        {
+          "programme": "Lu2024",
+          "lane": "day_three_order_total",
+          "log_error": 0,
+          "variance_error": 2.6020852139652106e-18
+        },
+        {
+          "programme": "Lu2024",
+          "lane": "day_diptera",
+          "log_error": 0,
+          "variance_error": 7.806255641895632e-18
+        },
+        {
+          "programme": "Lu2024",
+          "lane": "day_hymenoptera",
+          "log_error": 0,
+          "variance_error": 2.6020852139652106e-18
+        },
+        {
+          "programme": "Lu2024",
+          "lane": "day_coleoptera",
+          "log_error": 0,
+          "variance_error": 1.3877787807814457e-17
+        }
+      ]
+    },
+    "META_REGISTRY": [
+      {
+        "lane": "capture_origin_family",
+        "programme": "Parkinson2016",
+        "lineage": "Michigan_Parkinson",
+        "doi": "10.1371/journal.pone.0240138",
+        "y": 1.634137079758137,
+        "v": 0.1114596322496973,
+        "ratio": 5.12503359312013,
+        "physical_units": "20 mesocosms",
+        "source": "capture_origin_synthesis/programme_estimates.csv",
+        "status": "working",
+        "note": "Both programmes from same Michigan research lineage; classification/source-total discrepancy, interference and cell sizes; water/land origin not wet/dry habitat."
+      },
+      {
+        "lane": "capture_origin_family",
+        "programme": "SevenPonds2022",
+        "lineage": "Michigan_Parkinson",
+        "doi": "10.1098/rstb.2022.0361",
+        "y": 2.4994590835020523,
+        "v": 0.3505350917022537,
+        "ratio": 12.175906030654636,
+        "physical_units": "30 traps",
+        "source": "capture_origin_synthesis/programme_estimates.csv",
+        "status": "working",
+        "note": "Both programmes from same Michigan research lineage; classification/source-total discrepancy, interference and cell sizes; water/land origin not wet/dry habitat."
+      },
+      {
+        "lane": "capture_origin_source_classification",
+        "programme": "Parkinson2016",
+        "lineage": "Michigan_Parkinson",
+        "doi": "10.1371/journal.pone.0240138",
+        "y": 1.630505978279905,
+        "v": 0.11043147304628463,
+        "ratio": 5.106457821729608,
+        "physical_units": "20 mesocosms",
+        "source": "capture_origin_synthesis/programme_estimates.csv",
+        "status": "legacy_sensitivity",
+        "note": "Both programmes from same Michigan research lineage; classification/source-total discrepancy, interference and cell sizes; water/land origin not wet/dry habitat."
+      },
+      {
+        "lane": "capture_origin_source_classification",
+        "programme": "SevenPonds2022",
+        "lineage": "Michigan_Parkinson",
+        "doi": "10.1098/rstb.2022.0361",
+        "y": 2.4664890642644828,
+        "v": 0.349294855325429,
+        "ratio": 11.781011781011786,
+        "physical_units": "30 traps",
+        "source": "capture_origin_synthesis/programme_estimates.csv",
+        "status": "legacy_sensitivity",
+        "note": "Both programmes from same Michigan research lineage; classification/source-total discrepancy, interference and cell sizes; water/land origin not wet/dry habitat."
+      },
+      {
+        "lane": "predator_modifies_aphids_first_report",
+        "programme": "Penryn2012_2016",
+        "lineage": "Penryn2012_2016",
+        "doi": "10.1098/rstb.2014.0131",
+        "y": -0.10364468934064514,
+        "v": 1.1618699795559402,
+        "ratio": 0.9015455692704903,
+        "physical_units": "6/cell",
+        "source": "aphid_predator_synthesis/programme_estimates.csv",
+        "status": "legacy_sensitivity",
+        "note": "First-report terminal count, not final physical programme date; later Penryn dark zero. Strict terminal rule cannot pool."
+      },
+      {
+        "lane": "predator_modifies_aphids_first_report",
+        "programme": "Miller2017_unheated",
+        "lineage": "Miller2017_unheated",
+        "doi": "10.1098/rspb.2017.1195",
+        "y": -0.5072286500565499,
+        "v": 0.2549781176882291,
+        "ratio": 0.602162070349656,
+        "physical_units": "4 paired blocks",
+        "source": "aphid_predator_synthesis/programme_estimates.csv",
+        "status": "legacy_sensitivity",
+        "note": "First-report terminal count, not final physical programme date; later Penryn dark zero. Strict terminal rule cannot pool."
+      },
+      {
+        "lane": "leaf_area_damage",
+        "programme": "Cieraad2023",
+        "lineage": "Cieraad2023",
+        "doi": "",
+        "y": 0.6462051975097219,
+        "v": 0.12328927725675642,
+        "ratio": 1.9082855048734877,
+        "physical_units": "2 clusters",
+        "source": "leaf_damage_synthesis/programme_estimates.csv",
+        "status": "working",
+        "note": "Retained leaf damage, not attack probability or population loss; Dutch/Swiss n2 cluster pairs; menus differ."
+      },
+      {
+        "lane": "leaf_area_damage",
+        "programme": "Ceppi2025",
+        "lineage": "Ceppi2025",
+        "doi": "10.1111/1365-2664.70040",
+        "y": -0.3863325191836474,
+        "v": 0.10804929300531127,
+        "ratio": 0.6795445265166653,
+        "physical_units": "2 clusters",
+        "source": "leaf_damage_synthesis/programme_estimates.csv",
+        "status": "working",
+        "note": "Retained leaf damage, not attack probability or population loss; Dutch/Swiss n2 cluster pairs; menus differ."
+      },
+      {
+        "lane": "leaf_area_damage",
+        "programme": "Guo2025",
+        "lineage": "Guo2025",
+        "doi": "10.1007/s00114-025-02031-w",
+        "y": -0.3290851585529354,
+        "v": 0.0066345476930718475,
+        "ratio": 0.7195817355984832,
+        "physical_units": "4 clusters",
+        "source": "leaf_damage_synthesis/programme_estimates.csv",
+        "status": "working",
+        "note": "Retained leaf damage, not attack probability or population loss; Dutch/Swiss n2 cluster pairs; menus differ."
+      },
+      {
+        "lane": "chironomid_emergence",
+        "programme": "Sullivan2013Wetland",
+        "lineage": "Sullivan2013Wetland",
+        "doi": "10.1002/eap.1821",
+        "y": 0.9791485518025116,
+        "v": 0.14506705081539334,
+        "ratio": 2.662188561008355,
+        "physical_units": "3 physical units",
+        "source": "arthropod_expansion_20261122/chironomid_emergence_20261124/chironomid_emergence_k2_frozen_20261124.json",
+        "status": "working",
+        "note": "Source-labelled family emergence traps, different observation windows; not aerial attraction."
+      },
+      {
+        "lane": "chironomid_emergence",
+        "programme": "Ogbeide2022StreamMesocosm",
+        "lineage": "Ogbeide2022StreamMesocosm",
+        "doi": "10.1111/1365-2435.70335",
+        "y": -0.1837910647733146,
+        "v": 0.013038903611590451,
+        "ratio": 0.8321096426823299,
+        "physical_units": "8 physical units",
+        "source": "arthropod_expansion_20261122/chironomid_emergence_20261124/chironomid_emergence_k2_frozen_20261124.json",
+        "status": "working",
+        "note": "Source-labelled family emergence traps, different observation windows; not aerial attraction."
+      },
+      {
+        "lane": "resource_interaction_proxy_cross_system",
+        "programme": "Parkinson2016",
+        "lineage": "Parkinson2016",
+        "doi": "10.1371/journal.pone.0240138",
+        "y": -0.8786854274771515,
+        "v": 0.044473840193148206,
+        "ratio": 0.41532853245068657,
+        "physical_units": "10 reference df+1",
+        "source": "stage_discordance_20261125/cross_system_stage_profiles_summary_20261128.json",
+        "status": "hold_unlike_endpoints",
+        "note": "all-origin pan catches from frozen source summary, known family-total discrepancies; catch and web prey windows differ; web prey versus buzz not a common biological effect"
+      },
+      {
+        "lane": "resource_interaction_proxy_cross_system",
+        "programme": "Robert2025",
+        "lineage": "Robert2025",
+        "doi": "",
+        "y": -3.1036577152733424,
+        "v": 0.8005036770956483,
+        "ratio": 0.04488472622478386,
+        "physical_units": "4 reference df+1",
+        "source": "stage_discordance_20261125/cross_system_stage_profiles_summary_20261128.json",
+        "status": "hold_unlike_endpoints",
+        "note": "capture count, acoustic passes and buzz attempts; not ingestion; web prey versus buzz not a common biological effect"
+      },
+      {
+        "lane": "mummy_relative_host_final",
+        "programme": "Sanders2016",
+        "lineage": "Sanders_lineage",
+        "doi": "10.1016/j.cub.2018.05.078",
+        "y": -0.8116055156320297,
+        "v": 0.16026636296181332,
+        "ratio": 0.4441444126878365,
+        "physical_units": "6 blocks",
+        "source": "stage_discordance_20261125/cross_system_stage_profiles_summary_20261128.json",
+        "status": "qualified_sensitivity",
+        "note": "Two physical programmes but one research lineage; 2017 final-source completeness and morph definition unresolved; count proxy, not parasitism rate."
+      },
+      {
+        "lane": "mummy_relative_host_final",
+        "programme": "Sanders2017",
+        "lineage": "Sanders_lineage",
+        "doi": "10.1016/j.scitotenv.2022.154893",
+        "y": -0.369173784772602,
+        "v": 0.46341613712609847,
+        "ratio": 0.6913052616828976,
+        "physical_units": "6 blocks",
+        "source": "stage_discordance_20261125/cross_system_stage_profiles_summary_20261128.json",
+        "status": "qualified_sensitivity",
+        "note": "Two physical programmes but one research lineage; 2017 final-source completeness and morph definition unresolved; count proxy, not parasitism rate."
+      },
+      {
+        "lane": "context_consumer_structure",
+        "programme": "Sullivan2013",
+        "lineage": "Sullivan2013",
+        "doi": "",
+        "y": -1.9909181085146301,
+        "v": null,
+        "ratio": 0.13656998180575983,
+        "physical_units": "not admitted",
+        "source": "stage_discordance_20261125/cross_system_stage_profiles_summary_20261128.json",
+        "status": "hold",
+        "note": "web number not prey or consumption"
+      },
+      {
+        "lane": "context_consumer_activity_unmatched",
+        "programme": "Rowse2015",
+        "lineage": "Rowse2015",
+        "doi": "",
+        "y": -2.4883333333333333,
+        "v": null,
+        "ratio": 0.08304826506952974,
+        "physical_units": "not admitted",
+        "source": "stage_discordance_20261125/cross_system_stage_profiles_summary_20261128.json",
+        "status": "hold",
+        "note": "21 acoustic sites, 7 insect sites; separate conditional models"
+      },
+      {
+        "lane": "context_plant_function",
+        "programme": "Grognuz2023_2024",
+        "lineage": "Grognuz2023_2024",
+        "doi": "",
+        "y": -0.2955347392412461,
+        "v": null,
+        "ratio": 0.7441335636387082,
+        "physical_units": "not admitted",
+        "source": "stage_discordance_20261125/cross_system_stage_profiles_summary_20261128.json",
+        "status": "hold",
+        "note": "same pots but reused illumination sites, source transcription discrepancy; species equally weighted"
+      },
+      {
+        "lane": "context_plant_function",
+        "programme": "Boom2020",
+        "lineage": "Boom2020",
+        "doi": "",
+        "y": -0.42899648915274324,
+        "v": null,
+        "ratio": 0.6511622153080967,
+        "physical_units": "not admitted",
+        "source": "stage_discordance_20261125/cross_system_stage_profiles_summary_20261128.json",
+        "status": "hold",
+        "note": "calculated seed output, shared covariance unknown"
+      },
+      {
+        "lane": "context_plant_function",
+        "programme": "Li2026",
+        "lineage": "Li2026",
+        "doi": "",
+        "y": 0.11119408083825136,
+        "v": null,
+        "ratio": 1.1176117928406646,
+        "physical_units": "not admitted",
+        "source": "stage_discordance_20261125/cross_system_stage_profiles_summary_20261128.json",
+        "status": "hold",
+        "note": "raw seeds/fruits, preprint, incomplete deployment and different support"
+      },
+      {
+        "lane": "context_plant_function",
+        "programme": "Lu2024",
+        "lineage": "Lu2024",
+        "doi": "",
+        "y": -0.1456732896382159,
+        "v": null,
+        "ratio": 0.8644400785854617,
+        "physical_units": "not admitted",
+        "source": "stage_discordance_20261125/cross_system_stage_profiles_summary_20261128.json",
+        "status": "hold",
+        "note": "rounded published ratios, one species, unmatched denominator and no covariance"
+      },
+      {
+        "lane": "transport_relative_source",
+        "programme": "EERES2021_L_vs_CT",
+        "lineage": "EERES2021",
+        "doi": "",
+        "y": 0.5122130245559999,
+        "v": 0.03209280219371913,
+        "ratio": 1.6689806061262278,
+        "physical_units": "not independent menus",
+        "source": "stage_discordance_20261125/cross_system_stage_profiles_summary_20261128.json",
+        "status": "hold",
+        "note": "Different observation/transport endpoints and physical support; no common pool"
+      },
+      {
+        "lane": "transport_relative_source",
+        "programme": "EERES2021_LF_vs_F",
+        "lineage": "EERES2021",
+        "doi": "",
+        "y": -0.35599426568900006,
+        "v": 0.0205525556703031,
+        "ratio": 0.7004766369746204,
+        "physical_units": "not independent menus",
+        "source": "stage_discordance_20261125/cross_system_stage_profiles_summary_20261128.json",
+        "status": "hold",
+        "note": "Different observation/transport endpoints and physical support; no common pool"
+      },
+      {
+        "lane": "transport_relative_source",
+        "programme": "Westhavelland2014_one lit/one dark",
+        "lineage": "Westhavelland2014",
+        "doi": "",
+        "y": 2.822845990289215,
+        "v": null,
+        "ratio": 16.82466543413695,
+        "physical_units": "not independent menus",
+        "source": "stage_discordance_20261125/cross_system_stage_profiles_summary_20261128.json",
+        "status": "hold",
+        "note": "Different observation/transport endpoints and physical support; no common pool"
+      },
+      {
+        "lane": "day_three_order_total",
+        "programme": "Giavi2016",
+        "lineage": "Swiss_meadow_network",
+        "doi": "10.1038/s41467-021-22011-8",
+        "y": 0.050556787637636796,
+        "v": 0.008427854479254182,
+        "ratio": 1.0518565941101152,
+        "physical_units": "6 paired blocks",
+        "source": "giavi_sources/giavi2021_pair_arm_means.csv",
+        "status": "working",
+        "note": "Selected plant/menu and observation opportunity differ by source; day 20 source rows/arm/block in Lu; no function, no all-day extrapolation."
+      },
+      {
+        "lane": "day_diptera",
+        "programme": "Giavi2016",
+        "lineage": "Swiss_meadow_network",
+        "doi": "10.1038/s41467-021-22011-8",
+        "y": 0.004209424789705253,
+        "v": 0.09502415372301815,
+        "ratio": 1.0042182968626419,
+        "physical_units": "6 paired blocks",
+        "source": "giavi_sources/giavi2021_pair_arm_means.csv",
+        "status": "working",
+        "note": "Selected plant/menu and observation opportunity differ by source; day 20 source rows/arm/block in Lu; no function, no all-day extrapolation."
+      },
+      {
+        "lane": "day_hymenoptera",
+        "programme": "Giavi2016",
+        "lineage": "Swiss_meadow_network",
+        "doi": "10.1038/s41467-021-22011-8",
+        "y": 0.06954508779986017,
+        "v": 0.10727727642854944,
+        "ratio": 1.0720203951561498,
+        "physical_units": "6 paired blocks",
+        "source": "giavi_sources/giavi2021_pair_arm_means.csv",
+        "status": "working",
+        "note": "Selected plant/menu and observation opportunity differ by source; day 20 source rows/arm/block in Lu; no function, no all-day extrapolation."
+      },
+      {
+        "lane": "day_coleoptera",
+        "programme": "Giavi2016",
+        "lineage": "Swiss_meadow_network",
+        "doi": "10.1038/s41467-021-22011-8",
+        "y": 0.1701123246281347,
+        "v": 0.10613256103837397,
+        "ratio": 1.1854379977246865,
+        "physical_units": "6 paired blocks",
+        "source": "giavi_sources/giavi2021_pair_arm_means.csv",
+        "status": "working",
+        "note": "Selected plant/menu and observation opportunity differ by source; day 20 source rows/arm/block in Lu; no function, no all-day extrapolation."
+      },
+      {
+        "lane": "day_diptera_relative_HC",
+        "programme": "Giavi2016",
+        "lineage": "Swiss_meadow_network",
+        "doi": "10.1038/s41467-021-22011-8",
+        "y": -0.08822246821330033,
+        "v": 0.2690161425509226,
+        "ratio": 0.9155571716970574,
+        "physical_units": "6 paired blocks",
+        "source": "giavi_sources/giavi2021_pair_arm_means.csv",
+        "status": "working",
+        "note": "Selected plant/menu and observation opportunity differ by source; day 20 source rows/arm/block in Lu; no function, no all-day extrapolation. Relative response of Diptera versus summed two non-Diptera orders, not a stage or efficiency contrast."
+      },
+      {
+        "lane": "day_three_order_total",
+        "programme": "Lu2024",
+        "lineage": "Tibet_Lu",
+        "doi": "10.1002/ece3.74368",
+        "y": -0.003517414811878328,
+        "v": 0.005760317793353404,
+        "ratio": 0.9964887640449439,
+        "physical_units": "5 paired blocks",
+        "source": "lu_sources/block_totals.csv",
+        "status": "working",
+        "note": "Selected plant/menu and observation opportunity differ by source; day 20 source rows/arm/block in Lu; no function, no all-day extrapolation."
+      },
+      {
+        "lane": "day_diptera",
+        "programme": "Lu2024",
+        "lineage": "Tibet_Lu",
+        "doi": "10.1002/ece3.74368",
+        "y": 0.38048782502196726,
+        "v": 0.006760266589254963,
+        "ratio": 1.4629981024667933,
+        "physical_units": "5 paired blocks",
+        "source": "lu_sources/block_totals.csv",
+        "status": "working",
+        "note": "Selected plant/menu and observation opportunity differ by source; day 20 source rows/arm/block in Lu; no function, no all-day extrapolation."
+      },
+      {
+        "lane": "day_hymenoptera",
+        "programme": "Lu2024",
+        "lineage": "Tibet_Lu",
+        "doi": "10.1002/ece3.74368",
+        "y": -0.2231435513142097,
+        "v": 0.00582631591292926,
+        "ratio": 0.8,
+        "physical_units": "5 paired blocks",
+        "source": "lu_sources/block_totals.csv",
+        "status": "working",
+        "note": "Selected plant/menu and observation opportunity differ by source; day 20 source rows/arm/block in Lu; no function, no all-day extrapolation."
+      },
+      {
+        "lane": "day_coleoptera",
+        "programme": "Lu2024",
+        "lineage": "Tibet_Lu",
+        "doi": "10.1002/ece3.74368",
+        "y": -0.9591107290570835,
+        "v": 0.06480938262649474,
+        "ratio": 0.38323353293413165,
+        "physical_units": "5 paired blocks",
+        "source": "lu_sources/block_totals.csv",
+        "status": "working",
+        "note": "Selected plant/menu and observation opportunity differ by source; day 20 source rows/arm/block in Lu; no function, no all-day extrapolation."
+      },
+      {
+        "lane": "day_diptera_relative_HC",
+        "programme": "Lu2024",
+        "lineage": "Tibet_Lu",
+        "doi": "10.1002/ece3.74368",
+        "y": 0.705652990728489,
+        "v": 0.004885827383656428,
+        "ratio": 2.025168669618386,
+        "physical_units": "5 paired blocks",
+        "source": "lu_sources/block_totals.csv",
+        "status": "working",
+        "note": "Selected plant/menu and observation opportunity differ by source; day 20 source rows/arm/block in Lu; no function, no all-day extrapolation. Relative response of Diptera versus summed two non-Diptera orders, not a stage or efficiency contrast."
+      },
+      {
+        "lane": "night_total_visits_unknown_covariance",
+        "programme": "Knop2015",
+        "lineage": "Swiss_meadow_network",
+        "doi": "10.1038/nature23288",
+        "y": -0.9711189182948372,
+        "v": null,
+        "ratio": 0.37865911237016053,
+        "physical_units": "7 paired meadows",
+        "source": "stage_discordance_20261125/nocturnal_visitation_diel_stage_20261126.json",
+        "status": "hold_unknown_covariance",
+        "note": "Published SEMs, pair rho unknown."
+      },
+      {
+        "lane": "night_total_visits_unknown_covariance",
+        "programme": "Lu2024_source_block_total",
+        "lineage": "Tibet_Lu",
+        "doi": "10.1002/ece3.74368",
+        "y": -0.43642733371213127,
+        "v": 0.009594866694707816,
+        "ratio": 0.6463414634146342,
+        "physical_units": "5 paired blocks",
+        "source": "stage_discordance_20261125/nocturnal_visitation_diel_stage_20261126.json",
+        "status": "hold_alternative_aggregation",
+        "note": "Alternative measurement views, not two experiments."
+      },
+      {
+        "lane": "night_total_visits_unknown_covariance",
+        "programme": "Lu2024_source_row_mean",
+        "lineage": "Tibet_Lu",
+        "doi": "10.1002/ece3.74368",
+        "y": -0.44124603339239893,
+        "v": 0.004890240051531206,
+        "ratio": 0.6432344299541785,
+        "physical_units": "5 paired blocks",
+        "source": "stage_discordance_20261125/nocturnal_visitation_diel_stage_20261126.json",
+        "status": "hold_alternative_aggregation",
+        "note": "Alternative measurement views, not two experiments."
+      },
+      {
+        "lane": "additional_hold_context",
+        "programme": "Xue2026",
+        "lineage": "Xue2026",
+        "doi": "10.1002/ecy.70458",
+        "y": -1.4024237430497744,
+        "v": null,
+        "ratio": 0.24599999999999997,
+        "physical_units": "not admitted",
+        "source": "herbivory_validation_20261129/xue/README.md",
+        "status": "hold",
+        "note": "Mixed watergrass herbivore modifier; no independent light-zone ID/variance."
+      },
+      {
+        "lane": "additional_hold_context",
+        "programme": "Xiao2025",
+        "lineage": "Xiao2025",
+        "doi": "10.1098/rspb.2024.2811",
+        "y": 0.530039842689795,
+        "v": null,
+        "ratio": 1.699,
+        "physical_units": "not admitted",
+        "source": "herbivory_validation_20261129/xiao/README.md",
+        "status": "hold",
+        "note": "Terrestrial herbivore modifier; 3 rooms per arm, unknown pairing, different habitat/plant/consumer."
+      },
+      {
+        "lane": "additional_hold_context",
+        "programme": "Ecotron2020",
+        "lineage": "Ecotron2020",
+        "doi": "10.1098/rstb.2022.0366",
+        "y": 1.9236645401079937,
+        "v": null,
+        "ratio": 6.846000000000001,
+        "physical_units": "not admitted",
+        "source": "water_moderation_20261130/ecotron_guild_verified.json",
+        "status": "hold",
+        "note": "Single physical programme; plant-feeder vs biomass at phase2; phase dependence and no causal mediation."
+      },
+      {
+        "lane": "additional_hold_context",
+        "programme": "Penryn2012_2016",
+        "lineage": "Penryn2012_2016",
+        "doi": "10.1002/ece3.9157",
+        "y": -0.43695577519953516,
+        "v": null,
+        "ratio": 0.646,
+        "physical_units": "not admitted",
+        "source": "interaction_balance_20261130/penryn_shared_colors_results.json",
+        "status": "hold",
+        "note": "Focal Lotus relative other3 plants under herbivore+predator package; no general wet species inference."
+      },
+      {
+        "lane": "additional_hold_context",
+        "programme": "Hey2017",
+        "lineage": "Hey2017",
+        "doi": "10.1007/s00442-020-04679-9",
+        "y": -0.6437857510222212,
+        "v": null,
+        "ratio": 0.5253,
+        "physical_units": "not admitted",
+        "source": "water_moderation_20261130/hey_wei_results.json",
+        "status": "hold",
+        "note": "Single biomass irrigation manipulation, two densities; not measured wet affinity or drought."
+      },
+      {
+        "lane": "additional_hold_context",
+        "programme": "Wang2021_22",
+        "lineage": "Wang2021_22",
+        "doi": "10.1038/s41467-024-52465-5",
+        "y": null,
+        "v": null,
+        "ratio": null,
+        "physical_units": "not admitted",
+        "source": "interaction_balance_20261130/tibetan_site_recovery_verified_20261201.json",
+        "status": "hold",
+        "note": "No manipulated ALAN; regional context only."
+      },
+      {
+        "lane": "additional_hold_context",
+        "programme": "Page2021",
+        "lineage": "Page2021",
+        "doi": "10.1002/ajb2.1764",
+        "y": null,
+        "v": null,
+        "ratio": null,
+        "physical_units": "not admitted",
+        "source": "interaction_balance_20261130/page_lu_reference_verified.json",
+        "status": "hold",
+        "note": "No manipulated ALAN; external single-visit reference, no species match."
+      },
+      {
+        "lane": "additional_hold_context",
+        "programme": "Lu2024",
+        "lineage": "Lu2024",
+        "doi": "10.1002/ece3.74368",
+        "y": null,
+        "v": null,
+        "ratio": null,
+        "physical_units": "not admitted",
+        "source": "interaction_balance_20261130/lu_withinplant_diversity_verified_20261201.json",
+        "status": "hold",
+        "note": "One five-pair programme; no compatible independent night composition replication; not an lnRR."
+      },
+      {
+        "lane": "additional_hold_context",
+        "programme": "KendallNicholson2025",
+        "lineage": "KendallNicholson2025",
+        "doi": "10.1111/ele.70036",
+        "y": null,
+        "v": null,
+        "ratio": null,
+        "physical_units": "not admitted",
+        "source": "reproductive_meta_admission_candidates_20261124.csv",
+        "status": "hold",
+        "note": "Secondary meta of baseline access, no manipulated ALAN."
+      }
+    ],
+    "META_DAY_COVARIANCE": [
+      {
+        "programme": "Giavi2016",
+        "effect1": "day_three_order_total",
+        "effect2": "day_three_order_total",
+        "covariance": 0.008427854479254182
+      },
+      {
+        "programme": "Giavi2016",
+        "effect1": "day_three_order_total",
+        "effect2": "day_diptera",
+        "covariance": 0.013894410974491058
+      },
+      {
+        "programme": "Giavi2016",
+        "effect1": "day_three_order_total",
+        "effect2": "day_hymenoptera",
+        "covariance": 0.006497935214619531
+      },
+      {
+        "programme": "Giavi2016",
+        "effect1": "day_three_order_total",
+        "effect2": "day_coleoptera",
+        "covariance": -0.006418675659452196
+      },
+      {
+        "programme": "Giavi2016",
+        "effect1": "day_three_order_total",
+        "effect2": "day_diptera_relative_HC",
+        "covariance": 0.010080334971180369
+      },
+      {
+        "programme": "Giavi2016",
+        "effect1": "day_diptera",
+        "effect2": "day_three_order_total",
+        "covariance": 0.013894410974491058
+      },
+      {
+        "programme": "Giavi2016",
+        "effect1": "day_diptera",
+        "effect2": "day_diptera",
+        "covariance": 0.09502415372301815
+      },
+      {
+        "programme": "Giavi2016",
+        "effect1": "day_diptera",
+        "effect2": "day_hymenoptera",
+        "covariance": -0.07167167085593522
+      },
+      {
+        "programme": "Giavi2016",
+        "effect1": "day_diptera",
+        "effect2": "day_coleoptera",
+        "covariance": -0.015993605737653283
+      },
+      {
+        "programme": "Giavi2016",
+        "effect1": "day_diptera",
+        "effect2": "day_diptera_relative_HC",
+        "covariance": 0.15274197215430116
+      },
+      {
+        "programme": "Giavi2016",
+        "effect1": "day_hymenoptera",
+        "effect2": "day_three_order_total",
+        "covariance": 0.006497935214619531
+      },
+      {
+        "programme": "Giavi2016",
+        "effect1": "day_hymenoptera",
+        "effect2": "day_diptera",
+        "covariance": -0.07167167085593522
+      },
+      {
+        "programme": "Giavi2016",
+        "effect1": "day_hymenoptera",
+        "effect2": "day_hymenoptera",
+        "covariance": 0.10727727642854944
+      },
+      {
+        "programme": "Giavi2016",
+        "effect1": "day_hymenoptera",
+        "effect2": "day_coleoptera",
+        "covariance": -0.02742415029522247
+      },
+      {
+        "programme": "Giavi2016",
+        "effect1": "day_hymenoptera",
+        "effect2": "day_diptera_relative_HC",
+        "covariance": -0.14729135123159087
+      },
+      {
+        "programme": "Giavi2016",
+        "effect1": "day_coleoptera",
+        "effect2": "day_three_order_total",
+        "covariance": -0.006418675659452196
+      },
+      {
+        "programme": "Giavi2016",
+        "effect1": "day_coleoptera",
+        "effect2": "day_diptera",
+        "covariance": -0.015993605737653283
+      },
+      {
+        "programme": "Giavi2016",
+        "effect1": "day_coleoptera",
+        "effect2": "day_hymenoptera",
+        "covariance": -0.02742415029522247
+      },
+      {
+        "programme": "Giavi2016",
+        "effect1": "day_coleoptera",
+        "effect2": "day_coleoptera",
+        "covariance": 0.10613256103837397
+      },
+      {
+        "programme": "Giavi2016",
+        "effect1": "day_coleoptera",
+        "effect2": "day_diptera_relative_HC",
+        "covariance": -0.019435906952025277
+      },
+      {
+        "programme": "Giavi2016",
+        "effect1": "day_diptera_relative_HC",
+        "effect2": "day_three_order_total",
+        "covariance": 0.010080334971180369
+      },
+      {
+        "programme": "Giavi2016",
+        "effect1": "day_diptera_relative_HC",
+        "effect2": "day_diptera",
+        "covariance": 0.15274197215430116
+      },
+      {
+        "programme": "Giavi2016",
+        "effect1": "day_diptera_relative_HC",
+        "effect2": "day_hymenoptera",
+        "covariance": -0.14729135123159087
+      },
+      {
+        "programme": "Giavi2016",
+        "effect1": "day_diptera_relative_HC",
+        "effect2": "day_coleoptera",
+        "covariance": -0.019435906952025277
+      },
+      {
+        "programme": "Giavi2016",
+        "effect1": "day_diptera_relative_HC",
+        "effect2": "day_diptera_relative_HC",
+        "covariance": 0.2690161425509226
+      },
+      {
+        "programme": "Lu2024",
+        "effect1": "day_three_order_total",
+        "effect2": "day_three_order_total",
+        "covariance": 0.005760317793353404
+      },
+      {
+        "programme": "Lu2024",
+        "effect1": "day_three_order_total",
+        "effect2": "day_diptera",
+        "covariance": 0.004934334875856333
+      },
+      {
+        "programme": "Lu2024",
+        "effect1": "day_three_order_total",
+        "effect2": "day_hymenoptera",
+        "covariance": 0.005536633149408257
+      },
+      {
+        "programme": "Lu2024",
+        "effect1": "day_three_order_total",
+        "effect2": "day_coleoptera",
+        "covariance": 0.015555023533284317
+      },
+      {
+        "programme": "Lu2024",
+        "effect1": "day_three_order_total",
+        "effect2": "day_diptera_relative_HC",
+        "covariance": -0.0015242684049921176
+      },
+      {
+        "programme": "Lu2024",
+        "effect1": "day_diptera",
+        "effect2": "day_three_order_total",
+        "covariance": 0.004934334875856333
+      },
+      {
+        "programme": "Lu2024",
+        "effect1": "day_diptera",
+        "effect2": "day_diptera",
+        "covariance": 0.006760266589254963
+      },
+      {
+        "programme": "Lu2024",
+        "effect1": "day_diptera",
+        "effect2": "day_hymenoptera",
+        "covariance": 0.005512284785335809
+      },
+      {
+        "programme": "Lu2024",
+        "effect1": "day_diptera",
+        "effect2": "day_coleoptera",
+        "covariance": 0.006404288959993768
+      },
+      {
+        "programme": "Lu2024",
+        "effect1": "day_diptera",
+        "effect2": "day_diptera_relative_HC",
+        "covariance": 0.0018439395253729562
+      },
+      {
+        "programme": "Lu2024",
+        "effect1": "day_hymenoptera",
+        "effect2": "day_three_order_total",
+        "covariance": 0.005536633149408257
+      },
+      {
+        "programme": "Lu2024",
+        "effect1": "day_hymenoptera",
+        "effect2": "day_diptera",
+        "covariance": 0.005512284785335809
+      },
+      {
+        "programme": "Lu2024",
+        "effect1": "day_hymenoptera",
+        "effect2": "day_hymenoptera",
+        "covariance": 0.00582631591292926
+      },
+      {
+        "programme": "Lu2024",
+        "effect1": "day_hymenoptera",
+        "effect2": "day_coleoptera",
+        "covariance": 0.013478901571856295
+      },
+      {
+        "programme": "Lu2024",
+        "effect1": "day_hymenoptera",
+        "effect2": "day_diptera_relative_HC",
+        "covariance": -0.0008686568590314898
+      },
+      {
+        "programme": "Lu2024",
+        "effect1": "day_coleoptera",
+        "effect2": "day_three_order_total",
+        "covariance": 0.015555023533284317
+      },
+      {
+        "programme": "Lu2024",
+        "effect1": "day_coleoptera",
+        "effect2": "day_diptera",
+        "covariance": 0.006404288959993768
+      },
+      {
+        "programme": "Lu2024",
+        "effect1": "day_coleoptera",
+        "effect2": "day_hymenoptera",
+        "covariance": 0.013478901571856295
+      },
+      {
+        "programme": "Lu2024",
+        "effect1": "day_coleoptera",
+        "effect2": "day_coleoptera",
+        "covariance": 0.06480938262649474
+      },
+      {
+        "programme": "Lu2024",
+        "effect1": "day_coleoptera",
+        "effect2": "day_diptera_relative_HC",
+        "covariance": -0.014019449895597417
+      },
+      {
+        "programme": "Lu2024",
+        "effect1": "day_diptera_relative_HC",
+        "effect2": "day_three_order_total",
+        "covariance": -0.0015242684049921176
+      },
+      {
+        "programme": "Lu2024",
+        "effect1": "day_diptera_relative_HC",
+        "effect2": "day_diptera",
+        "covariance": 0.0018439395253729562
+      },
+      {
+        "programme": "Lu2024",
+        "effect1": "day_diptera_relative_HC",
+        "effect2": "day_hymenoptera",
+        "covariance": -0.0008686568590314898
+      },
+      {
+        "programme": "Lu2024",
+        "effect1": "day_diptera_relative_HC",
+        "effect2": "day_coleoptera",
+        "covariance": -0.014019449895597417
+      },
+      {
+        "programme": "Lu2024",
+        "effect1": "day_diptera_relative_HC",
+        "effect2": "day_diptera_relative_HC",
+        "covariance": 0.004885827383656428
+      }
+    ],
+    "META_SOURCE_HASHES": {
+      "effect_catalogue.csv": {
+        "sha256": "335125bd30c7f4af613e58c227afa25746900ec126ce53827bd599b7085f69dd",
+        "git_blob_sha1": "882a1a81187be60d78ecc934572337b1060936db"
+      },
+      "synthesis_support_effects.csv": {
+        "sha256": "cf59c0267bf6dc98fa5a46c4631d12745d07ecc6ceae2e0ccddab56c737c8edb",
+        "git_blob_sha1": "8a03cca7fb492f8e14251ddc5616dd41805f501e"
+      },
+      "studies.csv": {
+        "sha256": "867b659df4a9be444c31fdbdd6eea5f6f178d080aaecbb90466f17c2d29ff195",
+        "git_blob_sha1": "3b9c2b2a11d62c661645f07023afb86a1968d76a"
+      },
+      "search/unified_review_inventory.csv": {
+        "sha256": "88226cfd2e1ba9605c9adb369d194ce2fb0bf5458fc1220ac00f10b328297e71",
+        "git_blob_sha1": "389c136e52f2f507679d392353124e0c1fa5aff8"
+      },
+      "search/unified_review_inventory_summary.json": {
+        "sha256": "1e3eef85952ae7e7beff13a99995b0b3f49faf4ca9295eca34f7e9e542110a82",
+        "git_blob_sha1": "b66e9d0efea57cc3d36e65410dcd6c8ba456dce8"
+      },
+      "reproductive_meta_admission_candidates_20261124.csv": {
+        "sha256": "a754a75d30b942ba2f562552cb462257b63c6114b73fb0e3c1e06d10492e8022",
+        "git_blob_sha1": "cbc1d4b6bedb46ac8cbb9d8b18b801d9c62af82c"
+      },
+      "capture_origin_synthesis/programme_estimates.csv": {
+        "sha256": "c9692657aeb17881441569875ba10c752989ff6e6db502ee4a1ab7d02513ad0b",
+        "git_blob_sha1": "45271835c14bfbf5bf510bd078d547b379068e1e"
+      },
+      "aphid_predator_synthesis/programme_estimates.csv": {
+        "sha256": "baa4d52efa3aa84746482b031ff23d5fbf010b3e1ea6c656e11b77e50b93ed9e",
+        "git_blob_sha1": "08a20b6c45cb5a5f4a8d45ff24b0443f4e23bae6"
+      },
+      "leaf_damage_synthesis/programme_estimates.csv": {
+        "sha256": "c300b50b22c74e1701c10621cac7f4b481d95f7cdb6c551b6d764e23f613b8ad",
+        "git_blob_sha1": "d3e35d28325000fd6bb7e9a7ad9d019f2729a4f8"
+      },
+      "arthropod_expansion_20261122/chironomid_emergence_20261124/chironomid_emergence_k2_frozen_20261124.json": {
+        "sha256": "059e8c3d5c249f194ac8e51ca59ce66d4670579bc7d91075e77f7dbb3e319a42",
+        "git_blob_sha1": "20f523138cafc73aaeafd360927a18fc857be9b4"
+      },
+      "stage_discordance_20261125/cross_system_stage_profiles_summary_20261128.json": {
+        "sha256": "9818f077f3d8525c0991f6d719c80d926179f9aa8803b03e9ef1bf9112002d8b",
+        "git_blob_sha1": "69100055209248e153545ef943878d3e2e456a49"
+      },
+      "giavi_sources/giavi2021_pair_arm_means.csv": {
+        "sha256": "becba8b946734f23925b9316ab7e0277241b94638827918b125b90a9d6406d21",
+        "git_blob_sha1": "920f9e6fd7aaa0178413c7ebdccef1062ac24c7c"
+      },
+      "lu_sources/block_totals.csv": {
+        "sha256": "01129643a693d9ac7bd291b247b857165ba21cdc0479b76fa2306930690991f7",
+        "git_blob_sha1": "db4693f7079eca9947a94aeb2ed81e2357cbeec0"
+      },
+      "giavi_sources/giavi2021_effects.csv": {
+        "sha256": "a18f48b0955a2f8a6315788ef4bf281096d300f10b51df7bbec6651cc1a48953",
+        "git_blob_sha1": "2089e1a59ef4802b94d10d9fe813e053f221093c"
+      },
+      "lu_sources/paired_block_descriptive_effects.csv": {
+        "sha256": "e43153bd1cf9403551fd4caf56f77e5fde151d9d364de036624d588ef939f835",
+        "git_blob_sha1": "747c00e0ce26ddd78350d33c6da83fef25ba70ae"
+      },
+      "stage_discordance_20261125/nocturnal_visitation_diel_stage_20261126.json": {
+        "sha256": "62416a97661e0dc8a36688c4e2b5471b77fa2d2d71c3d1030e1b13ae17b627ea",
+        "git_blob_sha1": "3a75ef57157d6f16aa4e6885fa4f2ba21c4aea3d"
+      },
+      "capture_origin_synthesis/pooled_estimates.csv": {
+        "sha256": "75b69afbe5dd5554b38ad2f13e6158973a8f86c88cb6895f54f285b049a1b4c3",
+        "git_blob_sha1": "dacd0ac0d9aacb162fa309b9a38b9ce81137ba3b"
+      },
+      "aphid_predator_synthesis/pooled_estimate.csv": {
+        "sha256": "90efca602ed4f72552b8a606d95a2e602e98e7db648936c4068682ffb1432014",
+        "git_blob_sha1": "b99de475f80b269cc3e10435f09ed8df5b10e806"
+      },
+      "leaf_damage_synthesis/pooled_estimate.csv": {
+        "sha256": "c168156ab9bab4bc2f44abd13ee6289400b3d9e3f8c34abfc0a7c29321d73282",
+        "git_blob_sha1": "994c0922452d83b286282874ea35045fd6da69e4"
+      }
+    },
+    "META_DIAGNOSTICS": {
+      "capture_origin_family": {
+        "weights": {
+          "Parkinson2016": 0.6596428634247461,
+          "SevenPonds2022": 0.34035713657525396
+        },
+        "programmes": [
+          "Parkinson2016",
+          "SevenPonds2022"
+        ],
+        "leave_one_out": {
+          "Parkinson2016": {
+            "remaining_programme": "SevenPonds2022",
+            "ratio": 12.175906030654636,
+            "status": "not_pooled_k1"
+          },
+          "SevenPonds2022": {
+            "remaining_programme": "Parkinson2016",
+            "ratio": 5.12503359312013,
+            "status": "not_pooled_k1"
+          }
+        }
+      },
+      "capture_origin_source_classification": {
+        "weights": {
+          "Parkinson2016": 0.6708931285746532,
+          "SevenPonds2022": 0.32910687142534667
+        },
+        "programmes": [
+          "Parkinson2016",
+          "SevenPonds2022"
+        ],
+        "leave_one_out": {
+          "Parkinson2016": {
+            "remaining_programme": "SevenPonds2022",
+            "ratio": 11.781011781011786,
+            "status": "not_pooled_k1"
+          },
+          "SevenPonds2022": {
+            "remaining_programme": "Parkinson2016",
+            "ratio": 5.106457821729608,
+            "status": "not_pooled_k1"
+          }
+        }
+      },
+      "predator_modifies_aphids_first_report": {
+        "weights": {
+          "Penryn2012_2016": 0.17996150623639368,
+          "Miller2017_unheated": 0.8200384937636063
+        },
+        "programmes": [
+          "Penryn2012_2016",
+          "Miller2017_unheated"
+        ],
+        "leave_one_out": {
+          "Penryn2012_2016": {
+            "remaining_programme": "Miller2017_unheated",
+            "ratio": 0.602162070349656,
+            "status": "not_pooled_k1"
+          },
+          "Miller2017_unheated": {
+            "remaining_programme": "Penryn2012_2016",
+            "ratio": 0.9015455692704903,
+            "status": "not_pooled_k1"
+          }
+        }
+      },
+      "leaf_area_damage": {
+        "weights": {
+          "Cieraad2023": 0.27878939541207387,
+          "Ceppi2025": 0.29215666143355945,
+          "Guo2025": 0.4290539431543666
+        },
+        "programmes": [
+          "Cieraad2023",
+          "Ceppi2025",
+          "Guo2025"
+        ],
+        "leave_one_out": {
+          "Cieraad2023": {
+            "k": 2,
+            "lineages": 2,
+            "log_ratio": -0.3323969620476042,
+            "ratio": 0.7172025641405734,
+            "lower": 0.26264036037324523,
+            "upper": 1.9584938022427882,
+            "tau2": 0,
+            "Q": 0.028576478422988497,
+            "se_mKH": 0.07906158388613453,
+            "df": 1,
+            "equal_programme_ratio": 0.6992766475489594,
+            "equal_lower": 0.4860677890055678,
+            "equal_upper": 1.0060074764627331,
+            "negative": 2,
+            "positive": 0,
+            "weights": {
+              "Ceppi2025": 0.057850763042725566,
+              "Guo2025": 0.9421492369572745
+            },
+            "all_source_intervals_not_independent_evidence": true
+          },
+          "Ceppi2025": {
+            "k": 2,
+            "lineages": 2,
+            "log_ratio": 0.09875489127296778,
+            "ratio": 1.103795716436135,
+            "lower": 0.0023564690434786724,
+            "upper": 517.0299126120422,
+            "tau2": 0.41063372683949834,
+            "Q": 0.9999999999999999,
+            "se_mKH": 0.4839640134323407,
+            "df": 1,
+            "equal_programme_ratio": 1.1718222542750636,
+            "equal_lower": 0.0023873783227626034,
+            "equal_upper": 575.1779609129165,
+            "negative": 1,
+            "positive": 1,
+            "weights": {
+              "Cieraad2023": 0.4386796682304287,
+              "Guo2025": 0.5613203317695713
+            },
+            "all_source_intervals_not_independent_evidence": true
+          },
+          "Guo2025": {
+            "k": 2,
+            "lineages": 2,
+            "log_ratio": 0.12255647109378642,
+            "ratio": 1.1303829522333684,
+            "lower": 0.0016018579517794137,
+            "upper": 797.6772330408123,
+            "tau2": 0.41739778306614445,
+            "Q": 1.0000000000000002,
+            "se_mKH": 0.5162161094404839,
+            "df": 1,
+            "equal_programme_ratio": 1.1387558868641996,
+            "equal_lower": 0.0016126419633204015,
+            "equal_upper": 804.1245356147455,
+            "negative": 1,
+            "positive": 1,
+            "weights": {
+              "Cieraad2023": 0.4928526891076828,
+              "Ceppi2025": 0.5071473108923172
+            },
+            "all_source_intervals_not_independent_evidence": true
+          }
+        }
+      },
+      "chironomid_emergence": {
+        "weights": {
+          "Sullivan2013Wetland": 0.45118849456855514,
+          "Ogbeide2022StreamMesocosm": 0.5488115054314449
+        },
+        "programmes": [
+          "Sullivan2013Wetland",
+          "Ogbeide2022StreamMesocosm"
+        ],
+        "leave_one_out": {
+          "Sullivan2013Wetland": {
+            "remaining_programme": "Ogbeide2022StreamMesocosm",
+            "ratio": 0.8321096426823299,
+            "status": "not_pooled_k1"
+          },
+          "Ogbeide2022StreamMesocosm": {
+            "remaining_programme": "Sullivan2013Wetland",
+            "ratio": 2.662188561008355,
+            "status": "not_pooled_k1"
+          }
+        }
+      },
+      "mummy_relative_host_final": {
+        "weights": {
+          "Sanders2016": 0.7430321310294536,
+          "Sanders2017": 0.2569678689705464
+        },
+        "programmes": [
+          "Sanders2016",
+          "Sanders2017"
+        ],
+        "leave_one_out": {
+          "Sanders2016": {
+            "remaining_programme": "Sanders2017",
+            "ratio": 0.6913052616828976,
+            "status": "not_pooled_k1"
+          },
+          "Sanders2017": {
+            "remaining_programme": "Sanders2016",
+            "ratio": 0.4441444126878365,
+            "status": "not_pooled_k1"
+          }
+        }
+      },
+      "day_three_order_total": {
+        "weights": {
+          "Giavi2016": 0.40599435097602876,
+          "Lu2024": 0.5940056490239712
+        },
+        "programmes": [
+          "Giavi2016",
+          "Lu2024"
+        ],
+        "leave_one_out": {
+          "Giavi2016": {
+            "remaining_programme": "Lu2024",
+            "ratio": 0.9964887640449439,
+            "status": "not_pooled_k1"
+          },
+          "Lu2024": {
+            "remaining_programme": "Giavi2016",
+            "ratio": 1.0518565941101152,
+            "status": "not_pooled_k1"
+          }
+        }
+      },
+      "day_diptera": {
+        "weights": {
+          "Giavi2016": 0.1883016693875057,
+          "Lu2024": 0.8116983306124942
+        },
+        "programmes": [
+          "Giavi2016",
+          "Lu2024"
+        ],
+        "leave_one_out": {
+          "Giavi2016": {
+            "remaining_programme": "Lu2024",
+            "ratio": 1.4629981024667933,
+            "status": "not_pooled_k1"
+          },
+          "Lu2024": {
+            "remaining_programme": "Giavi2016",
+            "ratio": 1.0042182968626419,
+            "status": "not_pooled_k1"
+          }
+        }
+      },
+      "day_hymenoptera": {
+        "weights": {
+          "Giavi2016": 0.05151309337141685,
+          "Lu2024": 0.9484869066285831
+        },
+        "programmes": [
+          "Giavi2016",
+          "Lu2024"
+        ],
+        "leave_one_out": {
+          "Giavi2016": {
+            "remaining_programme": "Lu2024",
+            "ratio": 0.8,
+            "status": "not_pooled_k1"
+          },
+          "Lu2024": {
+            "remaining_programme": "Giavi2016",
+            "ratio": 1.0720203951561498,
+            "status": "not_pooled_k1"
+          }
+        }
+      },
+      "day_coleoptera": {
+        "weights": {
+          "Giavi2016": 0.4837966709775436,
+          "Lu2024": 0.5162033290224565
+        },
+        "programmes": [
+          "Giavi2016",
+          "Lu2024"
+        ],
+        "leave_one_out": {
+          "Giavi2016": {
+            "remaining_programme": "Lu2024",
+            "ratio": 0.38323353293413165,
+            "status": "not_pooled_k1"
+          },
+          "Lu2024": {
+            "remaining_programme": "Giavi2016",
+            "ratio": 1.1854379977246865,
+            "status": "not_pooled_k1"
+          }
+        }
+      },
+      "day_diptera_relative_HC": {
+        "weights": {
+          "Giavi2016": 0.29045200957581757,
+          "Lu2024": 0.7095479904241825
+        },
+        "programmes": [
+          "Giavi2016",
+          "Lu2024"
+        ],
+        "leave_one_out": {
+          "Giavi2016": {
+            "remaining_programme": "Lu2024",
+            "ratio": 2.025168669618386,
+            "status": "not_pooled_k1"
+          },
+          "Lu2024": {
+            "remaining_programme": "Giavi2016",
+            "ratio": 0.9155571716970574,
+            "status": "not_pooled_k1"
+          }
+        }
+      }
+    }
+  }
+}
