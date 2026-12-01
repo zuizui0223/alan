@@ -1,0 +1,698 @@
+{
+  "source_blob": "342c40de7c3ab9e5ceb52cf5dbedbf56d2ff281c",
+  "scope": "Direct paired comparison of extra bounded removal loss in derived per-flower seed yield versus fruit proportion; compare night removal and day removal within the same cell. Not actual seed counts per flower, common scale is a signed normalized diagnostic. Study-label bootstrap conditional on prior selected sample; no primary-arm error or covariance propagated. No ALAN effect or new independent programme.",
+  "rows": [
+    {
+      "study": "Borbon-Palomares_2018",
+      "plant": "Agave colorata",
+      "source_key": "[\"Borbon-Palomares_2018\",\"Mexico\",\"Sonora\",\"NA\",\"28.29722222\",\"-111.43333333\",\"2015\",\"NA\",\"May\",\"May\",\"Agave colorata\",\"NA\",\"NA\"]",
+      "night_extra_loss": -0.030982905982906428,
+      "day_extra_loss": -0.08209862892525421,
+      "contrast": 0.051115722942347785,
+      "noncrop": true,
+      "open_fruit": 0.324590163934426,
+      "night_fruit_loss": 0.7070707070707071,
+      "night_yield_loss": 0.6760878010878006,
+      "day_fruit_loss": -0.348684210526315,
+      "day_yield_loss": -0.4307828394515692
+    },
+    {
+      "study": "Aguilar-Rodriguez_2016",
+      "plant": "Tillandsia heterophylla",
+      "source_key": "[\"Aguilar-Rodriguez_2016\",\"Mexico\",\"Veracruz\",\"NA\",\"19.53147222\",\"-96.97780556\",\"2011\",\"NA\",\"March\",\"April\",\"Tillandsia heterophylla\",\"NA\",\"NA\"]",
+      "night_extra_loss": -0.10429202487332104,
+      "day_extra_loss": -0.07014271618450632,
+      "contrast": -0.03414930868881472,
+      "noncrop": true,
+      "open_fruit": 0.8181,
+      "night_fruit_loss": -0.1376620638768841,
+      "night_yield_loss": -0.24195408875020513,
+      "day_fruit_loss": -0.09721915691900238,
+      "day_yield_loss": -0.1673618731035087
+    },
+    {
+      "study": "Hove_2007",
+      "plant": "Silene lemmonii",
+      "source_key": "[\"Hove_2007\",\"United States\",\"California\",\"NA\",\"40.383886\",\"-123.146353\",\"2000\",\"NA\",\"June\",\"July\",\"Silene lemmonii\",\"NA\",\"NA\"]",
+      "night_extra_loss": 0.1726535192374663,
+      "day_extra_loss": 0.15304845803614042,
+      "contrast": 0.01960506120132588,
+      "noncrop": true,
+      "open_fruit": 0.61,
+      "night_fruit_loss": 0.6229508196721312,
+      "night_yield_loss": 0.7956043389095975,
+      "day_fruit_loss": 0.44262295081967207,
+      "day_yield_loss": 0.5956714088558125
+    },
+    {
+      "study": "Larrea-Alcázar_2011",
+      "plant": "Oreocereus celsianus",
+      "source_key": "[\"Larrea-Alcázar_2011\",\"Bolivia\",\"Prepuna\",\"NA\",\"-20.75027778\",\"-65.62527778\",\"2009\",\"NA\",\"December\",\"February\",\"Oreocereus celsianus\",\"NA\",\"NA\"]",
+      "night_extra_loss": -0.006016099420985622,
+      "day_extra_loss": 0.2120463211410818,
+      "contrast": -0.21806242056206743,
+      "noncrop": true,
+      "open_fruit": 0.73,
+      "night_fruit_loss": 0.02739726027397263,
+      "night_yield_loss": 0.021381160852987007,
+      "day_fruit_loss": 0.7123287671232877,
+      "day_yield_loss": 0.9243750882643695
+    },
+    {
+      "study": "Luo_2011",
+      "plant": "Jatropha curcas",
+      "source_key": "[\"Luo_2011\",\"China\",\"Yunnan\",\"NA\",\"24.36694444\",\"101.65027778\",\"2009\",\"NA\",\"May\",\"May\",\"Jatropha curcas\",\"NA\",\"NA\"]",
+      "night_extra_loss": 0.014683422011635847,
+      "day_extra_loss": 0.11309857854245711,
+      "contrast": -0.09841515653082127,
+      "noncrop": false,
+      "open_fruit": 0.626200873362445,
+      "night_fruit_loss": 0.039051603905160825,
+      "night_yield_loss": 0.05373502591679667,
+      "day_fruit_loss": 0.23430962343096204,
+      "day_yield_loss": 0.34740820197341915
+    },
+    {
+      "study": "McMullen_2009",
+      "plant": "Ipomoea habeliana",
+      "source_key": "[\"McMullen_2009\",\"Ecuador\",\"Galapagos\",\"NA\",\"0.554473\",\"-90.73136\",\"1993\",\"NA\",\"June\",\"July\",\"Ipomoea habeliana\",\"NA\",\"NA\"]",
+      "night_extra_loss": 0.08155860926187135,
+      "day_extra_loss": 0.1375723601994852,
+      "contrast": -0.05601375093761386,
+      "noncrop": true,
+      "open_fruit": 0.557225433526011,
+      "night_fruit_loss": -0.07662835249042167,
+      "night_yield_loss": 0.004930256771449676,
+      "day_fruit_loss": -0.06949806949807023,
+      "day_yield_loss": 0.06807429070141498
+    },
+    {
+      "study": "Cruz-Neto_2015",
+      "plant": "Inga vera",
+      "source_key": "[\"Cruz-Neto_2015\",\"Brazil\",\"Alagoas\",\"NA\",\"-9.00002778\",\"-35.86669444\",\"2006\",\"NA\",\"November\",\"December\",\"Inga vera\",\"NA\",\"NA\"]",
+      "night_extra_loss": 0.09868421052631582,
+      "day_extra_loss": 0.05023923444976086,
+      "contrast": 0.04844497607655496,
+      "noncrop": true,
+      "open_fruit": 0.019,
+      "night_fruit_loss": 0.8421052631578948,
+      "night_yield_loss": 0.9407894736842106,
+      "day_fruit_loss": 0.2631578947368421,
+      "day_yield_loss": 0.31339712918660295
+    },
+    {
+      "study": "Cruz-Neto_2015",
+      "plant": "Inga striata",
+      "source_key": "[\"Cruz-Neto_2015\",\"Brazil\",\"Alagoas\",\"NA\",\"-9.00002778\",\"-35.86669444\",\"2006\",\"NA\",\"November\",\"December\",\"Inga striata\",\"NA\",\"NA\"]",
+      "night_extra_loss": 0.04752066115702491,
+      "day_extra_loss": -0.19461279461279468,
+      "contrast": 0.2421334557698196,
+      "noncrop": true,
+      "open_fruit": 0.011,
+      "night_fruit_loss": 0.8181818181818181,
+      "night_yield_loss": 0.865702479338843,
+      "day_fruit_loss": 0.09090909090909084,
+      "day_yield_loss": -0.10370370370370384
+    },
+    {
+      "study": "Cruz-Neto_2015",
+      "plant": "Inga ingoides",
+      "source_key": "[\"Cruz-Neto_2015\",\"Brazil\",\"Alagoas\",\"NA\",\"-9.00002778\",\"-35.86669444\",\"2006\",\"NA\",\"November\",\"December\",\"Inga ingoides\",\"NA\",\"NA\"]",
+      "night_extra_loss": 0.03943661971830992,
+      "day_extra_loss": -0.16108543417366947,
+      "contrast": 0.20052205389197938,
+      "noncrop": true,
+      "open_fruit": 0.015,
+      "night_fruit_loss": 0.8666666666666667,
+      "night_yield_loss": 0.9061032863849766,
+      "day_fruit_loss": 0.09333333333333335,
+      "day_yield_loss": -0.06775210084033612
+    },
+    {
+      "study": "de Avila_2011",
+      "plant": "Randia itatiaiae",
+      "source_key": "[\"de Avila_2011\",\"Brazil\",\"Rio de Janeiro\",\"NA\",\"-22.50027778\",\"-42.25027778\",\"2005\",\"NA\",\"August\",\"September\",\"Randia itatiaiae\",\"NA\",\"NA\"]",
+      "night_extra_loss": 0.08017782011590058,
+      "day_extra_loss": -0.01094440475245434,
+      "contrast": 0.09112222486835492,
+      "noncrop": true,
+      "open_fruit": 0.85,
+      "night_fruit_loss": 0.7058823529411765,
+      "night_yield_loss": 0.7860601730570771,
+      "day_fruit_loss": 0.4823529411764706,
+      "day_yield_loss": 0.47140853642401626
+    },
+    {
+      "study": "Hove_2007",
+      "plant": "Silene lemmonii",
+      "source_key": "[\"Hove_2007\",\"United States\",\"California\",\"NA\",\"40.383886\",\"-123.146353\",\"1999\",\"NA\",\"June\",\"July\",\"Silene lemmonii\",\"NA\",\"NA\"]",
+      "night_extra_loss": 0.020907079646017568,
+      "day_extra_loss": -0.006268436578170999,
+      "contrast": 0.027175516224188567,
+      "noncrop": true,
+      "open_fruit": 0.4,
+      "night_fruit_loss": 0.7750000000000001,
+      "night_yield_loss": 0.7959070796460177,
+      "day_fruit_loss": 0.575,
+      "day_yield_loss": 0.568731563421829
+    },
+    {
+      "study": "Lemaitre_2014",
+      "plant": "Echinopsis chiloensis",
+      "source_key": "[\"Lemaitre_2014\",\"Chile\",\"Reserva Nacional Rio Clarillo\",\"NA\",\"-33.68361111\",\"-70.40861111\",\"2013\",\"NA\",\"November\",\"February\",\"Echinopsis chiloensis\",\"ssp. chiloensis\",\"NA\"]",
+      "night_extra_loss": 0.4390007718756577,
+      "day_extra_loss": 0.1097466844431969,
+      "contrast": 0.3292540874324608,
+      "noncrop": true,
+      "open_fruit": 0.8,
+      "night_fruit_loss": 0.4000000000000001,
+      "night_yield_loss": 0.8390007718756578,
+      "day_fruit_loss": 0.7500000000000001,
+      "day_yield_loss": 0.859746684443197
+    },
+    {
+      "study": "Molina-Freaner_2003",
+      "plant": "Agave subsimplex",
+      "source_key": "[\"Molina-Freaner_2003\",\"Mexico\",\"Sonora\",\"NA\",\"28.90027778\",\"-112.01694444\",\"2002\",\"NA\",\"May\",\"May\",\"Agave subsimplex\",\"NA\",\"NA\"]",
+      "night_extra_loss": 0.3698549357235532,
+      "day_extra_loss": 0.17832291543814216,
+      "contrast": 0.19153202028541105,
+      "noncrop": true,
+      "open_fruit": 0.221818181818181,
+      "night_fruit_loss": 0.1967213114754077,
+      "night_yield_loss": 0.5665762471989609,
+      "day_fruit_loss": 0.6065573770491787,
+      "day_yield_loss": 0.7848802924873208
+    },
+    {
+      "study": "Molina-Freaner_2004",
+      "plant": "Pachycereus pecten-aboriginum",
+      "source_key": "[\"Molina-Freaner_2004\",\"Mexico\",\"Sonora\",\"NA\",\"28.68361111\",\"-110.26694444\",\"1998\",\"NA\",\"January\",\"February\",\"Pachycereus pecten-aboriginum\",\"NA\",\"NA\"]",
+      "night_extra_loss": 0.3398441321289986,
+      "day_extra_loss": 0.08862947141878896,
+      "contrast": 0.25121466071020965,
+      "noncrop": true,
+      "open_fruit": 0.26,
+      "night_fruit_loss": 0.30769230769230776,
+      "night_yield_loss": 0.6475364398213064,
+      "day_fruit_loss": 0.8461538461538461,
+      "day_yield_loss": 0.9347833175726351
+    },
+    {
+      "study": "Payne_2016",
+      "plant": "Aloe peglerae",
+      "source_key": "[\"Payne_2016\",\"South Africa\",\"Pretoria\",\"NA\",\"-25.68361111\",\"27.98361111\",\"2013\",\"NA\",\"July\",\"August\",\"Aloe peglerae\",\"NA\",\"NA\"]",
+      "night_extra_loss": 1.1796119636642288e-16,
+      "day_extra_loss": 0.18076109936575047,
+      "contrast": -0.18076109936575036,
+      "noncrop": true,
+      "open_fruit": 0.22,
+      "night_fruit_loss": -0.05579399141630906,
+      "night_yield_loss": -0.05579399141630894,
+      "day_fruit_loss": 0.5909090909090909,
+      "day_yield_loss": 0.7716701902748414
+    },
+    {
+      "study": "Bustamente_2010",
+      "plant": "Stenocereus thurberi",
+      "source_key": "[\"Bustamente_2010\",\"Mexico\",\"Sonora\",\"Central45061\",\"29.56833333\",\"-111.09138889\",\"2003\",\"NA\",\"May\",\"May\",\"Stenocereus thurberi\",\"NA\",\"NA\"]",
+      "night_extra_loss": 0.3668717630319619,
+      "day_extra_loss": 0.23367389445608905,
+      "contrast": 0.13319786857587285,
+      "noncrop": true,
+      "open_fruit": 0.787065673162271,
+      "night_fruit_loss": 0.45376870837463457,
+      "night_yield_loss": 0.8206404714065965,
+      "day_fruit_loss": 0.13021383730233543,
+      "day_yield_loss": 0.3638877317584245
+    },
+    {
+      "study": "Bustamente_2010",
+      "plant": "Stenocereus thurberi",
+      "source_key": "[\"Bustamente_2010\",\"Mexico\",\"Sonora\",\"North45078\",\"31.80472222\",\"-112.86555556\",\"2003\",\"NA\",\"June\",\"June\",\"Stenocereus thurberi\",\"NA\",\"NA\"]",
+      "night_extra_loss": 0.04037397463775916,
+      "day_extra_loss": -0.19944439360992122,
+      "contrast": 0.23981836824768038,
+      "noncrop": true,
+      "open_fruit": 0.798591842919131,
+      "night_fruit_loss": 0.8788780760867226,
+      "night_yield_loss": 0.9192520507244818,
+      "day_fruit_loss": 0.20222242556031528,
+      "day_yield_loss": 0.002778031950394061
+    },
+    {
+      "study": "Bustamente_2010",
+      "plant": "Stenocereus thurberi",
+      "source_key": "[\"Bustamente_2010\",\"Mexico\",\"Sonora\",\"South45086\",\"26.63666667\",\"-109.31083333\",\"2003\",\"NA\",\"June\",\"June\",\"Stenocereus thurberi\",\"NA\",\"NA\"]",
+      "night_extra_loss": 0.7037371538883732,
+      "day_extra_loss": 0.21274864205007804,
+      "contrast": 0.49098851183829517,
+      "noncrop": true,
+      "open_fruit": 0.567786902333818,
+      "night_fruit_loss": 0.12032855763953351,
+      "night_yield_loss": 0.8240657115279068,
+      "day_fruit_loss": 0.6454189299165367,
+      "day_yield_loss": 0.8581675719666148
+    },
+    {
+      "study": "Bustamente_2010",
+      "plant": "Stenocereus thurberi",
+      "source_key": "[\"Bustamente_2010\",\"Mexico\",\"Sonora\",\"Central45062\",\"29.56833333\",\"-111.09138889\",\"2004\",\"NA\",\"May\",\"May\",\"Stenocereus thurberi\",\"NA\",\"NA\"]",
+      "night_extra_loss": 0.35257002154509115,
+      "day_extra_loss": -0.23620823620823628,
+      "contrast": 0.5887782577533274,
+      "noncrop": true,
+      "open_fruit": 0.693009118541033,
+      "night_fruit_loss": 0.3070175438596486,
+      "night_yield_loss": 0.6595875654047397,
+      "day_fruit_loss": -0.20279720279720298,
+      "day_yield_loss": -0.43900543900543926
+    },
+    {
+      "study": "Bustamente_2010",
+      "plant": "Stenocereus thurberi",
+      "source_key": "[\"Bustamente_2010\",\"Mexico\",\"Sonora\",\"Central45077\",\"29.56833333\",\"-111.09138889\",\"2004\",\"NA\",\"May\",\"May\",\"Stenocereus thurberi\",\"NA\",\"NA\"]",
+      "night_extra_loss": 0.31923890063424887,
+      "day_extra_loss": -0.20825227104117716,
+      "contrast": 0.527491171675426,
+      "noncrop": true,
+      "open_fruit": 0.735562310030395,
+      "night_fruit_loss": 0.37603305785124097,
+      "night_yield_loss": 0.6952719584854898,
+      "day_fruit_loss": 0.024793388429752906,
+      "day_yield_loss": -0.18345888261142426
+    },
+    {
+      "study": "Bustamente_2010",
+      "plant": "Stenocereus thurberi",
+      "source_key": "[\"Bustamente_2010\",\"Mexico\",\"Sonora\",\"Central45097\",\"29.56833333\",\"-111.09138889\",\"2004\",\"NA\",\"June\",\"June\",\"Stenocereus thurberi\",\"NA\",\"NA\"]",
+      "night_extra_loss": 0.26969046889365567,
+      "day_extra_loss": -0.23254198031268114,
+      "contrast": 0.5022324492063368,
+      "noncrop": true,
+      "open_fruit": 0.762917933130699,
+      "night_fruit_loss": 0.6494023904382475,
+      "night_yield_loss": 0.9190928593319032,
+      "day_fruit_loss": -0.20063694267515875,
+      "day_yield_loss": -0.4331789229878399
+    },
+    {
+      "study": "Bustamente_2010",
+      "plant": "Stenocereus thurberi",
+      "source_key": "[\"Bustamente_2010\",\"Mexico\",\"Sonora\",\"North45092\",\"31.80472222\",\"-112.86555556\",\"2004\",\"NA\",\"June\",\"June\",\"Stenocereus thurberi\",\"NA\",\"NA\"]",
+      "night_extra_loss": 0.5201101928374657,
+      "day_extra_loss": -0.08040935672514606,
+      "contrast": 0.6005195495626118,
+      "noncrop": true,
+      "open_fruit": 0.66869300911854,
+      "night_fruit_loss": 0.418181818181818,
+      "night_yield_loss": 0.9382920110192837,
+      "day_fruit_loss": -0.035087719298246445,
+      "day_yield_loss": -0.1154970760233925
+    },
+    {
+      "study": "Bustamente_2010",
+      "plant": "Stenocereus thurberi",
+      "source_key": "[\"Bustamente_2010\",\"Mexico\",\"Sonora\",\"South45070\",\"26.63666667\",\"-109.31083333\",\"2004\",\"NA\",\"May\",\"May\",\"Stenocereus thurberi\",\"NA\",\"NA\"]",
+      "night_extra_loss": -0.19078947368421023,
+      "day_extra_loss": 0.1973684210526312,
+      "contrast": -0.3881578947368414,
+      "noncrop": true,
+      "open_fruit": 0.346504559270516,
+      "night_fruit_loss": 0.23684210526315883,
+      "night_yield_loss": 0.0460526315789486,
+      "day_fruit_loss": 0.5263157894736852,
+      "day_yield_loss": 0.7236842105263164
+    },
+    {
+      "study": "Bustamente_2010",
+      "plant": "Stenocereus thurberi",
+      "source_key": "[\"Bustamente_2010\",\"Mexico\",\"Sonora\",\"South45120\",\"26.63666667\",\"-109.31083333\",\"2004\",\"NA\",\"July\",\"July\",\"Stenocereus thurberi\",\"NA\",\"NA\"]",
+      "night_extra_loss": -0.37596899224806246,
+      "day_extra_loss": -0.5051546391752582,
+      "contrast": 0.1291856469271957,
+      "noncrop": true,
+      "open_fruit": 0.29483282674772,
+      "night_fruit_loss": -0.24806201550387505,
+      "night_yield_loss": -0.6240310077519375,
+      "day_fruit_loss": 0.7835051546391751,
+      "day_yield_loss": 0.27835051546391704
+    },
+    {
+      "study": "Bustamente_2010",
+      "plant": "Stenocereus thurberi",
+      "source_key": "[\"Bustamente_2010\",\"Mexico\",\"Sonora\",\"South45152\",\"26.63666667\",\"-109.31083333\",\"2004\",\"NA\",\"August\",\"August\",\"Stenocereus thurberi\",\"NA\",\"NA\"]",
+      "night_extra_loss": 0.3390127202707429,
+      "day_extra_loss": -0.02073412698412702,
+      "contrast": 0.35974684725486994,
+      "noncrop": true,
+      "open_fruit": 0.635258358662613,
+      "night_fruit_loss": 0.6028708133971297,
+      "night_yield_loss": 0.9418835336678726,
+      "day_fruit_loss": -0.12916666666666676,
+      "day_yield_loss": -0.14990079365079378
+    }
+  ],
+  "panels": {
+    "all": {
+      "n": 25,
+      "studies": 13,
+      "positive_contrast": 19,
+      "negative_contrast": 6,
+      "metrics": {
+        "night_extra_loss": {
+          "study_equal": 0.1213057023382102,
+          "bootstrap95": [
+            0.03683878251655346,
+            0.21306088950932275
+          ],
+          "loo": [
+            0.09483111321008957,
+            0.14010551293917115
+          ]
+        },
+        "day_extra_loss": {
+          "study_equal": 0.057282047845153575,
+          "bootstrap95": [
+            -0.002416723252144547,
+            0.1154156043953842
+          ],
+          "loo": [
+            0.04438502507049289,
+            0.07054052389715813
+          ]
+        },
+        "contrast": {
+          "study_equal": 0.06402365449305661,
+          "bootstrap95": [
+            -0.03058491365414492,
+            0.15883368558400315
+          ],
+          "loo": [
+            0.041921118414772925,
+            0.08753082741431695
+          ]
+        },
+        "night_fruit_loss": {
+          "study_equal": 0.31035004361324126,
+          "bootstrap95": [
+            0.13479944418281084,
+            0.493357776698239
+          ],
+          "loo": [
+            0.26601938758083415,
+            0.347684385904085
+          ]
+        },
+        "night_yield_loss": {
+          "study_equal": 0.43165574595145145,
+          "bootstrap95": [
+            0.21572376879275226,
+            0.6370594986148022
+          ],
+          "loo": [
+            0.3922771903527382,
+            0.48778989884325613
+          ]
+        },
+        "day_fruit_loss": {
+          "study_equal": 0.34920255564288405,
+          "bootstrap95": [
+            0.14951058572868856,
+            0.5372325550931014
+          ],
+          "loo": [
+            0.30778994810030386,
+            0.407359786156984
+          ]
+        },
+        "day_yield_loss": {
+          "study_equal": 0.40648460348803767,
+          "bootstrap95": [
+            0.16261266319253678,
+            0.635604566180986
+          ],
+          "loo": [
+            0.36245971064765453,
+            0.4762568903996715
+          ]
+        }
+      }
+    },
+    "omit_Bustamente": {
+      "n": 15,
+      "studies": 12,
+      "positive_contrast": 10,
+      "negative_contrast": 5,
+      "metrics": {
+        "night_extra_loss": {
+          "study_equal": 0.11187412145133584,
+          "bootstrap95": [
+            0.024094309623034785,
+            0.21198802038875517
+          ],
+          "loo": [
+            0.08213533504912475,
+            0.1315255892990319
+          ]
+        },
+        "day_extra_loss": {
+          "study_equal": 0.06904683555306428,
+          "bootstrap95": [
+            0.008205595880304459,
+            0.12590573591787219
+          ],
+          "loo": [
+            0.05604688231778996,
+            0.08458015376506113
+          ]
+        },
+        "contrast": {
+          "study_equal": 0.04282728589827153,
+          "bootstrap95": [
+            -0.047905588453164984,
+            0.1350662852889621
+          ],
+          "loo": [
+            0.016788485758799786,
+            0.06654453194012054
+          ]
+        },
+        "night_fruit_loss": {
+          "study_equal": 0.3045853717844425,
+          "bootstrap95": [
+            0.11595751556611208,
+            0.5005065657046787
+          ],
+          "loo": [
+            0.25570059503738035,
+            0.3447896841172904
+          ]
+        },
+        "night_yield_loss": {
+          "study_equal": 0.41645949323577836,
+          "bootstrap95": [
+            0.1828904841556444,
+            0.638057470829775
+          ],
+          "loo": [
+            0.3721195914266664,
+            0.4763152734163223
+          ]
+        },
+        "day_fruit_loss": {
+          "study_equal": 0.36376292699742,
+          "bootstrap95": [
+            0.14981993672878244,
+            0.5609301137487419
+          ],
+          "loo": [
+            0.3199092070741085,
+            0.42853084859048685
+          ]
+        },
+        "day_yield_loss": {
+          "study_equal": 0.4328097625504843,
+          "bootstrap95": [
+            0.17508826631082725,
+            0.6676255330924468
+          ],
+          "loo": [
+            0.3871758030030161,
+            0.5113181809143073
+          ]
+        }
+      }
+    },
+    "noncrop": {
+      "n": 24,
+      "studies": 12,
+      "positive_contrast": 19,
+      "negative_contrast": 5,
+      "metrics": {
+        "night_extra_loss": {
+          "study_equal": 0.13019089236542472,
+          "bootstrap95": [
+            0.040276633257132544,
+            0.2281202816529
+          ],
+          "loo": [
+            0.10211726695540353,
+            0.15150752120531072
+          ]
+        },
+        "day_extra_loss": {
+          "study_equal": 0.052630670287044955,
+          "bootstrap95": [
+            -0.011050605971329985,
+            0.11468528070172165
+          ],
+          "loo": [
+            0.03813833839122341,
+            0.0666716098384946
+          ]
+        },
+        "contrast": {
+          "study_equal": 0.07756022207837977,
+          "bootstrap95": [
+            -0.020040015060862323,
+            0.17495517146282946
+          ],
+          "loo": [
+            0.054678961591645134,
+            0.10443500777296588
+          ]
+        },
+        "night_fruit_loss": {
+          "study_equal": 0.33295824692224796,
+          "bootstrap95": [
+            0.14895062048633928,
+            0.5200518531383773
+          ],
+          "loo": [
+            0.2866528224604408,
+            0.3757419115403508
+          ]
+        },
+        "night_yield_loss": {
+          "study_equal": 0.4631491392876727,
+          "bootstrap95": [
+            0.2376487630049641,
+            0.6748497513210935
+          ],
+          "loo": [
+            0.42305375075600565,
+            0.5272494327456616
+          ]
+        },
+        "day_fruit_loss": {
+          "study_equal": 0.35877696666054426,
+          "bootstrap95": [
+            0.14290716787933952,
+            0.5617562188842417
+          ],
+          "loo": [
+            0.31446997761569856,
+            0.42309161913207693
+          ]
+        },
+        "day_yield_loss": {
+          "study_equal": 0.4114076369475892,
+          "bootstrap95": [
+            0.1512146894974508,
+            0.6583905122959334
+          ],
+          "loo": [
+            0.36382802961803956,
+            0.4879704075293308
+          ]
+        }
+      }
+    },
+    "open_fruit_ge_0_2": {
+      "n": 22,
+      "studies": 12,
+      "positive_contrast": 16,
+      "negative_contrast": 6,
+      "metrics": {
+        "night_extra_loss": {
+          "study_equal": 0.1262578027719041,
+          "bootstrap95": [
+            0.03498866013697279,
+            0.2254579923185121
+          ],
+          "loo": [
+            0.09782662376247192,
+            0.1472168780123791
+          ]
+        },
+        "day_extra_loss": {
+          "study_equal": 0.07054052389715813,
+          "bootstrap95": [
+            0.011852453634667274,
+            0.12722490851753973
+          ],
+          "loo": [
+            0.0576763605113469,
+            0.08458015376506113
+          ]
+        },
+        "contrast": {
+          "study_equal": 0.055717278874745944,
+          "bootstrap95": [
+            -0.044568646432964674,
+            0.15634786023500888
+          ],
+          "loo": [
+            0.030850296278590043,
+            0.0806063424599108
+          ]
+        },
+        "night_fruit_loss": {
+          "study_equal": 0.26601938758083415,
+          "bootstrap95": [
+            0.09599588269577174,
+            0.43730731740288126
+          ],
+          "loo": [
+            0.22592381308175477,
+            0.3027177013497176
+          ]
+        },
+        "night_yield_loss": {
+          "study_equal": 0.3922771903527382,
+          "bootstrap95": [
+            0.17068554513697345,
+            0.6000790694720644
+          ],
+          "loo": [
+            0.3516659556688364,
+            0.44993457936209674
+          ]
+        },
+        "day_fruit_loss": {
+          "study_equal": 0.3658749819748115,
+          "bootstrap95": [
+            0.1525917379246399,
+            0.5606742107838709
+          ],
+          "loo": [
+            0.32221326704944464,
+            0.4308349085658229
+          ]
+        },
+        "day_yield_loss": {
+          "study_equal": 0.4364155058719696,
+          "bootstrap95": [
+            0.1818336794141231,
+            0.6711197472162767
+          ],
+          "loo": [
+            0.39110934117190904,
+            0.5152517190832003
+          ]
+        }
+      }
+    }
+  }
+}
