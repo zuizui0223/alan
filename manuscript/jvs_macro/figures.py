@@ -26,7 +26,7 @@ def save(fig, stem):
 with duckdb.connect(str(cache / "annual.duckdb"), read_only=True) as db:
     xy = db.sql("""SELECT DISTINCT unit_id, longitude, latitude FROM geo SEMI JOIN
         (SELECT site FROM year_surveys GROUP BY site HAVING count(DISTINCT y)>=5
-        AND max(y)-min(y)>=20) USING(site)""").df()
+        AND max(y)-min(y)>=20) USING(site) ORDER BY unit_id""").df()
 assert len(xy)==xy.unit_id.nunique()==5360
 fig, ax = plt.subplots(figsize=(8,4.1),layout="constrained")
 lines=[]
@@ -65,7 +65,14 @@ uk=pd.read_csv(repo/"docs/ALAN_NPMS_INVENTORY_RECORDED_COVER.csv")
 wet=uk[uk.habitat.isin(["Freshwater","Marsh and fen","Bog and wet heath"])].dropna(subset=["relative_change_pp"])
 bright=wet.light_direction.eq("increase")
 model=sm.OLS(wet.relative_change_pp,sm.add_constant(wet.delta_dn)).fit(cov_type="cluster",cov_kwds={"groups":wet.groupby(["center_row","center_col"]).ngroup()},use_t=True)
-assert len(wet)==37 and bright.sum()==6 and np.isclose(model.params.delta_dn,-.00940875)
+interval = model.conf_int().loc["delta_dn"]
+clusters = wet[["center_row", "center_col"]].drop_duplicates()
+assert len(wet) == 37 and len(clusters) == 31 and bright.sum() == 6
+assert (wet.loc[bright, "relative_change_pp"] < 0).sum() == 5
+assert np.isclose(model.params.delta_dn, -.00940875)
+slope_label = (f"Slope per DN: {model.params.delta_dn:.3f} "
+               f"(95% CI {interval.iloc[0]:.2f} to {interval.iloc[1]:+.2f})").replace("-", "−")
+
 fig,(a,b)=plt.subplots(1,2,figsize=(8.7,3.7),layout="constrained",gridspec_kw={"width_ratios":[1.4,1]})
 for flag,col,label in [(False,grey,"Other wetland plots"),(True,teal,"Surrounding pixels all brighter")]:
     g=wet[bright==flag]
@@ -73,7 +80,7 @@ for flag,col,label in [(False,grey,"Other wetland plots"),(True,teal,"Surroundin
 xs=np.array([wet.delta_dn.min(),wet.delta_dn.max()])
 a.plot(xs,model.params.const+xs*model.params.delta_dn,color="black",lw=1.2)
 a.axhline(0,color=grey,ls=":",lw=.8)
-a.set(title="a   All 37 inland wetland plots",xlabel="Change in night light (DN)",ylabel="Relative cover change (percentage points)")
+a.set(title="a   All 37 inland wetland plots",xlabel="Change in night light (DN)\n" + slope_label,ylabel="Relative cover change (percentage points)")
 a.legend(frameon=False,fontsize=8)
 g=wet[bright].sort_values("relative_change_pp")
 for i,v in enumerate(g.relative_change_pp):

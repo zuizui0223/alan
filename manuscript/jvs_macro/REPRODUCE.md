@@ -13,3 +13,5 @@ The comparison verifies baseline and revisit IDs, years, habitat, centre-pixel D
     python manuscript/jvs_macro/figures.py path/to/gbif_annual
 
 The plots are observational units. This replay does not independently validate the biological process or establish absence of overlapping records across recording schemes.
+
+The figure script also uses matplotlib, pyshp, and duckdb. It checks 5,360 unique mapped coordinates and orders them by identifier before drawing overlapping points. Figure 3 fits the continuous light-change slope using 37 complete wetland plots, with uncertainty clustered over 31 centre pixels. The six plots in panel b are a subset of those 37. Of the original 39 wetland plots, one consistently brightening plot and one unchanged plot lack a complete cover contrast.
