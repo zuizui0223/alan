@@ -42,3 +42,5 @@
 [非線形モデルと水際での方向の点検](NONLINEAR_ja.md)
 
 [増光年の水面維持・縮小と翌年の再記録](ANNUAL_WATER_ja.md)
+
+[湿潤種の偏りそのものと水辺の照明操作を対応づけた検証](PATTERN_AND_SHORE_ja.md)
