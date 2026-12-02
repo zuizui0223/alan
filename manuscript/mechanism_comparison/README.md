@@ -46,3 +46,5 @@
 [湿潤種の偏りそのものと水辺の照明操作を対応づけた検証](PATTERN_AND_SHORE_ja.md)
 
 [減少候補を選択条件にしない湿潤種の曝露・年次応答の比較](ANNUAL_MOISTURE_SPECIFICITY_ja.md)
+
+[調査のない年を含む5年・10年の累積光曝露と再記録率](CUMULATIVE_LIGHT_ja.md)
