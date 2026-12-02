@@ -1,0 +1,20 @@
+{
+  "annual_growth_form_required_for_short": false,
+  "lifespan_source": "Pladias accounts only",
+  "wet_taxa": 363,
+  "cached_verified_accounts": 272,
+  "life_group_counts": {
+    "unknown": 363
+  },
+  "seed_group_counts": {
+    "unknown": 283,
+    "veg_dominant": 41,
+    "seed_only": 39
+  },
+  "vector_counts": {
+    "unknown": 155,
+    "insect": 123,
+    "wind": 85
+  },
+  "initial_roster_taxa": 308
+}

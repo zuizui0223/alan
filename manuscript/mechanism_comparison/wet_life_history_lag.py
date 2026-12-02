@@ -4,6 +4,7 @@ Run in this directory with the ORIGINAL annual.duckdb and the previously cached
 Pladias driver-account JSON directory. No candidate label enters the analysis.
 Outputs aggregate support and estimates, not species-level licensed traits.
 """
+import hashlib
 import argparse
 import json
 from pathlib import Path
@@ -34,7 +35,41 @@ def life_group(span, growth):
         return "monocarpic_unspecified"
     return None
 
-def traits(accounts, wet_path):
+def lifespan_table(path):
+    if path is None:
+        return None
+    if hashlib.sha256(path.read_bytes()).hexdigest() != "bc915f25e2f10655fe70fe0729635166fe2be2b843fd371041c18fa47da0a899":
+        raise ValueError("FloraVeg workbook differs from the audited edition")
+    rows = pd.read_excel(path, usecols=["Taxon","Value [enum]"])
+    assert not rows.isna().any().any() and not rows.duplicated().any()
+    return rows.groupby("Taxon")["Value [enum]"].agg(frozenset).to_dict()
+
+
+def external_group(row, raw, spans, annual_exact=False):
+    if not raw:
+        return None
+    matches = {spans[n] for n in (row["accepted"],row["species"],row["account_name"]) if n in spans}
+    if len(matches) != 1:
+        return None
+    duration = matches.pop()
+    growth = labels(raw.get("Growth form"))
+    if not growth:
+        return None
+    short_forms = {"annual herb"} if annual_exact else {"annual herb","monocarpic perennial non-clonal herb"}
+    if duration and duration <= {"Annual","Biennial or short-lived"} and growth <= short_forms:
+        return "short"
+    if duration == {"Perennial"}:
+        if growth <= HERBS:
+            return "polyherb"
+        if growth <= WOODY:
+            return "woody"
+        if growth == {"monocarpic perennial non-clonal herb"}:
+            return "monocarpic_unspecified"
+    return None
+
+
+def traits(accounts, wet_path, floraveg=None, annual_exact=False):
+    spans = lifespan_table(floraveg)
     wet = pd.read_csv(wet_path, dtype={"sp": str})
     wet = wet[wet.indicator.gt(7)].copy()
     assert wet.sp.is_unique
@@ -42,7 +77,8 @@ def traits(accounts, wet_path):
     for r in wet.to_dict("records"):
         p = accounts / (r["sp"] + ".json")
         raw = json.loads(p.read_text(encoding="utf-8")) if p.exists() and r.get("status") == "verified" else {}
-        life = life_group(raw.get("Life span"), raw.get("Growth form"))
+        life = (life_group(raw.get("Life span"), raw.get("Growth form")) if spans is None
+                else external_group(r, raw, spans, annual_exact))
         # These exact labels distinguish recorded reproduction modes, not mating systems.
         reproduction = r.get("Reproduction type")
         seed = ("seed_only" if reproduction == "only by seed/spores" else
@@ -122,7 +158,7 @@ def run(args):
     from compare import OUT
     panel = pd.read_csv(OUT/"unselected_annual_panel.csv.gz")
     assert panel.visits.gt(0).all()
-    t = traits(args.accounts, OUT.parents[1]/"results/all_species_forest/wet_reproduction/species.csv")
+    t = traits(args.accounts, OUT.parents[1]/"results/all_species_forest/wet_reproduction/species.csv", args.floraveg, args.annual_exact)
     roster, hits = extract(args.db, panel, t)
     threshold, frames = data()
     lags = lag_history(OUT/"complete_light_history.csv.gz")
@@ -183,7 +219,8 @@ def run(args):
     pd.DataFrame(support).to_csv(args.out/"support.csv",index=False)
     pd.DataFrame(results).to_csv(args.out/"estimates.csv",index=False)
     # Aggregate-only source coverage. No candidate labels or per-taxon traits written.
-    coverage = {"wet_taxa":len(t),"cached_verified_accounts":int(t.account_present.sum()),
+    coverage = {"annual_growth_form_required_for_short":args.annual_exact, "lifespan_source":"FloraVeg 2023 + Pladias growth form" if args.floraveg else "Pladias accounts only",
+                "wet_taxa":len(t),"cached_verified_accounts":int(t.account_present.sum()),
                 "life_group_counts":t.life.fillna("unknown").value_counts().to_dict(),
                 "seed_group_counts":t.seed.fillna("unknown").value_counts().to_dict(),
                 "vector_counts":t.vector.fillna("unknown").value_counts().to_dict(),
@@ -193,6 +230,15 @@ def run(args):
     print(pd.DataFrame(results).query("primary").to_string(index=False))
 
 def self_test():
+    taxon = {"accepted": "A", "species": "A", "account_name": "B"}
+    annual = {"A": frozenset({"Annual"})}
+    monocarp = {"Growth form": "monocarpic perennial non-clonal herb"}
+    assert external_group(taxon, monocarp, annual) == "short"
+    assert external_group(taxon, monocarp, annual, annual_exact=True) is None
+    assert external_group(taxon, {"Growth form": "annual herb"}, annual, annual_exact=True) == "short"
+    assert external_group(taxon, {"Growth form": "tree"}, annual) is None
+    assert external_group(taxon, monocarp, {**annual, "B": frozenset({"Perennial"})}) is None
+    assert external_group(taxon, monocarp, {}) is None
     assert life_group("annual, biennial","annual herb")=="short"
     assert life_group("pluriennial-polycarpic","clonal herb")=="polyherb"
     assert life_group("pluriennial-polycarpic","tree")=="woody"
@@ -210,9 +256,13 @@ if __name__=="__main__":
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--db",type=Path)
     parser.add_argument("--accounts",type=Path)
+    parser.add_argument("--floraveg",type=Path,help="Optional FloraVeg Life_span.xlsx for the separately labelled external-trait comparison")
+    parser.add_argument("--annual-exact",action="store_true",help="Require annual herb growth form in the FloraVeg short group")
     parser.add_argument("--out",type=Path,default=Path("life_history_lag_results"))
     parser.add_argument("--self-test",action="store_true")
     args=parser.parse_args()
+    if args.annual_exact and args.floraveg is None:
+        parser.error("--annual-exact requires --floraveg")
     if args.self_test:
         self_test()
     else:
