@@ -16,6 +16,21 @@ jobs:
       - uses: actions/checkout@v4
       - name: Recover official supplemental files and check original Dryad version
         run: python database/alan_experiments/feeding_stage_20261202/briolat_supplement_audit.py --out /tmp/briolat
+      - name: Extract original supplement text with layout retained
+        run: |
+          if [ -f /tmp/briolat/30998517_rspb20252704_si_001.pdf ]; then
+            pdftotext -layout /tmp/briolat/30998517_rspb20252704_si_001.pdf /tmp/briolat/supplement.txt
+            python - <<'PY'
+          from pathlib import Path
+          import re
+          t=Path("/tmp/briolat/supplement.txt").read_text()
+          pages=t.split("\f")
+          for i,page in enumerate(pages,1):
+              if re.search(r"Table\s+S(?:4|8|9)\b",page,re.I):
+                  print("BRIOLAT_SUPPLEMENT_PAGE",i)
+                  print(page[:12000])
+          PY
+          fi
       - uses: actions/upload-artifact@v4
         if: always()
         with:
