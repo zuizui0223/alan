@@ -1,0 +1,24 @@
+name: ALAN moth feeding original data
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'database/alan_experiments/feeding_stage_20261202/**'
+      - '.github/workflows/alan-moth-feeding-20261202.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - name: Retrieve public archive and reconstruct feeding observations by block
+        run: python database/alan_experiments/feeding_stage_20261202/vanlangevelde_source.py --out /tmp/vanlangevelde
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: alan-vanlangevelde-feeding-source
+          path: /tmp/vanlangevelde/
+          if-no-files-found: error
