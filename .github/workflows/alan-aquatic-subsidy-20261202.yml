@@ -1,0 +1,24 @@
+name: ALAN aquatic subsidy independent source audit
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'database/alan_experiments/aquatic_subsidy_tradeoff_20261202/**'
+      - '.github/workflows/alan-aquatic-subsidy-20261202.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - name: Retrieve original non-light aquatic subsidy source
+        run: python database/alan_experiments/aquatic_subsidy_tradeoff_20261202/graf2017_source.py --out /tmp/graf
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: alan-graf-original-source
+          path: /tmp/graf/
+          if-no-files-found: error
