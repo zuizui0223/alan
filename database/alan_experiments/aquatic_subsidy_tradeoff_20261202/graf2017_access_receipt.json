@@ -1,0 +1,80 @@
+{
+  "run_id": 46828088162,
+  "commit": "f6565e37bc645a8fc765b65765fbc4bab2edf1ae",
+  "receipt": {
+    "doi": "10.5061/dryad.24r3m",
+    "paper": "10.1098/rsbl.2017.0129",
+    "attempts": [
+      {
+        "url": "https://datadryad.org/api/v2/datasets/doi%3A10.5061%2Fdryad.24r3m",
+        "status": "retrieved",
+        "bytes": 4270,
+        "sha256": "898fdfff41ad43eeb57f21135591c33ed78711af0329c8b73d30d0d9959eba83",
+        "final_url": "https://datadryad.org/api/v2/datasets/doi%3A10.5061%2Fdryad.24r3m",
+        "content_type": "application/json; charset=utf-8"
+      },
+      {
+        "url": "https://datadryad.org/api/v2/versions/8362",
+        "status": "retrieved",
+        "bytes": 4207,
+        "sha256": "5e48db12d414fc99a8d22cd63b8a6ffbc9ef035200a3a14177e950af614a28b7",
+        "final_url": "https://datadryad.org/api/v2/versions/8362",
+        "content_type": "application/json; charset=utf-8"
+      },
+      {
+        "url": "https://datadryad.org/api/v2/versions/8362/files",
+        "status": "retrieved",
+        "bytes": 1719,
+        "sha256": "dcc1c6f09cb6ff7d8b34d9c9e10f66f8cb0bc5e95f25ed76b49a2dbc61ed72f5",
+        "final_url": "https://datadryad.org/api/v2/versions/8362/files",
+        "content_type": "application/json; charset=utf-8"
+      },
+      {
+        "url": "https://datadryad.org/api/v2/files/37912/download",
+        "status": "access_hold",
+        "error": "HTTPError: HTTP Error 401: Unauthorized"
+      },
+      {
+        "url": "https://datadryad.org/downloads/file_stream/37912",
+        "status": "access_hold",
+        "error": "HTTPError: HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://datadryad.org/api/v2/files/37913/download",
+        "status": "access_hold",
+        "error": "HTTPError: HTTP Error 401: Unauthorized"
+      },
+      {
+        "url": "https://datadryad.org/downloads/file_stream/37913",
+        "status": "access_hold",
+        "error": "HTTPError: HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://datadryad.org/stash/downloads/download_resource/8362",
+        "status": "access_hold",
+        "error": "HTTPError: HTTP Error 403: Forbidden"
+      }
+    ],
+    "files": [
+      {
+        "name": "Graf_et_al_Dataset.xls",
+        "size": 154112,
+        "digest": "efa609183d04ae899ca7c0f8fd394ff4",
+        "digest_type": "md5",
+        "download_link": "/api/v2/files/37912/download",
+        "status": "not_recovered"
+      },
+      {
+        "name": "Graf_et_al_R code.R",
+        "size": 12025,
+        "digest": "af93c4636dab01d3f127c45c3919e59f",
+        "digest_type": "md5",
+        "download_link": "/api/v2/files/37913/download",
+        "status": "not_recovered"
+      }
+    ],
+    "dataset_title": "Data from: Contrasting effects of aquatic subsidies on a terrestrial trophic cascade",
+    "raw_complete": false
+  },
+  "raw_effect_estimated": false
+}

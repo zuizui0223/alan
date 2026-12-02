@@ -1,0 +1,65 @@
+name: ALAN spatial redistribution source audit
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'database/alan_experiments/spatial_redistribution_20261201/**'
+      - '.github/workflows/alan-spatial-redistribution-20261201.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify published model contrast replay
+        run: |
+          d=database/alan_experiments/spatial_redistribution_20261201
+          node "$d/replay.mjs" > /tmp/published_contrasts.json
+          python - /tmp/published_contrasts.json "$d/published_contrasts.json" <<'PY'
+          import json,sys,math
+          def same(a,b,path=""):
+              if isinstance(a,dict) and isinstance(b,dict):
+                  assert a.keys()==b.keys(), path
+                  for k in a: same(a[k],b[k],path+"/"+k)
+              elif isinstance(a,list) and isinstance(b,list):
+                  assert len(a)==len(b), path
+                  for i,(x,y) in enumerate(zip(a,b)): same(x,y,path+"/"+str(i))
+              elif isinstance(a,(int,float)) and isinstance(b,(int,float)) and not isinstance(a,bool) and not isinstance(b,bool):
+                  assert math.isclose(a,b,rel_tol=1e-12,abs_tol=1e-13),(path,a,b)
+              else:
+                  assert a==b,(path,a,b)
+          same(*(json.load(open(f)) for f in sys.argv[1:]))
+          print("PUBLISHED_CONTRAST_REPLAY_PASS")
+          PY
+      - name: Retrieve and inspect official EIDC packages
+        run: python database/alan_experiments/spatial_redistribution_20261201/acquire_eidc.py --out /tmp/eidc
+      - name: Analyze checksum-locked matched original records
+        run: python database/alan_experiments/spatial_redistribution_20261201/analyze_eidc_pairs.py --zip /tmp/eidc/data.zip --out /tmp/eidc/paired_results.json
+      - name: Audit exact-name pollen moisture coverage and original documentation
+        run: |
+          curl --fail --location --retry 2 --max-time 90 https://www.sci.muni.cz/botany/juice/NET/sources/EIV_Europe.csv -o /tmp/EIV_Europe.csv
+          echo 'ffeb2a5f45c95886625f970734e431098587c65baad7def786d35364a761dbba  /tmp/EIV_Europe.csv' | sha256sum -c -
+          python database/alan_experiments/spatial_redistribution_20261201/pollen_moisture_gate.py --zip /tmp/eidc/data.zip --eiv /tmp/EIV_Europe.csv --out /tmp/eidc/pollen_moisture_support.json
+          python -m pip install -q striprtf==0.0.26
+          python - <<'PY'
+          import zipfile,hashlib,json,re
+          from striprtf.striprtf import rtf_to_text
+          with zipfile.ZipFile("/tmp/eidc/data.zip") as z:
+              b=z.read("supporting-documents/MothPollenSupportingDoc.rtf")
+          assert hashlib.sha256(b).hexdigest()=="5a56fa55e27b7e860fae855c019591e8f6d4cfe7f9b12243d445fa5185602d65"
+          t=rtf_to_text(b.decode("latin1"))
+          lines=[x.strip() for x in t.splitlines() if x.strip()]
+          hits=set()
+          for i,x in enumerate(lines):
+              if re.search(r"F4.pollen|blank|missing|zero|pollen grains|pollen data|pollen.csv|MothReference",x,re.I):
+                  hits.update(range(max(0,i-1),min(len(lines),i+2)))
+          print("EIDC_DOCUMENTATION_EXCERPTS",json.dumps([lines[i] for i in sorted(hits)][:45]))
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: alan-eidc-spatial-source
+          path: /tmp/eidc/
+          if-no-files-found: error
