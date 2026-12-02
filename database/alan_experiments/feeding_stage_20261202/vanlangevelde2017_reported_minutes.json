@@ -1,0 +1,51 @@
+{
+  "doi": "10.1098/rsbl.2016.0874",
+  "data_doi": "10.5061/dryad.8v212",
+  "design": {
+    "individuals": 115,
+    "scans_per_individual": 60,
+    "apparatus_blocks": 10,
+    "compartments": 40,
+    "nights": 3,
+    "illuminance_lit_lux": 15,
+    "illuminance_dark_lux": 0.0056,
+    "radiant_power_mW_m2": {
+      "green": 36.5,
+      "white": 42.3,
+      "red": 76.3
+    }
+  },
+  "arm_reported_minutes": {
+    "small": {
+      "dark": 123,
+      "green": 27,
+      "white": 41,
+      "red": 51
+    },
+    "large": {
+      "dark": 61,
+      "green": 8,
+      "white": 14,
+      "red": 18
+    }
+  },
+  "source": "Published Results text, means rounded to minutes. Primary URL https://pmc.ncbi.nlm.nih.gov/articles/PMC5377031/ . Reported no significant treatment-size interaction.",
+  "scope": "Arithmetic ratios of published arm means; not a model refit, variance estimate or independent effect per colour or size. Illumination at comparable lux does not equal photon flux/radiant power. Indoor sugar-water feeding, not natural flower visitation or pollen delivery.",
+  "ratios_to_dark": {
+    "small": {
+      "green": 0.21951219512195122,
+      "white": 0.3333333333333333,
+      "red": 0.4146341463414634
+    },
+    "large": {
+      "green": 0.13114754098360656,
+      "white": 0.22950819672131148,
+      "red": 0.29508196721311475
+    }
+  },
+  "green_to_red": {
+    "small": 0.5294117647058824,
+    "large": 0.4444444444444444
+  },
+  "all_six_reported_means_below_dark": true
+}
