@@ -1,0 +1,323 @@
+{
+  "base_commit": "23f35623462287c686cfb878bffab94318a5696a",
+  "inputs": [
+    {
+      "path": "database/alan_experiments/parkinson_independent/unit_values.csv",
+      "git_blob_sha": "bcd72974776d1e3f46056bab525aa98eb3813f85"
+    },
+    {
+      "path": "database/alan_experiments/effects_computed.csv",
+      "git_blob_sha": "47b3c6ccc040503070477c60a578918675f4069d"
+    },
+    {
+      "path": "database/alan_experiments/effect_covariance.csv",
+      "git_blob_sha": "150ceac449ff4d199c966e8d1fb840a6b4d76765"
+    }
+  ],
+  "units": 20,
+  "lit": 10,
+  "dark": 10,
+  "reproduced_existing_effects": 6,
+  "reproduced_existing_covariances": 36,
+  "bootstrap_draws": 19999,
+  "endpoint_responses": {
+    "aquatic_pan": {
+      "lit_mean": 163.7,
+      "control_mean": 24.7,
+      "ratio": 6.627530364372469
+    },
+    "terrestrial_pan": {
+      "lit_mean": 6.1,
+      "control_mean": 4.7,
+      "ratio": 1.297872340425532
+    },
+    "spider_final": {
+      "lit_mean": 18.6,
+      "control_mean": 9.1,
+      "ratio": 2.0439560439560442
+    },
+    "prey_final": {
+      "lit_mean": 37.8,
+      "control_mean": 12.8,
+      "ratio": 2.9531249999999996
+    },
+    "spider_mean_3dates": {
+      "lit_mean": 14.366666666666665,
+      "control_mean": 7.133333333333335,
+      "ratio": 2.0140186915887845
+    },
+    "prey_in_web_mean_3dates": {
+      "lit_mean": 25.26666666666667,
+      "control_mean": 10.533333333333335,
+      "ratio": 2.3987341772151898
+    },
+    "total_pan": {
+      "lit_mean": 169.8,
+      "control_mean": 29.4,
+      "ratio": 5.775510204081633
+    }
+  },
+  "results": [
+    {
+      "label": "same_date_web_vs_total_pan",
+      "numerator": "prey_final",
+      "denominator": "total_pan",
+      "ratio_of_responses": 0.5113184628975265,
+      "log_ratio": -0.6707626678326406,
+      "delta_variance": 0.14349596076971327,
+      "covariance": 0.02779591515858623,
+      "normal95": [
+        0.24335989189971707,
+        1.0743207044471614
+      ],
+      "t9_sensitivity95": [
+        0.21703703505186758,
+        1.2046173153692803
+      ],
+      "joint_stratified_bootstrap95": [
+        0.25168750762217335,
+        1.097977240466486
+      ],
+      "valid_draws": 19999,
+      "leave_one_mesocosm_range": [
+        0.40218250665778954,
+        0.6191475265017669
+      ]
+    },
+    {
+      "label": "same_date_spider_vs_total_pan",
+      "numerator": "spider_final",
+      "denominator": "total_pan",
+      "ratio_of_responses": 0.35390051644468606,
+      "log_ratio": -1.0387394323362598,
+      "delta_variance": 0.07824876138909985,
+      "covariance": -0.007870263553478364,
+      "normal95": [
+        0.20453835479535687,
+        0.6123329566482787
+      ],
+      "t9_sensitivity95": [
+        0.18795885347919275,
+        0.6663457092947226
+      ],
+      "joint_stratified_bootstrap95": [
+        0.20926012716828057,
+        0.5991756553921456
+      ],
+      "valid_draws": 19999,
+      "leave_one_mesocosm_range": [
+        0.31818946659936054,
+        0.3921742996887506
+      ]
+    },
+    {
+      "label": "same_date_web_vs_aquatic_pan",
+      "numerator": "prey_final",
+      "denominator": "aquatic_pan",
+      "ratio_of_responses": 0.4455845296273671,
+      "log_ratio": -0.8083683090431872,
+      "delta_variance": 0.15251198542670794,
+      "covariance": 0.028608050472288746,
+      "normal95": [
+        0.20725843433739405,
+        0.9579613668220205
+      ],
+      "t9_sensitivity95": [
+        0.18418701802443546,
+        1.077956390047542
+      ],
+      "joint_stratified_bootstrap95": [
+        0.21348925176000608,
+        0.9726831957222899
+      ],
+      "valid_draws": 19999,
+      "leave_one_mesocosm_range": [
+        0.35073103835521763,
+        0.5460064141722664
+      ]
+    },
+    {
+      "label": "same_date_spider_vs_aquatic_pan",
+      "numerator": "spider_final",
+      "denominator": "aquatic_pan",
+      "ratio_of_responses": 0.3084038746836548,
+      "log_ratio": -1.1763450735468064,
+      "delta_variance": 0.09165132847071203,
+      "covariance": -0.009251399452084617,
+      "normal95": [
+        0.17038341649235203,
+        0.5582289161584031
+      ],
+      "t9_sensitivity95": [
+        0.15548751130448638,
+        0.6117079701252321
+      ],
+      "joint_stratified_bootstrap95": [
+        0.1729637903702198,
+        0.5440000125924496
+      ],
+      "valid_draws": 19999,
+      "leave_one_mesocosm_range": [
+        0.2745876603543067,
+        0.3428571428571429
+      ]
+    },
+    {
+      "label": "same_date_web_vs_terrestrial_pan",
+      "numerator": "prey_final",
+      "denominator": "terrestrial_pan",
+      "ratio_of_responses": 2.2753586065573765,
+      "log_ratio": 0.8221376692367177,
+      "delta_variance": 0.20501232956518628,
+      "covariance": 0.0052868209102464835,
+      "normal95": [
+        0.9367859604312968,
+        5.526616545417818
+      ],
+      "t9_sensitivity95": [
+        0.816990061522831,
+        6.336988700675947
+      ],
+      "joint_stratified_bootstrap95": [
+        0.9330119759444355,
+        5.453159380131362
+      ],
+      "valid_draws": 19999,
+      "leave_one_mesocosm_range": [
+        1.7558238636363634,
+        2.8454332552693207
+      ]
+    },
+    {
+      "label": "same_date_web_vs_spider",
+      "numerator": "prey_final",
+      "denominator": "spider_final",
+      "ratio_of_responses": 1.444808467741935,
+      "log_ratio": 0.36797676450361905,
+      "delta_variance": 0.19638196655870727,
+      "covariance": -0.009021644811668708,
+      "normal95": [
+        0.6061781418415478,
+        3.443660146037489
+      ],
+      "t9_sensitivity95": [
+        0.5302014265097376,
+        3.9371291816402922
+      ],
+      "joint_stratified_bootstrap95": [
+        0.6305694285644781,
+        3.525905350091842
+      ],
+      "valid_draws": 19999,
+      "leave_one_mesocosm_range": [
+        1.0745779454022988,
+        1.7626728110599075
+      ]
+    },
+    {
+      "label": "three_dates_web_vs_total_pan",
+      "numerator": "prey_in_web_mean_3dates",
+      "denominator": "total_pan",
+      "ratio_of_responses": 0.41532853245068657,
+      "log_ratio": -0.8786854274771515,
+      "delta_variance": 0.04447384019314822,
+      "covariance": 0.020157291576995653,
+      "normal95": [
+        0.2747156439910016,
+        0.6279139671903476
+      ],
+      "t9_sensitivity95": [
+        0.2577544945085183,
+        0.6692329078356393
+      ],
+      "joint_stratified_bootstrap95": [
+        0.28355086641973787,
+        0.632965536505557
+      ],
+      "valid_draws": 19999,
+      "leave_one_mesocosm_range": [
+        0.38175541204662694,
+        0.4584293285445228
+      ]
+    },
+    {
+      "label": "three_dates_spider_vs_total_pan",
+      "numerator": "spider_mean_3dates",
+      "denominator": "total_pan",
+      "ratio_of_responses": 0.3487170172715563,
+      "log_ratio": -1.053494524450715,
+      "delta_variance": 0.05335762250589242,
+      "covariance": -0.0005962773309224829,
+      "normal95": [
+        0.22174396441065852,
+        0.5483962481592839
+      ],
+      "t9_sensitivity95": [
+        0.20679314371692628,
+        0.5880444387519482
+      ],
+      "joint_stratified_bootstrap95": [
+        0.22839848684919367,
+        0.5486822764787208
+      ],
+      "valid_draws": 19999,
+      "leave_one_mesocosm_range": [
+        0.3157663888795168,
+        0.38514937064448157
+      ]
+    },
+    {
+      "label": "three_dates_web_vs_spider",
+      "numerator": "prey_in_web_mean_3dates",
+      "denominator": "spider_mean_3dates",
+      "ratio_of_responses": 1.1910188258098626,
+      "log_ratio": 0.1748090969735635,
+      "delta_variance": 0.04659745290195795,
+      "covariance": 0.0035493449277849967,
+      "normal95": [
+        0.7801434898802767,
+        1.8182883813478918
+      ],
+      "t9_sensitivity95": [
+        0.7308769433685396,
+        1.9408545532927313
+      ],
+      "joint_stratified_bootstrap95": [
+        0.8120015609411669,
+        1.8292583639228415
+      ],
+      "valid_draws": 19999,
+      "leave_one_mesocosm_range": [
+        1.0523143301291202,
+        1.2927762579215292
+      ]
+    },
+    {
+      "label": "aquatic_vs_terrestrial_pan",
+      "numerator": "aquatic_pan",
+      "denominator": "terrestrial_pan",
+      "ratio_of_responses": 5.106457821729608,
+      "log_ratio": 1.630505978279905,
+      "delta_variance": 0.11043147304628463,
+      "covariance": -0.000017824514716211978,
+      "normal95": [
+        2.662287762223889,
+        9.794550331900071
+      ],
+      "t9_sensitivity95": [
+        2.4079199902805386,
+        10.829226714491236
+      ],
+      "joint_stratified_bootstrap95": [
+        2.685325951045849,
+        9.659167611835924
+      ],
+      "valid_draws": 19999,
+      "leave_one_mesocosm_range": [
+        4.491873636811369,
+        5.94888153113139
+      ]
+    }
+  ],
+  "scope": "One marginal light contrast in one 20-mesocosm experiment. Fish allocation unresolved; distinct sampling/measurement processes, pan capture vs web standing stock, no inferred capture probability or mediation. Three-date means compared to one overnight pan sample are temporal sensitivity only. All contrasts exploratory and dependent; no multiplicity-adjusted confirmatory claims."
+}
