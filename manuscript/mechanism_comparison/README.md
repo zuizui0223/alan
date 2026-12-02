@@ -48,3 +48,5 @@
 [減少候補を選択条件にしない湿潤種の曝露・年次応答の比較](ANNUAL_MOISTURE_SPECIFICITY_ja.md)
 
 [調査のない年を含む5年・10年の累積光曝露と再記録率](CUMULATIVE_LIGHT_ja.md)
+
+[5年間明るかった後に暗くなった31地点の再記録・同年対照・水際比較](DIMMING_RECOVERY_ja.md)
