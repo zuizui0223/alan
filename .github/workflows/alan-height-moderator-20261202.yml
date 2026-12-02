@@ -1,0 +1,25 @@
+name: ALAN matched wet plant height source
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'database/alan_experiments/height_moderator_20261202/**'
+      - '.github/workflows/alan-height-moderator-20261202.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  trait:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - run: python -m pip install -q beautifulsoup4==4.12.3
+      - name: Match public mature-plant height to frozen wet cohort
+        run: python database/alan_experiments/height_moderator_20261202/height_matched.py --out /tmp/height_summary.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: alan-height-matched-wet-cohort
+          path: /tmp/height_summary.json
+          if-no-files-found: error
