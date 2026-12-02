@@ -1,0 +1,221 @@
+matrix_id,species,population,process,scenario,relative_loss,year,active_loss_pct,flowering_loss_pct
+245732,Succisa pratensis,Mesic ungrazed,F,fixed_13pct,0.13,1,1.0504359596984703,0
+245732,Succisa pratensis,Mesic ungrazed,F,fixed_13pct,0.13,3,1.3415999662857114,0
+245732,Succisa pratensis,Mesic ungrazed,F,fixed_13pct,0.13,5,1.4100211323306189,0.01652077964375831
+245732,Succisa pratensis,Mesic ungrazed,F,fixed_13pct,0.13,10,1.5344506634224597,0.11395306918516868
+245732,Succisa pratensis,Mesic ungrazed,F,fixed_13pct,0.13,20,1.768981447468343,0.34834528578915336
+245732,Succisa pratensis,Mesic ungrazed,active_origin_U,fixed_13pct,0.13,1,11.739117983475056,12.99999999999999
+245732,Succisa pratensis,Mesic ungrazed,active_origin_U,fixed_13pct,0.13,3,32.88882933463489,34.14969999999998
+245732,Succisa pratensis,Mesic ungrazed,active_origin_U,fixed_13pct,0.13,5,49.151138680101006,50.14643127993479
+245732,Succisa pratensis,Mesic ungrazed,active_origin_U,fixed_13pct,0.13,10,74.61038831239112,75.11743596339905
+245732,Succisa pratensis,Mesic ungrazed,active_origin_U,fixed_13pct,0.13,20,93.67110728432868,93.79779748697926
+245732,Succisa pratensis,Mesic ungrazed,active_origin_U,matched_F_10y,0.0015675153810844702,1,0.14154806153433563,0.1567515381084461
+245732,Succisa pratensis,Mesic ungrazed,active_origin_U,matched_F_10y,0.0015675153810844702,3,0.45004395701309097,0.46951786813927976
+245732,Succisa pratensis,Mesic ungrazed,active_origin_U,matched_F_10y,0.0015675153810844702,5,0.760895136410733,0.7810663324519629
+245732,Succisa pratensis,Mesic ungrazed,active_origin_U,matched_F_10y,0.0015675153810844702,10,1.5344506634224708,1.5548698965963892
+245732,Succisa pratensis,Mesic ungrazed,active_origin_U,matched_F_10y,0.0015675153810844702,20,3.063704581942006,3.0838552171150946
+245732,Succisa pratensis,Mesic ungrazed,flowering_origin_U,fixed_13pct,0.13,1,6.219476210439567,11.341494563279353
+245732,Succisa pratensis,Mesic ungrazed,flowering_origin_U,fixed_13pct,0.13,3,19.611393025027812,27.791039775971594
+245732,Succisa pratensis,Mesic ungrazed,flowering_origin_U,fixed_13pct,0.13,5,31.31313824789117,39.61808145244411
+245732,Succisa pratensis,Mesic ungrazed,flowering_origin_U,fixed_13pct,0.13,10,53.65112915730366,59.838983565487105
+245732,Succisa pratensis,Mesic ungrazed,flowering_origin_U,fixed_13pct,0.13,20,78.88943950668768,81.7437965001807
+245732,Succisa pratensis,Mesic ungrazed,flowering_origin_U,matched_F_10y,0.0025234958224983907,1,0.12072940180901659,0.2201554934717076
+245732,Succisa pratensis,Mesic ungrazed,flowering_origin_U,matched_F_10y,0.0025234958224983907,3,0.42108376531407865,0.6055906397966049
+245732,Succisa pratensis,Mesic ungrazed,flowering_origin_U,matched_F_10y,0.0025234958224983907,5,0.7362995399980532,0.953858570814381
+245732,Succisa pratensis,Mesic ungrazed,flowering_origin_U,matched_F_10y,0.0025234958224983907,10,1.5344506634224375,1.7712447158249378
+245732,Succisa pratensis,Mesic ungrazed,flowering_origin_U,matched_F_10y,0.0025234958224983907,20,3.1201994682323653,3.355738235444927
+245732,Succisa pratensis,Mesic ungrazed,propagule_persistence_U,fixed_13pct,0.13,1,0,0
+245732,Succisa pratensis,Mesic ungrazed,propagule_persistence_U,fixed_13pct,0.13,3,0.05032812978544854,0
+245732,Succisa pratensis,Mesic ungrazed,propagule_persistence_U,fixed_13pct,0.13,5,0.054602701642592066,0.00021470135789236622
+245732,Succisa pratensis,Mesic ungrazed,propagule_persistence_U,fixed_13pct,0.13,10,0.05976184919614935,0.003626833884207148
+245732,Succisa pratensis,Mesic ungrazed,propagule_persistence_U,fixed_13pct,0.13,20,0.06918624189737876,0.012846839082314432
+245732,Succisa pratensis,Mesic ungrazed,propagule_exit_U,fixed_13pct,0.13,1,0.21044605682646322,0
+245732,Succisa pratensis,Mesic ungrazed,propagule_exit_U,fixed_13pct,0.13,3,0.22666127779187306,0
+245732,Succisa pratensis,Mesic ungrazed,propagule_exit_U,fixed_13pct,0.13,5,0.23638976782336396,0.0031338178236528513
+245732,Succisa pratensis,Mesic ungrazed,propagule_exit_U,fixed_13pct,0.13,10,0.25711349771794234,0.01979017887600021
+245732,Succisa pratensis,Mesic ungrazed,propagule_exit_U,fixed_13pct,0.13,20,0.29673528184270825,0.05899836546140458
+245732,Succisa pratensis,Mesic ungrazed,propagule_exit_U,matched_F_10y,0.7762250008893021,1,1.2565653126713205,0
+245732,Succisa pratensis,Mesic ungrazed,propagule_exit_U,matched_F_10y,0.7762250008893021,3,1.3533857735043564,0
+245732,Succisa pratensis,Mesic ungrazed,propagule_exit_U,matched_F_10y,0.7762250008893021,5,1.4114742133763514,0.018711905715174115
+245732,Succisa pratensis,Mesic ungrazed,propagule_exit_U,matched_F_10y,0.7762250008893021,10,1.5344506634224597,0.1181649919395178
+245732,Succisa pratensis,Mesic ungrazed,propagule_exit_U,matched_F_10y,0.7762250008893021,20,1.768170876438191,0.3521013761893621
+245728,Succisa pratensis,Moist ungrazed,F,fixed_13pct,0.13,1,3.1082139548509247,0
+245728,Succisa pratensis,Moist ungrazed,F,fixed_13pct,0.13,3,6.807609009373506,0
+245728,Succisa pratensis,Moist ungrazed,F,fixed_13pct,0.13,5,8.286510327331499,0.6869041491645356
+245728,Succisa pratensis,Moist ungrazed,F,fixed_13pct,0.13,10,11.32585761390894,4.115547944742238
+245728,Succisa pratensis,Moist ungrazed,F,fixed_13pct,0.13,20,17.505795111800825,10.802850005308528
+245728,Succisa pratensis,Moist ungrazed,active_origin_U,fixed_13pct,0.13,1,8.880946719044946,13
+245728,Succisa pratensis,Moist ungrazed,active_origin_U,fixed_13pct,0.13,3,27.09434295327233,34.149699999999996
+245728,Succisa pratensis,Moist ungrazed,active_origin_U,fixed_13pct,0.13,5,43.58093970512916,49.63018970277341
+245728,Succisa pratensis,Moist ungrazed,active_origin_U,fixed_13pct,0.13,10,70.47219280933282,73.5346273587085
+245728,Succisa pratensis,Moist ungrazed,active_origin_U,fixed_13pct,0.13,20,91.8432259944502,92.68973294651512
+245728,Succisa pratensis,Moist ungrazed,active_origin_U,matched_F_10y,0.013538141494887204,1,0.9248577945460412,1.3538141494887412
+245728,Succisa pratensis,Moist ungrazed,active_origin_U,matched_F_10y,0.013538141494887204,3,3.090269001219903,4.006706194709131
+245728,Succisa pratensis,Moist ungrazed,active_origin_U,matched_F_10y,0.013538141494887204,5,5.500868395885005,6.498410385641485
+245728,Succisa pratensis,Moist ungrazed,active_origin_U,matched_F_10y,0.013538141494887204,10,11.325857613908996,12.237641960057456
+245728,Succisa pratensis,Moist ungrazed,active_origin_U,matched_F_10y,0.013538141494887204,20,21.86542054635261,22.668806358890738
+245728,Succisa pratensis,Moist ungrazed,flowering_origin_U,fixed_13pct,0.13,1,1.6250273810582305,9.960431014576866
+245728,Succisa pratensis,Moist ungrazed,flowering_origin_U,fixed_13pct,0.13,3,10.580353365433004,22.430695828180134
+245728,Succisa pratensis,Moist ungrazed,flowering_origin_U,fixed_13pct,0.13,5,20.107365622922437,30.274980782454275
+245728,Succisa pratensis,Moist ungrazed,flowering_origin_U,fixed_13pct,0.13,10,38.15554002463942,45.561916259601766
+245728,Succisa pratensis,Moist ungrazed,flowering_origin_U,fixed_13pct,0.13,20,62.66996186528581,67.15566053686331
+245728,Succisa pratensis,Moist ungrazed,flowering_origin_U,matched_F_10y,0.03128740170031269,1,0.3910991111167217,2.3972000481640054
+245728,Succisa pratensis,Moist ungrazed,flowering_origin_U,matched_F_10y,0.03128740170031269,3,2.6717910370155695,5.852175557537043
+245728,Succisa pratensis,Moist ungrazed,flowering_origin_U,matched_F_10y,0.03128740170031269,5,5.35711098729873,8.397430131072625
+245728,Succisa pratensis,Moist ungrazed,flowering_origin_U,matched_F_10y,0.03128740170031269,10,11.32585761390892,14.026461690176195
+245728,Succisa pratensis,Moist ungrazed,flowering_origin_U,matched_F_10y,0.03128740170031269,20,22.001385351643243,24.382040889128977
+245728,Succisa pratensis,Moist ungrazed,propagule_persistence_U,fixed_13pct,0.13,1,0,0
+245728,Succisa pratensis,Moist ungrazed,propagule_persistence_U,fixed_13pct,0.13,3,0.42064422477346985,0
+245728,Succisa pratensis,Moist ungrazed,propagule_persistence_U,fixed_13pct,0.13,5,0.5827525855295335,0.018027162878708758
+245728,Succisa pratensis,Moist ungrazed,propagule_persistence_U,fixed_13pct,0.13,10,0.8221713914629114,0.26092611260291054
+245728,Succisa pratensis,Moist ungrazed,propagule_persistence_U,fixed_13pct,0.13,20,1.3464990257349818,0.7893220451775762
+245728,Succisa pratensis,Moist ungrazed,propagule_exit_U,fixed_13pct,0.13,1,1.0108393261041293,0
+245728,Succisa pratensis,Moist ungrazed,propagule_exit_U,fixed_13pct,0.13,3,1.779661940846422,0
+245728,Succisa pratensis,Moist ungrazed,propagule_exit_U,fixed_13pct,0.13,5,2.086040013739865,0.2051172223820008
+245728,Succisa pratensis,Moist ungrazed,propagule_exit_U,fixed_13pct,0.13,10,2.8764488694483004,1.0681509187839056
+245728,Succisa pratensis,Moist ungrazed,propagule_exit_U,fixed_13pct,0.13,20,4.544686893367822,2.7666592470431794
+245728,Succisa pratensis,Moist ungrazed,propagule_exit_U,matched_F_10y,0.5174220512614476,1,4.023311981604127,0
+245728,Succisa pratensis,Moist ungrazed,propagule_exit_U,matched_F_10y,0.5174220512614476,3,7.0833563998821685,0
+245728,Succisa pratensis,Moist ungrazed,propagule_exit_U,matched_F_10y,0.5174220512614476,5,8.302793099405692,0.8164013381072199
+245728,Succisa pratensis,Moist ungrazed,propagule_exit_U,matched_F_10y,0.5174220512614476,10,11.32585761390894,4.24906204216896
+245728,Succisa pratensis,Moist ungrazed,propagule_exit_U,matched_F_10y,0.5174220512614476,20,17.405630230797986,10.814364801822085
+245735,Succisa pratensis,Roadverge,F,fixed_13pct,0.13,1,2.3109934919887,0
+245735,Succisa pratensis,Roadverge,F,fixed_13pct,0.13,3,4.731558327673002,0.07952469730388989
+245735,Succisa pratensis,Roadverge,F,fixed_13pct,0.13,5,6.036981308698353,1.2979223530036998
+245735,Succisa pratensis,Roadverge,F,fixed_13pct,0.13,10,9.462066022951154,4.996708953457207
+245735,Succisa pratensis,Roadverge,F,fixed_13pct,0.13,20,16.003647986294446,11.859504640149222
+245735,Succisa pratensis,Roadverge,active_origin_U,fixed_13pct,0.13,1,10.471502394965137,13
+245735,Succisa pratensis,Roadverge,active_origin_U,fixed_13pct,0.13,3,30.19186840987127,34.083842634421444
+245735,Succisa pratensis,Roadverge,active_origin_U,fixed_13pct,0.13,5,46.31088273925448,49.33999182440646
+245735,Succisa pratensis,Roadverge,active_origin_U,fixed_13pct,0.13,10,72.02084185277641,73.56091515858023
+245735,Succisa pratensis,Roadverge,active_origin_U,fixed_13pct,0.13,20,92.39548570007894,92.81418088293721
+245735,Succisa pratensis,Roadverge,active_origin_U,matched_F_10y,0.010764936456593658,1,0.867115829898979,1.076493645659371
+245735,Succisa pratensis,Roadverge,active_origin_U,matched_F_10y,0.010764936456593658,3,2.7753582116182285,3.187789816222375
+245735,Succisa pratensis,Roadverge,active_origin_U,matched_F_10y,0.010764936456593658,5,4.742681745740496,5.1552194791413815
+245735,Succisa pratensis,Roadverge,active_origin_U,matched_F_10y,0.010764936456593658,10,9.462066022951188,9.845064213156263
+245735,Succisa pratensis,Roadverge,active_origin_U,matched_F_10y,0.010764936456593658,20,18.20601140064818,18.552128809829117
+245735,Succisa pratensis,Roadverge,flowering_origin_U,fixed_13pct,0.13,1,1.7826516727990072,5.4519768497668935
+245735,Succisa pratensis,Roadverge,flowering_origin_U,fixed_13pct,0.13,3,6.924619650926179,10.992741627149094
+245735,Succisa pratensis,Roadverge,flowering_origin_U,fixed_13pct,0.13,5,11.645569448883675,15.173685255681113
+245735,Succisa pratensis,Roadverge,flowering_origin_U,fixed_13pct,0.13,10,22.093790917384336,25.20075053342272
+245735,Succisa pratensis,Roadverge,flowering_origin_U,fixed_13pct,0.13,20,39.46271859786562,41.87614413551521
+245735,Succisa pratensis,Roadverge,flowering_origin_U,matched_F_10y,0.05113647526636836,1,0.7012194090356583,2.144575994853215
+245735,Succisa pratensis,Roadverge,flowering_origin_U,matched_F_10y,0.05113647526636836,3,2.7941247252252666,4.478789343066625
+245735,Succisa pratensis,Roadverge,flowering_origin_U,matched_F_10y,0.05113647526636836,5,4.794333914751281,6.310099733346586
+245735,Succisa pratensis,Roadverge,flowering_origin_U,matched_F_10y,0.05113647526636836,10,9.462066022951143,10.898858095100284
+245735,Succisa pratensis,Roadverge,flowering_origin_U,matched_F_10y,0.05113647526636836,20,18.137270538154983,19.436041160542526
+245735,Succisa pratensis,Roadverge,propagule_persistence_U,fixed_13pct,0.13,1,0,0
+245735,Succisa pratensis,Roadverge,propagule_persistence_U,fixed_13pct,0.13,3,0.026765451970667264,0
+245735,Succisa pratensis,Roadverge,propagule_persistence_U,fixed_13pct,0.13,5,0.03733917656877361,0.004092715126802204
+245735,Succisa pratensis,Roadverge,propagule_persistence_U,fixed_13pct,0.13,10,0.061761753312861156,0.02975136154511615
+245735,Succisa pratensis,Roadverge,propagule_persistence_U,fixed_13pct,0.13,20,0.112092725367674,0.08006593001828044
+245735,Succisa pratensis,Roadverge,propagule_exit_U,fixed_13pct,0.13,1,0.2175041130461186,0
+245735,Succisa pratensis,Roadverge,propagule_exit_U,fixed_13pct,0.13,3,0.4140526232497943,0.007484637586530063
+245735,Succisa pratensis,Roadverge,propagule_exit_U,fixed_13pct,0.13,5,0.525790534882753,0.11739739323366472
+245735,Succisa pratensis,Roadverge,propagule_exit_U,fixed_13pct,0.13,10,0.8362688193834233,0.43786654639493827
+245735,Succisa pratensis,Roadverge,propagule_exit_U,fixed_13pct,0.13,20,1.4586858870289099,1.062689600558575
+244960,Primula farinosa,Karbomosse,F,fixed_13pct,0.13,1,1.7329036776989826,0
+244960,Primula farinosa,Karbomosse,F,fixed_13pct,0.13,3,4.627489742466784,0.933891381328078
+244960,Primula farinosa,Karbomosse,F,fixed_13pct,0.13,5,7.0650921026014,3.5052393662036496
+244960,Primula farinosa,Karbomosse,F,fixed_13pct,0.13,10,12.929467478618461,9.61332235777358
+244960,Primula farinosa,Karbomosse,F,fixed_13pct,0.13,20,23.576750359184462,20.666122067192482
+244960,Primula farinosa,Karbomosse,active_origin_U,fixed_13pct,0.13,1,11.267096322301029,13
+244960,Primula farinosa,Karbomosse,active_origin_U,fixed_13pct,0.13,3,30.64715301392692,33.44283761347281
+244960,Primula farinosa,Karbomosse,active_origin_U,fixed_13pct,0.13,5,46.0450952193977,48.14976467462403
+244960,Primula farinosa,Karbomosse,active_origin_U,fixed_13pct,0.13,10,71.16732290108469,72.28824306328671
+244960,Primula farinosa,Karbomosse,active_origin_U,fixed_13pct,0.13,20,91.76609876612618,92.08619655218224
+244960,Primula farinosa,Karbomosse,active_origin_U,matched_F_10y,0.015326320106262083,1,1.328331730028276,1.5326320106262226
+244960,Primula farinosa,Karbomosse,active_origin_U,matched_F_10y,0.015326320106262083,3,3.9988249839908008,4.421035326388423
+244960,Primula farinosa,Karbomosse,active_origin_U,matched_F_10y,0.015326320106262083,5,6.642225863094586,7.043345039038562
+244960,Primula farinosa,Karbomosse,active_origin_U,matched_F_10y,0.015326320106262083,10,12.929467478618484,13.301840925144937
+244960,Primula farinosa,Karbomosse,active_origin_U,matched_F_10y,0.015326320106262083,20,24.261771316113123,24.585674032811855
+244960,Primula farinosa,Karbomosse,flowering_origin_U,fixed_13pct,0.13,1,1.77833690737923,5.274807011925919
+244960,Primula farinosa,Karbomosse,flowering_origin_U,fixed_13pct,0.13,3,6.151023928065557,9.988549798301062
+244960,Primula farinosa,Karbomosse,flowering_origin_U,fixed_13pct,0.13,5,10.368042792971966,13.856172229588337
+244960,Primula farinosa,Karbomosse,flowering_origin_U,fixed_13pct,0.13,10,20.025640435671498,23.145998842539107
+244960,Primula farinosa,Karbomosse,flowering_origin_U,fixed_13pct,0.13,20,36.334616757265614,38.81860798047195
+244960,Primula farinosa,Karbomosse,flowering_origin_U,matched_F_10y,0.07993006239435738,1,1.0934044612693095,3.2431973352417875
+244960,Primula farinosa,Karbomosse,flowering_origin_U,matched_F_10y,0.07993006239435738,3,3.8431685657609127,6.277977891256937
+244960,Primula farinosa,Karbomosse,flowering_origin_U,matched_F_10y,0.07993006239435738,5,6.547990961464634,8.800640671339831
+244960,Primula farinosa,Karbomosse,flowering_origin_U,matched_F_10y,0.07993006239435738,10,12.929467478618506,15.032755117871178
+244960,Primula farinosa,Karbomosse,flowering_origin_U,matched_F_10y,0.07993006239435738,20,24.41722932427868,26.242982889697476
+244964,Primula farinosa,Rossholm,F,fixed_13pct,0.13,1,1.4466781020297637,0
+244964,Primula farinosa,Rossholm,F,fixed_13pct,0.13,3,2.9033318341115,0.12410020873365735
+244964,Primula farinosa,Rossholm,F,fixed_13pct,0.13,5,4.225453569190174,1.0885685207431606
+244964,Primula farinosa,Rossholm,F,fixed_13pct,0.13,10,7.436393459688628,4.355490508499349
+244964,Primula farinosa,Rossholm,F,fixed_13pct,0.13,20,13.544134548010478,10.667009365535007
+244964,Primula farinosa,Rossholm,active_origin_U,fixed_13pct,0.13,1,11.553321897970237,13.00000000000001
+244964,Primula farinosa,Rossholm,active_origin_U,fixed_13pct,0.13,3,31.952168134761017,34.0557685520095
+244964,Primula farinosa,Rossholm,active_origin_U,fixed_13pct,0.13,5,47.72661885296494,49.53426962614502
+244964,Primula farinosa,Rossholm,active_origin_U,fixed_13pct,0.13,10,72.96279997862013,73.90160606480856
+244964,Primula farinosa,Rossholm,active_origin_U,fixed_13pct,0.13,20,92.76594853645162,93.01709818944522
+244964,Primula farinosa,Rossholm,active_origin_U,matched_F_10y,0.008171833106885445,1,0.7262447567718322,0.8171833106885629
+244964,Primula farinosa,Rossholm,active_origin_U,matched_F_10y,0.008171833106885445,3,2.2520372672108935,2.4238968505308933
+244964,Primula farinosa,Rossholm,active_origin_U,matched_F_10y,0.008171833106885445,5,3.762090924009942,3.9534629330000626
+244964,Primula farinosa,Rossholm,active_origin_U,matched_F_10y,0.008171833106885445,10,7.436393459688617,7.622236100601265
+244964,Primula farinosa,Rossholm,active_origin_U,matched_F_10y,0.008171833106885445,20,14.369014320878382,14.540906333369442
+244964,Primula farinosa,Rossholm,flowering_origin_U,fixed_13pct,0.13,1,2.769694586364091,5.116725954538792
+244964,Primula farinosa,Rossholm,flowering_origin_U,fixed_13pct,0.13,3,8.70428546183193,11.853334112353831
+244964,Primula farinosa,Rossholm,flowering_origin_U,fixed_13pct,0.13,5,14.229102482562295,17.278474221888217
+244964,Primula farinosa,Rossholm,flowering_origin_U,fixed_13pct,0.13,10,26.592597687031038,29.19142276833234
+244964,Primula farinosa,Rossholm,flowering_origin_U,fixed_13pct,0.13,20,46.22819119088911,48.13181797771203
+244964,Primula farinosa,Rossholm,flowering_origin_U,matched_F_10y,0.03220203005582696,1,0.6860752947350557,1.2674535613499183
+244964,Primula farinosa,Rossholm,flowering_origin_U,matched_F_10y,0.03220203005582696,3,2.2311797686726087,3.056063599366776
+244964,Primula farinosa,Rossholm,flowering_origin_U,matched_F_10y,0.03220203005582696,5,3.749438519400272,4.589520081639464
+244964,Primula farinosa,Rossholm,flowering_origin_U,matched_F_10y,0.03220203005582696,10,7.436393459688628,8.242033790948078
+244964,Primula farinosa,Rossholm,flowering_origin_U,matched_F_10y,0.03220203005582696,20,14.39100722159602,15.136087364908546
+244968,Primula farinosa,Flottskar,F,fixed_13pct,0.13,1,1.94544002740904,0
+244968,Primula farinosa,Flottskar,F,fixed_13pct,0.13,3,4.469615258425696,0.48012815284066424
+244968,Primula farinosa,Flottskar,F,fixed_13pct,0.13,5,6.643729063907999,2.5121776325566225
+244968,Primula farinosa,Flottskar,F,fixed_13pct,0.13,10,11.88319968325814,8.056548887672331
+244968,Primula farinosa,Flottskar,F,fixed_13pct,0.13,20,21.517126541000565,18.107598649303323
+244968,Primula farinosa,Flottskar,active_origin_U,fixed_13pct,0.13,1,11.05455997259095,13.00000000000001
+244968,Primula farinosa,Flottskar,active_origin_U,fixed_13pct,0.13,3,30.766648210897607,33.78629100111492
+244968,Primula farinosa,Flottskar,active_origin_U,fixed_13pct,0.13,5,46.31023820789568,48.71868736841288
+244968,Primula farinosa,Flottskar,active_origin_U,fixed_13pct,0.13,10,71.54176989091678,72.79188597470481
+244968,Primula farinosa,Flottskar,active_origin_U,fixed_13pct,0.13,20,92.00243057011053,92.35386616197536
+244968,Primula farinosa,Flottskar,active_origin_U,matched_F_10y,0.013874163812203882,1,1.1797905840889134,1.3874163812203966
+244968,Primula farinosa,Flottskar,active_origin_U,matched_F_10y,0.013874163812203882,3,3.6408963534452887,4.054939123997081
+244968,Primula farinosa,Flottskar,active_origin_U,matched_F_10y,0.013874163812203882,5,6.072963737285519,6.493703622779523
+244968,Primula farinosa,Flottskar,active_origin_U,matched_F_10y,0.013874163812203882,10,11.883199683258127,12.269912123062577
+244968,Primula farinosa,Flottskar,active_origin_U,matched_F_10y,0.013874163812203882,20,22.445516358825135,22.786002082707146
+244968,Primula farinosa,Flottskar,flowering_origin_U,fixed_13pct,0.13,1,4.389671386758687,9.128848672937306
+244968,Primula farinosa,Flottskar,flowering_origin_U,fixed_13pct,0.13,3,13.85126717017987,20.083853286954177
+244968,Primula farinosa,Flottskar,flowering_origin_U,fixed_13pct,0.13,5,22.3921254860873,27.743345179881207
+244968,Primula farinosa,Flottskar,flowering_origin_U,fixed_13pct,0.13,10,40.11693777772483,44.19001650215755
+244968,Primula farinosa,Flottskar,flowering_origin_U,fixed_13pct,0.13,20,64.34947977648189,66.77441365907477
+244968,Primula farinosa,Flottskar,flowering_origin_U,matched_F_10y,0.03140731975664651,1,1.0605216374656279,2.205482071392151
+244968,Primula farinosa,Flottskar,flowering_origin_U,matched_F_10y,0.03140731975664651,3,3.5560869506342296,5.2257353506700355
+244968,Primula farinosa,Flottskar,flowering_origin_U,matched_F_10y,0.03140731975664651,5,6.024941644558012,7.6004447909602035
+244968,Primula farinosa,Flottskar,flowering_origin_U,matched_F_10y,0.03140731975664651,10,11.883199683258072,13.339064201601925
+244968,Primula farinosa,Flottskar,flowering_origin_U,matched_F_10y,0.03140731975664651,20,22.52550002278635,23.805728326496222
+242350,Cirsium palustre,Nasudden,F,fixed_13pct,0.13,1,11.500805259808844,0
+242350,Cirsium palustre,Nasudden,F,fixed_13pct,0.13,3,12.837064602064086,10.46462927198062
+242350,Cirsium palustre,Nasudden,F,fixed_13pct,0.13,5,22.73610680266239,12.664410408976712
+242350,Cirsium palustre,Nasudden,F,fixed_13pct,0.13,10,36.80179477800905,31.211834186574894
+242350,Cirsium palustre,Nasudden,F,fixed_13pct,0.13,20,57.88491506299698,53.8114328609729
+242350,Cirsium palustre,Nasudden,active_origin_U,fixed_13pct,0.13,1,1.335010672884196,12.99999999999999
+242350,Cirsium palustre,Nasudden,active_origin_U,fixed_13pct,0.13,3,24.273691523807106,26.115947490268688
+242350,Cirsium palustre,Nasudden,active_origin_U,fixed_13pct,0.13,5,35.08410338030491,42.78358402261823
+242350,Cirsium palustre,Nasudden,active_origin_U,fixed_13pct,0.13,10,60.170574457584955,63.51472983720032
+242350,Cirsium palustre,Nasudden,active_origin_U,fixed_13pct,0.13,20,85.0205857127564,86.3885267831557
+242350,Cirsium palustre,Nasudden,active_origin_U,matched_F_10y,0.06695057571432872,1,0.6875364087259195,6.695057571432872
+242350,Cirsium palustre,Nasudden,active_origin_U,matched_F_10y,0.06695057571432872,3,12.926717004889577,14.011638466225328
+242350,Cirsium palustre,Nasudden,active_origin_U,matched_F_10y,0.06695057571432872,5,19.372806950335665,24.26415449838143
+242350,Cirsium palustre,Nasudden,active_origin_U,matched_F_10y,0.06695057571432872,10,36.80179477800905,39.48755737590728
+242350,Cirsium palustre,Nasudden,active_origin_U,matched_F_10y,0.06695057571432872,20,61.16738787992604,62.96477834995644
+242350,Cirsium palustre,Nasudden,flowering_origin_U,fixed_13pct,0.13,1,0.003795190349242805,0.3721875202657654
+242350,Cirsium palustre,Nasudden,flowering_origin_U,fixed_13pct,0.13,3,0.37019018872983533,0.381688849539219
+242350,Cirsium palustre,Nasudden,flowering_origin_U,fixed_13pct,0.13,5,0.631079642777288,0.7352020249549729
+242350,Cirsium palustre,Nasudden,flowering_origin_U,fixed_13pct,0.13,10,1.0974981622903779,1.2968388719916457
+242350,Cirsium palustre,Nasudden,flowering_origin_U,fixed_13pct,0.13,20,2.244209709903544,2.3895837532861175
+242350,Cirsium palustre,Nasudden,propagule_persistence_U,fixed_13pct,0.13,1,0,0
+242350,Cirsium palustre,Nasudden,propagule_persistence_U,fixed_13pct,0.13,3,0.0029454016310381803,0
+242350,Cirsium palustre,Nasudden,propagule_persistence_U,fixed_13pct,0.13,5,0.005081048961053103,0.0028553949301457493
+242350,Cirsium palustre,Nasudden,propagule_persistence_U,fixed_13pct,0.13,10,0.008810563312178221,0.007410471083757475
+242350,Cirsium palustre,Nasudden,propagule_persistence_U,fixed_13pct,0.13,20,0.018143547981419594,0.01630393183182921
+242350,Cirsium palustre,Nasudden,propagule_exit_U,fixed_13pct,0.13,1,0.16418406730697166,0
+242350,Cirsium palustre,Nasudden,propagule_exit_U,fixed_13pct,0.13,3,0.18074762424885593,0.1493917476141693
+242350,Cirsium palustre,Nasudden,propagule_exit_U,fixed_13pct,0.13,5,0.3408411199499528,0.1783599131750302
+242350,Cirsium palustre,Nasudden,propagule_exit_U,fixed_13pct,0.13,10,0.607440740152132,0.4948042433512878
+242350,Cirsium palustre,Nasudden,propagule_exit_U,fixed_13pct,0.13,20,1.1381717956430837,1.0163177031932813
