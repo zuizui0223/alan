@@ -4,6 +4,7 @@ on:
     branches: [main]
     paths:
       - 'database/alan_experiments/functional_compensation_20261201/**'
+      - 'database/alan_experiments/nocturnal_visitation_synthesis_20261202/**'
       - '.github/workflows/alan-functional-compensation-20261201.yml'
   workflow_dispatch:
 permissions:
@@ -22,6 +23,7 @@ jobs:
           node "$d/replay.mjs" > /tmp/alan_day.json
           node "$d/diel_sensitivity.mjs" > /tmp/alan_diel.json
           node "$d/moth_only_sensitivity.mjs" > /tmp/alan_moth.json
+          node database/alan_experiments/nocturnal_visitation_synthesis_20261202/replay.mjs > /tmp/alan_night_meta.json
           python - <<'PY'
           import json, math
           from pathlib import Path
@@ -39,7 +41,8 @@ jobs:
                   assert a==b,(path,a,b)
           for stem,expected in [("day","results.json"),("diel","diel_sensitivity.json"),("moth","moth_only_sensitivity.json")]:
               same(json.loads(Path("/tmp/alan_"+stem+".json").read_text()),json.loads((d/expected).read_text()))
-          print("ALAN three committed diagnostic replays match.")
+          same(json.loads(Path("/tmp/alan_night_meta.json").read_text()),json.loads(Path("database/alan_experiments/nocturnal_visitation_synthesis_20261202/results.json").read_text()))
+          print("ALAN four committed diagnostic replays match.")
           PY
       - name: Download checksum-locked Page CSV and compare within-plant efficacy
         run: |
@@ -51,4 +54,5 @@ jobs:
             /tmp/alan_day.json
             /tmp/alan_diel.json
             /tmp/alan_moth.json
+            /tmp/alan_night_meta.json
             /tmp/page_guild_plausibility.json
