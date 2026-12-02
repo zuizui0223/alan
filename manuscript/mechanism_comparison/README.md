@@ -38,3 +38,5 @@
 リポジトリの履歴を含むクローンで、このフォルダの `python compare.py` を実行する。必要なパッケージは pandas、numpy、scikit-learn。入力はスクリプト内で固定した2コミットの表と、同梱の初年検出表。初年表は任意で `python extract_baseline.py <annual.duckdbのパス>` によりプロジェクトの年次GBIFデータベースから再作成できる（duckdbが必要）。地点ID・初年・種ID・候補所属の一意な記録を保存した。
 
 [比較結果の全数値](comparison.csv)・[共通地点の地域外予測](joint_sites_predictions.csv)・[区画ごとの誤差](joint_sites_regional_losses.csv)。種の解析では出典収録状況を調整しない感度、地点解析では初年両群条件を課す前の1,674地点の水面指標も出力する。各予測の外挿先は地域であり、将来の年や独立調査への外挿性能は未検証。
+
+[非線形モデルと水際での方向の点検](NONLINEAR_ja.md)
