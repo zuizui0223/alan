@@ -1,0 +1,3 @@
+window,threshold,eligible_rows,eligible_sites,all_bright_rows,none_bright_rows,mixed_rows,both_states_sites
+10,45.714285714285715,6120,1443,1096,3682,1342,0
+5,45.714285714285715,7938,1443,1639,5289,1010,41
