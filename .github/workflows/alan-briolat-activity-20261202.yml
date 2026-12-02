@@ -1,0 +1,24 @@
+name: ALAN Briolat activity supplementary source audit
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'database/alan_experiments/feeding_stage_20261202/briolat_supplement_audit.py'
+      - '.github/workflows/alan-briolat-activity-20261202.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Recover official supplemental files and check original Dryad version
+        run: python database/alan_experiments/feeding_stage_20261202/briolat_supplement_audit.py --out /tmp/briolat
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: alan-briolat-official-supplement
+          path: /tmp/briolat/
+          if-no-files-found: error
