@@ -29,3 +29,20 @@ The site estimate is the `plant=Lythrum salicaria` row of `site_contrasts.csv` u
 [Waites and Ågren (2004)](https://doi.org/10.1111/j.0022-0477.2004.00893.x) studied one Swedish archipelago. From their Table 1, daytime visitation, stigma pollen, open seed output and supplemental seed output were all recorded in 1997 in populations 1, 2, 3, 28, 30, 33, 34 and 41. No population had all four records in the other two years. The visitation regression in the pollen-deposition results used these eight population means and observations made from 09:00 to 14:00. The authors' reported annual mean limitation indices are means of population-specific values of 1 minus the ratio of natural to supplemented seeds per flower (10 populations in 1996, 11 in 1997). The same islands can contribute in both years. Table 5 lists the subset with at least five experimental plants. Its 13 population-year differences across eight distinct populations were all positive, from 9.2 to 71.1 additional seeds per flower. These summaries describe one experiment. The report supplies an archipelago location; the study included no lighting treatment, spider exclusion, nighttime visitor census or seedling follow-up.
 
 [Welling and Becker (1990)](https://doi.org/10.1016/0304-3770%2890%2990014-C) measured seedling emergence after experimental burial in North America. The Swedish pollen-addition and North American burial experiments are linked only by species. The named-species recording contrast uses the long-term GBIF archive. Combining the three numerically would imply an exposure and a shared population history that these sources do not provide.
+
+### Comparing mechanism-related predictors at shared sites
+
+The [frozen analysis, site inputs and code](https://github.com/zuizui0223/alan/tree/0b7eac0fefc1eb37af9a993b8426061a194b9df6/manuscript/mechanism_comparison) specify the 1999–2023 cohort, the 1-km water-distance cap and the baseline site covariates. The [site predictions](https://github.com/zuizui0223/alan/blob/0b7eac0fefc1eb37af9a993b8426061a194b9df6/manuscript/mechanism_comparison/joint_sites_predictions.csv) are from leave-one-block-out ridge models. The outcome is a within-site difference in decadal recording trends. The score is 100 × (baseline MSE − augmented MSE) / baseline MSE, with sites equally weighted. The baseline MSE was 65.64. Negative values indicate poorer geographical prediction. Intervals resample the 52 evaluation blocks, with fitted predictions fixed.
+
+| Added predictor set | Error reduction (%) | 95% block interval (%) |
+| --- | ---: | ---: |
+| Initial distance to open water | +0.31 | -1.07 to +1.53 |
+| Initial water area and detection frequency | -0.25 | -0.90 to +0.38 |
+| Change in water area and detection frequency | -0.80 | -1.67 to -0.26 |
+| Insect pollination | -0.54 | -1.06 to -0.21 |
+| Self-incompatibility | -0.13 | -1.93 to +1.00 |
+| Pollen carried by moths | -0.39 | -0.63 to -0.23 |
+| Moth visitor linked to spider prey | +0.32 | -1.15 to +1.47 |
+| All seven sets together | -1.86 | -5.28 to +0.84 |
+
+The moth–spider indicator measures whether the literature connects a plant to a spider through a named moth visitor. All biological indicators are differences between groups in shares of baseline plants with positive records. Incomplete documentation can weaken predictive performance. The design estimates neither the fraction of the moisture-affinity difference attributable to a mechanism nor the effect of changing predation at a site.

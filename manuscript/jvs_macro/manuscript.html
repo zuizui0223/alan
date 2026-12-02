@@ -398,6 +398,33 @@ years, holding the preceding year’s brightness fixed. The five exposure
 years all followed baseline. The model included survey-series and year
 effects, weather, survey effort, season and time since baseline. Both
 comparisons used approximate intervals clustered by 100-km block.</p>
+<h3 id="do-water-and-interaction-records-predict-where-wet-affinity-candidates-lose-ground">Do
+water and interaction records predict where wet-affinity candidates lose
+ground?</h3>
+<p>Using the 1999–2023 survey panel, we compared sites where both
+wet-affinity candidates and wet-affinity references were recorded in the
+first survey year. The response was the candidate minus reference
+difference in decadal recording-frequency trends at each site. A
+baseline ridge regression included light, climate, built surface, survey
+timing and effort, island status, group sizes and differences in trait
+and interaction-data coverage. We added seven sets of predictors
+separately and together. Three described initial distance to open water,
+initial open-water extent and detection frequency, and change in those
+water measures (Pickens et al. 2020). Four compared the proportions of
+plants in the two groups with records of insect pollination,
+self-incompatibility, pollen carriage by moths, or a moth visitor also
+recorded as spider prey. These biological predictors describe the
+species detected at baseline. The spider indicator links visitation and
+diet records by moth species (Global Biotic Interactions, Poelen et
+al. 2014). Local predation and pollen delivery were unmeasured.</p>
+<p>Each added predictor entered with its interaction with the light
+trend. We standardized predictors in the training data, held the ridge
+penalty at 10 and predicted each 100-km block from all other blocks. We
+measured the percentage reduction in mean squared prediction error
+relative to the baseline on the same sites. Descriptive 95% intervals
+resampled whole blocks 5,000 times with predictions held fixed. The
+validation tests geographical transfer of the site model, conditional on
+species groups defined in the original screen.</p>
 <h2 id="results">Results</h2>
 <h3 id="moisture-affinity-distinguished-the-candidate-flora">Moisture
 affinity distinguished the candidate flora</h3>
@@ -484,6 +511,18 @@ brightness over the preceding five years, recording frequency of
 short-lived herbs relative to perennial herbs was 2.80 percentage points
 lower (95% interval −9.45 to +3.84). The interval includes a negligible
 difference and a reversal of the estimated direction.</p>
+<h3 id="water-proximity-and-documented-interactions-had-little-predictive-value-across-regions">Water
+proximity and documented interactions had little predictive value across
+regions</h3>
+<p>At 1,109 sites in 52 spatial blocks, adding the moth–spider link
+reduced held-out prediction error by 0.32% (block-resampling interval
+−1.15 to +1.47%), and adding distance to open water reduced it by 0.31%
+(−1.07 to +1.53%). Adding the moth pollen-carriage record increased
+error by 0.39%. All seven predictor sets together increased error by
+1.86% (change expressed as error reduction, −1.86%, interval −5.28 to
++0.84%). Thus these recorded traits, interactions and water measures
+gave little indication of where the two groups’ trends would diverge in
+a new region.</p>
 <h2 id="discussion">Discussion</h2>
 <p>Moisture affinity distinguished species selected by a long-term
 screen for declining recording frequency at brightening sites. The size
@@ -567,14 +606,18 @@ consist largely of insects that rarely visit the focal flowers. A larger
 number of prey in webs can also arise through greater insect arrival
 alone. Predation would help explain plant decline if predators
 intercepted effective visitors and thereby reduced pollen receipt and
-subsequent recruitment. At wet sites, crossing lighting with predator
-access would distinguish a change in visits that persists when predators
-are excluded from an additional change when they are present. Recording
-captures per visitor arrival, compatible pollen per stigma where
-distinguishable, seed production and subsequent seedling establishment
-on the same plots would connect the steps. Measuring hydroperiod and
-management alongside these responses would also test whether plant
-losses track changes in growing conditions.</p>
+subsequent recruitment. Across the held-out regions, knowing which
+plants had a recorded link to spider prey added little predictive
+information. The distinction matters because the same predator and
+visitor species can interact at very different rates from one shoreline
+to another. At wet sites, crossing lighting with predator access would
+distinguish a change in visits that persists when predators are excluded
+from an additional change when they are present. Recording captures per
+visitor arrival, compatible pollen per stigma where distinguishable,
+seed production and subsequent seedling establishment on the same plots
+would connect the steps. Measuring hydroperiod and management alongside
+these responses would also test whether plant losses track changes in
+growing conditions.</p>
 <p><strong>Limits of inference.</strong> Reconstructing a survey day
 from five species affords a denominator but gives no guarantee that each
 focal plant was sought. Visit timing, observer interests and taxonomic
@@ -641,6 +684,14 @@ Centre. <a href="https://doi.org/10.5285/64caeed0-160f-48f1-b182-cd24a1d7dca8">D
 <p>Parkinson, E., J. Lawson, and S. D. Tiegs. 2020. Artificial light at
 night at the terrestrial-aquatic interface: effects on predators and
 fluxes of insect prey. <em>PLOS ONE</em> 15, e0240138. <a href="https://doi.org/10.1371/journal.pone.0240138">Article</a>.</p>
+<p>Pickens, A. H., M. C. Hansen, M. Hancher, et al. 2020. Mapping and
+sampling to characterize global inland water dynamics from 1999 to 2018
+with full Landsat time-series. <em>Remote Sensing of Environment</em>
+243, 111792. <a href="https://doi.org/10.1016/j.rse.2020.111792">Article</a>.</p>
+<p>Poelen, J. H., J. D. Simons, and C. J. Mungall. 2014. Global Biotic
+Interactions: an open infrastructure to share and analyze
+species-interaction datasets. <em>Ecological Informatics</em> 24,
+148–159. <a href="https://doi.org/10.1016/j.ecoinf.2014.08.005">Article</a>.</p>
 <p>Tichý, L., I. Axmanová, J. Dengler, et al. 2023. Ellenberg-type
 indicator values for European vascular plant species. <em>Journal of
 Vegetation Science</em> 34, e13168. <a href="https://doi.org/10.1111/jvs.13168">Article</a>.</p>
