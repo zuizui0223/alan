@@ -36,7 +36,7 @@ def main():
             aid=article["id"];detail=jget(ROOT+"/articles/"+str(aid))
             if not detail:continue
             for f in detail.get("files",[]):
-                item={"article_id":aid,"article_title":detail.get("title"),"doi":detail.get("doi"),"file_id":f.get("id"),"name":f.get("name"),"bytes":f.get("size"),"md5":f.get("computed_md5") or f.get("supplied_md5"),"url":f.get("downloadUrl")}
+                item={"article_id":aid,"article_title":detail.get("title"),"doi":detail.get("doi"),"file_id":f.get("id"),"name":f.get("name"),"bytes":f.get("size"),"md5":f.get("computed_md5") or f.get("supplied_md5"),"url":f.get("downloadUrl") or f.get("download_url") or ("https://ndownloader.figshare.com/files/"+str(f["id"]) if f.get("id") else None)}
                 report["files"].append(item)
                 if not item["url"] or (item["bytes"] or LIMIT+1)>LIMIT:continue
                 b=get(item["url"])
