@@ -19,7 +19,13 @@ jobs:
       - name: Extract original supplement text with layout retained
         run: |
           if [ -f /tmp/briolat/30998517_rspb20252704_si_001.pdf ]; then
-            pdftotext -layout /tmp/briolat/30998517_rspb20252704_si_001.pdf /tmp/briolat/supplement.txt
+            python -m pip install -q pypdf==5.1.0
+            python - <<'PY'
+          from pathlib import Path
+          from pypdf import PdfReader
+          r=PdfReader("/tmp/briolat/30998517_rspb20252704_si_001.pdf")
+          Path("/tmp/briolat/supplement.txt").write_text("\f".join(p.extract_text(extraction_mode="layout") for p in r.pages))
+          PY
             python - <<'PY'
           from pathlib import Path
           import re
