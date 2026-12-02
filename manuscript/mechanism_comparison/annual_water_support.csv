@@ -1,0 +1,10 @@
+stage,rows,sites,coordinates,blocks
+survey_years,8428,1120,1109,52
+three_consecutive_surveys,1371,497,495,40
+pre_year_after_roster_and_complete_exposure,1250,447,445,38
+pre_water_at_least_one_percent,339,141,140,30
+brightening,104,72,71,21
+brightening_maintained,60,45,45,18
+brightening_shrinking,20,17,17,12
+coordinates_both_states_before_caliper,6,6,6,5
+paired_coordinates_one_DN_caliper,3,3,3,2

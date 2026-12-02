@@ -40,3 +40,5 @@
 [比較結果の全数値](comparison.csv)・[共通地点の地域外予測](joint_sites_predictions.csv)・[区画ごとの誤差](joint_sites_regional_losses.csv)。種の解析では出典収録状況を調整しない感度、地点解析では初年両群条件を課す前の1,674地点の水面指標も出力する。各予測の外挿先は地域であり、将来の年や独立調査への外挿性能は未検証。
 
 [非線形モデルと水際での方向の点検](NONLINEAR_ja.md)
+
+[増光年の水面維持・縮小と翌年の再記録](ANNUAL_WATER_ja.md)
