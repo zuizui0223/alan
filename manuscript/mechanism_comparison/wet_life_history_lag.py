@@ -161,15 +161,24 @@ def run(args):
                 for model,x,controls in models:
                     use = disjoint if model=="disjoint_lag" else f
                     for shore in (False,True):
+                        fitted = use.groupby("site").filter(lambda z:z[x].nunique()>1).copy()
+                        if shore:
+                            fitted = fitted[fitted.distance_m.le(300)|fitted.distance_m.ge(800)].copy()
+                            fitted["near"] = fitted.distance_m.le(300).astype(int)
+                            fitted = fitted.groupby("block").filter(lambda z:z.near.nunique()==2).copy()
+                        eligible_sites = set(fitted.site)
+                        fitted_species = min(roster.loc[mask & roster.site.isin(eligible_sites),"sp"].nunique()
+                                             for _,mask,_ in groups)
                         result = fit(use.copy(),x,controls,shore)
+                        assert result.get("sites",0)==len(eligible_sites)
                         passed = (result.get("status")=="estimated" and result.get("sites",0)>=20
                                   and result.get("blocks",0)>=10 and result.get("effective_blocks",0)>=10
-                                  and species_support>=10)
+                                  and fitted_species>=10)
                         primary = (name=="short_minus_polyherb" and minimum==2 and n==5
                                    and model=="mean_given_recent" and not shore)
                         results.append(dict(contrast=name,minimum=minimum,window=n,model=model,target=x,
                                             shore=shore,primary=primary,support_gate=passed,
-                                            common_roster_species_min=species_support,**result))
+                                            common_roster_species_min=species_support,fitted_roster_species_min=fitted_species,**result))
     args.out.mkdir(parents=True,exist_ok=True)
     pd.DataFrame(support).to_csv(args.out/"support.csv",index=False)
     pd.DataFrame(results).to_csv(args.out/"estimates.csv",index=False)
