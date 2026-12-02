@@ -50,3 +50,7 @@
 [調査のない年を含む5年・10年の累積光曝露と再記録率](CUMULATIVE_LIGHT_ja.md)
 
 [5年間明るかった後に暗くなった31地点の再記録・同年対照・水際比較](DIMMING_RECOVERY_ja.md)
+
+[減光・増光後の湿潤な昆虫媒種と風媒種の比較](SWITCH_POLLINATION_ja.md)
+
+[水辺の捕食と夜の訪花低下の機構別統合](PREDATION_OR_VISITATION_ja.md)

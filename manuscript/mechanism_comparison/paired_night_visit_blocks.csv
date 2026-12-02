@@ -1,0 +1,11 @@
+block,Lit,Unlit,session_pairs,rule
+1,10.3,13.8,20,paired_sessions
+2,8.222222222222221,13.555555555555555,18,paired_sessions
+3,8.1,11.7,20,paired_sessions
+4,6.411764705882353,13.823529411764707,17,paired_sessions
+5,9.789473684210526,14.052631578947368,19,paired_sessions
+1,10.368421052631579,14.263157894736842,19,paired_sessions_consistent_guilds
+2,8.222222222222221,13.555555555555555,18,paired_sessions_consistent_guilds
+3,8.1,11.7,20,paired_sessions_consistent_guilds
+4,6.411764705882353,13.823529411764707,17,paired_sessions_consistent_guilds
+5,10.11111111111111,14.055555555555555,18,paired_sessions_consistent_guilds
