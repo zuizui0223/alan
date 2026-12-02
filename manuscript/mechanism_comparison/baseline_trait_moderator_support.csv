@@ -1,0 +1,11 @@
+feature,minimum,coverage_min,events,sites,repeated_events,repeated_sites,repeated_blocks
+seed_only,3,0.75,1197,557,893,253,32
+seed_only,2,0.5,1480,681,1123,324,35
+veg_dominant,3,0.75,1197,557,893,253,32
+veg_dominant,2,0.5,1480,681,1123,324,35
+insect_only,3,0.75,1164,542,867,245,32
+insect_only,2,0.5,1476,680,1119,323,35
+si_record,3,0.75,1057,500,784,227,31
+si_record,2,0.5,1439,667,1089,317,35
+habitat_breadth,3,0.75,1116,538,819,241,32
+habitat_breadth,2,0.5,1440,669,1086,315,34
