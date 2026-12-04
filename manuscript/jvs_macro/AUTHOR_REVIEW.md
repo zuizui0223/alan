@@ -2,7 +2,11 @@
 
 The [current JVS author instructions](https://onlinelibrary.wiley.com/page/journal/16541103/homepage/forauthors.html) specify double-anonymized review and accept a LaTeX main document. The editable source for author review is manuscript.md. The HTML contains all three figures for reading offline.
 
-For the review copy, run `python build_review.py` with Pandoc available through pypandoc. The generated review_main.tex uses continuous line numbering. Supply fig1_sampling.pdf, fig2_moisture.pdf and fig3_uk.pdf alongside it. Each figure and its caption are in the same float. The structured abstract has 298 whitespace-delimited words including headings and the manuscript has eight keywords. The review source suppresses direct project repository URLs while retaining third-party dataset citations.
+For the review copy, run `python build_review.py` with Pandoc available through pypandoc. The generated review_main.tex uses continuous line numbering. Supply fig1_sampling.pdf, fig2_moisture.pdf and fig3_uk.pdf alongside it. Each figure and its caption are in the same float. The revised structured abstract has 291 whitespace-delimited words including headings and the manuscript has eight keywords. The review source suppresses direct project repository URLs while retaining third-party dataset citations.
+
+## Revision status (2026-12-04)
+
+The editable Markdown now incorporates the separated-geography result, retains the three figures and primary +0.534 estimate, and removes previous exploratory life-history tests from the main manuscript. [Supplementary pathways](SUPPLEMENT_PATHWAYS.md) gives selected quantitative stage-specific evidence and reserves only the locked final temporal life-history test. The final test has not been executed in this session, because the original annual.duckdb and audited trait inputs are unavailable. Report its outcome or support stop without further specification searches. Existing generated review_main.tex, review_main.pdf and manuscript.html are from the prior revision and are **stale** until rebuilt; the new supplement also requires anonymization and final result insertion. Do not submit the old rendered copy.
 
 ## Geographic check of the moisture result
 
