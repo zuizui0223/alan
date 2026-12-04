@@ -1,0 +1,10 @@
+scope,events,sites,blocks,repeat_events,repeat_sites,repeat_blocks
+all_events,1952,899,62,1479,426,43
+all_trait_repeated,893,253,32,893,253,32
+old_water,750,221,29,750,221,29
+full_water,893,253,32,893,253,32
+old_water_built,750,221,29,750,221,29
+full_water_built,893,253,32,893,253,32
+full_water_new_sites,143,32,16,143,32,16
+all_trait_ndvi_both,20,4,2,20,4,2
+full_water_built_ndvi_both,20,4,2,20,4,2
