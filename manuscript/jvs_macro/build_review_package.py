@@ -87,12 +87,12 @@ def compile_tex(out, stem):
     info = run(["pdfinfo",pdf.name],out)
     text = run(["pdftotext","-layout",pdf.name,"-"],out)
     anonymous(info+"\n"+text, pdf.name)
-    author = re.search(r"^Author:\s*(.+)$",info,re.MULTILINE)
+    author = re.search(r"^Author:[ \t]*([^\r\n]*)$",info,re.MULTILINE)
     if author and author.group(1).strip():
         raise ValueError("Non-empty PDF author metadata")
     if stem=="review_main":
         for expected in ["0.534","1,419","Cirsium oleraceum"]:
-            assert expected in text, expected
+            assert expected in " ".join(text.split()), expected
     if stem=="review_supplement" and "NOT RUN" in (out/"review_supplement.md").read_text():
         assert "NOT RUN" in text
     images=out/"proof_images"
