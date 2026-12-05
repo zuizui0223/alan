@@ -1,0 +1,22 @@
+name: JVS final result import fixture checks (no empirical analyses)
+on:
+  push:
+    branches: [manuscript/jvs-moisture-affinity-20261201]
+    paths:
+      - 'manuscript/jvs_macro/import_final_life_history.py'
+      - '.github/workflows/alan-jvs-final-result-import.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  fixtures:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Fetch the locked implementation, not original outcome records
+        run: git fetch origin analysis/wet-life-history-lag-20261202
+      - name: Verify synthetic receipts and support stops only
+        run: python manuscript/jvs_macro/import_final_life_history.py --self-test
