@@ -51,11 +51,20 @@ def traits(accounts,floraveg):
     assert len(w)==363 and w.sp.is_unique
     w=w[w.indicator.gt(7)&w.accepted.notna()&w.accepted.ne("")&
         ~w.accepted.duplicated(keep=False)].copy()
+    # A missing original cache file is an input error, not biological lack
+    # of support. The pinned 363-row registry has 270 verified accounts
+    # after the locked unique-accepted-name filter (272 before it).
+    expected=w.loc[w.status.eq("verified"),"sp"].tolist()
+    assert len(expected)==270
+    missing=[sp for sp in expected if not (accounts/(sp+".json")).is_file()]
+    if missing:
+        raise FileNotFoundError(f"Original trait cache incomplete: {len(missing)} of "
+                                f"{len(expected)} required verified accounts missing; no empirical run")
     spans=lifespan_table(floraveg)
     rows=[];cache=[]
     for r in w.to_dict("records"):
         path=accounts/(r["sp"]+".json")
-        if r["status"]!="verified" or not path.is_file():continue
+        if r["status"]!="verified":continue
         raw=json.loads(path.read_text(encoding="utf-8"))
         cache.append((r["sp"],sha(path)))
         life=external_group(r,raw,spans,annual_exact=False)
