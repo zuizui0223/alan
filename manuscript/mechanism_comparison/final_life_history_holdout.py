@@ -152,7 +152,8 @@ def early_scores(d):
                 row.update(status="estimated",beta=beta,selected=bool(beta<0))
             else:row["status"]="insufficient_early_identification"
         rows.append(row)
-    return pd.DataFrame(rows)
+    return pd.DataFrame(rows, columns=["sp","life","rows","sites","blocks","years",
+                                      "status","beta","selected"])
 
 def prune_late(d):
     d=d.copy()
@@ -253,8 +254,14 @@ def write_result(out,r):
               f"{v['sites']} survey series, {v['blocks']} spatial blocks, "
               f"{v['species_by_life']['short']} short-lived and {v['species_by_life']['polyherb']} perennial taxa. "
               f"Decision: {v['decision']}. ")
+    elif v["status"]=="insufficient_early_selected_species":
+        n=r["early_selected_by_life"]
+        msg+=(f"The early selection yielded {n.get('short',0)} short-lived and "
+              f"{n.get('polyherb',0)} perennial taxa, so the locked minimum of ten taxa "
+              "per group could not be met. Late species outcomes were not accessed. "
+              "No coefficient is reported. ")
     else:
-        msg+=(f"The pre-specified support/identification gate was not met ({v['status']}); "
+        msg+=(f"The locked support/identification gate was not met ({v['status']}); "
               f"{v['sites']} survey series and {v['blocks']} spatial blocks remained, "
               f"with {v['species_by_life']['short']} short-lived and "
               f"{v['species_by_life']['polyherb']} perennial taxa. No confirmatory coefficient is reported. ")
@@ -280,15 +287,27 @@ def run(args):
         roster=initial_roster(db,early,tr)
         d=extract_grid(db,early[early.prospective],roster)
         scores=early_scores(d)
-        if scores.empty:raise ValueError("No eligible early species records; preserve stop")
         # Local-only ledger; do not commit species-level licensed trait data.
         ledger=args.out/"early_candidates_local.csv"
         scores.to_csv(ledger,index=False)
-        chosen=scores.loc[scores.selected,["sp"]]
+        chosen=scores.loc[scores.selected.astype(bool),["sp"]]
         summary=dict(early_estimated=int(scores.status.eq("estimated").sum()),
                      early_selected=int(scores.selected.sum()),
-                     early_selected_by_life=scores[scores.selected].life.value_counts().to_dict(),
+                     early_selected_by_life=scores.loc[scores.selected.astype(bool),"life"].value_counts().to_dict(),
                      candidate_ledger_sha256=sha(ledger))
+        # If the pre-period roster is empty or cannot possibly supply ten taxa
+        # of each group, the already locked late support rule cannot be met.
+        # This writes an auditable stop instead of an exception or alternative fit.
+        eligible=summary["early_selected_by_life"]
+        if min(eligible.get("short",0),eligible.get("polyherb",0))<10:
+            result=dict(rows=0,sites=0,coordinates=0,blocks=0,
+                species_by_life={"short":0,"polyherb":0},
+                status="insufficient_early_selected_species",
+                decision="inconclusive",
+                late_outcomes_read=False)
+            write_result(args.out,dict(version=VERSION,**summary,primary=result))
+            print((args.out/"supplement_result.md").read_text())
+            return
         # Late outcome access begins here, after the immutable local candidate ledger.
         late=p[p.y.between(2019,2023)&p.prospective].copy()
         assert late.y.sub(5).ge(2014).all()
