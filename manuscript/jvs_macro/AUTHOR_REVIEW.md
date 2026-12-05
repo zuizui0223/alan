@@ -17,6 +17,19 @@ The final provisional proof was built from commit `853492cf427819a638b727d4751dc
 
 Local draft rebuild: `python manuscript/jvs_macro/build_review_package.py --draft --pdf --out /path/to/new_review_directory`. The published proof workflow only renders text and figures; it does not execute the biological test.
 
+## Completion gate for the single life-history evaluation (2026-12-06)
+
+The locked implementation at `d1af7d773449520dcd71f949986cf7a929e582d6` passed all seven synthetic implementation tests ([run 47532078621](https://github.com/zuizui0223/alan/actions/runs/47532078621)). The original annual.duckdb and audited trait inputs, or the three aggregate output files, were not found in the accessible files and Drive search. Neither the empirical estimate nor an empirical support stop has yet been obtained.
+
+After the single authorized local execution, supply only `design.json`, `result.json`, and `supplement_result.md`. No raw DB or species ledger need be shared. On the manuscript branch, fetch the tested implementation, then run:
+
+    git fetch origin analysis/wet-life-history-lag-20261202
+    python manuscript/jvs_macro/import_final_life_history.py --results /path/to/final_life_history_holdout --out /path/to/new_final_supplement
+
+The importer checks the declared input/source hashes, fixed years and thresholds, counts, interval/decision consistency and original result paragraph. It accepts estimated positive, negative, unresolved results and documented support stops. It writes a new Supporting Information draft and receipt without overwriting the manuscript, reopening the empirical analysis, or claiming independent verification of the raw data. Review the new supplement before replacing the pending source and rebuilding the proof. Its synthetic-only implementation check is [run 47570325701](https://github.com/zuizui0223/alan/actions/runs/47570325701).
+
+No further exploratory analyses are required or authorized by this completion procedure. The existing 15-page provisional proof remains valid for the current manuscript and its explicitly pending supplement. The author-approved declarations and submission authorization remain separate.
+
 ## Geographic check of the moisture result
 
 The environmentally adjusted moisture difference in Figure 2 was +0.534 (approximate 95% interval +0.158 to +0.910). A separate geographic analysis screened the same 446 species in Belgium and in a region outside the UK at least 100 km from Belgian survey sites. In the latter region, 18 of 36 decline candidates and 114 of 410 comparison species had moisture scores above 7. After matching by sampling geography and coverage, candidate scores averaged 0.777 units higher (nominal permutation p = 0.024). The corresponding Belgian difference was -0.132 (p = 0.670). Only three species met the candidate rule in both regions. Geography limits generalisation, and neither field predation nor pollen delivery was measured in this comparison. [Results, regional contrasts and reproducible data](../mechanism_comparison/nonuk_transfer_20261204/README_ja.md)
