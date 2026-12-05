@@ -1,0 +1,11 @@
+plant,moth,candidate,indexed,original_pollen_cell
+Solanum dulcamara,Rivula sericealis,True,True,0
+Solanum dulcamara,Dysstroma truncata,True,True,0
+Iris pseudacorus,Rivula sericealis,True,True,0
+Iris pseudacorus,Dysstroma truncata,True,True,0
+Ranunculus sceleratus,Rivula sericealis,True,True,0
+Ranunculus sceleratus,Dysstroma truncata,True,True,0
+Ranunculus repens,Rivula sericealis,False,False,1
+Epilobium hirsutum,Rivula sericealis,True,True,0
+Epilobium hirsutum,Dysstroma truncata,True,True,0
+Mentha aquatica,Dysstroma truncata,True,False,1

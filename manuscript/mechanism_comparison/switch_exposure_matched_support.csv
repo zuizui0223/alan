@@ -1,0 +1,7 @@
+spec,dim_available,bright_available,eligible_edges,dim_with_overlap,bright_with_overlap,matched_pairs,dim_blocks,bright_blocks,mean_dim_gap,mean_bright_gap,mean_asymmetry,mean_reversal
+exact_block_years,12,4,0,0,0,0,0,0,,,,
+local_calipers,12,4,0,0,0,0,0,0,,,,
+local_calipers_allpaths,23,7,0,0,0,0,0,0,,,,
+local_loose,23,7,0,0,0,0,0,0,,,,
+cross_block_calipers,12,4,4,4,1,1,1,1,-37.06140350877194,18.734638528688876,-18.326764980083063,-55.796042037460815
+cross_block_loose,23,7,19,14,6,6,4,5,3.769635124794288,-7.324851261082354,-3.5552161362880654,11.09448638587664

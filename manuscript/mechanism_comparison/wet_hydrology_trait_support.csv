@@ -1,0 +1,7 @@
+scope,events,sites,repeat_events,repeat_sites,blocks,area_shrink_gt1,area_expand_gt1,bright,dim
+all,1952,899,1479,426,43,64,63,439,928
+water,1306,650,940,284,31,64,63,295,575
+water_area_positive,429,200,336,107,26,64,63,119,180
+veg_primary,1197,557,893,253,32,51,45,284,542
+veg_water,1042,513,750,221,29,51,45,246,448
+veg_water_positive,337,162,258,83,22,51,45,95,134

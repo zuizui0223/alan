@@ -1,0 +1,17 @@
+study,stratum,arm,fraction
+Cieraad2022,male_dark_origin,dark,0.008185467919648455
+Cieraad2022,male_lit_origin,dark,0.07010461802923354
+Cieraad2022,male_dark_origin,dim,0.004313158626346363
+Cieraad2022,male_lit_origin,dim,0.02641285552409559
+Cieraad2022,male_dark_origin,white,0.0009613168644009682
+Cieraad2022,male_lit_origin,white,0.004018078245000467
+Cieraad2022,female_dark_origin,dark,0.018210537022631524
+Cieraad2022,female_lit_origin,dark,0.029818802597340183
+Cieraad2022,female_dark_origin,dim,0.01891917718444092
+Cieraad2022,female_lit_origin,dim,0.023878444029900494
+Cieraad2022,female_dark_origin,white,0.035663889421494156
+Cieraad2022,female_lit_origin,white,0.0065395029912088225
+vanLangevelde2017,small,dark,0.3416666666666667
+vanLangevelde2017,small,white,0.11388888888888889
+vanLangevelde2017,large,dark,0.16944444444444445
+vanLangevelde2017,large,white,0.03888888888888889

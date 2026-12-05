@@ -1,0 +1,16 @@
+"group","stage","species","studies","matrices"
+"candidate","wet_roster_rows",58,,
+"candidate","unique_join_names",58,,
+"candidate","release_match",4,6,78
+"candidate","design_eligible",1,2,10
+"candidate","projected",1,1,8
+"reference","wet_roster_rows",305,,
+"reference","unique_join_names",301,,
+"reference","release_match",14,14,158
+"reference","design_eligible",7,7,60
+"reference","projected",7,7,34
+"both","wet_roster_rows",363,,
+"both","unique_join_names",359,,
+"both","release_match",18,20,236
+"both","design_eligible",8,9,70
+"both","projected",8,8,42
