@@ -27,3 +27,24 @@ python manuscript/mechanism_comparison/final_life_history_holdout.py \
 ```
 
 出力先は新規ディレクトリ。既存ディレクトリなら停止する。design.json と early_candidates_local.csv、result.json、supplement_result.md を出力。補遺への反映には集計result.jsonとsupplement_result.mdのみを使う。数学的fixtureの --self-test は実データ検定に数えない。チャット環境に元DB・形質原表がなく、現時点で実データ実行もfixture実行も未実施。main変更なし。結果の数値を仮定しない。実行エラーや支持不足を隠さず、科学的仕様を変えてリトライしない。入力/実装の事務的誤りの修正が必要なら記録する。
+
+
+## 2026-12-05：実装検証と入力不足の扱い（科学的仕様は変更しない）
+
+- 前期の選抜で短命・多年草の片方が10種未満の場合は、後期の既定最小種数を達成できない。後期の種別記録を取得する前に `insufficient_early_selected_species` を result.json と補遺文へ出力し終了する。空の前期ledgerも保存する。出力される後期0件は未読・未評価を意味し、実際の後期生物記録が0だったという結果ではない。
+- 凍結された湿潤363行の原表はverified 272行。既定の受容名一意条件の適用後、必要なverifiedアカウントは270件。この270件すべての既存JSONがあることを入力チェックに追加した。未取得・欠損したファイルを生物学的な支持不足と混同しない。元の寿命表ハッシュ確認も維持。
+- 合成データのみの実装試験：[成功run 47531945760](https://github.com/zuizui0223/alan/actions/runs/47531945760)（c41dc29）。6/6合格。独立の明示的ダミー変数WLSと重み付き吸収法の係数・二方向クラスタSE・実効支持数が一致。前期選抜、固定名簿、支持不足、早期停止も確認した。試験の数値は実際の植物の結果ではない。
+- 追加の欠損キャッシュguardを含むコード・試験の固定コミットは d1af7d773449520dcd71f949986cf7a929e582d6。[追加実装試験run 47532078621](https://github.com/zuizui0223/alan/actions/runs/47532078621)。これは合成試験であり、元DBを使わない。
+- 今回の実行環境には annual.duckdb、Life_span.xlsx、pladias_driver_accounts が存在しないことを再確認した。実データの一回の検定は引き続き未実施。結果が出るまで新しい生活史仕様を追加しない。
+
+手元のリポジトリで上記コミットを取得し、現在作業中のブランチを変更せず別worktreeを使う例：
+
+```bash
+git fetch origin analysis/wet-life-history-lag-20261202
+git worktree add --detach ../alan-final-holdout d1af7d773449520dcd71f949986cf7a929e582d6
+cd ../alan-final-holdout
+python -m pip install numpy pandas scipy duckdb openpyxl
+python manuscript/mechanism_comparison/final_life_history_holdout.py --db /absolute/path/annual.duckdb --accounts /absolute/path/pladias_driver_accounts --floraveg /absolute/path/Life_span.xlsx --out /absolute/path/final_life_history_holdout
+```
+
+成功時または支持停止時に result.json、design.json、supplement_result.md が出力される。補遺更新時に集計3ファイルだけを共有し、元DB、種別形質原表および候補ledgerの共有は不要。欠損入力の例外は検定結果ではなく実行前の障害として区別する。
