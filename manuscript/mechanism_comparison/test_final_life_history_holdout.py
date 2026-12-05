@@ -23,7 +23,7 @@ import final_life_history_holdout as m
 def frame():
     # Synthetic and deliberately unrelated to the empirical survey coordinates.
     rng=np.random.default_rng(1048)
-    # 24 artificial sites, 12 blocks, 26 taxa, 5 years. Orthogonal source
+    # 32 artificial sites, 16 blocks, 32 taxa, 5 years. Orthogonal source
     # patterns distribute support across blocks; noise gives clustered variance.
     n_sites,n_species,n_years=32,32,5
     i,j,k=np.meshgrid(np.arange(n_sites),np.arange(n_species),np.arange(n_years),indexing="ij")
@@ -123,6 +123,17 @@ class LockedTest(unittest.TestCase):
             d=m.extract_grid(db,survey,roster).sort_values(["sp","y"])
         self.assertEqual(len(d),4)
         self.assertEqual(d.rate.tolist(),[100.,0.,100.,50.])
+
+    def test_missing_original_trait_cache_is_input_error(self):
+        ids=["fixture_%03d"%i for i in range(363)]
+        wet=pd.DataFrame(dict(sp=ids,species=ids,accepted=ids,account_name=ids,
+            indicator=np.full(363,8.),status=["verified"]*270+["no_exact_account"]*93))
+        with tempfile.TemporaryDirectory() as td:
+            root=Path(td)
+            with patch.object(m,"source",return_value=wet), \
+                 patch.object(m,"lifespan_table",side_effect=AssertionError("Should stop at preflight")):
+                with self.assertRaisesRegex(FileNotFoundError,"270 of 270"):
+                    m.traits(root,root/"unused.xlsx")
 
     def test_empty_early_selection_outputs_stop_before_late(self):
         # Inject a synthetic source with no early prospective records; run
