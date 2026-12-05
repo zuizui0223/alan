@@ -1,0 +1,417 @@
+{
+  "sources": [
+    {
+      "path": "results/all_species_forest/decline_traits/moisture_distribution.csv",
+      "blob": "24ef4fa49b9c52ae909f8d99a8bca610a92f8aca",
+      "rows": 5
+    },
+    {
+      "path": "results/all_species_forest/decline_traits/traits.csv",
+      "blob": "3a63a592853dbc13fa3a0db93865967c1007cab4",
+      "rows": 54
+    },
+    {
+      "path": "results/all_species_forest/wet_environment/environment.csv",
+      "blob": "a3a04598ec97240991d4a4248bce11b4a7506757",
+      "rows": 15
+    },
+    {
+      "path": "results/all_species_forest/wet_environment/regions.csv",
+      "blob": "27f2d657515e2f5876ff1a244a6b7331254e8a6b",
+      "rows": 12
+    },
+    {
+      "path": "docs/ALAN_NPMS_INVENTORY_RECORDED_COVER.csv",
+      "blob": "a2a8de9e94d35568b0c0218acc037d100df0db53",
+      "rows": 97
+    },
+    {
+      "path": "manuscript/mechanism_comparison/nonuk_transfer_20261204/regional_screens.csv",
+      "blob": "a7a1a873f4cf748d68c11aee3da53dd165cfdb7a",
+      "rows": 892
+    },
+    {
+      "path": "manuscript/mechanism_comparison/nonuk_transfer_20261204/matched_comparisons.csv",
+      "blob": "d9c1ab2bb69914849ab04ee78b4331414f7e24b9",
+      "rows": 5
+    },
+    {
+      "path": "manuscript/mechanism_comparison/nonuk_transfer_20261204/geographic_assignment.csv",
+      "blob": "f3bea3de8ca190a041059e0b665b98c8db8765b2",
+      "rows": 5360
+    },
+    {
+      "path": "manuscript/mechanism_comparison/nonuk_transfer_20261204/external_subarea_screens.csv",
+      "blob": "f8dabb97326e892395c072f3f618be701eac8f07",
+      "rows": 240
+    },
+    {
+      "path": "manuscript/mechanism_comparison/nonuk_transfer_20261204/external_subarea_comparisons.csv",
+      "blob": "3b3894b95df883dbd897c4b0935a545342e1441c",
+      "rows": 4
+    },
+    {
+      "path": "manuscript/mechanism_comparison/nonuk_transfer_20261204/turnover_tests.csv",
+      "blob": "de9757f7c056e6aa83f3f370e1876640058348a1",
+      "rows": 70
+    },
+    {
+      "path": "manuscript/mechanism_comparison/nonuk_transfer_20261204/same_pairs_tests.csv",
+      "blob": "80b98baf265c87bf18efe21a9b8d1a7e5a3fd303",
+      "rows": 30
+    }
+  ],
+  "moisture": {
+    "distribution": [
+      [
+        "<=3",
+        8.227848101265822,
+        11.848316568685416
+      ],
+      [
+        "(3,5]",
+        32.278481012658226,
+        39.81981336433678
+      ],
+      [
+        "(5,7]",
+        24.050632911392405,
+        26.072938056405132
+      ],
+      [
+        "(7,9]",
+        22.78481012658228,
+        12.834859935266714
+      ],
+      [
+        ">9",
+        12.658227848101266,
+        9.424072075305958
+      ]
+    ],
+    "above7": [
+      35.44303797468355,
+      22.25893201057267
+    ],
+    "trait": [
+      {
+        "comparison": "all",
+        "trait": "MOIST",
+        "known": "160",
+        "matched": "158",
+        "strata": "49",
+        "candidate_mean": "6.091772151898734",
+        "reference_mean": "5.499561706348448",
+        "difference": "0.5922104455502862",
+        "p": "0.00175",
+        "q": "0.029750000000000002"
+      },
+      {
+        "comparison": "other_declines",
+        "trait": "MOIST",
+        "known": "160",
+        "matched": "152",
+        "strata": "43",
+        "candidate_mean": "6.103289473684211",
+        "reference_mean": "5.7482997171630315",
+        "difference": "0.3549897565211794",
+        "p": "0.083",
+        "q": "0.881078125"
+      },
+      {
+        "comparison": "within_family",
+        "trait": "MOIST",
+        "known": "160",
+        "matched": "85",
+        "strata": "76",
+        "candidate_mean": "5.603529411764708",
+        "reference_mean": "5.040465877259994",
+        "difference": "0.5630635345047134",
+        "p": "0.031",
+        "q": "0.527"
+      }
+    ],
+    "environment": [
+      {
+        "model": "environment",
+        "term": "candidate",
+        "estimate": "0.5338399813053877",
+        "low": "0.15805883312583707",
+        "high": "0.9096211294849383",
+        "candidates": "158",
+        "references": "1419",
+        "regions": "12",
+        "holm_p_four_interactions": ""
+      }
+    ],
+    "regions": [
+      {
+        "region": "3528",
+        "candidates": "52",
+        "references": "399",
+        "difference": "0.8696896576452335"
+      },
+      {
+        "region": "3628",
+        "candidates": "42",
+        "references": "267",
+        "difference": "0.641108093831309"
+      },
+      {
+        "region": "3827",
+        "candidates": "13",
+        "references": "106",
+        "difference": "0.414722159560867"
+      },
+      {
+        "region": "3525",
+        "candidates": "13",
+        "references": "395",
+        "difference": "-0.452392912314445"
+      },
+      {
+        "region": "4030",
+        "candidates": "12",
+        "references": "81",
+        "difference": "1.4793796782927204"
+      },
+      {
+        "region": "3626",
+        "candidates": "12",
+        "references": "93",
+        "difference": "0.25364583333333224"
+      },
+      {
+        "region": "3728",
+        "candidates": "5",
+        "references": "44",
+        "difference": "-0.2569523809523808"
+      },
+      {
+        "region": "3429",
+        "candidates": "3",
+        "references": "12",
+        "difference": "-0.2708333333333339"
+      },
+      {
+        "region": "4125",
+        "candidates": "2",
+        "references": "9",
+        "difference": "0.42142857142857126"
+      },
+      {
+        "region": "3529",
+        "candidates": "2",
+        "references": "10",
+        "difference": "-0.5666666666666673"
+      },
+      {
+        "region": "1525",
+        "candidates": "1",
+        "references": "2",
+        "difference": "-1.9000000000000004"
+      },
+      {
+        "region": "3829",
+        "candidates": "1",
+        "references": "1",
+        "difference": "5.4"
+      }
+    ]
+  },
+  "uk": {
+    "all": {
+      "n": 90,
+      "clusters": 69,
+      "slope": 0.01388954609183311,
+      "se": 0.3861658633581256,
+      "low": -0.756692436618086,
+      "high": 0.7844715288017523
+    },
+    "wet": {
+      "n": 37,
+      "clusters": 31,
+      "slope": -0.009408750141544943,
+      "se": 0.8899112266959135,
+      "low": -1.8268499369758555,
+      "high": 1.8080324366927656
+    },
+    "wetDirections": [
+      {
+        "direction": "decrease",
+        "n": 2,
+        "negative": 2,
+        "mean": -7.5216666666666665
+      },
+      {
+        "direction": "uncertain",
+        "n": 9,
+        "negative": 3,
+        "mean": 3.239153439153439
+      },
+      {
+        "direction": "unchanged",
+        "n": 20,
+        "negative": 9,
+        "mean": -1.5951875
+      },
+      {
+        "direction": "increase",
+        "n": 6,
+        "negative": 5,
+        "mean": -10.13936507936508
+      }
+    ],
+    "allRows": 97,
+    "wetAllRows": 39
+  },
+  "geography": [
+    {
+      "domain": "Belgium",
+      "species": 446,
+      "cases": 57,
+      "case_wet": 13,
+      "refs": 389,
+      "ref_wet": 119,
+      "matched": {
+        "cases": 57,
+        "refs": 376,
+        "strata": 7,
+        "difference": -0.13155140484184022
+      },
+      "decliners": {
+        "cases": 57,
+        "refs": 198,
+        "strata": 7,
+        "difference": -0.44891791142717663
+      }
+    },
+    {
+      "domain": "external",
+      "species": 446,
+      "cases": 36,
+      "case_wet": 18,
+      "refs": 410,
+      "ref_wet": 114,
+      "matched": {
+        "cases": 35,
+        "refs": 283,
+        "strata": 18,
+        "difference": 0.7772038551851862
+      },
+      "decliners": {
+        "cases": 33,
+        "refs": 139,
+        "strata": 16,
+        "difference": 0.6652344877344873
+      }
+    }
+  ],
+  "shared": [
+    {
+      "name": "Viola riviniana",
+      "indicator": 4.7
+    },
+    {
+      "name": "Sparganium emersum",
+      "indicator": 10.6
+    },
+    {
+      "name": "Cirsium oleraceum",
+      "indicator": 7.2
+    }
+  ],
+  "geoAssignment": {
+    "rows": 5360,
+    "uniqueCoordinates": 5360,
+    "belgium": 1379,
+    "external": 1253,
+    "externalMinimumKm": 138.40634822528753,
+    "sharedBlocks": 0
+  },
+  "subarea": [
+    {
+      "area": "Denmark",
+      "n": 120,
+      "cases": 17,
+      "refs": 80,
+      "strata": 8,
+      "difference": -1.0558916900093365
+    },
+    {
+      "area": "beyond_Denmark",
+      "n": 120,
+      "cases": 17,
+      "refs": 65,
+      "strata": 6,
+      "difference": 1.2058380771663497
+    }
+  ],
+  "transfer": [
+    {
+      "comparison": "Belgian_candidate_vs_other_wet",
+      "estimate": -2.5624468800359503,
+      "low": -14.97109454717343,
+      "high": 9.84620078710153,
+      "sites": 89,
+      "blocks": 18,
+      "pairs": 313
+    },
+    {
+      "comparison": "insect_spider_link_vs_no_documented_link",
+      "estimate": -7.681702011374279,
+      "low": -33.231648749910455,
+      "high": 17.868244727161894,
+      "sites": 69,
+      "blocks": 12,
+      "pairs": 254
+    },
+    {
+      "comparison": "wet_insect_vs_wind",
+      "estimate": -3.383466979286199,
+      "low": -13.041881531919111,
+      "high": 6.274947573346713,
+      "sites": 241,
+      "blocks": 18,
+      "pairs": 838
+    },
+    {
+      "comparison": "wet_vs_other",
+      "estimate": 2.097304104236203,
+      "low": -2.528383685202466,
+      "high": 6.722991893674872,
+      "sites": 485,
+      "blocks": 44,
+      "pairs": 1925
+    }
+  ],
+  "samePairs": [
+    {
+      "comparison": "insect_spider_link_vs_no_documented_link",
+      "estimate": -3.476747132873228,
+      "low": -22.54754377514166,
+      "high": 15.594049509395202,
+      "sites": 54,
+      "blocks": 10,
+      "pairs": 187
+    },
+    {
+      "comparison": "wet_insect_vs_wind",
+      "estimate": -6.590624035375617,
+      "low": -25.37705931678908,
+      "high": 12.195811246037847,
+      "sites": 54,
+      "blocks": 10,
+      "pairs": 187
+    },
+    {
+      "comparison": "wet_vs_other",
+      "estimate": 3.0987708784877683,
+      "low": -19.755322000130885,
+      "high": 25.952863757106424,
+      "sites": 54,
+      "blocks": 10,
+      "pairs": 187
+    }
+  ]
+}
