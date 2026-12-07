@@ -1,0 +1,54 @@
+name: ALAN exact snapshot missing roster recovery
+on:
+  push:
+    branches: [analysis/alan-final-input-recovery-20261207]
+    paths:
+      - 'manuscript/mechanism_comparison/recover_short_roster_bound.py'
+      - '.github/workflows/alan-recover-short-roster-bound.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  recover:
+    strategy:
+      fail-fast: false
+      max-parallel: 16
+      matrix:
+        shard: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15]
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Install readers
+        run: python -m pip install numpy pandas scipy openpyxl pyarrow requests
+      - name: Recover only baseline taxon-coordinate-year opportunities
+        run: python manuscript/mechanism_comparison/recover_short_roster_bound.py worker --shard ${{ matrix.shard }} --threads 8 --out "${RUNNER_TEMP}/bound"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: roster-bound-${{ matrix.shard }}
+          path: ${{ runner.temp }}/bound/bound_shard_*.json
+          retention-days: 1
+          if-no-files-found: error
+  collect:
+    needs: recover
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - run: python -m pip install numpy pandas scipy openpyxl pyarrow requests
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: roster-bound-*
+          path: ${{ runner.temp }}/parts
+      - name: Verify full original file and row coverage, positive controls, and necessary support bound
+        run: python manuscript/mechanism_comparison/recover_short_roster_bound.py collect --parts "${RUNNER_TEMP}/parts" --out "${RUNNER_TEMP}/final-bound"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: final-necessary-support-receipt
+          path: ${{ runner.temp }}/final-bound/receipt.json
+          if-no-files-found: error
+          retention-days: 30
