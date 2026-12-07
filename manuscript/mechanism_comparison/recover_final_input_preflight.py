@@ -76,7 +76,7 @@ def workbook():
     for node in soup.find_all(string=re.compile(r"life[\s_-]*span",re.I)):
         if len(str(node))>500:continue
         current=node.parent
-        for i in range(5):
+        for i in range(7):
             if current is None:break
             desc=current.get_text(" ",strip=True)
             if len(desc)>22000:break
@@ -84,8 +84,19 @@ def workbook():
                 entry={"tag":el.name,"text":el.get_text(" ",strip=True)[:100],
                        "attributes":{k:str(v)[:500] for k,v in el.attrs.items() if k in {"href","action","onclick","data-url","data-href","data-id","data-file","type","name","value","class","id"}}}
                 if entry not in controls:controls.append(entry)
-            if any(c["tag"] in ("button","a","form") for c in controls):break
+            if any(c["tag"] in ("button","form","input") and c["text"]!="Life span (Dřevojan et al. 2023)" for c in controls):break
             current=current.parent
+    # No submission of a protected or registration form. Inspect only published
+    # page structure, omitting hidden values or tokens.
+    for node in soup.find_all(string=re.compile(r"life\s+span\s+\(D",re.I))[:1]:
+        e=node.parent
+        for i in range(6):
+            if e is None:break
+            snippet=str(e)
+            if len(snippet)>16000:break
+            snippet=re.sub(r'(value|data-sitekey|token|nonce)="[^"]*"',r'\1="[redacted]"',snippet)
+            print("LIFESPAN_PUBLIC_HTML_LEVEL",i,snippet[:12000],flush=True)
+            e=e.parent
     print("FLORAVEG_PUBLIC_CONTROLS",json.dumps(controls[:30],ensure_ascii=False),flush=True)
     print("FLORAVEG_PUBLIC_ASSETS",json.dumps([urljoin(r.url,a.get("src")) for a in soup.select("script[src]")][:30]),flush=True)
     print("FLORAVEG_TITLE",soup.title.get_text(" ",strip=True) if soup.title else None,"PAGE_LENGTH",len(r.content),flush=True)
