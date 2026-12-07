@@ -70,6 +70,25 @@ def workbook():
         if re.search(r"life[\s_%20-]*span",href,re.I) or (re.search(r"life\s*span",txt,re.I) and re.search(r"xlsx|download|file",href,re.I)) or (txt.lower()=="download" and re.search(r"life\s*span",nearby,re.I) and len(nearby)<300):
             if urlsplit(href).scheme=="https" and urlsplit(href).hostname in {"floraveg.eu","www.floraveg.eu"}:
                 links.append(href)
+    # Some FloraVeg downloads are form/button driven rather than static anchors.
+    # Record the exact public control metadata to resolve the provider's route.
+    controls=[]
+    for node in soup.find_all(string=re.compile(r"life[\s_-]*span",re.I)):
+        if len(str(node))>500:continue
+        current=node.parent
+        for i in range(5):
+            if current is None:break
+            desc=current.get_text(" ",strip=True)
+            if len(desc)>22000:break
+            for el in current.select("a,button,form,input,[onclick],[data-url],[data-href]"):
+                entry={"tag":el.name,"text":el.get_text(" ",strip=True)[:100],
+                       "attributes":{k:str(v)[:500] for k,v in el.attrs.items() if k in {"href","action","onclick","data-url","data-href","data-id","data-file","type","name","value","class","id"}}}
+                if entry not in controls:controls.append(entry)
+            if any(c["tag"] in ("button","a","form") for c in controls):break
+            current=current.parent
+    print("FLORAVEG_PUBLIC_CONTROLS",json.dumps(controls[:30],ensure_ascii=False),flush=True)
+    print("FLORAVEG_PUBLIC_ASSETS",json.dumps([urljoin(r.url,a.get("src")) for a in soup.select("script[src]")][:30]),flush=True)
+    print("FLORAVEG_TITLE",soup.title.get_text(" ",strip=True) if soup.title else None,"PAGE_LENGTH",len(r.content),flush=True)
     links=list(dict.fromkeys(links))
     checks=[]
     for href in links[:6]:
