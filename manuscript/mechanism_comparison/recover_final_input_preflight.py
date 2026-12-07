@@ -68,7 +68,7 @@ def workbook():
         txt=" ".join(a.get_text(" ",strip=True).split())
         nearby=" ".join(a.parent.get_text(" ",strip=True).split())[:300]
         if re.search(r"life[\s_%20-]*span",href,re.I) or (re.search(r"life\s*span",txt,re.I) and re.search(r"xlsx|download|file",href,re.I)) or (txt.lower()=="download" and re.search(r"life\s*span",nearby,re.I) and len(nearby)<300):
-            if urlsplit(href).scheme=="https" and urlsplit(href).hostname in {"floraveg.eu","www.floraveg.eu"}:
+            if urlsplit(href).scheme=="https" and urlsplit(href).hostname in {"floraveg.eu","www.floraveg.eu","files.ibot.cas.cz"}:
                 links.append(href)
     # Some FloraVeg downloads are form/button driven rather than static anchors.
     # Record the exact public control metadata to resolve the provider's route.
