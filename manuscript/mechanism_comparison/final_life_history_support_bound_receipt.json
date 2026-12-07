@@ -1,0 +1,19 @@
+{
+  "status": "NECESSARY_SUPPORT_BOUND_VERIFIED",
+  "empirical_test_executed": false,
+  "original_snapshot": "gbif-open-data-eu-central-1/occurrence/2026-11-01/occurrence.parquet",
+  "snapshot_files": 10346,
+  "snapshot_rows": 3887364403,
+  "verified_original_positive_controls": 24,
+  "lifespan_sha256": "bc915f25e2f10655fe70fe0729635166fe2be2b843fd371041c18fa47da0a899",
+  "duration_eligible_upper_count": 29,
+  "early_informative_series": 664,
+  "known_roster_superset_series": 648,
+  "missing_roster_series": 16,
+  "missing_series_possible_pairs": 1,
+  "maximum_number_of_short_taxa_meeting_early_site_block_year_gate": 8,
+  "required_short_taxa_for_final": 10,
+  "gate_provably_impossible": true,
+  "conclusion": "LOCKED_TEST_IMPOSSIBLE_BY_NECESSARY_SUPPORT",
+  "limitation": "All snapshot records with matching taxon, coordinate and initial year were allowed, even those that would fail the original survey filters. Growth form, rank and negative early slope can only further reduce eligibility. No response coefficients or late outcomes were used."
+}
