@@ -1,0 +1,29 @@
+name: ALAN historical input recovery preflight (no outcome analysis)
+on:
+  push:
+    branches: [analysis/alan-final-input-recovery-20261207]
+    paths:
+      - 'manuscript/mechanism_comparison/recover_final_input_preflight.py'
+      - '.github/workflows/alan-final-input-recovery-20261207.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  preflight:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Fetch pinned geographical source
+        run: git fetch origin manuscript/jvs-moisture-affinity-20261201
+      - name: Install source readers
+        run: python -m pip install pandas pyarrow requests beautifulsoup4
+      - name: Check exact historical inputs, never read empirical outcomes
+        run: python manuscript/mechanism_comparison/recover_final_input_preflight.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: final-input-recovery-receipt
+          path: manuscript/mechanism_comparison/input_recovery_preflight/receipt.json
+          if-no-files-found: error
