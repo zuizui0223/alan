@@ -1,0 +1,31 @@
+name: JVS aggregate evidence verification
+on:
+  push:
+    branches: [manuscript/jvs-moisture-affinity-20261201]
+    paths:
+      - 'manuscript/jvs_macro/*review_evidence.py'
+      - 'manuscript/jvs_macro/REVIEW_EVIDENCE_README.md'
+      - '.github/workflows/alan-jvs-review-evidence.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - run: git fetch origin analysis/compare-wet-mechanisms-20261202
+      - run: python -m pip install numpy pandas scipy
+      - name: Generate and verify aggregate numerical inputs
+        run: python manuscript/jvs_macro/build_review_evidence.py --out "${RUNNER_TEMP}/jvs-evidence"
+      - name: Recalculate from the standalone aggregate archive
+        run: python "${RUNNER_TEMP}/jvs-evidence/verify_review_evidence.py" "${RUNNER_TEMP}/jvs-evidence"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: jvs-aggregate-review-evidence
+          path: ${{ runner.temp }}/jvs-evidence
+          if-no-files-found: error
+          retention-days: 30

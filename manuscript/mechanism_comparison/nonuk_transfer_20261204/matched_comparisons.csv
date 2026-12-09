@@ -1,0 +1,6 @@
+domain,comparison,cases_total,cases_matched,refs_matched,raw_difference,difference,p
+Belgium,moisture,57,57,376,-0.057209218418798,-0.13155140484184144,0.67
+Belgium,moisture_vs_other_decliners,57,57,198,-0.5211467693624314,-0.4489179114271765,0.18275
+external,moisture,36,35,283,1.308021680216803,0.7772038551851858,0.0235
+external,moisture_vs_other_decliners,36,33,139,0.6472649572649587,0.6652344877344872,0.0825
+external,transfer_BE_candidate,57,57,331,-0.032201325936950354,-0.06702397199758457,0.16825
