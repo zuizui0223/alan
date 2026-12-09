@@ -16,7 +16,13 @@ Author-review title page. Complete the bracketed fields before submission.
 
 **Acknowledgements**
 
-[Approved acknowledgements.]
+The National Plant Monitoring Scheme (NPMS) is organised and funded by the UK Centre for Ecology & Hydrology, Botanical Society of Britain and Ireland, Plantlife and the Joint Nature Conservation Committee. The NPMS is indebted to all volunteers who contribute data to the scheme.
+
+[Additional acknowledgements approved by the authors, including contributors to the GBIF occurrence archive, as appropriate.]
+
+**Competing interests**
+
+[Author-confirmed declaration.]
 
 **Author contributions**
 
