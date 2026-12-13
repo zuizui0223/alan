@@ -47,13 +47,25 @@ def matrix(wb,name,plants,taxa):
     indices=[(i,norm(v),clean(v)) for i,v in enumerate(header[1:],1) if clean(v)]
     dup={k:v for k,v in Counter(x[1] for x in indices).items() if v>1}
     print("MATRIX_HEADER_DUPLICATES",name,json.dumps(dup,ensure_ascii=False))
-    edges=[];seen=set();stopped=None
+    edges=[];seen=set();stopped=None;plant_names={};unmapped_plants=[]
     for rn,row in enumerate(rows[1:],2):
-        p=norm(row[0])
-        if p not in plants or p in seen:
-            stopped={"row":rn,"first_cell":clean(row[0]),"reason":"nonplant or repeated plant after first matrix"}
+        source_name=clean(row[0])
+        p=norm(source_name)
+        # A question-mark taxon may be an unresolved plant label, not a block boundary.
+        # Only a nonempty contiguous numeric matrix row qualifies.
+        vals=[row[i] for i,_,_ in indices if i<len(row) and clean(row[i])]
+        try:
+            numeric=bool(vals) and all(math.isfinite(float(v)) and float(v)>=0 for v in vals)
+        except (ValueError,TypeError):
+            numeric=False
+        if not p or not numeric or p in seen:
+            stopped={"row":rn,"first_cell":source_name,"reason":"blank, nonnumeric matrix row or repeated plant label"}
             break
         seen.add(p)
+        plant_name=plants.get(p,source_name)
+        if p not in plants:
+            unmapped_plants.append({"row":rn,"name":source_name,"candidate_without_question":plants.get(p.rstrip("?").strip())})
+        plant_names[p]=plant_name
         for i,s,sp in indices:
             v=row[i] if i<len(row) else None
             if v is None or clean(v)=="":continue
@@ -66,8 +78,8 @@ def matrix(wb,name,plants,taxa):
             elif matches and all(norm(m["order"])==norm(matches[0]["order"]) and norm(m["functional group"])==norm(matches[0]["functional group"]) and norm(m["family"])==norm(matches[0]["family"]) for m in matches):
                 tax=matches[0]
             else:tax={"order":"unresolved","family":"unresolved","functional group":"unresolved","aperture":"unresolved"}
-            edges.append(dict(period=name,plant=plants[p],pollinator=sp,taxon_key=(s if s not in dup else f"{name}:col{i+1}:{s}"),weight=q,order=tax["order"],family=tax["family"],guild=tax["functional group"],aperture=tax["aperture"],taxon_match_count=len(matches),row=rn,column=i+1))
-    return edges,{"header_taxa":len(indices),"plant_rows":len(seen),"nonzero_edges":len(edges),"active_plants":len({e["plant"] for e in edges}),"active_taxa":len({e["taxon_key"] for e in edges}),"duplicate_headers":dup,"unresolved_edges":sum(e["order"]=="unresolved" for e in edges),"stopped":stopped,"matrix_plant_names":sorted(plants[p] for p in seen),"unresolved_taxa":sorted({e["pollinator"] for e in edges if e["order"]=="unresolved"})}
+            edges.append(dict(period=name,plant=plant_name,pollinator=sp,taxon_key=(s if s not in dup else f"{name}:col{i+1}:{s}"),weight=q,order=tax["order"],family=tax["family"],guild=tax["functional group"],aperture=tax["aperture"],taxon_match_count=len(matches),row=rn,column=i+1))
+    return edges,{"header_taxa":len(indices),"plant_rows":len(seen),"nonzero_edges":len(edges),"active_plants":len({e["plant"] for e in edges}),"active_taxa":len({e["taxon_key"] for e in edges}),"duplicate_headers":dup,"unresolved_edges":sum(e["order"]=="unresolved" for e in edges),"stopped":stopped,"matrix_plant_names":sorted(plant_names.values()),"unmapped_plant_rows":unmapped_plants,"unresolved_taxa":sorted({e["pollinator"] for e in edges if e["order"]=="unresolved"})}
 def share(es,key,level):
     denom=sum(e["weight"] for e in es)
     return sum(e["weight"] for e in es if norm(e[key])==level)/denom if denom else None
