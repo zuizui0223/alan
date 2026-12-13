@@ -1,0 +1,236 @@
+{
+  "source": "https://github.com/LizzParkinson/ALAN_Data/blob/master/Spider%20and%20Prey%20Insect%20Abundance.csv",
+  "blob": "63965aaedae5254ea0064b9346a7fc2a8f7b610a",
+  "dates": [
+    "7/8/2016",
+    "7/23/2016",
+    "8/4/2016"
+  ],
+  "units": 20,
+  "mean_by_date": [
+    {
+      "date": "7/8/2016",
+      "lit_spider": 6.5,
+      "dark_spider": 5.7,
+      "lit_prey": 28,
+      "dark_prey": 10.3
+    },
+    {
+      "date": "7/23/2016",
+      "lit_spider": 18,
+      "dark_spider": 6.6,
+      "lit_prey": 10,
+      "dark_prey": 8.5
+    },
+    {
+      "date": "8/4/2016",
+      "lit_spider": 18.6,
+      "dark_spider": 9.1,
+      "lit_prey": 37.8,
+      "dark_prey": 12.8
+    }
+  ],
+  "replicates": 30000,
+  "rejected": 0,
+  "estimates": {
+    "spider_1": {
+      "ratio": 1.1403508771929824,
+      "percentile_95": [
+        0.676470588235294,
+        1.8909090909090909
+      ],
+      "loo": [
+        1.01364522417154,
+        1.3
+      ]
+    },
+    "prey_1": {
+      "ratio": 2.7184466019417473,
+      "percentile_95": [
+        1.8095238095238095,
+        4.387096774193548
+      ],
+      "loo": [
+        2.3840345199568502,
+        3.073170731707317
+      ]
+    },
+    "per_counted_spider_1": {
+      "ratio": 2.38386855862584,
+      "percentile_95": [
+        1.306065239551478,
+        4.732394366197183
+      ],
+      "loo": [
+        1.9780219780219777,
+        2.7317073170731705
+      ]
+    },
+    "spider_2": {
+      "ratio": 2.7272727272727275,
+      "percentile_95": [
+        1.961038961038961,
+        4.020833333333334
+      ],
+      "loo": [
+        2.4923076923076923,
+        3
+      ]
+    },
+    "prey_2": {
+      "ratio": 1.1764705882352942,
+      "percentile_95": [
+        0.6403508771929824,
+        2.658536585365854
+      ],
+      "loo": [
+        1.0588235294117647,
+        1.5
+      ]
+    },
+    "per_counted_spider_2": {
+      "ratio": 0.43137254901960786,
+      "percentile_95": [
+        0.2515762925598991,
+        0.8527131782945737
+      ],
+      "loo": [
+        0.3699653979238754,
+        0.5185185185185186
+      ]
+    },
+    "spider_3": {
+      "ratio": 2.0439560439560442,
+      "percentile_95": [
+        1.5520833333333335,
+        2.662162162162162
+      ],
+      "loo": [
+        1.9047619047619047,
+        2.1611721611721615
+      ]
+    },
+    "prey_3": {
+      "ratio": 2.9531249999999996,
+      "percentile_95": [
+        1.3651685393258426,
+        6.473684210526317
+      ],
+      "loo": [
+        2.2829861111111107,
+        3.5437499999999997
+      ]
+    },
+    "per_counted_spider_3": {
+      "ratio": 1.444808467741935,
+      "percentile_95": [
+        0.6317365269461079,
+        3.495584170430796
+      ],
+      "loo": [
+        1.0745779454022988,
+        1.7626728110599073
+      ]
+    },
+    "spider_wave2_vs_wave1": {
+      "ratio": 2.3916083916083917,
+      "percentile_95": [
+        1.2929475587703434,
+        4.764021887824898
+      ],
+      "loo": [
+        2.0099255583126547,
+        2.790209790209791
+      ]
+    },
+    "spider_wave3_vs_wave1": {
+      "ratio": 1.7923922231614542,
+      "percentile_95": [
+        1.008107389686337,
+        3.2775853537852546
+      ],
+      "loo": [
+        1.5149321266968325,
+        2.047759932375317
+      ]
+    },
+    "prey_wave2_vs_wave1": {
+      "ratio": 0.43277310924369755,
+      "percentile_95": [
+        0.2242478180983004,
+        0.903828197945845
+      ],
+      "loo": [
+        0.3789688848512378,
+        0.5297619047619048
+      ]
+    },
+    "prey_wave3_vs_wave1": {
+      "ratio": 1.0863281249999999,
+      "percentile_95": [
+        0.41752365281777043,
+        2.8159300631374453
+      ],
+      "loo": [
+        0.8171151061776061,
+        1.35
+      ]
+    },
+    "per_counted_spider_wave2_vs_wave1": {
+      "ratio": 0.18095483807558113,
+      "percentile_95": [
+        0.08344531040043,
+        0.40722487727233314
+      ],
+      "loo": [
+        0.1585996240601504,
+        0.21863189720332582
+      ]
+    },
+    "per_counted_spider_wave3_vs_wave1": {
+      "ratio": 0.6060772363115449,
+      "percentile_95": [
+        0.20786001834288506,
+        1.681859174471037
+      ],
+      "loo": [
+        0.44983348252971667,
+        0.8911290322580644
+      ]
+    },
+    "spider_wave3_vs_wave2": {
+      "ratio": 0.7494505494505495,
+      "percentile_95": [
+        0.4804347826086957,
+        1.1455592105263157
+      ],
+      "loo": [
+        0.6642857142857143,
+        0.8292181069958848
+      ]
+    },
+    "prey_wave3_vs_wave2": {
+      "ratio": 2.5101562499999996,
+      "percentile_95": [
+        0.7786306797078123,
+        7.406209292227529
+      ],
+      "loo": [
+        1.7821269132653057,
+        3.2399999999999998
+      ]
+    },
+    "per_counted_spider_wave3_vs_wave2": {
+      "ratio": 3.3493287206744857,
+      "percentile_95": [
+        1.0200076545000405,
+        10.503769679630294
+      ],
+      "loo": [
+        2.3300797285509027,
+        4.298647242455774
+      ]
+    }
+  },
+  "limitations": "Repeated unit bootstrap within marginal light arms, dates are post-treatment observations, not a baseline or duration-randomized design; fish factorial labels unavailable. Standing web prey per counted spider is a ratio of stock means, not individual attack rate, prey composition, or kill rate. No pooled meta-analysis or pollination estimate. Unadjusted descriptive intervals; post-hoc contrasts."
+}
