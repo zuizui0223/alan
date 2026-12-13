@@ -1,0 +1,25 @@
+name: ALAN riparian predator hunting mode inventory
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/alan-riparian-hunting-inventory.yml'
+      - 'database/alan_experiments/riparian_hunting_sources/*.py'
+permissions:
+  contents: read
+jobs:
+  inventory:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python database/alan_experiments/riparian_hunting_sources/acquire.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: riparian-hunting-inventory
+          path: riparian_hunting_inventory/
+          retention-days: 30
