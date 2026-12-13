@@ -17,6 +17,8 @@ jobs:
         with:
           python-version: '3.11'
       - run: python database/alan_experiments/escape_efficiency_sources/acquire.py
+      - run: python -m pip install openpyxl==3.1.5
+      - run: python database/alan_experiments/escape_efficiency_sources/inspect_wakefield.py
       - uses: actions/upload-artifact@v4
         with:
           name: moth-escape-source-audit
