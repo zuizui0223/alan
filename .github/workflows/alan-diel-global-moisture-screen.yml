@@ -1,0 +1,24 @@
+name: ALAN global diel pollination moisture screen
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/alan-diel-global-moisture-screen.yml'
+      - 'database/alan_experiments/diel_global_sources/*.py'
+permissions:
+  contents: read
+jobs:
+  screen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python database/alan_experiments/diel_global_sources/screen.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: diel-global-screen
+          path: diel_global_screen/
+          retention-days: 30
