@@ -1,0 +1,1210 @@
+{
+  "workflow": "https://github.com/zuizui0223/alan/actions/runs/49068389958",
+  "source_sha256": "54e6a184524ca75bc0119ced5c9094056f1181f3a76af1eca456a87e6caa8930",
+  "day_matrix_audit": {
+    "header_taxa": 115,
+    "plant_rows": 41,
+    "nonzero_edges": 587,
+    "active_plants": 41,
+    "active_taxa": 115,
+    "duplicate_headers": {
+      "lasioglossum occidens": 2,
+      "tachinidae sp. a": 2
+    },
+    "unresolved_edges": 0,
+    "stopped": {
+      "row": 43,
+      "first_cell": "",
+      "reason": "blank, nonnumeric matrix row or repeated plant label"
+    },
+    "matrix_plant_names": [
+      "Agrimonia pilosa",
+      "Anaphalis aureopunctata",
+      "Astilbe chinensis",
+      "Bidens frondosa",
+      "Bupleurum longicaule var.franchetii",
+      "Cardamine stenoloba",
+      "Cirsium henryi",
+      "Clinopodium repens",
+      "Commelina communis",
+      "Coreopsis lanceolata",
+      "Cosmos sulphureus",
+      "Dipsacus asperoides",
+      "Epelobium hirsutum",
+      "Erigeron annuus",
+      "Geranium rosthornii",
+      "Hemerocallis fulva",
+      "Hypericum ascyron",
+      "Hypericum erectum",
+      "Hypericum perforatum",
+      "Inula hupehensis",
+      "Lespedeza thunbergii?",
+      "Ligularia fischeri",
+      "Ligusticum sinense",
+      "Lycopus lucidus",
+      "Lysimachia stenosepala",
+      "Oenothera stricta",
+      "Picris hieracioides subsp. japonica",
+      "Polygonum lapathifolium",
+      "Polygonum nepalense",
+      "Potentilla cryptotaeniae",
+      "Ranunculus japonicus",
+      "Rubia cordifolia",
+      "Sanguisorba officinalis",
+      "Spiraea japonica var.acuminata",
+      "Stellaria chinensis",
+      "Stellaria henryi",
+      "Taraxacum abbreviatulum",
+      "Trifolium pratense",
+      "Trifolium repens",
+      "Veronica henryi",
+      "Vicia cracca"
+    ],
+    "unmapped_plant_rows": [
+      {
+        "row": 31,
+        "name": "Lespedeza thunbergii?",
+        "candidate_without_question": "Lespedeza thunbergii"
+      }
+    ],
+    "unresolved_taxa": []
+  },
+  "night_matrix_audit": {
+    "header_taxa": 46,
+    "plant_rows": 18,
+    "nonzero_edges": 96,
+    "active_plants": 18,
+    "active_taxa": 46,
+    "duplicate_headers": {},
+    "unresolved_edges": 0,
+    "stopped": null,
+    "matrix_plant_names": [
+      "Anaphalis aureopunctata",
+      "Astilbe chinensis",
+      "Cardamine stenoloba",
+      "Cirsium henryi",
+      "Clinopodium repens",
+      "Epelobium hirsutum",
+      "Erigeron annuus",
+      "Hypericum ascyron",
+      "Hypericum erectum",
+      "Hypericum perforatum",
+      "Inula hupehensis",
+      "Lysimachia stenosepala",
+      "Potentilla cryptotaeniae",
+      "Ranunculus japonicus",
+      "Spiraea japonica var.acuminata",
+      "Stellaria henryi",
+      "Trifolium pratense",
+      "Trifolium repens"
+    ],
+    "unmapped_plant_rows": [],
+    "unresolved_taxa": []
+  },
+  "network_counts": {
+    "day": 587,
+    "night": 96,
+    "shared": 16,
+    "night_only": 80,
+    "union": 667
+  },
+  "published_edge_totals_reproduced": false,
+  "within_period_totals_reproduced": false,
+  "plant_join": [
+    {
+      "plant": "Anaphalis aureopunctata",
+      "night_exclusion_germination_gap": 0.3877551020408163,
+      "sensitivity_gap": 0.3875,
+      "day_degree": 47,
+      "night_degree": 6,
+      "night_only_degree": 3,
+      "shared_degree": 3,
+      "taxon_jaccard": 0.06,
+      "guild_jaccard": 0.4,
+      "night_moth_order_share": 0.41666666641666666,
+      "night_diptera_order_share": 0.25000000025,
+      "day_order_shares": {
+        "Coleoptera": 0.00168350199158249,
+        "Diptera": 0.6195829259020854,
+        "Heteroptera": 0.04067557279662214,
+        "Hymenoptera": 0.2940154225299229,
+        "Lepidoptera": 0.04404257677978712
+      },
+      "night_order_shares": {
+        "Diptera": 0.25000000025,
+        "Heteroptera": 0.16666666716666664,
+        "Lepidoptera": 0.41666666641666666,
+        "Mecoptera": 0.08333333308333332,
+        "Trichoptera": 0.08333333308333332
+      },
+      "day_guild_shares": {
+        "beetles": 0.00168350199158249,
+        "bumblebees": 0.003367002983164985,
+        "butterflies": 0.04235907478820463,
+        "honeybees": 0.17872271010638646,
+        "hoverflies": 0.1737808181310959,
+        "moths": 0.00168350199158249,
+        "other flies": 0.4458021077709895,
+        "others": 0.03225806483870968,
+        "solitary bees": 0.0796676446016618,
+        "stinkbugs & Cicadas": 0.04067557279662214
+      },
+      "night_guild_shares": {
+        "moths": 0.41666666641666666,
+        "other flies": 0.25000000025,
+        "others": 0.16666666616666664,
+        "stinkbugs & Cicadas": 0.16666666716666664
+      },
+      "night_taxa": [
+        {
+          "pollinator": "Crambus alienellus",
+          "taxon_key": "crambus alienellus",
+          "order": "Lepidoptera",
+          "family": "Adelidae",
+          "guild": "moths",
+          "weight": 0.333333333,
+          "aperture": "diurnal/nocturnal"
+        },
+        {
+          "pollinator": "Peleteria varia",
+          "taxon_key": "peleteria varia",
+          "order": "Diptera",
+          "family": "Tachinidae",
+          "guild": "other flies",
+          "weight": 0.25,
+          "aperture": "diurnal/nocturnal"
+        },
+        {
+          "pollinator": "Adelphocoris suturalis",
+          "taxon_key": "adelphocoris suturalis",
+          "order": "Heteroptera",
+          "family": "Miridae",
+          "guild": "stinkbugs & Cicadas",
+          "weight": 0.166666667,
+          "aperture": "diurnal/nocturnal"
+        },
+        {
+          "pollinator": "Gazalina chrysolopha",
+          "taxon_key": "gazalina chrysolopha",
+          "order": "Lepidoptera",
+          "family": "Notodontidae",
+          "guild": "moths",
+          "weight": 0.083333333,
+          "aperture": "nocturnal"
+        },
+        {
+          "pollinator": "Megapanorpa jiangorum",
+          "taxon_key": "megapanorpa jiangorum",
+          "order": "Mecoptera",
+          "family": "Panorpidae",
+          "guild": "others",
+          "weight": 0.083333333,
+          "aperture": "nocturnal"
+        },
+        {
+          "pollinator": "Eubasilissa sp. A",
+          "taxon_key": "eubasilissa sp. a",
+          "order": "Trichoptera",
+          "family": "Phryganeidae",
+          "guild": "others",
+          "weight": 0.083333333,
+          "aperture": "nocturnal"
+        }
+      ]
+    },
+    {
+      "plant": "Clinopodium repens",
+      "night_exclusion_germination_gap": 0.12171666817728637,
+      "sensitivity_gap": 0.10779626562264712,
+      "day_degree": 44,
+      "night_degree": 3,
+      "night_only_degree": 3,
+      "shared_degree": 0,
+      "taxon_jaccard": 0,
+      "guild_jaccard": 0.2,
+      "night_moth_order_share": 0.8571428569999999,
+      "night_diptera_order_share": 0,
+      "day_order_shares": {
+        "Coleoptera": 0.001712328998287671,
+        "Diptera": 0.3977536576022464,
+        "Heteroptera": 0.003424657996575342,
+        "Hymenoptera": 0.5596122564403877,
+        "Lepidoptera": 0.037497098962502896
+      },
+      "night_order_shares": {
+        "Hemiptera": 0.14285714300000002,
+        "Lepidoptera": 0.857142857
+      },
+      "day_guild_shares": {
+        "beetles": 0.001712328998287671,
+        "bumblebees": 0.2813443227186556,
+        "butterflies": 0.03578476996421523,
+        "honeybees": 0.12383909887616089,
+        "hoverflies": 0.3475446946524553,
+        "moths": 0.001712328998287671,
+        "other flies": 0.05020896294979103,
+        "others": 0.02037380997962619,
+        "solitary bees": 0.13405502486594492,
+        "stinkbugs & Cicadas": 0.003424657996575342
+      },
+      "night_guild_shares": {
+        "moths": 0.857142857,
+        "stinkbugs & Cicadas": 0.14285714300000002
+      },
+      "night_taxa": [
+        {
+          "pollinator": "Apamea veterina",
+          "taxon_key": "apamea veterina",
+          "order": "Lepidoptera",
+          "family": "Noctuidae",
+          "guild": "moths",
+          "weight": 0.571428571,
+          "aperture": "nocturnal"
+        },
+        {
+          "pollinator": "Abraxas suspecta",
+          "taxon_key": "abraxas suspecta",
+          "order": "Lepidoptera",
+          "family": "Geometridae",
+          "guild": "moths",
+          "weight": 0.285714286,
+          "aperture": "nocturnal"
+        },
+        {
+          "pollinator": "Scaphoideus varius",
+          "taxon_key": "scaphoideus varius",
+          "order": "Hemiptera",
+          "family": "Cicadellidae",
+          "guild": "stinkbugs & Cicadas",
+          "weight": 0.142857143,
+          "aperture": "nocturnal"
+        }
+      ]
+    },
+    {
+      "plant": "Erigeron annuus",
+      "night_exclusion_germination_gap": 0.4002659574468086,
+      "sensitivity_gap": 0.4002659574468086,
+      "day_degree": 46,
+      "night_degree": 9,
+      "night_only_degree": 7,
+      "shared_degree": 2,
+      "taxon_jaccard": 0.03773584905660377,
+      "guild_jaccard": 0.4,
+      "night_moth_order_share": 0.4814814814814814,
+      "night_diptera_order_share": 0.18518518518518517,
+      "day_order_shares": {
+        "Coleoptera": 0.011664366988335634,
+        "Diptera": 0.7893724652106275,
+        "Heteroptera": 0.0468247009531753,
+        "Hymenoptera": 0.1471633428528367,
+        "Lepidoptera": 0.004975123995024876
+      },
+      "night_order_shares": {
+        "Coleoptera": 0.07407407407407407,
+        "Diptera": 0.18518518518518517,
+        "Heteroptera": 0.14814814814814814,
+        "Lepidoptera": 0.48148148148148145,
+        "Orthoptera": 0.1111111111111111
+      },
+      "day_guild_shares": {
+        "beetles": 0.011664366988335633,
+        "bumblebees": 0.03361344496638656,
+        "butterflies": 0.0049751239950248756,
+        "honeybees": 0.03670721996329278,
+        "hoverflies": 0.16534972183465027,
+        "other flies": 0.6240227433759772,
+        "others": 0.004201680995798318,
+        "solitary bees": 0.07264099692735898,
+        "stinkbugs & Cicadas": 0.04682470095317529
+      },
+      "night_guild_shares": {
+        "beetles": 0.07407407407407407,
+        "moths": 0.48148148148148145,
+        "other flies": 0.18518518518518517,
+        "others": 0.1111111111111111,
+        "stinkbugs & Cicadas": 0.14814814814814814
+      },
+      "night_taxa": [
+        {
+          "pollinator": "Peleteria varia",
+          "taxon_key": "peleteria varia",
+          "order": "Diptera",
+          "family": "Tachinidae",
+          "guild": "other flies",
+          "weight": 0.185185185,
+          "aperture": "diurnal/nocturnal"
+        },
+        {
+          "pollinator": "Geometridae sp. A",
+          "taxon_key": "geometridae sp. a",
+          "order": "Lepidoptera",
+          "family": "Geometridae",
+          "guild": "moths",
+          "weight": 0.185185185,
+          "aperture": "nocturnal"
+        },
+        {
+          "pollinator": "Apamea veterina",
+          "taxon_key": "apamea veterina",
+          "order": "Lepidoptera",
+          "family": "Noctuidae",
+          "guild": "moths",
+          "weight": 0.148148148,
+          "aperture": "nocturnal"
+        },
+        {
+          "pollinator": "Adelphocoris suturalis",
+          "taxon_key": "adelphocoris suturalis",
+          "order": "Heteroptera",
+          "family": "Miridae",
+          "guild": "stinkbugs & Cicadas",
+          "weight": 0.111111111,
+          "aperture": "diurnal/nocturnal"
+        },
+        {
+          "pollinator": "Habrosyne pyritoides",
+          "taxon_key": "habrosyne pyritoides",
+          "order": "Lepidoptera",
+          "family": "Drepanidae",
+          "guild": "moths",
+          "weight": 0.111111111,
+          "aperture": "nocturnal"
+        },
+        {
+          "pollinator": "Diestrammena japanica",
+          "taxon_key": "diestrammena japanica",
+          "order": "Orthoptera",
+          "family": "Rhaphidophoridae",
+          "guild": "others",
+          "weight": 0.111111111,
+          "aperture": "nocturnal"
+        },
+        {
+          "pollinator": "Scarabaeidae sp. B",
+          "taxon_key": "scarabaeidae sp. b",
+          "order": "Coleoptera",
+          "family": "Scarabaeidae",
+          "guild": "beetles",
+          "weight": 0.074074074,
+          "aperture": "nocturnal"
+        },
+        {
+          "pollinator": "Lygaeidae sp. B",
+          "taxon_key": "lygaeidae sp. b",
+          "order": "Heteroptera",
+          "family": "Lygaeidae",
+          "guild": "stinkbugs & Cicadas",
+          "weight": 0.037037037,
+          "aperture": "nocturnal"
+        },
+        {
+          "pollinator": "Crambus alienellus",
+          "taxon_key": "crambus alienellus",
+          "order": "Lepidoptera",
+          "family": "Adelidae",
+          "guild": "moths",
+          "weight": 0.037037037,
+          "aperture": "diurnal/nocturnal"
+        }
+      ]
+    },
+    {
+      "plant": "Geranium rosthornii",
+      "night_exclusion_germination_gap": 0.20516304347826086,
+      "sensitivity_gap": 0.20516304347826086,
+      "day_degree": 2,
+      "night_degree": 0,
+      "night_only_degree": 0,
+      "shared_degree": 0,
+      "taxon_jaccard": 0,
+      "guild_jaccard": 0,
+      "night_moth_order_share": null,
+      "night_diptera_order_share": null,
+      "day_order_shares": {
+        "Diptera": 0.25,
+        "Hymenoptera": 0.75
+      },
+      "night_order_shares": {},
+      "day_guild_shares": {
+        "honeybees": 0.75,
+        "other flies": 0.25
+      },
+      "night_guild_shares": {},
+      "night_taxa": []
+    },
+    {
+      "plant": "Inula hupehensis",
+      "night_exclusion_germination_gap": 0.43921577924233085,
+      "sensitivity_gap": 0.4635356333417275,
+      "day_degree": 46,
+      "night_degree": 15,
+      "night_only_degree": 10,
+      "shared_degree": 5,
+      "taxon_jaccard": 0.08928571428571429,
+      "guild_jaccard": 0.4,
+      "night_moth_order_share": 0.45238095154761904,
+      "night_diptera_order_share": 0.19047619080952383,
+      "day_order_shares": {
+        "Coleoptera": 0.002283104984018265,
+        "Diptera": 0.5192396473653226,
+        "Heteroptera": 0.011415524920091326,
+        "Hymenoptera": 0.3892822322750244,
+        "Lepidoptera": 0.06987840751085114,
+        "Orthoptera": 0.007901082944692418
+      },
+      "night_order_shares": {
+        "Diptera": 0.19047619080952383,
+        "Hemiptera": 0.11904761888095239,
+        "Heteroptera": 0.07142857192857144,
+        "Lepidoptera": 0.45238095154761904,
+        "Orthoptera": 0.16666666683333334
+      },
+      "day_guild_shares": {
+        "beetles": 0.0022831049840182655,
+        "bumblebees": 0.058462880590759846,
+        "butterflies": 0.06987840751085116,
+        "honeybees": 0.18316145771786982,
+        "hoverflies": 0.22107639245246524,
+        "other flies": 0.2981632549128573,
+        "others": 0.00790108294469242,
+        "solitary bees": 0.14765789396639473,
+        "stinkbugs & Cicadas": 0.011415524920091328
+      },
+      "night_guild_shares": {
+        "hoverflies": 0.04761904795238094,
+        "moths": 0.452380951547619,
+        "other flies": 0.14285714285714285,
+        "others": 0.1666666668333333,
+        "stinkbugs & Cicadas": 0.19047619080952377
+      },
+      "night_taxa": [
+        {
+          "pollinator": "Scopula subpunctaria",
+          "taxon_key": "scopula subpunctaria",
+          "order": "Lepidoptera",
+          "family": "Geometridae",
+          "guild": "moths",
+          "weight": 0.166666667,
+          "aperture": "nocturnal"
+        },
+        {
+          "pollinator": "Peleteria varia",
+          "taxon_key": "peleteria varia",
+          "order": "Diptera",
+          "family": "Tachinidae",
+          "guild": "other flies",
+          "weight": 0.119047619,
+          "aperture": "diurnal/nocturnal"
+        },
+        {
+          "pollinator": "Apamea veterina",
+          "taxon_key": "apamea veterina",
+          "order": "Lepidoptera",
+          "family": "Noctuidae",
+          "guild": "moths",
+          "weight": 0.095238095,
+          "aperture": "nocturnal"
+        },
+        {
+          "pollinator": "Philagra albinotata",
+          "taxon_key": "philagra albinotata",
+          "order": "Hemiptera",
+          "family": "Aphrophoridae",
+          "guild": "stinkbugs & Cicadas",
+          "weight": 0.071428571,
+          "aperture": "nocturnal"
+        },
+        {
+          "pollinator": "Tanaorhinus reciprocata confuciaria",
+          "taxon_key": "tanaorhinus reciprocata confuciaria",
+          "order": "Lepidoptera",
+          "family": "Geometridae",
+          "guild": "moths",
+          "weight": 0.071428571,
+          "aperture": "nocturnal"
+        },
+        {
+          "pollinator": "Geometridae sp. A",
+          "taxon_key": "geometridae sp. a",
+          "order": "Lepidoptera",
+          "family": "Geometridae",
+          "guild": "moths",
+          "weight": 0.071428571,
+          "aperture": "nocturnal"
+        },
+        {
+          "pollinator": "Tettigoniidae sp. A",
+          "taxon_key": "tettigoniidae sp. a",
+          "order": "Orthoptera",
+          "family": "Tettigoniidae",
+          "guild": "others",
+          "weight": 0.071428571,
+          "aperture": "diurnal/nocturnal"
+        },
+        {
+          "pollinator": "Asarkina porcina",
+          "taxon_key": "asarkina porcina",
+          "order": "Diptera",
+          "family": "Syrphidae",
+          "guild": "hoverflies",
+          "weight": 0.047619048,
+          "aperture": "diurnal/nocturnal"
+        },
+        {
+          "pollinator": "Aphrophoridae sp. B",
+          "taxon_key": "aphrophoridae sp. b",
+          "order": "Hemiptera",
+          "family": "Aphrophoridae",
+          "guild": "stinkbugs & Cicadas",
+          "weight": 0.047619048,
+          "aperture": "nocturnal"
+        },
+        {
+          "pollinator": "Adelphocoris suturalis",
+          "taxon_key": "adelphocoris suturalis",
+          "order": "Heteroptera",
+          "family": "Miridae",
+          "guild": "stinkbugs & Cicadas",
+          "weight": 0.047619048,
+          "aperture": "diurnal/nocturnal"
+        },
+        {
+          "pollinator": "Habrosyne pyritoides",
+          "taxon_key": "habrosyne pyritoides",
+          "order": "Lepidoptera",
+          "family": "Drepanidae",
+          "guild": "moths",
+          "weight": 0.047619048,
+          "aperture": "nocturnal"
+        },
+        {
+          "pollinator": "Frubstorferiola kulinga",
+          "taxon_key": "frubstorferiola kulinga",
+          "order": "Orthoptera",
+          "family": "Acrididae",
+          "guild": "others",
+          "weight": 0.047619048,
+          "aperture": "diurnal/nocturnal"
+        },
+        {
+          "pollinator": "Diestrammena japanica",
+          "taxon_key": "diestrammena japanica",
+          "order": "Orthoptera",
+          "family": "Rhaphidophoridae",
+          "guild": "others",
+          "weight": 0.047619048,
+          "aperture": "nocturnal"
+        },
+        {
+          "pollinator": "Lygaeidae sp. B",
+          "taxon_key": "lygaeidae sp. b",
+          "order": "Heteroptera",
+          "family": "Lygaeidae",
+          "guild": "stinkbugs & Cicadas",
+          "weight": 0.023809524,
+          "aperture": "nocturnal"
+        },
+        {
+          "pollinator": "Tipulidae sp. A",
+          "taxon_key": "tipulidae sp. a",
+          "order": "Diptera",
+          "family": "Tipulidae",
+          "guild": "other flies",
+          "weight": 0.023809524,
+          "aperture": "nocturnal"
+        }
+      ]
+    },
+    {
+      "plant": "Polygonum nepalense",
+      "night_exclusion_germination_gap": 0.010036130068245792,
+      "sensitivity_gap": -0.02860422405876945,
+      "day_degree": 4,
+      "night_degree": 0,
+      "night_only_degree": 0,
+      "shared_degree": 0,
+      "taxon_jaccard": 0,
+      "guild_jaccard": 0,
+      "night_moth_order_share": null,
+      "night_diptera_order_share": null,
+      "day_order_shares": {
+        "Diptera": 0.6666666663333333,
+        "Hymenoptera": 0.3333333336666666
+      },
+      "night_order_shares": {},
+      "day_guild_shares": {
+        "hoverflies": 0.1666666668333333,
+        "other flies": 0.49999999949999996,
+        "solitary bees": 0.3333333336666666
+      },
+      "night_guild_shares": {},
+      "night_taxa": []
+    },
+    {
+      "plant": "Sanguisorba officinalis",
+      "night_exclusion_germination_gap": -0.029941083553552572,
+      "sensitivity_gap": -0.029543548580328195,
+      "day_degree": 19,
+      "night_degree": 0,
+      "night_only_degree": 0,
+      "shared_degree": 0,
+      "taxon_jaccard": 0,
+      "guild_jaccard": 0,
+      "night_moth_order_share": null,
+      "night_diptera_order_share": null,
+      "day_order_shares": {
+        "Diptera": 0.7624053835248107,
+        "Heteroptera": 0.06391925912783851,
+        "Hymenoptera": 0.15643397831286793,
+        "Lepidoptera": 0.017241379034482755
+      },
+      "night_order_shares": {},
+      "day_guild_shares": {
+        "butterflies": 0.01724137903448276,
+        "honeybees": 0.13204373426408747,
+        "hoverflies": 0.12994112625988227,
+        "other flies": 0.6324642572649285,
+        "solitary bees": 0.02439024404878049,
+        "stinkbugs & Cicadas": 0.06391925912783852
+      },
+      "night_guild_shares": {},
+      "night_taxa": []
+    },
+    {
+      "plant": "Trifolium pratense",
+      "night_exclusion_germination_gap": 0.16992696662752987,
+      "sensitivity_gap": 0.18144200626959253,
+      "day_degree": 53,
+      "night_degree": 10,
+      "night_only_degree": 9,
+      "shared_degree": 1,
+      "taxon_jaccard": 0.016129032258064516,
+      "guild_jaccard": 0.3,
+      "night_moth_order_share": 0.5454545445454546,
+      "night_diptera_order_share": 0,
+      "day_order_shares": {
+        "Coleoptera": 0.031342701094028105,
+        "Diptera": 0.2236143626708431,
+        "Hemiptera": 0.004761904014285712,
+        "Heteroptera": 0.026190476078571428,
+        "Hymenoptera": 0.6576112419728338,
+        "Lepidoptera": 0.05647931416943793
+      },
+      "night_order_shares": {
+        "Heteroptera": 0.18181818218181817,
+        "Hymenoptera": 0.09090909109090908,
+        "Lepidoptera": 0.5454545445454546,
+        "Orthoptera": 0.18181818218181817
+      },
+      "day_guild_shares": {
+        "beetles": 0.0313427010940281,
+        "bumblebees": 0.39156908617470726,
+        "butterflies": 0.056479314169437925,
+        "honeybees": 0.08688524626065573,
+        "hoverflies": 0.10355191231065573,
+        "other flies": 0.12006245036018737,
+        "others": 0.008196721024590164,
+        "solitary bees": 0.17096018851288053,
+        "stinkbugs & Cicadas": 0.030952380092857137
+      },
+      "night_guild_shares": {
+        "moths": 0.5454545445454546,
+        "others": 0.18181818218181817,
+        "solitary bees": 0.09090909109090908,
+        "stinkbugs & Cicadas": 0.18181818218181817
+      },
+      "night_taxa": [
+        {
+          "pollinator": "Adelphocoris suturalis",
+          "taxon_key": "adelphocoris suturalis",
+          "order": "Heteroptera",
+          "family": "Miridae",
+          "guild": "stinkbugs & Cicadas",
+          "weight": 0.181818182,
+          "aperture": "diurnal/nocturnal"
+        },
+        {
+          "pollinator": "Apamea veterina",
+          "taxon_key": "apamea veterina",
+          "order": "Lepidoptera",
+          "family": "Noctuidae",
+          "guild": "moths",
+          "weight": 0.136363636,
+          "aperture": "nocturnal"
+        },
+        {
+          "pollinator": "Anachrostis sp. A",
+          "taxon_key": "anachrostis sp. a",
+          "order": "Lepidoptera",
+          "family": "Erebidae",
+          "guild": "moths",
+          "weight": 0.136363636,
+          "aperture": "nocturnal"
+        },
+        {
+          "pollinator": "Ophion ocellaris",
+          "taxon_key": "ophion ocellaris",
+          "order": "Hymenoptera",
+          "family": "Andrenidae",
+          "guild": "solitary bees",
+          "weight": 0.090909091,
+          "aperture": "nocturnal"
+        },
+        {
+          "pollinator": "Euxoa ochrogaster",
+          "taxon_key": "euxoa ochrogaster",
+          "order": "Lepidoptera",
+          "family": "Noctuidae",
+          "guild": "moths",
+          "weight": 0.090909091,
+          "aperture": "nocturnal"
+        },
+        {
+          "pollinator": "Psilotagma decorata",
+          "taxon_key": "psilotagma decorata",
+          "order": "Lepidoptera",
+          "family": "Geometridae",
+          "guild": "moths",
+          "weight": 0.090909091,
+          "aperture": "nocturnal"
+        },
+        {
+          "pollinator": "Frubstorferiola kulinga",
+          "taxon_key": "frubstorferiola kulinga",
+          "order": "Orthoptera",
+          "family": "Acrididae",
+          "guild": "others",
+          "weight": 0.090909091,
+          "aperture": "diurnal/nocturnal"
+        },
+        {
+          "pollinator": "Tettigoniidae sp. A",
+          "taxon_key": "tettigoniidae sp. a",
+          "order": "Orthoptera",
+          "family": "Tettigoniidae",
+          "guild": "others",
+          "weight": 0.090909091,
+          "aperture": "diurnal/nocturnal"
+        },
+        {
+          "pollinator": "Habrosyne pyritoides",
+          "taxon_key": "habrosyne pyritoides",
+          "order": "Lepidoptera",
+          "family": "Drepanidae",
+          "guild": "moths",
+          "weight": 0.045454545,
+          "aperture": "nocturnal"
+        },
+        {
+          "pollinator": "Dindicodes davidaria",
+          "taxon_key": "dindicodes davidaria",
+          "order": "Lepidoptera",
+          "family": "Geometridae",
+          "guild": "moths",
+          "weight": 0.045454545,
+          "aperture": "nocturnal"
+        }
+      ]
+    },
+    {
+      "plant": "Trifolium repens",
+      "night_exclusion_germination_gap": 0.14389272821041782,
+      "sensitivity_gap": 0.09720233920840164,
+      "day_degree": 42,
+      "night_degree": 12,
+      "night_only_degree": 10,
+      "shared_degree": 2,
+      "taxon_jaccard": 0.038461538461538464,
+      "guild_jaccard": 0.4,
+      "night_moth_order_share": 0.4285714278571428,
+      "night_diptera_order_share": 0.10714285721428571,
+      "day_order_shares": {
+        "Coleoptera": 0.007936507976190475,
+        "Diptera": 0.1244101246267696,
+        "Heteroptera": 0.016945516949163447,
+        "Hymenoptera": 0.8242170725273488,
+        "Lepidoptera": 0.026490777920527658
+      },
+      "night_order_shares": {
+        "Diptera": 0.10714285721428571,
+        "Heteroptera": 0.28571428657142856,
+        "Hymenoptera": 0.17857142835714285,
+        "Lepidoptera": 0.4285714278571428
+      },
+      "day_guild_shares": {
+        "beetles": 0.007936507976190476,
+        "bumblebees": 0.19744744640765763,
+        "butterflies": 0.026490777920527665,
+        "honeybees": 0.19573144541280565,
+        "hoverflies": 0.053732303838803085,
+        "other flies": 0.07067782078796654,
+        "others": 0.029386528911840414,
+        "solitary bees": 0.40165165179504503,
+        "stinkbugs & Cicadas": 0.01694551694916345
+      },
+      "night_guild_shares": {
+        "hoverflies": 0.10714285721428571,
+        "moths": 0.4285714278571428,
+        "others": 0.07142857114285714,
+        "solitary bees": 0.10714285721428571,
+        "stinkbugs & Cicadas": 0.28571428657142856
+      },
+      "night_taxa": [
+        {
+          "pollinator": "Adelphocoris suturalis",
+          "taxon_key": "adelphocoris suturalis",
+          "order": "Heteroptera",
+          "family": "Miridae",
+          "guild": "stinkbugs & Cicadas",
+          "weight": 0.142857143,
+          "aperture": "diurnal/nocturnal"
+        },
+        {
+          "pollinator": "Ophion ocellaris",
+          "taxon_key": "ophion ocellaris",
+          "order": "Hymenoptera",
+          "family": "Andrenidae",
+          "guild": "solitary bees",
+          "weight": 0.107142857,
+          "aperture": "nocturnal"
+        },
+        {
+          "pollinator": "Asarkina porcina",
+          "taxon_key": "asarkina porcina",
+          "order": "Diptera",
+          "family": "Syrphidae",
+          "guild": "hoverflies",
+          "weight": 0.107142857,
+          "aperture": "diurnal/nocturnal"
+        },
+        {
+          "pollinator": "Psilotagma decorata",
+          "taxon_key": "psilotagma decorata",
+          "order": "Lepidoptera",
+          "family": "Geometridae",
+          "guild": "moths",
+          "weight": 0.107142857,
+          "aperture": "nocturnal"
+        },
+        {
+          "pollinator": "Geometridae sp. A",
+          "taxon_key": "geometridae sp. a",
+          "order": "Lepidoptera",
+          "family": "Geometridae",
+          "guild": "moths",
+          "weight": 0.107142857,
+          "aperture": "nocturnal"
+        },
+        {
+          "pollinator": "Lygaeidae sp. B",
+          "taxon_key": "lygaeidae sp. b",
+          "order": "Heteroptera",
+          "family": "Lygaeidae",
+          "guild": "stinkbugs & Cicadas",
+          "weight": 0.071428571,
+          "aperture": "nocturnal"
+        },
+        {
+          "pollinator": "Apamea veterina",
+          "taxon_key": "apamea veterina",
+          "order": "Lepidoptera",
+          "family": "Noctuidae",
+          "guild": "moths",
+          "weight": 0.071428571,
+          "aperture": "nocturnal"
+        },
+        {
+          "pollinator": "Chasminodes albonitens",
+          "taxon_key": "chasminodes albonitens",
+          "order": "Lepidoptera",
+          "family": "Noctuidae",
+          "guild": "moths",
+          "weight": 0.071428571,
+          "aperture": "nocturnal"
+        },
+        {
+          "pollinator": "Dindicodes davidaria",
+          "taxon_key": "dindicodes davidaria",
+          "order": "Lepidoptera",
+          "family": "Geometridae",
+          "guild": "moths",
+          "weight": 0.071428571,
+          "aperture": "nocturnal"
+        },
+        {
+          "pollinator": "Prenolepis emmae",
+          "taxon_key": "prenolepis emmae",
+          "order": "Hymenoptera",
+          "family": "Formicidae",
+          "guild": "others",
+          "weight": 0.071428571,
+          "aperture": "nocturnal"
+        },
+        {
+          "pollinator": "Lygaeidae sp. A",
+          "taxon_key": "lygaeidae sp. a",
+          "order": "Heteroptera",
+          "family": "Lygaeidae",
+          "guild": "stinkbugs & Cicadas",
+          "weight": 0.035714286,
+          "aperture": "nocturnal"
+        },
+        {
+          "pollinator": "Adelphocoris nigritylus",
+          "taxon_key": "adelphocoris nigritylus",
+          "order": "Heteroptera",
+          "family": "Miridae",
+          "guild": "stinkbugs & Cicadas",
+          "weight": 0.035714286,
+          "aperture": "diurnal/nocturnal"
+        }
+      ]
+    }
+  ],
+  "descriptive_rank_associations": [],
+  "limitations": "Night light-trap pollen and day visits/pollen are different observation methods. Weights normalized within each plant-period; no comparison of absolute period flux. A detected taxon is not a confirmed effective pollinator or exclusive night activity. No missing night link assigned biological absence; descriptive associations only in plants with recorded night links, no p values. Not a light manipulation or predator experiment.",
+  "night_only_validated_exploratory": {
+    "n": 6,
+    "night_counts_valid": true,
+    "columns": [
+      {
+        "plant": "Anaphalis aureopunctata",
+        "gap": 0.3877551020408163,
+        "sens": 0.3875,
+        "night_degree": 6,
+        "night_moth_weight": 0.41666666641666666,
+        "night_fly_weight": 0.25000000025,
+        "night_moth_binary": 0.3333333333333333,
+        "night_fly_binary": 0.16666666666666666
+      },
+      {
+        "plant": "Clinopodium repens",
+        "gap": 0.12171666817728637,
+        "sens": 0.10779626562264712,
+        "night_degree": 3,
+        "night_moth_weight": 0.8571428569999999,
+        "night_fly_weight": 0,
+        "night_moth_binary": 0.6666666666666666,
+        "night_fly_binary": 0
+      },
+      {
+        "plant": "Erigeron annuus",
+        "gap": 0.4002659574468086,
+        "sens": 0.4002659574468086,
+        "night_degree": 9,
+        "night_moth_weight": 0.4814814814814814,
+        "night_fly_weight": 0.18518518518518517,
+        "night_moth_binary": 0.4444444444444444,
+        "night_fly_binary": 0.1111111111111111
+      },
+      {
+        "plant": "Inula hupehensis",
+        "gap": 0.43921577924233085,
+        "sens": 0.4635356333417275,
+        "night_degree": 15,
+        "night_moth_weight": 0.45238095154761904,
+        "night_fly_weight": 0.19047619080952383,
+        "night_moth_binary": 0.3333333333333333,
+        "night_fly_binary": 0.2
+      },
+      {
+        "plant": "Trifolium pratense",
+        "gap": 0.16992696662752987,
+        "sens": 0.18144200626959253,
+        "night_degree": 10,
+        "night_moth_weight": 0.5454545445454546,
+        "night_fly_weight": 0,
+        "night_moth_binary": 0.6,
+        "night_fly_binary": 0
+      },
+      {
+        "plant": "Trifolium repens",
+        "gap": 0.14389272821041782,
+        "sens": 0.09720233920840164,
+        "night_degree": 12,
+        "night_moth_weight": 0.4285714278571428,
+        "night_fly_weight": 0.10714285721428571,
+        "night_moth_binary": 0.4166666666666667,
+        "night_fly_binary": 0.08333333333333333
+      }
+    ],
+    "associations": [
+      {
+        "x": "night_degree",
+        "y": "gap",
+        "n": 6,
+        "rho": 0.4857142857142857,
+        "loo_min": 0.1,
+        "loo_max": 0.7
+      },
+      {
+        "x": "night_degree",
+        "y": "sens",
+        "n": 6,
+        "rho": 0.2571428571428571,
+        "loo_min": -0.3,
+        "loo_max": 0.7
+      },
+      {
+        "x": "night_moth_weight",
+        "y": "gap",
+        "n": 6,
+        "rho": -0.37142857142857144,
+        "loo_min": -0.7,
+        "loo_max": 0.1
+      },
+      {
+        "x": "night_moth_weight",
+        "y": "sens",
+        "n": 6,
+        "rho": -0.14285714285714285,
+        "loo_min": -0.7,
+        "loo_max": 0.1
+      },
+      {
+        "x": "night_fly_weight",
+        "y": "gap",
+        "n": 6,
+        "rho": 0.7247137945655605,
+        "loo_min": 0.6,
+        "loo_max": 0.8207826816681233
+      },
+      {
+        "x": "night_fly_weight",
+        "y": "sens",
+        "n": 6,
+        "rho": 0.6377481392176932,
+        "loo_min": 0.5642880936468347,
+        "loo_max": 0.6668859288553503
+      },
+      {
+        "x": "night_moth_binary",
+        "y": "gap",
+        "n": 6,
+        "rho": -0.6667366910003157,
+        "loo_min": -0.872081599272381,
+        "loo_max": -0.41039134083406165
+      },
+      {
+        "x": "night_moth_binary",
+        "y": "sens",
+        "n": 6,
+        "rho": -0.49280538030458115,
+        "loo_min": -0.8207826816681233,
+        "loo_max": -0.2
+      },
+      {
+        "x": "night_fly_binary",
+        "y": "gap",
+        "n": 6,
+        "rho": 0.8406680016960503,
+        "loo_min": 0.7181848464596079,
+        "loo_max": 0.9
+      },
+      {
+        "x": "night_fly_binary",
+        "y": "sens",
+        "n": 6,
+        "rho": 0.753702346348183,
+        "loo_min": 0.5642880936468347,
+        "loo_max": 0.872081599272381
+      }
+    ],
+    "common_taxa": [
+      {
+        "name": "Adelphocoris suturalis",
+        "order": "Heteroptera",
+        "plants": [
+          "Anaphalis aureopunctata",
+          "Erigeron annuus",
+          "Inula hupehensis",
+          "Trifolium pratense",
+          "Trifolium repens"
+        ],
+        "weights": [
+          0.166666667,
+          0.111111111,
+          0.047619048,
+          0.181818182,
+          0.142857143
+        ]
+      },
+      {
+        "name": "Apamea veterina",
+        "order": "Lepidoptera",
+        "plants": [
+          "Clinopodium repens",
+          "Erigeron annuus",
+          "Inula hupehensis",
+          "Trifolium pratense",
+          "Trifolium repens"
+        ],
+        "weights": [
+          0.571428571,
+          0.148148148,
+          0.095238095,
+          0.136363636,
+          0.071428571
+        ]
+      },
+      {
+        "name": "Peleteria varia",
+        "order": "Diptera",
+        "plants": [
+          "Anaphalis aureopunctata",
+          "Erigeron annuus",
+          "Inula hupehensis"
+        ],
+        "weights": [
+          0.25,
+          0.185185185,
+          0.119047619
+        ]
+      },
+      {
+        "name": "Geometridae sp. A",
+        "order": "Lepidoptera",
+        "plants": [
+          "Erigeron annuus",
+          "Inula hupehensis",
+          "Trifolium repens"
+        ],
+        "weights": [
+          0.185185185,
+          0.071428571,
+          0.107142857
+        ]
+      },
+      {
+        "name": "Habrosyne pyritoides",
+        "order": "Lepidoptera",
+        "plants": [
+          "Erigeron annuus",
+          "Inula hupehensis",
+          "Trifolium pratense"
+        ],
+        "weights": [
+          0.111111111,
+          0.047619048,
+          0.045454545
+        ]
+      },
+      {
+        "name": "Lygaeidae sp. B",
+        "order": "Heteroptera",
+        "plants": [
+          "Erigeron annuus",
+          "Inula hupehensis",
+          "Trifolium repens"
+        ],
+        "weights": [
+          0.037037037,
+          0.023809524,
+          0.071428571
+        ]
+      }
+    ],
+    "limitations": "Night-only cell counts reproduce published Table 2. Day weighted matrix differs (587 vs published 582; shared 16 vs 13), do not treat day/night overlap as reconciled. Rank coefficients exploratory, six plants in one wetland programme; Asteraceae confounding, no p-values or causal mechanism. Binary shares are per positive matrix cells, not functional contributions."
+  }
+}
