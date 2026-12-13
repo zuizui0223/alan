@@ -1,0 +1,25 @@
+name: ALAN Wong Didham insect diel inventory
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/alan-wong-diel-inventory.yml'
+      - 'database/alan_experiments/wong_diel_sources/*.py'
+permissions:
+  contents: read
+jobs:
+  inventory:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install openpyxl==3.1.5
+      - run: python database/alan_experiments/wong_diel_sources/inventory.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: wong-diel-inventory
+          path: wong_diel_inventory/
+          retention-days: 30
