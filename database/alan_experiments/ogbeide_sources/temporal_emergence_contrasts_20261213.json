@@ -1,0 +1,171 @@
+{
+  "source": "database/alan_experiments/ogbeide_sources/flume_emergence_rates.csv",
+  "source_blob": "a774508cdbe30641e97de61a7f55d437e15b9aec",
+  "unit_n": 16,
+  "n_per_arm": 4,
+  "mean_rates": {
+    "control": {
+      "Week 1": 94.48958333333334,
+      "Week 4": 33.19791666666667
+    },
+    "alan": {
+      "Week 1": 83.46875,
+      "Week 4": 22.78125
+    },
+    "cray": {
+      "Week 1": 62.489583333333336,
+      "Week 4": 12.885416666666666
+    },
+    "alan+cray": {
+      "Week 1": 52.53125,
+      "Week 4": 18.270833333333332
+    }
+  },
+  "estimates": {
+    "light_no_cray_w1": {
+      "ratio": 0.8833645684048065,
+      "percentile_95": [
+        0.7516925092815024,
+        1.0373626373626372
+      ],
+      "loo": [
+        0.8410686069158121,
+        0.9291147613273067
+      ]
+    },
+    "light_with_cray_w1": {
+      "ratio": 0.8406401066844473,
+      "percentile_95": [
+        0.5401226680296448,
+        1.3061696658097683
+      ],
+      "loo": [
+        0.7420541494997056,
+        1.0021860095389508
+      ]
+    },
+    "light_cray_interaction_w1": {
+      "ratio": 0.9516343950748312,
+      "percentile_95": [
+        0.5969037749818278,
+        1.5116525535815406
+      ],
+      "loo": [
+        0.8400315974181742,
+        1.1345100826816201
+      ]
+    },
+    "light_no_cray_w4": {
+      "ratio": 0.6862252902416064,
+      "percentile_95": [
+        0.3397046046915725,
+        1.4668067226890757
+      ],
+      "loo": [
+        0.5175190879615101,
+        0.8279909136799596
+      ]
+    },
+    "light_with_cray_w4": {
+      "ratio": 1.417946645109135,
+      "percentile_95": [
+        0.49959579628132583,
+        3.7470355731225298
+      ],
+      "loo": [
+        1.1059013742926436,
+        1.9402654867256637
+      ]
+    },
+    "light_cray_interaction_w4": {
+      "ratio": 2.0662990205591285,
+      "percentile_95": [
+        0.5973931322230264,
+        6.587627071174995
+      ],
+      "loo": [
+        1.6115718700826043,
+        2.827446779238542
+      ]
+    },
+    "control_w4_w1": {
+      "ratio": 0.3513394333590564,
+      "percentile_95": [
+        0.15999199038846618,
+        0.5298653469904477
+      ],
+      "loo": [
+        0.2830808802515004,
+        0.4543792840822545
+      ]
+    },
+    "alan_w4_w1": {
+      "ratio": 0.2729314863347061,
+      "percentile_95": [
+        0.14963595279939748,
+        0.39478908188585615
+      ],
+      "loo": [
+        0.21360732170609564,
+        0.32506116742397767
+      ]
+    },
+    "cray_w4_w1": {
+      "ratio": 0.20620103350558425,
+      "percentile_95": [
+        0.10167130919220055,
+        0.3185089974293059
+      ],
+      "loo": [
+        0.1669609574259368,
+        0.2400830737279335
+      ]
+    },
+    "alan+cray_w4_w1": {
+      "ratio": 0.34780884394209793,
+      "percentile_95": [
+        0.15832141154029564,
+        0.48268839103869654
+      ],
+      "loo": [
+        0.28587350236834774,
+        0.4320817228050801
+      ]
+    },
+    "light_no_cray_w4_vs_w1": {
+      "ratio": 0.7768313500289045,
+      "percentile_95": [
+        0.3789503502043597,
+        1.7679258731290097
+      ],
+      "loo": [
+        0.6006688594660895,
+        0.9641466639930709
+      ]
+    },
+    "light_with_cray_w4_vs_w1": {
+      "ratio": 1.6867463660538768,
+      "percentile_95": [
+        0.701293413512443,
+        3.797237527169793
+      ],
+      "loo": [
+        1.3863824904670319,
+        2.0954391714694225
+      ]
+    },
+    "light_cray_interaction_w4_vs_w1": {
+      "ratio": 2.171316034028642,
+      "percentile_95": [
+        0.6850193967534052,
+        6.176029251656972
+      ],
+      "loo": [
+        1.7494707278953976,
+        2.8081135545351192
+      ]
+    }
+  },
+  "replicates": 30000,
+  "limits": "Two post-treatment sampling waves, n=4 per cell. Resample whole flumes preserving within-flume repeated measurements, percentile intervals exploratory, small sample. Seasonal decline confounded with elapsed exposure for within-arm temporal trends; contrasts are differential trajectories, not randomized durations. Week4 not final Week6. No measured predator abundance trajectory or pollination endpoint. No pooling with shared programme."
+}
