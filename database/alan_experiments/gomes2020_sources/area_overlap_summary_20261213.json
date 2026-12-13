@@ -1,0 +1,185 @@
+{
+  "source_doi": "10.5281/zenodo.3698188",
+  "archive_sha256": "3a77c0391c9de4d61f80da4ba6eeb705a070be4f618c960ebc0ba18675e04d08",
+  "source_run": 49079235180,
+  "arm_summary": [
+    {
+      "lit": false,
+      "panels": {
+        "n": 44,
+        "mean": 14,
+        "median": 14.5,
+        "min": 3,
+        "max": 28,
+        "q25": 9,
+        "q75": 18
+      },
+      "all_area": {
+        "n": 43,
+        "mean": 639.0492614387957,
+        "median": 579.4274950464675,
+        "min": 171.8058482431918,
+        "max": 1672.1126898731675,
+        "q25": 396.13519866358797,
+        "q75": 754.374935943249
+      },
+      "measured_area": {
+        "n": 27,
+        "mean": 619.65006209972,
+        "median": 574.1260574435347,
+        "min": 171.8058482431918,
+        "max": 1672.1126898731675,
+        "q25": 395.4479752706152,
+        "q75": 752.8041396164542
+      },
+      "unmeasured_area": {
+        "n": 16,
+        "mean": 671.7854103234861,
+        "median": 589.735845941059,
+        "min": 248.9712177969911,
+        "max": 1268.418033886879,
+        "q25": 444.7317100238051,
+        "q75": 824.0790229447725
+      },
+      "prey": {
+        "n": 27,
+        "mean": 7.777777777777778,
+        "median": 4,
+        "min": 1,
+        "max": 31,
+        "q25": 3,
+        "q75": 10.5
+      },
+      "prey_per_100cm2": {
+        "n": 27,
+        "mean": 1.2430830149540937,
+        "median": 0.9235934521394963,
+        "min": 0.26306602163949644,
+        "max": 3.176481192686477,
+        "q25": 0.6246578052386451,
+        "q75": 1.56224680214987
+      },
+      "ratio_of_sums_per_100cm2": 1.2551887353036533
+    },
+    {
+      "lit": true,
+      "panels": {
+        "n": 44,
+        "mean": 10.090909090909092,
+        "median": 10,
+        "min": 4,
+        "max": 24,
+        "q25": 6,
+        "q75": 13.25
+      },
+      "all_area": {
+        "n": 43,
+        "mean": 414.4299529755174,
+        "median": 311.01767270538954,
+        "min": 92.48063374004954,
+        "max": 1272.345024703866,
+        "q25": 219.12608758788807,
+        "q75": 508.15261171814905
+      },
+      "measured_area": {
+        "n": 26,
+        "mean": 443.87079280623465,
+        "median": 375.4203221039803,
+        "min": 92.48063374004954,
+        "max": 1272.345024703866,
+        "q25": 294.5243112740431,
+        "q75": 512.8650006985337
+      },
+      "unmeasured_area": {
+        "n": 17,
+        "mean": 369.40278617559693,
+        "median": 226.1946710584651,
+        "min": 106.6178006812036,
+        "max": 1257.4224595993146,
+        "q25": 141.96071803408879,
+        "q75": 486.75051176556855
+      },
+      "prey": {
+        "n": 26,
+        "mean": 39.19230769230769,
+        "median": 31,
+        "min": 6,
+        "max": 112,
+        "q25": 22,
+        "q75": 53.5
+      },
+      "prey_per_100cm2": {
+        "n": 26,
+        "mean": 10.829303636151407,
+        "median": 8.161573148688987,
+        "min": 1.6643654179544611,
+        "max": 26.85739664675734,
+        "q25": 4.721456053287624,
+        "q75": 18.264021907099252
+      },
+      "ratio_of_sums_per_100cm2": 8.829665823364172
+    }
+  ],
+  "overlap_area": [
+    171.8058482431918,
+    1272.345024703866
+  ],
+  "overlap_n": 50,
+  "overlap_counts": [
+    {
+      "lit": false,
+      "n": 26,
+      "mean_prey": 6.884615384615385
+    },
+    {
+      "lit": true,
+      "n": 24,
+      "mean_prey": 40.333333333333336
+    }
+  ],
+  "pooled_area_tertile_strata": [
+    {
+      "low": 171.8058482431918,
+      "high": 383.5361031257539,
+      "weight": 0.34,
+      "n_dark": 6,
+      "n_lit": 11,
+      "dark_mean": 4.166666666666667,
+      "lit_mean": 37.27272727272727,
+      "dark_area": 303.26186584183966,
+      "lit_area": 295.5774588113261,
+      "ratio": 8.945454545454545
+    },
+    {
+      "low": 383.5361031257539,
+      "high": 587.7396256090905,
+      "weight": 0.32,
+      "n_dark": 8,
+      "n_lit": 8,
+      "dark_mean": 5.875,
+      "lit_mean": 35.75,
+      "dark_area": 445.6889140354458,
+      "lit_area": 456.5617698599792,
+      "ratio": 6.085106382978723
+    },
+    {
+      "low": 587.7396256090905,
+      "high": 1272.345024703866,
+      "weight": 0.34,
+      "n_dark": 12,
+      "n_lit": 5,
+      "dark_mean": 8.916666666666666,
+      "lit_mean": 54.4,
+      "dark_area": 806.1130399570558,
+      "lit_area": 880.5884208012191,
+      "ratio": 6.100934579439253
+    }
+  ],
+  "standardized_ratio": 6.733009313572918,
+  "raw_prey_ratio": 5.039010989010989,
+  "mean_web_area_ratio": 0.6485101822079313,
+  "aggregate_stock_per_area_ratio": 7.034532397415209,
+  "mean_stock_per_area_ratio": 8.711649588866216,
+  "active_spider_ratio": 0.7207792207792209,
+  "limits": "One bridge natural alternating lights, not randomized independent sites. No panel ID, date, time, prey taxon or prey availability in CSVs, no joining panel count to web count. 33 unmeasured prey counts retained as missing. Area strata descriptive, post-treatment size may be mediator/collider. Standing prey per area not per-time capture efficiency or attack probability. Quantile bins are descriptive and do not exactly match area. Visually identified prey Chironomidae only, unverified others."
+}
