@@ -17,6 +17,7 @@ jobs:
         with:
           python-version: '3.11'
       - run: python database/alan_experiments/reinhard2026_sources/inventory.py
+      - run: python database/alan_experiments/reinhard2026_sources/temporal_overlap.py
       - uses: actions/upload-artifact@v4
         with:
           name: reinhard-temporal-inventory
