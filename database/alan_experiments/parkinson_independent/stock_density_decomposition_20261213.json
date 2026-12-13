@@ -1,0 +1,119 @@
+{
+  "source": "database/alan_experiments/parkinson_independent/unit_values.csv",
+  "source_blob": "bcd72974776d1e3f46056bab525aa98eb3813f85",
+  "units": 20,
+  "arm_n": 10,
+  "results": [
+    {
+      "label": "final",
+      "lit_spider": 18.6,
+      "dark_spider": 9.1,
+      "lit_prey": 37.8,
+      "dark_prey": 12.8,
+      "density_rr": 2.0439560439560442,
+      "stock_rr": 2.9531249999999996,
+      "per_spider_aggregate_rr": 1.444808467741935,
+      "unit_equal_per_spider_rr": 1.4933756311109274,
+      "fraction_ratio_threshold": 0.33862433862433866,
+      "bootstrap_percentile_95": {
+        "density_rr": [
+          1.550561797752809,
+          2.6623376623376624
+        ],
+        "stock_rr": [
+          1.379310344827586,
+          6.4799999999999995
+        ],
+        "per_spider_aggregate_rr": [
+          0.6361515490854796,
+          3.481164383561644
+        ],
+        "unit_equal_per_spider_rr": [
+          0.5786025895411063,
+          3.737137913801263
+        ],
+        "fraction_ratio_threshold": [
+          0.154296875,
+          0.725
+        ]
+      },
+      "loo": {
+        "density_rr": [
+          1.9047619047619047,
+          2.1611721611721615
+        ],
+        "stock_rr": [
+          2.2829861111111107,
+          3.5437499999999997
+        ],
+        "per_spider_aggregate_rr": [
+          1.0745779454022986,
+          1.7626728110599077
+        ],
+        "unit_equal_per_spider_rr": [
+          0.9930532960836512,
+          1.95595799341838
+        ]
+      }
+    },
+    {
+      "label": "three_date_mean",
+      "lit_spider": 14.366666666666665,
+      "dark_spider": 7.133333333333335,
+      "lit_prey": 25.26666666666667,
+      "dark_prey": 10.533333333333335,
+      "density_rr": 2.0140186915887845,
+      "stock_rr": 2.3987341772151898,
+      "per_spider_aggregate_rr": 1.1910188258098624,
+      "unit_equal_per_spider_rr": 1.241323689083165,
+      "fraction_ratio_threshold": 0.41688654353562005,
+      "bootstrap_percentile_95": {
+        "density_rr": [
+          1.6583333333333332,
+          2.4300518134715032
+        ],
+        "stock_rr": [
+          1.6493827160493828,
+          3.6714285714285713
+        ],
+        "per_spider_aggregate_rr": [
+          0.8054933888974637,
+          1.8386281588447655
+        ],
+        "unit_equal_per_spider_rr": [
+          0.8062653477269001,
+          1.9951702077728728
+        ],
+        "fraction_ratio_threshold": [
+          0.27233584499461794,
+          0.6062499999999998
+        ]
+      },
+      "loo": {
+        "density_rr": [
+          1.9003115264797503,
+          2.119672131147541
+        ],
+        "stock_rr": [
+          2.1795527156549523,
+          2.593916349809886
+        ],
+        "per_spider_aggregate_rr": [
+          1.0523143301291202,
+          1.2927762579215294
+        ],
+        "unit_equal_per_spider_rr": [
+          1.0587457857603062,
+          1.3773082629266242
+        ]
+      }
+    }
+  ],
+  "bridge_reported_mean_scenario": {
+    "density_rr": 0.7214285714285714,
+    "prey_per_web_rr": 5.038560411311054,
+    "product": 3.634961439588689,
+    "prey_share_ratio_threshold": 0.2751060820367751
+  },
+  "limits": "Parkinson: counts of standing prey and spiders at mesocosm level, not web hours, actual mortality, or per-spider capture observations. Three-date means repeated within units; bootstrap joint resampling within arms, illustrative percentile intervals n=10/arm, no extra independent study. Fraction threshold conditional on identical detection/residence and target prey identity; unknown actual fraction. Gomes: reported separate sample means product is a scenario, not observed panel-level total; one bridge, visual ID Chironomidae. No combined meta-estimate."
+}
