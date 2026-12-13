@@ -1,0 +1,32 @@
+{
+  "arms": [
+    {
+      "arm": "no ALAN",
+      "n": 10,
+      "A": 247,
+      "T": 47,
+      "terrestrial_share": 0.1598639455782313,
+      "spider_mean": 7.133333333333335,
+      "stock_mean": 10.533333333333335,
+      "stock_final": 12.8
+    },
+    {
+      "arm": "ALAN",
+      "n": 10,
+      "A": 1637,
+      "T": 61,
+      "terrestrial_share": 0.035924617196702,
+      "spider_mean": 14.366666666666665,
+      "stock_mean": 25.26666666666667,
+      "stock_final": 37.8
+    }
+  ],
+  "pan_terrestrial_share_ratio": 0.22471994586873165,
+  "three_date_web_total_ratio": 2.3987341772151898,
+  "final_web_total_ratio": 2.9531249999999996,
+  "scenario_target_web_rr_three_dates": 0.539043414457274,
+  "scenario_target_web_rr_final": 0.6636260901435981,
+  "threshold_target_share_ratio": 0.41688654353562005,
+  "relative_to_pan_share_ratio_multiplier_needed": 1.8551381450542934,
+  "limitations": "Pan is a single overnight sample, not verified same observation window as repeated web stocks; published source-labelled terrestrial groups, not floral visitors or prey in web. Equality of fractions is a hypothetical sensitivity scenario, not estimated taxon-specific capture. No target prey mortality inference. Raw source aquatic totals disagree in 4 units with family sums, retained as published."
+}
