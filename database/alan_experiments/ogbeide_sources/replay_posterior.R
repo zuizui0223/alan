@@ -59,3 +59,28 @@ cat("ARMS_CSV_BEGIN\n");write.table(arms[arms$source %in% c("Aquatic","Terrestri
 cat("CONTRASTS_CSV_BEGIN\n");write.table(res[res$source=="Aquatic",],sep=",",row.names=FALSE);cat("CONTRASTS_CSV_END\n")
 # Keep flume replication explicit; 48 consumer measurements = 16 independent units.
 cat("MODEL_REPLAY_COMPLETE\n")
+
+
+# Audit the author script's marginal MAP indexing: it indexes raw samples with
+# the density-grid index, unlike its correct density$x contrast calculation.
+map_audit <- do.call(rbind,lapply(arm_names,function(a) {
+ x <- draws[[a]][,"Aquatic"]; de <- density(x); i <- which.max(de$y)
+ data.frame(arm=a,legacy_indexed_sample=x[i],density_grid_MAP=de$x[i],mean=mean(x))
+}))
+# For equal source-normalized total assimilated resource, terrestrial contribution
+# ratio is (1-p_light)/(1-p_dark). Threshold total-assimilation ratio for greater
+# terrestrial contribution is its reciprocal. This is NOT a capture/mortality ratio.
+thresholds <- list(no_crayfish=rs[["Control"]][,"Terrestrial"]/rs[["ALAN"]][,"Terrestrial"],
+  with_crayfish=rs[["Crayfish"]][,"Terrestrial"]/rs[["ALAN + Crayfish"]][,"Terrestrial"])
+sc <- do.call(rbind,lapply(names(thresholds),function(k) {
+ x <- thresholds[[k]]
+ stopifnot(all(is.finite(x)),all(x>0))
+ do.call(rbind,lapply(c(.5,.75,1,1.25,1.5,2),function(r) data.frame(
+  stratum=k,assumed_total_assimilation_ratio=r,
+  threshold_median=median(x),threshold_q025=unname(quantile(x,.025)),
+  threshold_q975=unname(quantile(x,.975)),p_terrestrial_contribution_increase=mean(r>x))))
+}))
+write.csv(map_audit,file.path(out,"map_index_audit.csv"),row.names=FALSE)
+write.csv(sc,file.path(out,"conditional_terrestrial_scenarios.csv"),row.names=FALSE)
+cat("MAP_AUDIT_BEGIN\n");write.table(map_audit,sep=",",row.names=FALSE);cat("MAP_AUDIT_END\n")
+cat("SCENARIOS_BEGIN\n");write.table(sc,sep=",",row.names=FALSE);cat("SCENARIOS_END\n")
