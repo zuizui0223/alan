@@ -19,6 +19,7 @@ jobs:
       - run: python -m pip install openpyxl==3.1.5
       - run: python database/alan_experiments/teng_sources/acquire_inventory.py
       - run: python database/alan_experiments/teng_sources/compare_access.py
+      - run: python database/alan_experiments/teng_sources/network_compensation.py
       - uses: actions/upload-artifact@v4
         with:
           name: teng-source-inventory
