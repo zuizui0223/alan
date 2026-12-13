@@ -21,18 +21,19 @@ def habitat(r):
     return "terrestrial_other"
 # Explicit taxonomic candidate labels; no adult feeding/stage inferred from a name.
 POLL={"apidae","andrenidae","halictidae","megachilidae","colletidae","melittidae","syrphidae"}
-PARA={"tachinidae","ichneumonidae","braconidae"}
+PARA={"tachinidae","ichneumonidae","braconidae","encyrtidae","eulophidae","scelionidae"}
 PRED={"araneae","odonata","mantodea","mantidae","libellulidae","aeshnidae","coenagrionidae"}
 EPT={"ephemeroptera","plecoptera","trichoptera"}
 AQ_FLY={"culicidae","simuliidae","chironomidae"}
 def label(r):
     t=norm(r["taxon"]);h=norm(r["taxon_higher_group"])
+    if "juvenile" in t or "larva" in t or "nymph" in t:return "explicit_immature_not_adult_proxy"
     if t in POLL:return "flower_visitor_family_proxy"
     if t in PARA:return "parasitoid_family_proxy"
     if t in PRED or h=="araneae":return "predator_taxon_proxy"
     if t in EPT or h in EPT:return "EPT_aquatic_life_history_proxy"
     if t in AQ_FLY:return "aquatic_or_semiaquatic_fly_family_proxy"
-    if h=="lepidoptera":return "lepidoptera_mixed_stage_proxy"
+    if h=="lepidoptera" and (t=="lepidoptera" or t=="microlepidoptera" or t.endswith("idae")):return "lepidoptera_mixed_stage_proxy"
     if h=="diptera":return "diptera_unresolved"
     if h=="hymenoptera":return "hymenoptera_unresolved"
     return "other_or_mixed"
