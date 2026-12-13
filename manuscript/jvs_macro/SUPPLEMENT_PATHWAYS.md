@@ -60,11 +60,11 @@ We assessed the necessary sample support before fitting the early slopes or extr
 
 ## References for Supporting Information S1
 
-Dřevojan, P., N. Čeplová, P. Štěpánková, and I. Axmanová. 2023. Life span. FloraVeg.EU. [Dataset](https://www.floraveg.eu/download/); [original workbook](https://files.ibot.cas.cz/cevs/downloads/floraveg/Life_span.xlsx).
-
 Cieraad, E., R. H. A. van Grunsven, F. van der Sman, et al. 2022. Lack of local adaptation of feeding and calling behaviours by *Yponomeuta cagnagellus* moths in response to artificial light at night. *Insect Conservation and Diversity* 15: 445–452. [DOI](https://doi.org/10.1111/icad.12568).
 
-Knop, E., L. Zoller, R. Ryser, et al. 2017. Artificial light at night as a new threat to pollination. *Nature* 548: 206–209. [DOI](https://doi.org/10.1038/nature23288).
+Dřevojan, P., N. Čeplová, P. Štěpánková, and I. Axmanová. 2023. Life span. FloraVeg.EU. [Dataset](https://www.floraveg.eu/download/); [original workbook](https://files.ibot.cas.cz/cevs/downloads/floraveg/Life_span.xlsx).
+
+Knop, E., L. Zoller, R. Ryser, C. Gerpe, M. Hörler, and C. Fontaine. 2017. Artificial light at night as a new threat to pollination. *Nature* 548: 206–209. [DOI](https://doi.org/10.1038/nature23288).
 
 Küchler, O. 2017. Effects of artificial light at night on plant reproductive success. MSc thesis, University of Bern. [Thesis](https://www.parcs.ch/frg/pdf_public/2022/51204_20220906_150635_2017_MasterThesis_OKuechler_final.pdf).
 
