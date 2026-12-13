@@ -38,7 +38,8 @@ def main():
     (OUT/"metadata.json").write_text(json.dumps(meta,ensure_ascii=False,indent=2))
     sources=[]; files=[]
     for f in meta["files"]:
-        b=fetch(f["downloadUrl"])
+        url=f.get("downloadUrl") or f.get("download_url") or f"https://figshare.com/ndownloader/files/{f['id']}"
+        b=fetch(url)
         expected=f.get("supplied_md5") or f.get("computed_md5")
         md5=hashlib.md5(b).hexdigest()
         if not expected or md5!=expected:raise ValueError((f["name"],expected,md5))
