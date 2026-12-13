@@ -1,0 +1,337 @@
+{
+  "workflow": "https://github.com/zuizui0223/alan/actions/runs/49068881227",
+  "source_commit": "46c618933b70664c3071bd55fe8057f4e217c77f",
+  "sources": {
+    "literature.csv": {
+      "url": "https://raw.githubusercontent.com/liamkendall/bumble-bat/1945b7c114ad87000608ce6018d0280001c04ef1/data/DvN_LiteratureDataClean_2024-09-13.csv",
+      "bytes": 1413321,
+      "sha256": "1d9c4c778206584130308b99ba21d902b0ccf1047118dfcf52abaec9d652e2aa"
+    },
+    "traits.csv": {
+      "url": "https://raw.githubusercontent.com/liamkendall/bumble-bat/1945b7c114ad87000608ce6018d0280001c04ef1/data/SppTraitData_clean.csv",
+      "bytes": 22054,
+      "sha256": "9c4a00d74c954eb448330066071ee0c584a9df66d96911c011cef5cd1afc7173"
+    },
+    "EIV.csv": {
+      "url": "https://www.sci.muni.cz/botany/juice/NET/sources/EIV_Europe.csv",
+      "bytes": 385002,
+      "sha256": "ffeb2a5f45c95886625f970734e431098587c65baad7def786d35364a761dbba"
+    }
+  },
+  "source_rows": 1652,
+  "trait_rows": 142,
+  "eligible_name_count": 142,
+  "eiv_matched": 13,
+  "exclusions": {
+    "invalid_n_or_mean": 67
+  },
+  "skipped_pairs": {
+    "night_vs_day_zero_denominator": 26,
+    "day_vs_open_zero_denominator": 2
+  },
+  "reports": [
+    {
+      "metric": "seed set",
+      "comparison": "day_vs_open",
+      "eligible_arm_pairs": 124,
+      "eligible_species": 61,
+      "known_pairs": 16,
+      "known_studies": 8,
+      "known_species": 6,
+      "wet_species": 0,
+      "other_species": 6,
+      "wet_median": null,
+      "other_median": 0.3797566873562561,
+      "rho": -0.550782483869826,
+      "plants": [
+        {
+          "species": "asclepias syriaca",
+          "family": "Apocynaceae",
+          "moist": 5.1,
+          "value": -0.06432782773155657,
+          "studies": 2
+        },
+        {
+          "species": "gymnadenia conopsea",
+          "family": "Orchidaceae",
+          "moist": 6.2,
+          "value": 0.2714285714285717,
+          "studies": 1
+        },
+        {
+          "species": "silene ciliata",
+          "family": "Caryophyllaceae",
+          "moist": 3.7,
+          "value": 0.073339940535182,
+          "studies": 1
+        },
+        {
+          "species": "silene latifolia",
+          "family": "Caryophyllaceae",
+          "moist": 3.7,
+          "value": 0.7569038500280947,
+          "studies": 2
+        },
+        {
+          "species": "silene viscaria",
+          "family": "Caryophyllaceae",
+          "moist": 3.5,
+          "value": 0.5727231536021749,
+          "studies": 1
+        },
+        {
+          "species": "silene vulgaris",
+          "family": "Caryophyllaceae",
+          "moist": 4.1,
+          "value": 0.4880848032839405,
+          "studies": 1
+        }
+      ]
+    },
+    {
+      "metric": "seed set",
+      "comparison": "night_vs_day",
+      "eligible_arm_pairs": 131,
+      "eligible_species": 68,
+      "known_pairs": 16,
+      "known_studies": 9,
+      "known_species": 7,
+      "wet_species": 0,
+      "other_species": 7,
+      "wet_median": null,
+      "other_median": 1.8139534883720971,
+      "rho": -0.5946187253790689,
+      "plants": [
+        {
+          "species": "asclepias syriaca",
+          "family": "Apocynaceae",
+          "moist": 5.1,
+          "value": 0.792591614316877,
+          "studies": 2
+        },
+        {
+          "species": "gymnadenia conopsea",
+          "family": "Orchidaceae",
+          "moist": 6.2,
+          "value": 1.5392156862745123,
+          "studies": 1
+        },
+        {
+          "species": "narcissus papyraceus",
+          "family": "Amaryllidaceae",
+          "moist": 5,
+          "value": 1.8139534883720971,
+          "studies": 1
+        },
+        {
+          "species": "silene ciliata",
+          "family": "Caryophyllaceae",
+          "moist": 3.7,
+          "value": 1.2203208556149718,
+          "studies": 1
+        },
+        {
+          "species": "silene latifolia",
+          "family": "Caryophyllaceae",
+          "moist": 3.7,
+          "value": 2.73269513991141,
+          "studies": 2
+        },
+        {
+          "species": "silene viscaria",
+          "family": "Caryophyllaceae",
+          "moist": 3.5,
+          "value": 1.9119830328738072,
+          "studies": 1
+        },
+        {
+          "species": "silene vulgaris",
+          "family": "Caryophyllaceae",
+          "moist": 4.1,
+          "value": 1.901202526407416,
+          "studies": 1
+        }
+      ]
+    },
+    {
+      "metric": "fruit set",
+      "comparison": "day_vs_open",
+      "eligible_arm_pairs": 198,
+      "eligible_species": 94,
+      "known_pairs": 23,
+      "known_studies": 15,
+      "known_species": 10,
+      "wet_species": 1,
+      "other_species": 9,
+      "wet_median": -0.05109489051094962,
+      "other_median": 0.11420861944499325,
+      "rho": -0.541602560309064,
+      "plants": [
+        {
+          "species": "asclepias syriaca",
+          "family": "Apocynaceae",
+          "moist": 5.1,
+          "value": -0.1499398480210774,
+          "studies": 2
+        },
+        {
+          "species": "gymnadenia conopsea",
+          "family": "Orchidaceae",
+          "moist": 6.2,
+          "value": 0.11420861944499325,
+          "studies": 4
+        },
+        {
+          "species": "lonicera etrusca",
+          "family": "Caprifoliaceae",
+          "moist": 3.2,
+          "value": 0.3822615347836492,
+          "studies": 1
+        },
+        {
+          "species": "plocama calabrica",
+          "family": "Rubiaceae",
+          "moist": 3,
+          "value": 0.29006526468455407,
+          "studies": 1
+        },
+        {
+          "species": "rubus chamaemorus",
+          "family": "Rosaceae",
+          "moist": 7.5,
+          "value": -0.05109489051094962,
+          "studies": 1
+        },
+        {
+          "species": "silene ciliata",
+          "family": "Caryophyllaceae",
+          "moist": 3.7,
+          "value": -0.018619084561675603,
+          "studies": 1
+        },
+        {
+          "species": "silene latifolia",
+          "family": "Caryophyllaceae",
+          "moist": 3.7,
+          "value": 0.46437346437346494,
+          "studies": 3
+        },
+        {
+          "species": "silene vulgaris",
+          "family": "Caryophyllaceae",
+          "moist": 4.1,
+          "value": -0.028137833059619533,
+          "studies": 1
+        },
+        {
+          "species": "tilia cordata",
+          "family": "Malvaceae",
+          "moist": 5.1,
+          "value": -1.2614840989399294,
+          "studies": 1
+        },
+        {
+          "species": "tilia platyphyllos",
+          "family": "Malvaceae",
+          "moist": 5.1,
+          "value": 0.3291925465838492,
+          "studies": 1
+        }
+      ]
+    },
+    {
+      "metric": "fruit set",
+      "comparison": "night_vs_day",
+      "eligible_arm_pairs": 212,
+      "eligible_species": 105,
+      "known_pairs": 27,
+      "known_studies": 17,
+      "known_species": 11,
+      "wet_species": 1,
+      "other_species": 10,
+      "wet_median": 0.4409722222222219,
+      "other_median": 0.927328127895219,
+      "rho": 0.45060448007426884,
+      "plants": [
+        {
+          "species": "asclepias syriaca",
+          "family": "Apocynaceae",
+          "moist": 5.1,
+          "value": 0.2777746092776971,
+          "studies": 2
+        },
+        {
+          "species": "gymnadenia conopsea",
+          "family": "Orchidaceae",
+          "moist": 6.2,
+          "value": 1.1737529444453298,
+          "studies": 4
+        },
+        {
+          "species": "lonicera etrusca",
+          "family": "Caprifoliaceae",
+          "moist": 3.2,
+          "value": 0.26510878323932346,
+          "studies": 1
+        },
+        {
+          "species": "narcissus papyraceus",
+          "family": "Amaryllidaceae",
+          "moist": 5,
+          "value": 1.0511528285246354,
+          "studies": 1
+        },
+        {
+          "species": "plocama calabrica",
+          "family": "Rubiaceae",
+          "moist": 3,
+          "value": 0.31052093973442285,
+          "studies": 1
+        },
+        {
+          "species": "rubus chamaemorus",
+          "family": "Rosaceae",
+          "moist": 7.5,
+          "value": 0.4409722222222219,
+          "studies": 1
+        },
+        {
+          "species": "silene ciliata",
+          "family": "Caryophyllaceae",
+          "moist": 3.7,
+          "value": 0.8035034272658027,
+          "studies": 1
+        },
+        {
+          "species": "silene latifolia",
+          "family": "Caryophyllaceae",
+          "moist": 3.7,
+          "value": 1.0639852066774282,
+          "studies": 4
+        },
+        {
+          "species": "silene vulgaris",
+          "family": "Caryophyllaceae",
+          "moist": 4.1,
+          "value": 0.3410442157474135,
+          "studies": 1
+        },
+        {
+          "species": "tilia cordata",
+          "family": "Malvaceae",
+          "moist": 5.1,
+          "value": 1.4379459459459454,
+          "studies": 1
+        },
+        {
+          "species": "tilia platyphyllos",
+          "family": "Malvaceae",
+          "moist": 5.1,
+          "value": 1.6210526315789429,
+          "studies": 1
+        }
+      ]
+    }
+  ],
+  "limits": "Descriptive conservative arm matching, not reproduction of authors' final SMD analyses. Exact EIV Europe taxon affinity, not measured site moisture. No geographic restriction of native or experimental sites yet. Multiple endpoints separated; no sampling-variance inference; zero denominators excluded; missing indicator unknown. No ALAN manipulation. Small coverage or phylogenetic confounding precludes causal interpretation."
+}
