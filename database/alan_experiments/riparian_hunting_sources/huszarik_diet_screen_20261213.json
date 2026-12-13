@@ -1,0 +1,787 @@
+{
+  "workflow": "https://github.com/zuizui0223/alan/actions/runs/49074217659",
+  "source_acquisition_run": "https://github.com/zuizui0223/alan/actions/runs/49074058353",
+  "source_commit": "57f50acd6e78bd90fd5caa774ab3c16e8a36d6f0",
+  "author_site_mean_max_abs_rounding_error": 4.4444448121794267e-10,
+  "source_doi": "10.6084/m9.figshare.24161229.v3",
+  "checksums": {
+    "matrix": [
+      "Huszarik2024_ShiftsInTetragnathaDiet_RSocB_OTUTaxaTable_DetectsSummed.csv",
+      "f3bc7ce24e21d2a5927a96bade7e924d064bd78d98a8bfa19e0ac1a0cc8971a5"
+    ],
+    "meta": [
+      "Huszarik2024_ShiftsInTetragnathaDiet_RSocB_SpiderIDSampleInformation.xlsx",
+      "e263967e444708f120c514b9d11761389df007eec8d44cc17767138383db66a4"
+    ],
+    "prey": [
+      "Prey_Taxagroups_proportions_Streamsite.csv",
+      "406e67be9bf575151de93c7bd742e2e1cdaf4eaf7dbd453bc84f1fefe5998101"
+    ],
+    "malaise": [
+      "MalaiseTaxa_Abundance.csv",
+      "8549fb2ec1755de10a2f1c658b011a7dad789a0179374d61a321e200b3ab22b5"
+    ],
+    "species": [
+      "Prey_Species_proportions_Streamsite.csv",
+      "28ca125414023ce8ada450bb0553b0e8bd29d7b856dacfa1b797f6ceb2ad05bd"
+    ]
+  },
+  "matrix_taxa": 105,
+  "matrix_columns": 209,
+  "metadata_rows": 209,
+  "mapped_FM_sample_columns": 196,
+  "unmapped_columns": [
+    "KLI10",
+    "KLI14",
+    "KLI15",
+    "KLI19",
+    "KLI6",
+    "KLI7",
+    "MOD16",
+    "NEU13",
+    "NEU19.2",
+    "NEU2",
+    "NEU5",
+    "NEU8",
+    "WEL2"
+  ],
+  "metadata_sex_counts": {
+    "F": 142,
+    "M": 54,
+    "J?": 9,
+    "J": 1,
+    "F?": 2,
+    "?": 1
+  },
+  "duplicate_metadata_ids": {},
+  "pooled": {
+    "samples": 196,
+    "prey_positive_samples": 109,
+    "detections": 246,
+    "groups": {
+      "lepidoptera": {
+        "detections": 5,
+        "share": 0.02032520325203252,
+        "sample_positive": 5,
+        "among_prey_positive": 0.045871559633027525
+      },
+      "hymenoptera": {
+        "detections": 7,
+        "share": 0.028455284552845527,
+        "sample_positive": 7,
+        "among_prey_positive": 0.06422018348623854
+      },
+      "syrphidae": {
+        "detections": 0,
+        "share": 0,
+        "sample_positive": 0,
+        "among_prey_positive": 0
+      },
+      "bee_families": {
+        "detections": 0,
+        "share": 0,
+        "sample_positive": 0,
+        "among_prey_positive": 0
+      },
+      "strict_aquatic_proxy": {
+        "detections": 98,
+        "share": 0.3983739837398374,
+        "sample_positive": 57,
+        "among_prey_positive": 0.5229357798165137
+      },
+      "chironomidae": {
+        "detections": 76,
+        "share": 0.3089430894308943,
+        "sample_positive": 45,
+        "among_prey_positive": 0.41284403669724773
+      }
+    },
+    "aquatic_and_lepidoptera_sample_columns": 0
+  },
+  "sites": [
+    {
+      "samples": 11,
+      "prey_positive_samples": 0,
+      "detections": 0,
+      "groups": {
+        "lepidoptera": {
+          "detections": 0,
+          "share": null,
+          "sample_positive": 0,
+          "among_prey_positive": null
+        },
+        "hymenoptera": {
+          "detections": 0,
+          "share": null,
+          "sample_positive": 0,
+          "among_prey_positive": null
+        },
+        "syrphidae": {
+          "detections": 0,
+          "share": null,
+          "sample_positive": 0,
+          "among_prey_positive": null
+        },
+        "bee_families": {
+          "detections": 0,
+          "share": null,
+          "sample_positive": 0,
+          "among_prey_positive": null
+        },
+        "strict_aquatic_proxy": {
+          "detections": 0,
+          "share": null,
+          "sample_positive": 0,
+          "among_prey_positive": null
+        },
+        "chironomidae": {
+          "detections": 0,
+          "share": null,
+          "sample_positive": 0,
+          "among_prey_positive": null
+        }
+      },
+      "aquatic_and_lepidoptera_sample_columns": 0,
+      "site": "ERB"
+    },
+    {
+      "samples": 19,
+      "prey_positive_samples": 14,
+      "detections": 34,
+      "groups": {
+        "lepidoptera": {
+          "detections": 1,
+          "share": 0.029411764705882353,
+          "sample_positive": 1,
+          "among_prey_positive": 0.07142857142857142
+        },
+        "hymenoptera": {
+          "detections": 0,
+          "share": 0,
+          "sample_positive": 0,
+          "among_prey_positive": 0
+        },
+        "syrphidae": {
+          "detections": 0,
+          "share": 0,
+          "sample_positive": 0,
+          "among_prey_positive": 0
+        },
+        "bee_families": {
+          "detections": 0,
+          "share": 0,
+          "sample_positive": 0,
+          "among_prey_positive": 0
+        },
+        "strict_aquatic_proxy": {
+          "detections": 10,
+          "share": 0.29411764705882354,
+          "sample_positive": 7,
+          "among_prey_positive": 0.5
+        },
+        "chironomidae": {
+          "detections": 3,
+          "share": 0.08823529411764706,
+          "sample_positive": 3,
+          "among_prey_positive": 0.21428571428571427
+        }
+      },
+      "aquatic_and_lepidoptera_sample_columns": 0,
+      "site": "KAT",
+      "author_aquatic_diet_share": 0.5,
+      "author_aquatic_flying_count_share": 0.327292111,
+      "author_aquatic_plus_uncertain_flying_share": 0.424307036,
+      "author_chironomid_diet_share": 0.088235294,
+      "author_chironomid_flying_share": 0.11833688699360341,
+      "diet_minus_flying_aquatic": 0.172707889,
+      "diet_minus_flying_aquatic_plus_uncertain": 0.07569296399999997,
+      "diet_minus_flying_chironomid": -0.030101592993603404,
+      "author_average_detections": 1.789473684,
+      "calculated_average_detections": 1.7894736842105263
+    },
+    {
+      "samples": 14,
+      "prey_positive_samples": 13,
+      "detections": 29,
+      "groups": {
+        "lepidoptera": {
+          "detections": 1,
+          "share": 0.034482758620689655,
+          "sample_positive": 1,
+          "among_prey_positive": 0.07692307692307693
+        },
+        "hymenoptera": {
+          "detections": 1,
+          "share": 0.034482758620689655,
+          "sample_positive": 1,
+          "among_prey_positive": 0.07692307692307693
+        },
+        "syrphidae": {
+          "detections": 0,
+          "share": 0,
+          "sample_positive": 0,
+          "among_prey_positive": 0
+        },
+        "bee_families": {
+          "detections": 0,
+          "share": 0,
+          "sample_positive": 0,
+          "among_prey_positive": 0
+        },
+        "strict_aquatic_proxy": {
+          "detections": 8,
+          "share": 0.27586206896551724,
+          "sample_positive": 6,
+          "among_prey_positive": 0.46153846153846156
+        },
+        "chironomidae": {
+          "detections": 4,
+          "share": 0.13793103448275862,
+          "sample_positive": 4,
+          "among_prey_positive": 0.3076923076923077
+        }
+      },
+      "aquatic_and_lepidoptera_sample_columns": 0,
+      "site": "KLI",
+      "author_aquatic_diet_share": 0.482758621,
+      "author_aquatic_flying_count_share": 0.367391304,
+      "author_aquatic_plus_uncertain_flying_share": 0.489130435,
+      "author_chironomid_diet_share": 0.137931034,
+      "author_chironomid_flying_share": 0.17608695652173914,
+      "diet_minus_flying_aquatic": 0.11536731700000002,
+      "diet_minus_flying_aquatic_plus_uncertain": -0.006371813999999976,
+      "diet_minus_flying_chironomid": -0.03815592252173913,
+      "author_average_detections": 2.071428571,
+      "calculated_average_detections": 2.0714285714285716
+    },
+    {
+      "samples": 29,
+      "prey_positive_samples": 22,
+      "detections": 88,
+      "groups": {
+        "lepidoptera": {
+          "detections": 1,
+          "share": 0.011363636363636364,
+          "sample_positive": 1,
+          "among_prey_positive": 0.045454545454545456
+        },
+        "hymenoptera": {
+          "detections": 2,
+          "share": 0.022727272727272728,
+          "sample_positive": 2,
+          "among_prey_positive": 0.09090909090909091
+        },
+        "syrphidae": {
+          "detections": 0,
+          "share": 0,
+          "sample_positive": 0,
+          "among_prey_positive": 0
+        },
+        "bee_families": {
+          "detections": 0,
+          "share": 0,
+          "sample_positive": 0,
+          "among_prey_positive": 0
+        },
+        "strict_aquatic_proxy": {
+          "detections": 42,
+          "share": 0.4772727272727273,
+          "sample_positive": 14,
+          "among_prey_positive": 0.6363636363636364
+        },
+        "chironomidae": {
+          "detections": 35,
+          "share": 0.3977272727272727,
+          "sample_positive": 12,
+          "among_prey_positive": 0.5454545454545454
+        }
+      },
+      "aquatic_and_lepidoptera_sample_columns": 0,
+      "site": "LAU",
+      "author_aquatic_diet_share": 0.602272727,
+      "author_aquatic_flying_count_share": 0.182260024,
+      "author_aquatic_plus_uncertain_flying_share": 0.281895504,
+      "author_chironomid_diet_share": 0.397727273,
+      "author_chironomid_flying_share": 0.08262454434993925,
+      "diet_minus_flying_aquatic": 0.42001270300000004,
+      "diet_minus_flying_aquatic_plus_uncertain": 0.320377223,
+      "diet_minus_flying_chironomid": 0.3151027286500607,
+      "author_average_detections": 3.034482759,
+      "calculated_average_detections": 3.0344827586206895
+    },
+    {
+      "samples": 15,
+      "prey_positive_samples": 8,
+      "detections": 11,
+      "groups": {
+        "lepidoptera": {
+          "detections": 0,
+          "share": 0,
+          "sample_positive": 0,
+          "among_prey_positive": 0
+        },
+        "hymenoptera": {
+          "detections": 0,
+          "share": 0,
+          "sample_positive": 0,
+          "among_prey_positive": 0
+        },
+        "syrphidae": {
+          "detections": 0,
+          "share": 0,
+          "sample_positive": 0,
+          "among_prey_positive": 0
+        },
+        "bee_families": {
+          "detections": 0,
+          "share": 0,
+          "sample_positive": 0,
+          "among_prey_positive": 0
+        },
+        "strict_aquatic_proxy": {
+          "detections": 8,
+          "share": 0.7272727272727273,
+          "sample_positive": 7,
+          "among_prey_positive": 0.875
+        },
+        "chironomidae": {
+          "detections": 8,
+          "share": 0.7272727272727273,
+          "sample_positive": 7,
+          "among_prey_positive": 0.875
+        }
+      },
+      "aquatic_and_lepidoptera_sample_columns": 0,
+      "site": "MOD",
+      "author_aquatic_diet_share": 0.909090909,
+      "author_aquatic_flying_count_share": 0.379814077,
+      "author_aquatic_plus_uncertain_flying_share": 0.460823373,
+      "author_chironomid_diet_share": 0.727272727,
+      "author_chironomid_flying_share": 0.17928286852589642,
+      "diet_minus_flying_aquatic": 0.529276832,
+      "diet_minus_flying_aquatic_plus_uncertain": 0.448267536,
+      "diet_minus_flying_chironomid": 0.5479898584741036,
+      "author_average_detections": 0.733333333,
+      "calculated_average_detections": 0.7333333333333333
+    },
+    {
+      "samples": 18,
+      "prey_positive_samples": 12,
+      "detections": 26,
+      "groups": {
+        "lepidoptera": {
+          "detections": 2,
+          "share": 0.07692307692307693,
+          "sample_positive": 2,
+          "among_prey_positive": 0.16666666666666666
+        },
+        "hymenoptera": {
+          "detections": 0,
+          "share": 0,
+          "sample_positive": 0,
+          "among_prey_positive": 0
+        },
+        "syrphidae": {
+          "detections": 0,
+          "share": 0,
+          "sample_positive": 0,
+          "among_prey_positive": 0
+        },
+        "bee_families": {
+          "detections": 0,
+          "share": 0,
+          "sample_positive": 0,
+          "among_prey_positive": 0
+        },
+        "strict_aquatic_proxy": {
+          "detections": 7,
+          "share": 0.2692307692307692,
+          "sample_positive": 5,
+          "among_prey_positive": 0.4166666666666667
+        },
+        "chironomidae": {
+          "detections": 7,
+          "share": 0.2692307692307692,
+          "sample_positive": 5,
+          "among_prey_positive": 0.4166666666666667
+        }
+      },
+      "aquatic_and_lepidoptera_sample_columns": 0,
+      "site": "NEU",
+      "author_aquatic_diet_share": 0.538461538,
+      "author_aquatic_flying_count_share": 0.242587601,
+      "author_aquatic_plus_uncertain_flying_share": 0.350404313,
+      "author_chironomid_diet_share": 0.269230769,
+      "author_chironomid_flying_share": 0.0889487870619946,
+      "diet_minus_flying_aquatic": 0.295873937,
+      "diet_minus_flying_aquatic_plus_uncertain": 0.18805722499999994,
+      "diet_minus_flying_chironomid": 0.18028198193800538,
+      "author_average_detections": 1.444444444,
+      "calculated_average_detections": 1.4444444444444444
+    },
+    {
+      "samples": 20,
+      "prey_positive_samples": 7,
+      "detections": 9,
+      "groups": {
+        "lepidoptera": {
+          "detections": 0,
+          "share": 0,
+          "sample_positive": 0,
+          "among_prey_positive": 0
+        },
+        "hymenoptera": {
+          "detections": 0,
+          "share": 0,
+          "sample_positive": 0,
+          "among_prey_positive": 0
+        },
+        "syrphidae": {
+          "detections": 0,
+          "share": 0,
+          "sample_positive": 0,
+          "among_prey_positive": 0
+        },
+        "bee_families": {
+          "detections": 0,
+          "share": 0,
+          "sample_positive": 0,
+          "among_prey_positive": 0
+        },
+        "strict_aquatic_proxy": {
+          "detections": 4,
+          "share": 0.4444444444444444,
+          "sample_positive": 3,
+          "among_prey_positive": 0.42857142857142855
+        },
+        "chironomidae": {
+          "detections": 3,
+          "share": 0.3333333333333333,
+          "sample_positive": 2,
+          "among_prey_positive": 0.2857142857142857
+        }
+      },
+      "aquatic_and_lepidoptera_sample_columns": 0,
+      "site": "POR",
+      "author_aquatic_diet_share": 0.555555556,
+      "author_aquatic_flying_count_share": 0.400621118,
+      "author_aquatic_plus_uncertain_flying_share": 0.425465839,
+      "author_chironomid_diet_share": 0.333333333,
+      "author_chironomid_flying_share": 0.2732919254658385,
+      "diet_minus_flying_aquatic": 0.15493443799999995,
+      "diet_minus_flying_aquatic_plus_uncertain": 0.13008971699999994,
+      "diet_minus_flying_chironomid": 0.060041407534161484,
+      "author_average_detections": 0.45,
+      "calculated_average_detections": 0.45
+    },
+    {
+      "samples": 25,
+      "prey_positive_samples": 9,
+      "detections": 10,
+      "groups": {
+        "lepidoptera": {
+          "detections": 0,
+          "share": 0,
+          "sample_positive": 0,
+          "among_prey_positive": 0
+        },
+        "hymenoptera": {
+          "detections": 0,
+          "share": 0,
+          "sample_positive": 0,
+          "among_prey_positive": 0
+        },
+        "syrphidae": {
+          "detections": 0,
+          "share": 0,
+          "sample_positive": 0,
+          "among_prey_positive": 0
+        },
+        "bee_families": {
+          "detections": 0,
+          "share": 0,
+          "sample_positive": 0,
+          "among_prey_positive": 0
+        },
+        "strict_aquatic_proxy": {
+          "detections": 6,
+          "share": 0.6,
+          "sample_positive": 5,
+          "among_prey_positive": 0.5555555555555556
+        },
+        "chironomidae": {
+          "detections": 6,
+          "share": 0.6,
+          "sample_positive": 5,
+          "among_prey_positive": 0.5555555555555556
+        }
+      },
+      "aquatic_and_lepidoptera_sample_columns": 0,
+      "site": "SPI",
+      "author_aquatic_diet_share": 0.8,
+      "author_aquatic_flying_count_share": 0.560581583,
+      "author_aquatic_plus_uncertain_flying_share": 0.607431341,
+      "author_chironomid_diet_share": 0.6,
+      "author_chironomid_flying_share": 0.47495961227786754,
+      "diet_minus_flying_aquatic": 0.239418417,
+      "diet_minus_flying_aquatic_plus_uncertain": 0.1925686590000001,
+      "diet_minus_flying_chironomid": 0.12504038772213244,
+      "author_average_detections": 0.4,
+      "calculated_average_detections": 0.4
+    },
+    {
+      "samples": 21,
+      "prey_positive_samples": 14,
+      "detections": 23,
+      "groups": {
+        "lepidoptera": {
+          "detections": 0,
+          "share": 0,
+          "sample_positive": 0,
+          "among_prey_positive": 0
+        },
+        "hymenoptera": {
+          "detections": 4,
+          "share": 0.17391304347826086,
+          "sample_positive": 4,
+          "among_prey_positive": 0.2857142857142857
+        },
+        "syrphidae": {
+          "detections": 0,
+          "share": 0,
+          "sample_positive": 0,
+          "among_prey_positive": 0
+        },
+        "bee_families": {
+          "detections": 0,
+          "share": 0,
+          "sample_positive": 0,
+          "among_prey_positive": 0
+        },
+        "strict_aquatic_proxy": {
+          "detections": 3,
+          "share": 0.13043478260869565,
+          "sample_positive": 3,
+          "among_prey_positive": 0.21428571428571427
+        },
+        "chironomidae": {
+          "detections": 1,
+          "share": 0.043478260869565216,
+          "sample_positive": 1,
+          "among_prey_positive": 0.07142857142857142
+        }
+      },
+      "aquatic_and_lepidoptera_sample_columns": 0,
+      "site": "WEL",
+      "author_aquatic_diet_share": 0.608695652,
+      "author_aquatic_flying_count_share": 0.459558824,
+      "author_aquatic_plus_uncertain_flying_share": 0.515931373,
+      "author_chironomid_diet_share": 0.043478261,
+      "author_chironomid_flying_share": 0.2855392156862745,
+      "diet_minus_flying_aquatic": 0.149136828,
+      "diet_minus_flying_aquatic_plus_uncertain": 0.09276427899999995,
+      "diet_minus_flying_chironomid": -0.2420609546862745,
+      "author_average_detections": 1.095238095,
+      "calculated_average_detections": 1.0952380952380953
+    },
+    {
+      "samples": 24,
+      "prey_positive_samples": 10,
+      "detections": 16,
+      "groups": {
+        "lepidoptera": {
+          "detections": 0,
+          "share": 0,
+          "sample_positive": 0,
+          "among_prey_positive": 0
+        },
+        "hymenoptera": {
+          "detections": 0,
+          "share": 0,
+          "sample_positive": 0,
+          "among_prey_positive": 0
+        },
+        "syrphidae": {
+          "detections": 0,
+          "share": 0,
+          "sample_positive": 0,
+          "among_prey_positive": 0
+        },
+        "bee_families": {
+          "detections": 0,
+          "share": 0,
+          "sample_positive": 0,
+          "among_prey_positive": 0
+        },
+        "strict_aquatic_proxy": {
+          "detections": 10,
+          "share": 0.625,
+          "sample_positive": 7,
+          "among_prey_positive": 0.7
+        },
+        "chironomidae": {
+          "detections": 9,
+          "share": 0.5625,
+          "sample_positive": 6,
+          "among_prey_positive": 0.6
+        }
+      },
+      "aquatic_and_lepidoptera_sample_columns": 0,
+      "site": "WIE",
+      "author_aquatic_diet_share": 0.75,
+      "author_aquatic_flying_count_share": 0.480662983,
+      "author_aquatic_plus_uncertain_flying_share": 0.53038674,
+      "author_chironomid_diet_share": 0.5625,
+      "author_chironomid_flying_share": 0.12154696132596685,
+      "diet_minus_flying_aquatic": 0.269337017,
+      "diet_minus_flying_aquatic_plus_uncertain": 0.21961326000000003,
+      "diet_minus_flying_chironomid": 0.4409530386740331,
+      "author_average_detections": 0.666666667,
+      "calculated_average_detections": 0.6666666666666666
+    }
+  ],
+  "author_site_contrasts": {
+    "diet_minus_flying_aquatic": {
+      "n_streams": 9,
+      "mean": 0.2606739308888889,
+      "median": 0.239418417,
+      "n_positive": 9,
+      "leave_one_stream_mean_range": [
+        0.22709856825,
+        0.278837257625
+      ]
+    },
+    "diet_minus_flying_aquatic_plus_uncertain": {
+      "n_streams": 9,
+      "mean": 0.18456211655555554,
+      "median": 0.18805722499999994,
+      "n_positive": 8,
+      "leave_one_stream_mean_range": [
+        0.151598939125,
+        0.20842885787499998
+      ]
+    },
+    "diet_minus_flying_chironomid": {
+      "n_streams": 9,
+      "mean": 0.1510101036434311,
+      "median": 0.12504038772213244,
+      "n_positive": 6,
+      "leave_one_stream_mean_range": [
+        0.10138763428959702,
+        0.20014398593464428
+      ]
+    }
+  },
+  "moth_taxa": [
+    {
+      "order": "Lepidoptera",
+      "family": "Drepanidae",
+      "name": "Thyatira batis",
+      "detections": 2,
+      "summed_otu_values": 8,
+      "sample_columns": 2,
+      "streams": [
+        "KAT",
+        "LAU"
+      ]
+    },
+    {
+      "order": "Lepidoptera",
+      "family": "Geometridae",
+      "name": "Idaea biselata",
+      "detections": 1,
+      "summed_otu_values": 1,
+      "sample_columns": 1,
+      "streams": [
+        "NEU"
+      ]
+    },
+    {
+      "order": "Lepidoptera",
+      "family": "Adelidae",
+      "name": "Nematopogon metaxella",
+      "detections": 2,
+      "summed_otu_values": 2,
+      "sample_columns": 2,
+      "streams": [
+        "KLI",
+        "NEU"
+      ]
+    }
+  ],
+  "hymenoptera_taxa": [
+    {
+      "order": "Hymenoptera",
+      "family": "Formicidae",
+      "name": "Lasius brunneus",
+      "detections": 6,
+      "summed_otu_values": 6,
+      "sample_columns": 6,
+      "streams": [
+        "KLI",
+        "LAU",
+        "WEL"
+      ]
+    },
+    {
+      "order": "Hymenoptera",
+      "family": "Figitidae",
+      "name": "Phaenoglyphis xanthochroa",
+      "detections": 1,
+      "summed_otu_values": 1,
+      "sample_columns": 1,
+      "streams": [
+        "LAU"
+      ]
+    }
+  ],
+  "syrphid_taxa": [],
+  "species_table_moth_check": [
+    {
+      "site": "KAT",
+      "matched_moth_columns": 3,
+      "moth_share_from_author_table": 0.029411765
+    },
+    {
+      "site": "KLI",
+      "matched_moth_columns": 3,
+      "moth_share_from_author_table": 0.034482759
+    },
+    {
+      "site": "LAU",
+      "matched_moth_columns": 3,
+      "moth_share_from_author_table": 0.011363636
+    },
+    {
+      "site": "MOD",
+      "matched_moth_columns": 3,
+      "moth_share_from_author_table": 0
+    },
+    {
+      "site": "NEU",
+      "matched_moth_columns": 3,
+      "moth_share_from_author_table": 0.076923076
+    },
+    {
+      "site": "POR",
+      "matched_moth_columns": 3,
+      "moth_share_from_author_table": 0
+    },
+    {
+      "site": "SPI",
+      "matched_moth_columns": 3,
+      "moth_share_from_author_table": 0
+    },
+    {
+      "site": "WEL",
+      "matched_moth_columns": 3,
+      "moth_share_from_author_table": 0
+    },
+    {
+      "site": "WIE",
+      "matched_moth_columns": 3,
+      "moth_share_from_author_table": 0
+    }
+  ],
+  "limits": "One positive taxon-by-sample cell counted once; original summed OTU values retained separately for named taxa. DNA taxon/OTU detections are not prey counts, mortality, adult stages or confirmed flower visitation. Source sample columns are not necessarily unique spiders; reconcile against paper n=196 before individual-level inference. No light treatment or hunting-mode comparison (T. montana only). Strict aquatic proxy based on taxonomic groups, not source full aquatic classification. Site proportions compare unlike sampling processes and are not electivity; no inferential p-values. ERB zero-prey site retained in inventory, excluded from undefined composition comparisons. Co-detections do not establish simultaneous capture."
+}
