@@ -1,0 +1,3826 @@
+{
+  "workflow": "https://github.com/zuizui0223/alan/actions/runs/49071834242",
+  "source_commit": "555a4102f90e57fd8ec08dcf17d122432031e5cf",
+  "source_sha256": "324add05470a59d60fd3de25137e6e6c91735ed0011d18c16be9f4ff7330ef45",
+  "source_doi": "10.5066/P9R3HLVZ",
+  "source_audit": {
+    "n_raw": 1428,
+    "n_complete": 1428,
+    "sites_author_code": 178,
+    "exact_coordinates": 631,
+    "dates": 611,
+    "collectors": 42,
+    "zero_total_prey": 5,
+    "prey_arithmetic": {
+      "AquaticPreyRate": {
+        "n": 1428,
+        "max_abs_diff": 0.010000000001127773,
+        "nonzero_at_1e6": 253
+      },
+      "TerrestrialPreyRate": {
+        "n": 1428,
+        "max_abs_diff": 0.010000000000218279,
+        "nonzero_at_1e6": 215
+      },
+      "TotalPreyRate": {
+        "n": 1428,
+        "max_abs_diff": 0.010000000000218279,
+        "nonzero_at_1e6": 243
+      }
+    },
+    "missing": {
+      "AquaDipCR": 0,
+      "AquaTriCR": 0,
+      "AquaOtherCR": 0,
+      "TerrMothCR": 0,
+      "TerrOtherCR": 0,
+      "AquaticPreyRate": 0,
+      "TerrestrialPreyRate": 0,
+      "TotalPreyRate": 0,
+      "MinStartPostSunset": 0,
+      "DailyTemp": 0,
+      "Jul": 0,
+      "TotalCalls": 0,
+      "SmallMyotis": 0,
+      "PAHE": 0,
+      "BatDuration": 0,
+      "BugDuration": 0
+    },
+    "total_calls": 209621,
+    "small_myotis_calls": 42737,
+    "canyon_bat_calls": 49226
+  },
+  "models": {
+    "total_aquatic_terrestrial": {
+      "n": 1388,
+      "sites": 141,
+      "dates": 601,
+      "fe": [
+        "SiteKey",
+        "YearMonth",
+        "BatCollector"
+      ],
+      "iterations": 48,
+      "within_r2": 0.010108283093027248,
+      "terms": {
+        "L_AquaticPreyRate": {
+          "beta": 0.0013882820944645037,
+          "site_cluster_se": 0.00928405235020846,
+          "date_cluster_se": 0.0090088309832982,
+          "two_way_cluster_se": 0.009275024926025211,
+          "approx_95_interval": [
+            -0.01679076676054491,
+            0.019567330949473917
+          ]
+        },
+        "L_TerrestrialPreyRate": {
+          "beta": 0.010127357743857812,
+          "site_cluster_se": 0.009166137612900742,
+          "date_cluster_se": 0.009068787317023536,
+          "two_way_cluster_se": 0.008492027248170646,
+          "approx_95_interval": [
+            -0.006517015662556653,
+            0.026771731150272277
+          ]
+        },
+        "Start30": {
+          "beta": -0.03339091502558111,
+          "site_cluster_se": 0.037097730285290356,
+          "date_cluster_se": 0.032973499268995975,
+          "two_way_cluster_se": 0.03702468404047022,
+          "approx_95_interval": [
+            -0.10595929574490273,
+            0.039177465693740525
+          ]
+        },
+        "Temp5": {
+          "beta": -0.057063366136793706,
+          "site_cluster_se": 0.04185341345746723,
+          "date_cluster_se": 0.04380338901809354,
+          "two_way_cluster_se": 0.04555452447227439,
+          "approx_95_interval": [
+            -0.14635023410245152,
+            0.032223501828864104
+          ]
+        },
+        "Jul30": {
+          "beta": 0.08859646683859845,
+          "site_cluster_se": 0.07387939676563607,
+          "date_cluster_se": 0.06845264823008598,
+          "two_way_cluster_se": 0.07433852521780901,
+          "approx_95_interval": [
+            -0.057107042588307205,
+            0.2342999762655041
+          ]
+        },
+        "Jul30sq": {
+          "beta": -0.06062961876143699,
+          "site_cluster_se": 0.02241128418295824,
+          "date_cluster_se": 0.021486136291343196,
+          "two_way_cluster_se": 0.023291867611263225,
+          "approx_95_interval": [
+            -0.1062816792795129,
+            -0.014977558243361076
+          ]
+        }
+      }
+    },
+    "total_disjoint_prey": {
+      "n": 1388,
+      "sites": 141,
+      "dates": 601,
+      "fe": [
+        "SiteKey",
+        "YearMonth",
+        "BatCollector"
+      ],
+      "iterations": 48,
+      "within_r2": 0.013751570893713039,
+      "terms": {
+        "L_AquaDipCR": {
+          "beta": 0.0006749967056677913,
+          "site_cluster_se": 0.008294396746929599,
+          "date_cluster_se": 0.00873764526396623,
+          "two_way_cluster_se": 0.008069388122254247,
+          "approx_95_interval": [
+            -0.015141004013950531,
+            0.016490997425286116
+          ]
+        },
+        "L_AquaNonDip": {
+          "beta": 0.00653984270463263,
+          "site_cluster_se": 0.008127616736376965,
+          "date_cluster_se": 0.006922457576529509,
+          "two_way_cluster_se": 0.008103912100008647,
+          "approx_95_interval": [
+            -0.009343825011384317,
+            0.02242351042064958
+          ]
+        },
+        "L_TerrMothCR": {
+          "beta": 0.023230419626772948,
+          "site_cluster_se": 0.010914176163087425,
+          "date_cluster_se": 0.011097300054258755,
+          "two_way_cluster_se": 0.01088776417450964,
+          "approx_95_interval": [
+            0.0018904018447340534,
+            0.04457043740881184
+          ]
+        },
+        "L_TerrOtherCR": {
+          "beta": -0.01062382722075687,
+          "site_cluster_se": 0.009822525716687014,
+          "date_cluster_se": 0.008854770285814793,
+          "two_way_cluster_se": 0.009367513590426096,
+          "approx_95_interval": [
+            -0.028984153857992016,
+            0.007736499416478276
+          ]
+        },
+        "Start30": {
+          "beta": -0.033454864339136456,
+          "site_cluster_se": 0.037325431757570034,
+          "date_cluster_se": 0.03303260835705489,
+          "two_way_cluster_se": 0.03722206803835663,
+          "approx_95_interval": [
+            -0.10641011769431545,
+            0.03950038901604254
+          ]
+        },
+        "Temp5": {
+          "beta": -0.05509527483664204,
+          "site_cluster_se": 0.04187966457450739,
+          "date_cluster_se": 0.043572101435005034,
+          "two_way_cluster_se": 0.0454242124341493,
+          "approx_95_interval": [
+            -0.14412673120757466,
+            0.03393618153429059
+          ]
+        },
+        "Jul30": {
+          "beta": 0.08957754275875426,
+          "site_cluster_se": 0.07274754867437665,
+          "date_cluster_se": 0.06780657648922143,
+          "two_way_cluster_se": 0.07321931108593326,
+          "approx_95_interval": [
+            -0.05393230696967491,
+            0.23308739248718344
+          ]
+        },
+        "Jul30sq": {
+          "beta": -0.062109151662770756,
+          "site_cluster_se": 0.022446096468937134,
+          "date_cluster_se": 0.021375067626480518,
+          "two_way_cluster_se": 0.0232369349505488,
+          "approx_95_interval": [
+            -0.10765354416584641,
+            -0.01656475915969511
+          ]
+        }
+      }
+    },
+    "total_fixed_total_composition": {
+      "n": 1383,
+      "sites": 141,
+      "dates": 600,
+      "fe": [
+        "SiteKey",
+        "YearMonth",
+        "BatCollector"
+      ],
+      "iterations": 48,
+      "within_r2": 0.008948916170156251,
+      "terms": {
+        "L_TotalPreyRate": {
+          "beta": 0.00815125827682077,
+          "site_cluster_se": 0.00962357110196461,
+          "date_cluster_se": 0.0077421474139645445,
+          "two_way_cluster_se": 0.009068628954456018,
+          "approx_95_interval": [
+            -0.009623254473913025,
+            0.025925771027554563
+          ]
+        },
+        "AquaShare10": {
+          "beta": -0.0014556199132533972,
+          "site_cluster_se": 0.0078376630514342,
+          "date_cluster_se": 0.007985365235625088,
+          "two_way_cluster_se": 0.007303790183527111,
+          "approx_95_interval": [
+            -0.015771048672966536,
+            0.012859808846459741
+          ]
+        },
+        "Start30": {
+          "beta": -0.031240053528507873,
+          "site_cluster_se": 0.037429337176760585,
+          "date_cluster_se": 0.033293238766825245,
+          "two_way_cluster_se": 0.03730156039242011,
+          "approx_95_interval": [
+            -0.10435111189765128,
+            0.041871004840635544
+          ]
+        },
+        "Temp5": {
+          "beta": -0.05701555099729941,
+          "site_cluster_se": 0.04189940829177102,
+          "date_cluster_se": 0.043574189450834105,
+          "two_way_cluster_se": 0.04540083610564611,
+          "approx_95_interval": [
+            -0.14600118976436577,
+            0.03197008776976697
+          ]
+        },
+        "Jul30": {
+          "beta": 0.09107657858722323,
+          "site_cluster_se": 0.07503878490844478,
+          "date_cluster_se": 0.0688837116927323,
+          "two_way_cluster_se": 0.07524978721272685,
+          "approx_95_interval": [
+            -0.05641300434972138,
+            0.23856616152416785
+          ]
+        },
+        "Jul30sq": {
+          "beta": -0.0596282362428894,
+          "site_cluster_se": 0.022473844143405385,
+          "date_cluster_se": 0.02143240551003061,
+          "two_way_cluster_se": 0.023254261725965952,
+          "approx_95_interval": [
+            -0.10520658922578266,
+            -0.014049883259996135
+          ]
+        }
+      }
+    },
+    "small_myotis_aquatic_terrestrial": {
+      "n": 1388,
+      "sites": 141,
+      "dates": 601,
+      "fe": [
+        "SiteKey",
+        "YearMonth",
+        "BatCollector"
+      ],
+      "iterations": 48,
+      "within_r2": 0.01789403719852678,
+      "terms": {
+        "L_AquaticPreyRate": {
+          "beta": 0.011424513783419288,
+          "site_cluster_se": 0.01620677866514041,
+          "date_cluster_se": 0.01463459283969768,
+          "two_way_cluster_se": 0.015996475463383637,
+          "approx_95_interval": [
+            -0.01992857812481264,
+            0.04277760569165122
+          ]
+        },
+        "L_TerrestrialPreyRate": {
+          "beta": 0.004923646017499279,
+          "site_cluster_se": 0.017421406513493984,
+          "date_cluster_se": 0.016829874785006284,
+          "two_way_cluster_se": 0.017411714226103058,
+          "approx_95_interval": [
+            -0.029203313865662713,
+            0.03905060590066127
+          ]
+        },
+        "Start30": {
+          "beta": 0.21439363626081362,
+          "site_cluster_se": 0.06086170445421062,
+          "date_cluster_se": 0.06042076205214618,
+          "two_way_cluster_se": 0.06000102347856427,
+          "approx_95_interval": [
+            0.09679163024282765,
+            0.3319956422787996
+          ]
+        },
+        "Temp5": {
+          "beta": -0.05731221977038867,
+          "site_cluster_se": 0.06098096887850936,
+          "date_cluster_se": 0.07327644864379353,
+          "two_way_cluster_se": 0.06970796513132962,
+          "approx_95_interval": [
+            -0.19393983142779472,
+            0.07931539188701739
+          ]
+        },
+        "Jul30": {
+          "beta": -0.028906047358402662,
+          "site_cluster_se": 0.12345520325771744,
+          "date_cluster_se": 0.11966658445945132,
+          "two_way_cluster_se": 0.12957596846364527,
+          "approx_95_interval": [
+            -0.2828749455471474,
+            0.22506285083034208
+          ]
+        },
+        "Jul30sq": {
+          "beta": -0.09270124838031539,
+          "site_cluster_se": 0.03666509136065312,
+          "date_cluster_se": 0.033646066529796397,
+          "two_way_cluster_se": 0.03737904154031273,
+          "approx_95_interval": [
+            -0.16596416979932832,
+            -0.019438326961302446
+          ]
+        }
+      }
+    },
+    "small_myotis_disjoint_prey": {
+      "n": 1388,
+      "sites": 141,
+      "dates": 601,
+      "fe": [
+        "SiteKey",
+        "YearMonth",
+        "BatCollector"
+      ],
+      "iterations": 48,
+      "within_r2": 0.0229368954027942,
+      "terms": {
+        "L_AquaDipCR": {
+          "beta": -0.01059252033977962,
+          "site_cluster_se": 0.015859607499538502,
+          "date_cluster_se": 0.016598843704423903,
+          "two_way_cluster_se": 0.016308535505048717,
+          "approx_95_interval": [
+            -0.042557249929675106,
+            0.02137220925011586
+          ]
+        },
+        "L_AquaNonDip": {
+          "beta": 0.02116704693257353,
+          "site_cluster_se": 0.014087701964127022,
+          "date_cluster_se": 0.011191167813938915,
+          "two_way_cluster_se": 0.01373421818192748,
+          "approx_95_interval": [
+            -0.005752020704004327,
+            0.04808611456915139
+          ]
+        },
+        "L_TerrMothCR": {
+          "beta": 0.03570838715228732,
+          "site_cluster_se": 0.020890130511663944,
+          "date_cluster_se": 0.01781002524904668,
+          "two_way_cluster_se": 0.0207104463153743,
+          "approx_95_interval": [
+            -0.004884087625846308,
+            0.07630086193042096
+          ]
+        },
+        "L_TerrOtherCR": {
+          "beta": -0.01059040945933485,
+          "site_cluster_se": 0.019184116984331753,
+          "date_cluster_se": 0.016633527829874407,
+          "two_way_cluster_se": 0.018832405175927294,
+          "approx_95_interval": [
+            -0.04750192360415235,
+            0.026321104685482648
+          ]
+        },
+        "Start30": {
+          "beta": 0.2135881567371723,
+          "site_cluster_se": 0.06183406137827134,
+          "date_cluster_se": 0.059840373672084106,
+          "two_way_cluster_se": 0.06080279334092501,
+          "approx_95_interval": [
+            0.09441468178895927,
+            0.3327616316853853
+          ]
+        },
+        "Temp5": {
+          "beta": -0.052046822063551657,
+          "site_cluster_se": 0.0615282945960008,
+          "date_cluster_se": 0.07385203463490539,
+          "two_way_cluster_se": 0.07054602578977606,
+          "approx_95_interval": [
+            -0.19031703261151273,
+            0.08622338848440941
+          ]
+        },
+        "Jul30": {
+          "beta": -0.0392100958055058,
+          "site_cluster_se": 0.12408906389716522,
+          "date_cluster_se": 0.119730058153566,
+          "two_way_cluster_se": 0.1303709522975236,
+          "approx_95_interval": [
+            -0.2947371623086521,
+            0.21631697069764047
+          ]
+        },
+        "Jul30sq": {
+          "beta": -0.09240096556543724,
+          "site_cluster_se": 0.03659669277564128,
+          "date_cluster_se": 0.033407150744268324,
+          "two_way_cluster_se": 0.037170539820458766,
+          "approx_95_interval": [
+            -0.16525522361353642,
+            -0.019546707517338058
+          ]
+        }
+      }
+    },
+    "small_myotis_fixed_total_composition": {
+      "n": 1383,
+      "sites": 141,
+      "dates": 600,
+      "fe": [
+        "SiteKey",
+        "YearMonth",
+        "BatCollector"
+      ],
+      "iterations": 48,
+      "within_r2": 0.018231490851235987,
+      "terms": {
+        "L_TotalPreyRate": {
+          "beta": 0.020663811557128504,
+          "site_cluster_se": 0.014198083655496765,
+          "date_cluster_se": 0.012677261945354875,
+          "two_way_cluster_se": 0.013654713595136064,
+          "approx_95_interval": [
+            -0.00609942708933818,
+            0.04742705020359519
+          ]
+        },
+        "AquaShare10": {
+          "beta": -0.00452889851549011,
+          "site_cluster_se": 0.01424938303234485,
+          "date_cluster_se": 0.01370668295755354,
+          "two_way_cluster_se": 0.013853194387100804,
+          "approx_95_interval": [
+            -0.031681159514207684,
+            0.022623362483227466
+          ]
+        },
+        "Start30": {
+          "beta": 0.21220262368982842,
+          "site_cluster_se": 0.06163738985259265,
+          "date_cluster_se": 0.06124407126553057,
+          "two_way_cluster_se": 0.060672468019706,
+          "approx_95_interval": [
+            0.09328458637120467,
+            0.33112066100845217
+          ]
+        },
+        "Temp5": {
+          "beta": -0.05852808781131779,
+          "site_cluster_se": 0.06114532684666332,
+          "date_cluster_se": 0.07359951103191024,
+          "two_way_cluster_se": 0.06997644373892109,
+          "approx_95_interval": [
+            -0.19568191753960312,
+            0.07862574191696753
+          ]
+        },
+        "Jul30": {
+          "beta": -0.019579186427826748,
+          "site_cluster_se": 0.12444048184714693,
+          "date_cluster_se": 0.11985537508262234,
+          "two_way_cluster_se": 0.1304084154345249,
+          "approx_95_interval": [
+            -0.2751796806794955,
+            0.236021307823842
+          ]
+        },
+        "Jul30sq": {
+          "beta": -0.09213876065068569,
+          "site_cluster_se": 0.0370948238909357,
+          "date_cluster_se": 0.033581519061486896,
+          "two_way_cluster_se": 0.037630644419465266,
+          "approx_95_interval": [
+            -0.1658948237128376,
+            -0.018382697588533767
+          ]
+        }
+      }
+    },
+    "canyon_bat_aquatic_terrestrial": {
+      "n": 1388,
+      "sites": 141,
+      "dates": 601,
+      "fe": [
+        "SiteKey",
+        "YearMonth",
+        "BatCollector"
+      ],
+      "iterations": 48,
+      "within_r2": 0.04431379822316206,
+      "terms": {
+        "L_AquaticPreyRate": {
+          "beta": -0.019069756591495873,
+          "site_cluster_se": 0.015727058198569104,
+          "date_cluster_se": 0.015102851029817083,
+          "two_way_cluster_se": 0.015584521633704345,
+          "approx_95_interval": [
+            -0.049615418993556384,
+            0.011475905810564641
+          ]
+        },
+        "L_TerrestrialPreyRate": {
+          "beta": 0.03530609139214924,
+          "site_cluster_se": 0.018077103601046817,
+          "date_cluster_se": 0.01621909983516238,
+          "two_way_cluster_se": 0.01763955120956377,
+          "approx_95_interval": [
+            0.0007325710214042547,
+            0.06987961176289423
+          ]
+        },
+        "Start30": {
+          "beta": -0.28593873174402407,
+          "site_cluster_se": 0.06623503315561832,
+          "date_cluster_se": 0.05891982372468512,
+          "two_way_cluster_se": 0.06433705032651559,
+          "approx_95_interval": [
+            -0.41203935038399464,
+            -0.15983811310405352
+          ]
+        },
+        "Temp5": {
+          "beta": 0.18563887548252056,
+          "site_cluster_se": 0.06454194806344568,
+          "date_cluster_se": 0.07560781951139643,
+          "two_way_cluster_se": 0.07472574033481182,
+          "approx_95_interval": [
+            0.03917642442628941,
+            0.3321013265387517
+          ]
+        },
+        "Jul30": {
+          "beta": 0.44361235696648593,
+          "site_cluster_se": 0.11943720168021038,
+          "date_cluster_se": 0.12322067599020303,
+          "two_way_cluster_se": 0.1262723197838158,
+          "approx_95_interval": [
+            0.19611861019020693,
+            0.6911061037427649
+          ]
+        },
+        "Jul30sq": {
+          "beta": -0.07371279842560782,
+          "site_cluster_se": 0.03913639987856998,
+          "date_cluster_se": 0.03704144750946973,
+          "two_way_cluster_se": 0.04148841750764695,
+          "approx_95_interval": [
+            -0.15503009674059584,
+            0.007604499889380195
+          ]
+        }
+      }
+    },
+    "canyon_bat_disjoint_prey": {
+      "n": 1388,
+      "sites": 141,
+      "dates": 601,
+      "fe": [
+        "SiteKey",
+        "YearMonth",
+        "BatCollector"
+      ],
+      "iterations": 48,
+      "within_r2": 0.045695774002199374,
+      "terms": {
+        "L_AquaDipCR": {
+          "beta": -0.01654775483176638,
+          "site_cluster_se": 0.013708800099146906,
+          "date_cluster_se": 0.014589111648311526,
+          "two_way_cluster_se": 0.012862339136802898,
+          "approx_95_interval": [
+            -0.04175793953990006,
+            0.008662429876367301
+          ]
+        },
+        "L_AquaNonDip": {
+          "beta": 0.00634996203615737,
+          "site_cluster_se": 0.012379544113828548,
+          "date_cluster_se": 0.012172132109980338,
+          "two_way_cluster_se": 0.012632818371020316,
+          "approx_95_interval": [
+            -0.018410361971042448,
+            0.031110286043357187
+          ]
+        },
+        "L_TerrMothCR": {
+          "beta": -0.006481716362296329,
+          "site_cluster_se": 0.01964461629517651,
+          "date_cluster_se": 0.0190099890693854,
+          "two_way_cluster_se": 0.020113690648295053,
+          "approx_95_interval": [
+            -0.045904550032954634,
+            0.032941117308361974
+          ]
+        },
+        "L_TerrOtherCR": {
+          "beta": 0.03950642957159421,
+          "site_cluster_se": 0.017218961620845522,
+          "date_cluster_se": 0.016431599153413377,
+          "two_way_cluster_se": 0.01680882707232124,
+          "approx_95_interval": [
+            0.006561128509844583,
+            0.07245173063334384
+          ]
+        },
+        "Start30": {
+          "beta": -0.2871625492216511,
+          "site_cluster_se": 0.06667724907178556,
+          "date_cluster_se": 0.059414501118808034,
+          "two_way_cluster_se": 0.06474759669226945,
+          "approx_95_interval": [
+            -0.41406783873849917,
+            -0.16025725970480295
+          ]
+        },
+        "Temp5": {
+          "beta": 0.18327415872458092,
+          "site_cluster_se": 0.06510708838504273,
+          "date_cluster_se": 0.07610383828080604,
+          "two_way_cluster_se": 0.07549591367344982,
+          "approx_95_interval": [
+            0.035302167924619265,
+            0.33124614952454257
+          ]
+        },
+        "Jul30": {
+          "beta": 0.4399307679772614,
+          "site_cluster_se": 0.11976214419754222,
+          "date_cluster_se": 0.12261729480902515,
+          "two_way_cluster_se": 0.12639016130830621,
+          "approx_95_interval": [
+            0.1922060518129812,
+            0.6876554841415415
+          ]
+        },
+        "Jul30sq": {
+          "beta": -0.07047401839016748,
+          "site_cluster_se": 0.038759227643952926,
+          "date_cluster_se": 0.03699557198921452,
+          "two_way_cluster_se": 0.04108001865993472,
+          "approx_95_interval": [
+            -0.15099085496363954,
+            0.010042818183304575
+          ]
+        }
+      }
+    },
+    "canyon_bat_fixed_total_composition": {
+      "n": 1383,
+      "sites": 141,
+      "dates": 600,
+      "fe": [
+        "SiteKey",
+        "YearMonth",
+        "BatCollector"
+      ],
+      "iterations": 48,
+      "within_r2": 0.0415522026440569,
+      "terms": {
+        "L_TotalPreyRate": {
+          "beta": 0.005280154480573626,
+          "site_cluster_se": 0.014900201974662507,
+          "date_cluster_se": 0.01357276171523274,
+          "two_way_cluster_se": 0.014287463868229324,
+          "approx_95_interval": [
+            -0.02272327470115585,
+            0.0332835836623031
+          ]
+        },
+        "AquaShare10": {
+          "beta": -0.025770824448531612,
+          "site_cluster_se": 0.015332997513373968,
+          "date_cluster_se": 0.0144186169686928,
+          "two_way_cluster_se": 0.015009451593574806,
+          "approx_95_interval": [
+            -0.05518934957193823,
+            0.003647700674875007
+          ]
+        },
+        "Start30": {
+          "beta": -0.28304794360509355,
+          "site_cluster_se": 0.06676435365383045,
+          "date_cluster_se": 0.059228129891256656,
+          "two_way_cluster_se": 0.06459922217935232,
+          "approx_95_interval": [
+            -0.4096624190766241,
+            -0.15643346813356301
+          ]
+        },
+        "Temp5": {
+          "beta": 0.18705158458178905,
+          "site_cluster_se": 0.06473666126357518,
+          "date_cluster_se": 0.0756658643983671,
+          "two_way_cluster_se": 0.07489949187533874,
+          "approx_95_interval": [
+            0.04024858050612512,
+            0.333854588657453
+          ]
+        },
+        "Jul30": {
+          "beta": 0.4290885630634482,
+          "site_cluster_se": 0.11863325436620979,
+          "date_cluster_se": 0.12338952767081925,
+          "two_way_cluster_se": 0.12556712762095434,
+          "approx_95_interval": [
+            0.1829769929263777,
+            0.6752001332005187
+          ]
+        },
+        "Jul30sq": {
+          "beta": -0.07359708795332504,
+          "site_cluster_se": 0.0392123878900668,
+          "date_cluster_se": 0.03721374625577485,
+          "two_way_cluster_se": 0.04160784775029522,
+          "approx_95_interval": [
+            -0.15514846954390366,
+            0.007954293637253584
+          ]
+        }
+      }
+    }
+  },
+  "sensitivity": {
+    "total_aquatic_terrestrial": {
+      "no_collector_FE": {
+        "n": 1391,
+        "sites": 141,
+        "dates": 602,
+        "fe": [
+          "SiteKey",
+          "YearMonth"
+        ],
+        "iterations": 17,
+        "within_r2": 0.011223573375840679,
+        "terms": {
+          "L_AquaticPreyRate": {
+            "beta": -0.0038309563849079887,
+            "site_cluster_se": 0.009451931642167432,
+            "date_cluster_se": 0.008927168563964558,
+            "two_way_cluster_se": 0.009380556824703219,
+            "approx_95_interval": [
+              -0.022216847761326295,
+              0.014554934991510319
+            ]
+          },
+          "L_TerrestrialPreyRate": {
+            "beta": 0.01499589837817919,
+            "site_cluster_se": 0.00936144650873567,
+            "date_cluster_se": 0.008975105231196427,
+            "two_way_cluster_se": 0.009074621256848842,
+            "approx_95_interval": [
+              -0.002790359285244539,
+              0.03278215604160292
+            ]
+          },
+          "Start30": {
+            "beta": -0.019110335265323117,
+            "site_cluster_se": 0.034761165723297904,
+            "date_cluster_se": 0.02923994749366172,
+            "two_way_cluster_se": 0.03412539322934937,
+            "approx_95_interval": [
+              -0.08599610599484787,
+              0.04777543546420164
+            ]
+          },
+          "Temp5": {
+            "beta": -0.0506152320290596,
+            "site_cluster_se": 0.04536784236390248,
+            "date_cluster_se": 0.047615064128255696,
+            "two_way_cluster_se": 0.05026384280915514,
+            "approx_95_interval": [
+              -0.14913236393500368,
+              0.04790189987688448
+            ]
+          },
+          "Jul30": {
+            "beta": 0.10482771471036847,
+            "site_cluster_se": 0.07121513809485339,
+            "date_cluster_se": 0.06759418123546199,
+            "two_way_cluster_se": 0.07405281245117495,
+            "approx_95_interval": [
+              -0.040315797693934424,
+              0.24997122711467137
+            ]
+          },
+          "Jul30sq": {
+            "beta": -0.06017203754037275,
+            "site_cluster_se": 0.02321507885511032,
+            "date_cluster_se": 0.021883528036297784,
+            "two_way_cluster_se": 0.024513341074773244,
+            "approx_95_interval": [
+              -0.10821818604692832,
+              -0.012125889033817193
+            ]
+          }
+        }
+      },
+      "exact_coordinate_FE": {
+        "n": 1030,
+        "sites": 238,
+        "dates": 528,
+        "fe": [
+          "SiteKey",
+          "YearMonth",
+          "BatCollector"
+        ],
+        "iterations": 86,
+        "within_r2": 0.016095155500249203,
+        "terms": {
+          "L_AquaticPreyRate": {
+            "beta": 0.015251462406836674,
+            "site_cluster_se": 0.011232180910140877,
+            "date_cluster_se": 0.010152346617393762,
+            "two_way_cluster_se": 0.011189588140045571,
+            "approx_95_interval": [
+              -0.006680130347652644,
+              0.037183055161325994
+            ]
+          },
+          "L_TerrestrialPreyRate": {
+            "beta": 0.001664067891578511,
+            "site_cluster_se": 0.012828671915698388,
+            "date_cluster_se": 0.011054711059984281,
+            "two_way_cluster_se": 0.012492402224219002,
+            "approx_95_interval": [
+              -0.022821040467890734,
+              0.026149176251047755
+            ]
+          },
+          "Start30": {
+            "beta": -0.01923545720593607,
+            "site_cluster_se": 0.04098309960511863,
+            "date_cluster_se": 0.03644665984965487,
+            "two_way_cluster_se": 0.04098969677579537,
+            "approx_95_interval": [
+              -0.099575262886495,
+              0.06110434847462286
+            ]
+          },
+          "Temp5": {
+            "beta": -0.09539834294690162,
+            "site_cluster_se": 0.05452045335699551,
+            "date_cluster_se": 0.047366164499602785,
+            "two_way_cluster_se": 0.05368703503748154,
+            "approx_95_interval": [
+              -0.20062493162036543,
+              0.009828245726562199
+            ]
+          },
+          "Jul30": {
+            "beta": 0.042672248001867655,
+            "site_cluster_se": 0.08603838647569988,
+            "date_cluster_se": 0.07822833527493381,
+            "two_way_cluster_se": 0.0880857819114484,
+            "approx_95_interval": [
+              -0.1299758845445712,
+              0.21532038054830654
+            ]
+          },
+          "Jul30sq": {
+            "beta": -0.07455973762214656,
+            "site_cluster_se": 0.02672899288783265,
+            "date_cluster_se": 0.024222324442551152,
+            "two_way_cluster_se": 0.026798342363618666,
+            "approx_95_interval": [
+              -0.12708448865483915,
+              -0.02203498658945397
+            ]
+          }
+        }
+      },
+      "leave_year_out": {
+        "2017": {
+          "n": 1103,
+          "sites": 129,
+          "dates": 464,
+          "fe": [
+            "SiteKey",
+            "YearMonth",
+            "BatCollector"
+          ],
+          "iterations": 49,
+          "within_r2": 0.011078239992099115,
+          "terms": {
+            "L_AquaticPreyRate": {
+              "beta": 0.0031691737639457204,
+              "site_cluster_se": 0.011322652932780434,
+              "date_cluster_se": 0.009908425357374217,
+              "two_way_cluster_se": 0.01099601540217546,
+              "approx_95_interval": [
+                -0.01838301642431818,
+                0.02472136395220962
+              ]
+            },
+            "L_TerrestrialPreyRate": {
+              "beta": 0.013314771888039059,
+              "site_cluster_se": 0.011824337069841147,
+              "date_cluster_se": 0.010415510027623573,
+              "two_way_cluster_se": 0.011105849590409549,
+              "approx_95_interval": [
+                -0.008452693309163657,
+                0.035082237085241774
+              ]
+            },
+            "Start30": {
+              "beta": -0.03871172106512401,
+              "site_cluster_se": 0.04110222860836538,
+              "date_cluster_se": 0.03662155341327447,
+              "two_way_cluster_se": 0.0402151963087697,
+              "approx_95_interval": [
+                -0.11753350583031262,
+                0.040110063700064605
+              ]
+            },
+            "Temp5": {
+              "beta": -0.01453010697601997,
+              "site_cluster_se": 0.04391109389890375,
+              "date_cluster_se": 0.04728590097664128,
+              "two_way_cluster_se": 0.04744975470757205,
+              "approx_95_interval": [
+                -0.10753162620286119,
+                0.07847141225082124
+              ]
+            },
+            "Jul30": {
+              "beta": 0.08111170932559586,
+              "site_cluster_se": 0.0778138098884296,
+              "date_cluster_se": 0.07470017976646257,
+              "two_way_cluster_se": 0.07937934844791192,
+              "approx_95_interval": [
+                -0.0744718136323115,
+                0.23669523228350323
+              ]
+            },
+            "Jul30sq": {
+              "beta": -0.055722902873273174,
+              "site_cluster_se": 0.023672099937115224,
+              "date_cluster_se": 0.02366957327641835,
+              "two_way_cluster_se": 0.025250525757081123,
+              "approx_95_interval": [
+                -0.10521393335715218,
+                -0.006231872389394176
+              ]
+            }
+          }
+        },
+        "2018": {
+          "n": 985,
+          "sites": 132,
+          "dates": 435,
+          "fe": [
+            "SiteKey",
+            "YearMonth",
+            "BatCollector"
+          ],
+          "iterations": 66,
+          "within_r2": 0.014190305403043224,
+          "terms": {
+            "L_AquaticPreyRate": {
+              "beta": 0.010310466329417862,
+              "site_cluster_se": 0.01218116972809885,
+              "date_cluster_se": 0.011002978060691965,
+              "two_way_cluster_se": 0.012322265633591857,
+              "approx_95_interval": [
+                -0.013841174312422176,
+                0.0344621069712579
+              ]
+            },
+            "L_TerrestrialPreyRate": {
+              "beta": 0.017329916298195105,
+              "site_cluster_se": 0.011864186472967136,
+              "date_cluster_se": 0.010978670348497241,
+              "two_way_cluster_se": 0.010961950080467232,
+              "approx_95_interval": [
+                -0.00415550585952067,
+                0.03881533845591088
+              ]
+            },
+            "Start30": {
+              "beta": -0.03441336295066277,
+              "site_cluster_se": 0.04083049715819055,
+              "date_cluster_se": 0.03769765915161628,
+              "two_way_cluster_se": 0.04055628958642717,
+              "approx_95_interval": [
+                -0.11390369054006003,
+                0.045076964638734486
+              ]
+            },
+            "Temp5": {
+              "beta": -0.07465387276487956,
+              "site_cluster_se": 0.05233833202234225,
+              "date_cluster_se": 0.046678497688442774,
+              "two_way_cluster_se": 0.052337056584246894,
+              "approx_95_interval": [
+                -0.17723450367000348,
+                0.027926758140244354
+              ]
+            },
+            "Jul30": {
+              "beta": 0.07388307400090595,
+              "site_cluster_se": 0.09568952883904146,
+              "date_cluster_se": 0.08625186766707263,
+              "two_way_cluster_se": 0.09753185938834925,
+              "approx_95_interval": [
+                -0.11727937040025858,
+                0.26504551840207047
+              ]
+            },
+            "Jul30sq": {
+              "beta": -0.04664632637755871,
+              "site_cluster_se": 0.027484575356168415,
+              "date_cluster_se": 0.026031494911689552,
+              "two_way_cluster_se": 0.02886993866489379,
+              "approx_95_interval": [
+                -0.10323140616075054,
+                0.009938753405633119
+              ]
+            }
+          }
+        },
+        "2019": {
+          "n": 893,
+          "sites": 120,
+          "dates": 411,
+          "fe": [
+            "SiteKey",
+            "YearMonth",
+            "BatCollector"
+          ],
+          "iterations": 50,
+          "within_r2": 0.02031301137250119,
+          "terms": {
+            "L_AquaticPreyRate": {
+              "beta": -0.008732630496413839,
+              "site_cluster_se": 0.009925410116478937,
+              "date_cluster_se": 0.01097270249695884,
+              "two_way_cluster_se": 0.009990745903619539,
+              "approx_95_interval": [
+                -0.028314492467508137,
+                0.010849231474680459
+              ]
+            },
+            "L_TerrestrialPreyRate": {
+              "beta": 0.007645485341416156,
+              "site_cluster_se": 0.010256552781873566,
+              "date_cluster_se": 0.010539993725883209,
+              "two_way_cluster_se": 0.00949056271955062,
+              "approx_95_interval": [
+                -0.010956017588903057,
+                0.02624698827173537
+              ]
+            },
+            "Start30": {
+              "beta": -0.03773060447882554,
+              "site_cluster_se": 0.047891847337364075,
+              "date_cluster_se": 0.03957608202293044,
+              "two_way_cluster_se": 0.0476317016591964,
+              "approx_95_interval": [
+                -0.13108873973085047,
+                0.055627530773199395
+              ]
+            },
+            "Temp5": {
+              "beta": -0.1302346258754486,
+              "site_cluster_se": 0.04670509595158719,
+              "date_cluster_se": 0.055175190812166056,
+              "two_way_cluster_se": 0.0544880429178262,
+              "approx_95_interval": [
+                -0.23703118999438794,
+                -0.023438061756509254
+              ]
+            },
+            "Jul30": {
+              "beta": 0.13525418138809908,
+              "site_cluster_se": 0.09235337957676992,
+              "date_cluster_se": 0.08922535626019533,
+              "two_way_cluster_se": 0.09565564189871215,
+              "approx_95_interval": [
+                -0.05223087673337673,
+                0.3227392395095749
+              ]
+            },
+            "Jul30sq": {
+              "beta": -0.09218981180144008,
+              "site_cluster_se": 0.02855579345213551,
+              "date_cluster_se": 0.02784765651683841,
+              "two_way_cluster_se": 0.030283850825837726,
+              "approx_95_interval": [
+                -0.151546159420082,
+                -0.03283346418279814
+              ]
+            }
+          }
+        },
+        "2020": {
+          "n": 1144,
+          "sites": 134,
+          "dates": 490,
+          "fe": [
+            "SiteKey",
+            "YearMonth",
+            "BatCollector"
+          ],
+          "iterations": 54,
+          "within_r2": 0.004906181007211519,
+          "terms": {
+            "L_AquaticPreyRate": {
+              "beta": -0.0014966728202394932,
+              "site_cluster_se": 0.009959674790206523,
+              "date_cluster_se": 0.009718070529556365,
+              "two_way_cluster_se": 0.009746735114742286,
+              "approx_95_interval": [
+                -0.020600273645134372,
+                0.017606928004655388
+              ]
+            },
+            "L_TerrestrialPreyRate": {
+              "beta": 0.011065445620686705,
+              "site_cluster_se": 0.009972213297942812,
+              "date_cluster_se": 0.010001017022689865,
+              "two_way_cluster_se": 0.009268786799459207,
+              "approx_95_interval": [
+                -0.007101376506253339,
+                0.02923226774762675
+              ]
+            },
+            "Start30": {
+              "beta": -0.01900626558803251,
+              "site_cluster_se": 0.03978880829855487,
+              "date_cluster_se": 0.03593064910049342,
+              "two_way_cluster_se": 0.03990172959533388,
+              "approx_95_interval": [
+                -0.09721365559488691,
+                0.0592011244188219
+              ]
+            },
+            "Temp5": {
+              "beta": -0.018781241801468212,
+              "site_cluster_se": 0.0455528651970047,
+              "date_cluster_se": 0.04873513445990742,
+              "two_way_cluster_se": 0.049887880253335015,
+              "approx_95_interval": [
+                -0.11656148709800485,
+                0.07899900349506842
+              ]
+            },
+            "Jul30": {
+              "beta": 0.05731665064574447,
+              "site_cluster_se": 0.07735280026557867,
+              "date_cluster_se": 0.07289528237655662,
+              "two_way_cluster_se": 0.07730282072958254,
+              "approx_95_interval": [
+                -0.0941968779842373,
+                0.20883017927572622
+              ]
+            },
+            "Jul30sq": {
+              "beta": -0.03897055976974871,
+              "site_cluster_se": 0.026186434445716427,
+              "date_cluster_se": 0.024321219858821082,
+              "two_way_cluster_se": 0.026774198440833796,
+              "approx_95_interval": [
+                -0.09144798871378296,
+                0.013506869174285528
+              ]
+            }
+          }
+        }
+      }
+    },
+    "total_disjoint_prey": {
+      "no_collector_FE": {
+        "n": 1391,
+        "sites": 141,
+        "dates": 602,
+        "fe": [
+          "SiteKey",
+          "YearMonth"
+        ],
+        "iterations": 17,
+        "within_r2": 0.014259139479847915,
+        "terms": {
+          "L_AquaDipCR": {
+            "beta": -0.0019516798212007196,
+            "site_cluster_se": 0.00824340512335954,
+            "date_cluster_se": 0.008799771662553229,
+            "two_way_cluster_se": 0.00798348760731315,
+            "approx_95_interval": [
+              -0.017599315531534494,
+              0.013695955889133055
+            ]
+          },
+          "L_AquaNonDip": {
+            "beta": 0.0013009480129879865,
+            "site_cluster_se": 0.007846207798954858,
+            "date_cluster_se": 0.006792256148492891,
+            "two_way_cluster_se": 0.007807881513909792,
+            "approx_95_interval": [
+              -0.014002499754275206,
+              0.01660439578025118
+            ]
+          },
+          "L_TerrMothCR": {
+            "beta": 0.026437431495625288,
+            "site_cluster_se": 0.011930328768374236,
+            "date_cluster_se": 0.011210804356075159,
+            "two_way_cluster_se": 0.012015805466193848,
+            "approx_95_interval": [
+              0.002886452781885346,
+              0.04998841020936523
+            ]
+          },
+          "L_TerrOtherCR": {
+            "beta": -0.007010963615923916,
+            "site_cluster_se": 0.009880236930225139,
+            "date_cluster_se": 0.008842878911566994,
+            "two_way_cluster_se": 0.009487245835424561,
+            "approx_95_interval": [
+              -0.025605965453356055,
+              0.011584038221508225
+            ]
+          },
+          "Start30": {
+            "beta": -0.022550725067745823,
+            "site_cluster_se": 0.03532302207531254,
+            "date_cluster_se": 0.029243085844193613,
+            "two_way_cluster_se": 0.03446517652324905,
+            "approx_95_interval": [
+              -0.09010247105331395,
+              0.045001020917822314
+            ]
+          },
+          "Temp5": {
+            "beta": -0.047079454024530565,
+            "site_cluster_se": 0.044995063591106,
+            "date_cluster_se": 0.04730708282494198,
+            "two_way_cluster_se": 0.0497486168167882,
+            "approx_95_interval": [
+              -0.14458674298543545,
+              0.050427834936374316
+            ]
+          },
+          "Jul30": {
+            "beta": 0.1066481951694447,
+            "site_cluster_se": 0.07050433712888146,
+            "date_cluster_se": 0.0671260472997721,
+            "two_way_cluster_se": 0.0734401398512619,
+            "approx_95_interval": [
+              -0.03729447893902861,
+              0.250590869277918
+            ]
+          },
+          "Jul30sq": {
+            "beta": -0.061536306443913724,
+            "site_cluster_se": 0.023279266271464764,
+            "date_cluster_se": 0.02185778315301718,
+            "two_way_cluster_se": 0.024496593105181656,
+            "approx_95_interval": [
+              -0.10954962893006977,
+              -0.013522983957757681
+            ]
+          }
+        }
+      },
+      "exact_coordinate_FE": {
+        "n": 1030,
+        "sites": 238,
+        "dates": 528,
+        "fe": [
+          "SiteKey",
+          "YearMonth",
+          "BatCollector"
+        ],
+        "iterations": 87,
+        "within_r2": 0.016695259796890016,
+        "terms": {
+          "L_AquaDipCR": {
+            "beta": 0.0061859915558009175,
+            "site_cluster_se": 0.009903850284570222,
+            "date_cluster_se": 0.009991130644736664,
+            "two_way_cluster_se": 0.009844401752292288,
+            "approx_95_interval": [
+              -0.013109035878691968,
+              0.025481018990293803
+            ]
+          },
+          "L_AquaNonDip": {
+            "beta": 0.010683015546534596,
+            "site_cluster_se": 0.008682942555705965,
+            "date_cluster_se": 0.007566849732970871,
+            "two_way_cluster_se": 0.008635338417934667,
+            "approx_95_interval": [
+              -0.00624224775261735,
+              0.02760827884568654
+            ]
+          },
+          "L_TerrMothCR": {
+            "beta": 0.005412498735206721,
+            "site_cluster_se": 0.012947330504789958,
+            "date_cluster_se": 0.012030272350096837,
+            "two_way_cluster_se": 0.012897959014681173,
+            "approx_95_interval": [
+              -0.01986750093356838,
+              0.03069249840398182
+            ]
+          },
+          "L_TerrOtherCR": {
+            "beta": -0.003885262167598761,
+            "site_cluster_se": 0.012766638226444998,
+            "date_cluster_se": 0.010405073199249345,
+            "two_way_cluster_se": 0.01247944059208259,
+            "approx_95_interval": [
+              -0.028344965728080637,
+              0.020574441392883114
+            ]
+          },
+          "Start30": {
+            "beta": -0.01879010467186318,
+            "site_cluster_se": 0.04123244765621977,
+            "date_cluster_se": 0.036652882908751024,
+            "two_way_cluster_se": 0.041300156639498334,
+            "approx_95_interval": [
+              -0.09973841168527992,
+              0.06215820234155356
+            ]
+          },
+          "Temp5": {
+            "beta": -0.09505543412875102,
+            "site_cluster_se": 0.054663406033100215,
+            "date_cluster_se": 0.047369743169954015,
+            "two_way_cluster_se": 0.05379484853890884,
+            "approx_95_interval": [
+              -0.20049333726501234,
+              0.010382469007510303
+            ]
+          },
+          "Jul30": {
+            "beta": 0.041256068027661005,
+            "site_cluster_se": 0.0853465496836023,
+            "date_cluster_se": 0.07796795952726927,
+            "two_way_cluster_se": 0.0872793337914201,
+            "approx_95_interval": [
+              -0.12981142620352237,
+              0.2123235622588444
+            ]
+          },
+          "Jul30sq": {
+            "beta": -0.0755602837395246,
+            "site_cluster_se": 0.027017906726693505,
+            "date_cluster_se": 0.024441541267165672,
+            "two_way_cluster_se": 0.027044240970532384,
+            "approx_95_interval": [
+              -0.12856699604176808,
+              -0.02255357143728113
+            ]
+          }
+        }
+      },
+      "leave_year_out": {
+        "2017": {
+          "n": 1103,
+          "sites": 129,
+          "dates": 464,
+          "fe": [
+            "SiteKey",
+            "YearMonth",
+            "BatCollector"
+          ],
+          "iterations": 49,
+          "within_r2": 0.01700429914300361,
+          "terms": {
+            "L_AquaDipCR": {
+              "beta": 0.009805739074748281,
+              "site_cluster_se": 0.01102870680912009,
+              "date_cluster_se": 0.010222433971625037,
+              "two_way_cluster_se": 0.010405296288209884,
+              "approx_95_interval": [
+                -0.010588641650143091,
+                0.030200119799639654
+              ]
+            },
+            "L_AquaNonDip": {
+              "beta": 0.001434184927562816,
+              "site_cluster_se": 0.008773190004641843,
+              "date_cluster_se": 0.007450945029340253,
+              "two_way_cluster_se": 0.008663997186134113,
+              "approx_95_interval": [
+                -0.015547249557260046,
+                0.01841561941238568
+              ]
+            },
+            "L_TerrMothCR": {
+              "beta": 0.02830607359588072,
+              "site_cluster_se": 0.013095944389106676,
+              "date_cluster_se": 0.012535321090529898,
+              "two_way_cluster_se": 0.013003069798363721,
+              "approx_95_interval": [
+                0.0028200567910878285,
+                0.05379209040067361
+              ]
+            },
+            "L_TerrOtherCR": {
+              "beta": -0.013293544783795531,
+              "site_cluster_se": 0.01193067851605065,
+              "date_cluster_se": 0.010319480674015306,
+              "two_way_cluster_se": 0.011530344872777178,
+              "approx_95_interval": [
+                -0.0358930207344388,
+                0.009305931166847739
+              ]
+            },
+            "Start30": {
+              "beta": -0.038143783613835344,
+              "site_cluster_se": 0.04132617223777552,
+              "date_cluster_se": 0.036673930959392614,
+              "two_way_cluster_se": 0.040366655292288084,
+              "approx_95_interval": [
+                -0.11726242798671999,
+                0.0409748607590493
+              ]
+            },
+            "Temp5": {
+              "beta": -0.010067764185933276,
+              "site_cluster_se": 0.04419499870261971,
+              "date_cluster_se": 0.046902749112446386,
+              "two_way_cluster_se": 0.04748925701941487,
+              "approx_95_interval": [
+                -0.10314670794398642,
+                0.08301117957211987
+              ]
+            },
+            "Jul30": {
+              "beta": 0.08553853087951536,
+              "site_cluster_se": 0.07570694661566604,
+              "date_cluster_se": 0.07344286468888717,
+              "two_way_cluster_se": 0.07729235692037549,
+              "approx_95_interval": [
+                -0.0659544886844206,
+                0.2370315504434513
+              ]
+            },
+            "Jul30sq": {
+              "beta": -0.05793199012279163,
+              "site_cluster_se": 0.023628945014244285,
+              "date_cluster_se": 0.0234675920095105,
+              "two_way_cluster_se": 0.025101200009544872,
+              "approx_95_interval": [
+                -0.10713034214149958,
+                -0.008733638104083681
+              ]
+            }
+          }
+        },
+        "2018": {
+          "n": 985,
+          "sites": 132,
+          "dates": 435,
+          "fe": [
+            "SiteKey",
+            "YearMonth",
+            "BatCollector"
+          ],
+          "iterations": 70,
+          "within_r2": 0.018099765014554126,
+          "terms": {
+            "L_AquaDipCR": {
+              "beta": -0.00012672440495766494,
+              "site_cluster_se": 0.009512670376805879,
+              "date_cluster_se": 0.010858713496390164,
+              "two_way_cluster_se": 0.009563177045933716,
+              "approx_95_interval": [
+                -0.01887055141498775,
+                0.018617102605072416
+              ]
+            },
+            "L_AquaNonDip": {
+              "beta": 0.01908936674180552,
+              "site_cluster_se": 0.00929567106405486,
+              "date_cluster_se": 0.008558427542473438,
+              "two_way_cluster_se": 0.00925418312716922,
+              "approx_95_interval": [
+                0.0009511678125538464,
+                0.03722756567105719
+              ]
+            },
+            "L_TerrMothCR": {
+              "beta": 0.012596930707389218,
+              "site_cluster_se": 0.012983807647501998,
+              "date_cluster_se": 0.013153628997132039,
+              "two_way_cluster_se": 0.012530174839371706,
+              "approx_95_interval": [
+                -0.011962211977779325,
+                0.03715607339255776
+              ]
+            },
+            "L_TerrOtherCR": {
+              "beta": 0.003973971413485417,
+              "site_cluster_se": 0.01249673507965906,
+              "date_cluster_se": 0.010904818313540877,
+              "two_way_cluster_se": 0.01188028167227998,
+              "approx_95_interval": [
+                -0.019311380664183343,
+                0.027259323491154175
+              ]
+            },
+            "Start30": {
+              "beta": -0.03640331203496524,
+              "site_cluster_se": 0.04030705982148047,
+              "date_cluster_se": 0.03763663192244024,
+              "two_way_cluster_se": 0.04009152092121434,
+              "approx_95_interval": [
+                -0.11498269304054534,
+                0.04217606897061487
+              ]
+            },
+            "Temp5": {
+              "beta": -0.07570879179103258,
+              "site_cluster_se": 0.05275569197596289,
+              "date_cluster_se": 0.04650244657784147,
+              "two_way_cluster_se": 0.052471197485327956,
+              "approx_95_interval": [
+                -0.1785523388622754,
+                0.027134755280210213
+              ]
+            },
+            "Jul30": {
+              "beta": 0.07868783488664403,
+              "site_cluster_se": 0.0955323211826743,
+              "date_cluster_se": 0.08563569148075617,
+              "two_way_cluster_se": 0.09696947326598784,
+              "approx_95_interval": [
+                -0.11137233271469214,
+                0.2687480024879802
+              ]
+            },
+            "Jul30sq": {
+              "beta": -0.04880029652563354,
+              "site_cluster_se": 0.027646012030453845,
+              "date_cluster_se": 0.025901597381364307,
+              "two_way_cluster_se": 0.028782045452659357,
+              "approx_95_interval": [
+                -0.10521310561284587,
+                0.007612512561578799
+              ]
+            }
+          }
+        },
+        "2019": {
+          "n": 893,
+          "sites": 120,
+          "dates": 411,
+          "fe": [
+            "SiteKey",
+            "YearMonth",
+            "BatCollector"
+          ],
+          "iterations": 49,
+          "within_r2": 0.026439455879807117,
+          "terms": {
+            "L_AquaDipCR": {
+              "beta": -0.008763254985970685,
+              "site_cluster_se": 0.010088499426458173,
+              "date_cluster_se": 0.010559053243700078,
+              "two_way_cluster_se": 0.009692404623625856,
+              "approx_95_interval": [
+                -0.027760368048277362,
+                0.010233858076335992
+              ]
+            },
+            "L_AquaNonDip": {
+              "beta": 0.0017507690320698098,
+              "site_cluster_se": 0.01115645208489851,
+              "date_cluster_se": 0.008746580686652936,
+              "two_way_cluster_se": 0.0111563622292947,
+              "approx_95_interval": [
+                -0.0201157009373478,
+                0.023617239001487423
+              ]
+            },
+            "L_TerrMothCR": {
+              "beta": 0.03142765181233467,
+              "site_cluster_se": 0.013882390978959278,
+              "date_cluster_se": 0.012731446849403782,
+              "two_way_cluster_se": 0.013523619922150107,
+              "approx_95_interval": [
+                0.004921356764920462,
+                0.05793394685974888
+              ]
+            },
+            "L_TerrOtherCR": {
+              "beta": -0.018186482071835427,
+              "site_cluster_se": 0.011012669459856711,
+              "date_cluster_se": 0.010227347365142057,
+              "two_way_cluster_se": 0.010745674190499611,
+              "approx_95_interval": [
+                -0.039248003485214664,
+                0.00287503934154381
+              ]
+            },
+            "Start30": {
+              "beta": -0.04070841104392714,
+              "site_cluster_se": 0.049220495271627564,
+              "date_cluster_se": 0.03980611337390854,
+              "two_way_cluster_se": 0.04881174078841639,
+              "approx_95_interval": [
+                -0.13637942298922326,
+                0.05496260090136898
+              ]
+            },
+            "Temp5": {
+              "beta": -0.12938629012145042,
+              "site_cluster_se": 0.04656304024089121,
+              "date_cluster_se": 0.05530819149238958,
+              "two_way_cluster_se": 0.054542302907643905,
+              "approx_95_interval": [
+                -0.23628920382043248,
+                -0.022483376422468365
+              ]
+            },
+            "Jul30": {
+              "beta": 0.12897819965777338,
+              "site_cluster_se": 0.09086493389212656,
+              "date_cluster_se": 0.0896291536492225,
+              "two_way_cluster_se": 0.0948503317487736,
+              "approx_95_interval": [
+                -0.056928450569822875,
+                0.31488484988536963
+              ]
+            },
+            "Jul30sq": {
+              "beta": -0.09286613677597286,
+              "site_cluster_se": 0.028112947845431727,
+              "date_cluster_se": 0.027922083818073422,
+              "two_way_cluster_se": 0.029937161745737406,
+              "approx_95_interval": [
+                -0.15154297379761816,
+                -0.034189299754327544
+              ]
+            }
+          }
+        },
+        "2020": {
+          "n": 1144,
+          "sites": 134,
+          "dates": 490,
+          "fe": [
+            "SiteKey",
+            "YearMonth",
+            "BatCollector"
+          ],
+          "iterations": 54,
+          "within_r2": 0.007787030998184008,
+          "terms": {
+            "L_AquaDipCR": {
+              "beta": 0.0018247361711796958,
+              "site_cluster_se": 0.009373108532919734,
+              "date_cluster_se": 0.009221520659735577,
+              "two_way_cluster_se": 0.00913448492924409,
+              "approx_95_interval": [
+                -0.01607885429013872,
+                0.01972832663249811
+              ]
+            },
+            "L_AquaNonDip": {
+              "beta": 0.005126754880371164,
+              "site_cluster_se": 0.008312717940261944,
+              "date_cluster_se": 0.007253493309321964,
+              "two_way_cluster_se": 0.008105954626243294,
+              "approx_95_interval": [
+                -0.01076091618706569,
+                0.021014425947808016
+              ]
+            },
+            "L_TerrMothCR": {
+              "beta": 0.02150562886514207,
+              "site_cluster_se": 0.012696807257431116,
+              "date_cluster_se": 0.012025061186125183,
+              "two_way_cluster_se": 0.012652089622699389,
+              "approx_95_interval": [
+                -0.0032924667953487287,
+                0.046303724525632875
+              ]
+            },
+            "L_TerrOtherCR": {
+              "beta": -0.011230483504568633,
+              "site_cluster_se": 0.01093806819965597,
+              "date_cluster_se": 0.009987107800730418,
+              "two_way_cluster_se": 0.010476879866551771,
+              "approx_95_interval": [
+                -0.031765168043010106,
+                0.009304201033872837
+              ]
+            },
+            "Start30": {
+              "beta": -0.018999705619133018,
+              "site_cluster_se": 0.03982370818189198,
+              "date_cluster_se": 0.03599271170068408,
+              "two_way_cluster_se": 0.04001107983454549,
+              "approx_95_interval": [
+                -0.09742142209484218,
+                0.059422010856576155
+              ]
+            },
+            "Temp5": {
+              "beta": -0.01926359852360485,
+              "site_cluster_se": 0.045602034814861525,
+              "date_cluster_se": 0.04848038011334578,
+              "two_way_cluster_se": 0.04973594128515888,
+              "approx_95_interval": [
+                -0.11674604344251625,
+                0.07821884639530656
+              ]
+            },
+            "Jul30": {
+              "beta": 0.06271767780550447,
+              "site_cluster_se": 0.07627320963226365,
+              "date_cluster_se": 0.07248463493245783,
+              "two_way_cluster_se": 0.0763593115022398,
+              "approx_95_interval": [
+                -0.08694657273888554,
+                0.21238192834989447
+              ]
+            },
+            "Jul30sq": {
+              "beta": -0.04059568352348426,
+              "site_cluster_se": 0.026216272315746886,
+              "date_cluster_se": 0.0241844020295081,
+              "two_way_cluster_se": 0.026689070722446806,
+              "approx_95_interval": [
+                -0.09290626213948,
+                0.011714895092511474
+              ]
+            }
+          }
+        }
+      }
+    },
+    "small_myotis_aquatic_terrestrial": {
+      "no_collector_FE": {
+        "n": 1391,
+        "sites": 141,
+        "dates": 602,
+        "fe": [
+          "SiteKey",
+          "YearMonth"
+        ],
+        "iterations": 17,
+        "within_r2": 0.025019084801402025,
+        "terms": {
+          "L_AquaticPreyRate": {
+            "beta": 0.009871580754395079,
+            "site_cluster_se": 0.015872134708651,
+            "date_cluster_se": 0.01472706619397554,
+            "two_way_cluster_se": 0.01581747367494289,
+            "approx_95_interval": [
+              -0.02113066764849298,
+              0.04087382915728314
+            ]
+          },
+          "L_TerrestrialPreyRate": {
+            "beta": 0.012473294808520967,
+            "site_cluster_se": 0.017101907149091253,
+            "date_cluster_se": 0.016301166330834532,
+            "two_way_cluster_se": 0.01700470070089539,
+            "approx_95_interval": [
+              -0.020855918565234,
+              0.045802508182275936
+            ]
+          },
+          "Start30": {
+            "beta": 0.23037327683081718,
+            "site_cluster_se": 0.056395710785573205,
+            "date_cluster_se": 0.05103672170986195,
+            "two_way_cluster_se": 0.05396092120300457,
+            "approx_95_interval": [
+              0.12460987127292822,
+              0.33613668238870614
+            ]
+          },
+          "Temp5": {
+            "beta": -0.05051909837544228,
+            "site_cluster_se": 0.0564299849150289,
+            "date_cluster_se": 0.07184788733325234,
+            "two_way_cluster_se": 0.06548736965637632,
+            "approx_95_interval": [
+              -0.17887434290193985,
+              0.0778361461510553
+            ]
+          },
+          "Jul30": {
+            "beta": -0.02345961471699614,
+            "site_cluster_se": 0.10844492577816597,
+            "date_cluster_se": 0.11265290662769036,
+            "two_way_cluster_se": 0.11286624336837581,
+            "approx_95_interval": [
+              -0.24467745171901273,
+              0.19775822228502044
+            ]
+          },
+          "Jul30sq": {
+            "beta": -0.08448156047557671,
+            "site_cluster_se": 0.03345397229773733,
+            "date_cluster_se": 0.032709620258757156,
+            "two_way_cluster_se": 0.03418854188665007,
+            "approx_95_interval": [
+              -0.15149110257341086,
+              -0.01747201837774258
+            ]
+          }
+        }
+      },
+      "exact_coordinate_FE": {
+        "n": 1030,
+        "sites": 238,
+        "dates": 528,
+        "fe": [
+          "SiteKey",
+          "YearMonth",
+          "BatCollector"
+        ],
+        "iterations": 86,
+        "within_r2": 0.024630981333214397,
+        "terms": {
+          "L_AquaticPreyRate": {
+            "beta": 0.03241706413994005,
+            "site_cluster_se": 0.0187408035217497,
+            "date_cluster_se": 0.018322165849387447,
+            "two_way_cluster_se": 0.01941658487873488,
+            "approx_95_interval": [
+              -0.005639442222380317,
+              0.07047357050226041
+            ]
+          },
+          "L_TerrestrialPreyRate": {
+            "beta": -0.005178937267459771,
+            "site_cluster_se": 0.020408425458378242,
+            "date_cluster_se": 0.02038979333844835,
+            "two_way_cluster_se": 0.02083721590897919,
+            "approx_95_interval": [
+              -0.046019880449058984,
+              0.03566200591413944
+            ]
+          },
+          "Start30": {
+            "beta": 0.2085312989109684,
+            "site_cluster_se": 0.07335840409654486,
+            "date_cluster_se": 0.06430041542819999,
+            "two_way_cluster_se": 0.07302109908559117,
+            "approx_95_interval": [
+              0.06540994470320971,
+              0.35165265311872707
+            ]
+          },
+          "Temp5": {
+            "beta": -0.1335288450078267,
+            "site_cluster_se": 0.08728390099191975,
+            "date_cluster_se": 0.08409298981481172,
+            "two_way_cluster_se": 0.0900673407084593,
+            "approx_95_interval": [
+              -0.31006083279640695,
+              0.04300314278075354
+            ]
+          },
+          "Jul30": {
+            "beta": -0.019294829493200542,
+            "site_cluster_se": 0.153057444257832,
+            "date_cluster_se": 0.13072150866266166,
+            "two_way_cluster_se": 0.1528673545227901,
+            "approx_95_interval": [
+              -0.31891484435786915,
+              0.28032518537146806
+            ]
+          },
+          "Jul30sq": {
+            "beta": -0.10627291617882981,
+            "site_cluster_se": 0.043100067421743674,
+            "date_cluster_se": 0.03917477038034374,
+            "two_way_cluster_se": 0.042434786872412575,
+            "approx_95_interval": [
+              -0.18944509844875845,
+              -0.02310073390890116
+            ]
+          }
+        }
+      },
+      "leave_year_out": {
+        "2017": {
+          "n": 1103,
+          "sites": 129,
+          "dates": 464,
+          "fe": [
+            "SiteKey",
+            "YearMonth",
+            "BatCollector"
+          ],
+          "iterations": 49,
+          "within_r2": 0.02233611868626917,
+          "terms": {
+            "L_AquaticPreyRate": {
+              "beta": 0.022952193526772413,
+              "site_cluster_se": 0.01881200233760405,
+              "date_cluster_se": 0.01648297607089416,
+              "two_way_cluster_se": 0.018271702193870493,
+              "approx_95_interval": [
+                -0.012860342773213754,
+                0.05876472982675858
+              ]
+            },
+            "L_TerrestrialPreyRate": {
+              "beta": 0.002862557811286211,
+              "site_cluster_se": 0.021916874354937464,
+              "date_cluster_se": 0.019327871897983354,
+              "two_way_cluster_se": 0.02162415916339249,
+              "approx_95_interval": [
+                -0.03952079414896307,
+                0.045245909771535496
+              ]
+            },
+            "Start30": {
+              "beta": 0.15712595143213648,
+              "site_cluster_se": 0.07263414450668511,
+              "date_cluster_se": 0.07022508136983208,
+              "two_way_cluster_se": 0.07116318465853284,
+              "approx_95_interval": [
+                0.0176461095014121,
+                0.29660579336286086
+              ]
+            },
+            "Temp5": {
+              "beta": -0.03854996798578756,
+              "site_cluster_se": 0.07272624161836075,
+              "date_cluster_se": 0.08462624009993436,
+              "two_way_cluster_se": 0.08415835630344845,
+              "approx_95_interval": [
+                -0.2035003463405465,
+                0.1264004103689714
+              ]
+            },
+            "Jul30": {
+              "beta": -0.12556942058189047,
+              "site_cluster_se": 0.14366012608510484,
+              "date_cluster_se": 0.13169653706121268,
+              "two_way_cluster_se": 0.14911969005968098,
+              "approx_95_interval": [
+                -0.4178440130988652,
+                0.16670517193508427
+              ]
+            },
+            "Jul30sq": {
+              "beta": -0.1221263251822225,
+              "site_cluster_se": 0.04068063650271766,
+              "date_cluster_se": 0.03752834815145965,
+              "two_way_cluster_se": 0.04223916421216285,
+              "approx_95_interval": [
+                -0.2049150870380617,
+                -0.0393375633263833
+              ]
+            }
+          }
+        },
+        "2018": {
+          "n": 985,
+          "sites": 132,
+          "dates": 435,
+          "fe": [
+            "SiteKey",
+            "YearMonth",
+            "BatCollector"
+          ],
+          "iterations": 67,
+          "within_r2": 0.022638593135053786,
+          "terms": {
+            "L_AquaticPreyRate": {
+              "beta": 0.020262486525123316,
+              "site_cluster_se": 0.017508435532739976,
+              "date_cluster_se": 0.01643377439686788,
+              "two_way_cluster_se": 0.01745763103286405,
+              "approx_95_interval": [
+                -0.013954470299290221,
+                0.05447944334953685
+              ]
+            },
+            "L_TerrestrialPreyRate": {
+              "beta": 0.020090379268330814,
+              "site_cluster_se": 0.01916766988615066,
+              "date_cluster_se": 0.01961064764511395,
+              "two_way_cluster_se": 0.01943640587163836,
+              "approx_95_interval": [
+                -0.01800497624008037,
+                0.058185734776742
+              ]
+            },
+            "Start30": {
+              "beta": 0.13040149577110713,
+              "site_cluster_se": 0.06952704193448041,
+              "date_cluster_se": 0.07114326057702615,
+              "two_way_cluster_se": 0.07037095905490089,
+              "approx_95_interval": [
+                -0.0075255839764986066,
+                0.26832857551871286
+              ]
+            },
+            "Temp5": {
+              "beta": -0.16859994106006068,
+              "site_cluster_se": 0.07545074589229327,
+              "date_cluster_se": 0.07766073173830224,
+              "two_way_cluster_se": 0.08068876571378418,
+              "approx_95_interval": [
+                -0.3267499218590777,
+                -0.010449960261043695
+              ]
+            },
+            "Jul30": {
+              "beta": 0.17644349958757521,
+              "site_cluster_se": 0.16368826004966402,
+              "date_cluster_se": 0.14272489755495152,
+              "two_way_cluster_se": 0.16989886372056315,
+              "approx_95_interval": [
+                -0.15655827330472855,
+                0.509445272479879
+              ]
+            },
+            "Jul30sq": {
+              "beta": -0.11174108149952165,
+              "site_cluster_se": 0.043882155220791336,
+              "date_cluster_se": 0.037701946712671325,
+              "two_way_cluster_se": 0.044092789062580906,
+              "approx_95_interval": [
+                -0.1981629480621802,
+                -0.02531921493686308
+              ]
+            }
+          }
+        },
+        "2019": {
+          "n": 893,
+          "sites": 120,
+          "dates": 411,
+          "fe": [
+            "SiteKey",
+            "YearMonth",
+            "BatCollector"
+          ],
+          "iterations": 50,
+          "within_r2": 0.026744679874973643,
+          "terms": {
+            "L_AquaticPreyRate": {
+              "beta": 0.004973010832143724,
+              "site_cluster_se": 0.01864600614748917,
+              "date_cluster_se": 0.017948355772620328,
+              "two_way_cluster_se": 0.018030778993417675,
+              "approx_95_interval": [
+                -0.030367315994954923,
+                0.04031333765924237
+              ]
+            },
+            "L_TerrestrialPreyRate": {
+              "beta": 0.010363131579632312,
+              "site_cluster_se": 0.021756296261015412,
+              "date_cluster_se": 0.02047117691228081,
+              "two_way_cluster_se": 0.021709900248844276,
+              "approx_95_interval": [
+                -0.032188272908102465,
+                0.05291453606736709
+              ]
+            },
+            "Start30": {
+              "beta": 0.29907340839465474,
+              "site_cluster_se": 0.06978993453156572,
+              "date_cluster_se": 0.0689559308188505,
+              "two_way_cluster_se": 0.06752254392070646,
+              "approx_95_interval": [
+                0.1667292223100701,
+                0.4314175944792394
+              ]
+            },
+            "Temp5": {
+              "beta": -0.030724155188067113,
+              "site_cluster_se": 0.07822684229659693,
+              "date_cluster_se": 0.09194455350058808,
+              "two_way_cluster_se": 0.08470993942882182,
+              "approx_95_interval": [
+                -0.1967556364685579,
+                0.13530732609242366
+              ]
+            },
+            "Jul30": {
+              "beta": -0.16027312621599693,
+              "site_cluster_se": 0.13733800641326493,
+              "date_cluster_se": 0.15194743381216108,
+              "two_way_cluster_se": 0.14598010162261577,
+              "approx_95_interval": [
+                -0.44639412539632384,
+                0.12584787296432998
+              ]
+            },
+            "Jul30sq": {
+              "beta": -0.06657587088631596,
+              "site_cluster_se": 0.04622354155003226,
+              "date_cluster_se": 0.04414784289368758,
+              "two_way_cluster_se": 0.04709372934190698,
+              "approx_95_interval": [
+                -0.15887958039645364,
+                0.02572783862382172
+              ]
+            }
+          }
+        },
+        "2020": {
+          "n": 1144,
+          "sites": 134,
+          "dates": 490,
+          "fe": [
+            "SiteKey",
+            "YearMonth",
+            "BatCollector"
+          ],
+          "iterations": 54,
+          "within_r2": 0.016195477664112667,
+          "terms": {
+            "L_AquaticPreyRate": {
+              "beta": -0.00020690955363578925,
+              "site_cluster_se": 0.01861892542935292,
+              "date_cluster_se": 0.016726048147837486,
+              "two_way_cluster_se": 0.01852736470633632,
+              "approx_95_interval": [
+                -0.03652054437805498,
+                0.0361067252707834
+              ]
+            },
+            "L_TerrestrialPreyRate": {
+              "beta": 0.004057273253683906,
+              "site_cluster_se": 0.019604113843590096,
+              "date_cluster_se": 0.018362336747373063,
+              "two_way_cluster_se": 0.019695189989170588,
+              "approx_95_interval": [
+                -0.034545299125090446,
+                0.04265984563245826
+              ]
+            },
+            "Start30": {
+              "beta": 0.25567070394103136,
+              "site_cluster_se": 0.06942116584031688,
+              "date_cluster_se": 0.06666100595305847,
+              "two_way_cluster_se": 0.06819548426928253,
+              "approx_95_interval": [
+                0.1220075547732376,
+                0.3893338531088251
+              ]
+            },
+            "Temp5": {
+              "beta": -0.019864378842549154,
+              "site_cluster_se": 0.06343547418394146,
+              "date_cluster_se": 0.07932764555865454,
+              "two_way_cluster_se": 0.0729750521199918,
+              "approx_95_interval": [
+                -0.1628954809977331,
+                0.12316672331263478
+              ]
+            },
+            "Jul30": {
+              "beta": -0.01884756937803972,
+              "site_cluster_se": 0.12765136391245807,
+              "date_cluster_se": 0.128846783506475,
+              "two_way_cluster_se": 0.13309104598893476,
+              "approx_95_interval": [
+                -0.2797060195163518,
+                0.24201088076027238
+              ]
+            },
+            "Jul30sq": {
+              "beta": -0.06344608265672369,
+              "site_cluster_se": 0.042520312032179534,
+              "date_cluster_se": 0.03901147191415607,
+              "two_way_cluster_se": 0.043340710947903725,
+              "approx_95_interval": [
+                -0.148393876114615,
+                0.02150171080116761
+              ]
+            }
+          }
+        }
+      }
+    },
+    "small_myotis_disjoint_prey": {
+      "no_collector_FE": {
+        "n": 1391,
+        "sites": 141,
+        "dates": 602,
+        "fe": [
+          "SiteKey",
+          "YearMonth"
+        ],
+        "iterations": 17,
+        "within_r2": 0.030059533594703813,
+        "terms": {
+          "L_AquaDipCR": {
+            "beta": -0.013353607044702325,
+            "site_cluster_se": 0.014632760905857632,
+            "date_cluster_se": 0.01685759589910925,
+            "two_way_cluster_se": 0.015297963115325617,
+            "approx_95_interval": [
+              -0.043337614750740536,
+              0.016630400661335882
+            ]
+          },
+          "L_AquaNonDip": {
+            "beta": 0.021445923289432824,
+            "site_cluster_se": 0.01347304728091172,
+            "date_cluster_se": 0.01100856763492155,
+            "two_way_cluster_se": 0.0130101687666195,
+            "approx_95_interval": [
+              -0.004054007493141394,
+              0.04694585407200704
+            ]
+          },
+          "L_TerrMothCR": {
+            "beta": 0.03609602273940607,
+            "site_cluster_se": 0.019580678056086327,
+            "date_cluster_se": 0.017435081901787948,
+            "two_way_cluster_se": 0.019383149917853906,
+            "approx_95_interval": [
+              -0.001894951099587587,
+              0.07408699657839973
+            ]
+          },
+          "L_TerrOtherCR": {
+            "beta": -0.00330015650193645,
+            "site_cluster_se": 0.0178310351992626,
+            "date_cluster_se": 0.01689267964356575,
+            "two_way_cluster_se": 0.01765597203042374,
+            "approx_95_interval": [
+              -0.037905861681566975,
+              0.03130554867769408
+            ]
+          },
+          "Start30": {
+            "beta": 0.22611361599913526,
+            "site_cluster_se": 0.05699634778552238,
+            "date_cluster_se": 0.05102858719108666,
+            "two_way_cluster_se": 0.05447009961179022,
+            "approx_95_interval": [
+              0.11935222076002644,
+              0.3328750112382441
+            ]
+          },
+          "Temp5": {
+            "beta": -0.04479770084237877,
+            "site_cluster_se": 0.05713151826101927,
+            "date_cluster_se": 0.0724498138915614,
+            "two_way_cluster_se": 0.06642521863958031,
+            "approx_95_interval": [
+              -0.17499112937595618,
+              0.08539572769119863
+            ]
+          },
+          "Jul30": {
+            "beta": -0.030339425433462356,
+            "site_cluster_se": 0.10906297426033085,
+            "date_cluster_se": 0.1122099502423454,
+            "two_way_cluster_se": 0.11340891131459625,
+            "approx_95_interval": [
+              -0.252620891610071,
+              0.1919420407431463
+            ]
+          },
+          "Jul30sq": {
+            "beta": -0.08465865704842636,
+            "site_cluster_se": 0.03360510207349072,
+            "date_cluster_se": 0.03258137519198095,
+            "two_way_cluster_se": 0.03419964546521109,
+            "approx_95_interval": [
+              -0.1516899621602401,
+              -0.01762735193661262
+            ]
+          }
+        }
+      },
+      "exact_coordinate_FE": {
+        "n": 1030,
+        "sites": 238,
+        "dates": 528,
+        "fe": [
+          "SiteKey",
+          "YearMonth",
+          "BatCollector"
+        ],
+        "iterations": 87,
+        "within_r2": 0.025218784564520758,
+        "terms": {
+          "L_AquaDipCR": {
+            "beta": -0.0010950157505816571,
+            "site_cluster_se": 0.019875577472235475,
+            "date_cluster_se": 0.020139798328599468,
+            "two_way_cluster_se": 0.02062255586165326,
+            "approx_95_interval": [
+              -0.04151522523942205,
+              0.03932519373825873
+            ]
+          },
+          "L_AquaNonDip": {
+            "beta": 0.022175734498528412,
+            "site_cluster_se": 0.014156422443493908,
+            "date_cluster_se": 0.012755362071861912,
+            "two_way_cluster_se": 0.014078406661385625,
+            "approx_95_interval": [
+              -0.005417942557787412,
+              0.04976941155484424
+            ]
+          },
+          "L_TerrMothCR": {
+            "beta": 0.013435524869363608,
+            "site_cluster_se": 0.021070920249121182,
+            "date_cluster_se": 0.0200007756129276,
+            "two_way_cluster_se": 0.02091082725825506,
+            "approx_95_interval": [
+              -0.027549696556816307,
+              0.05442074629554352
+            ]
+          },
+          "L_TerrOtherCR": {
+            "beta": -0.0007452265866857443,
+            "site_cluster_se": 0.022463356358839625,
+            "date_cluster_se": 0.019334167800648245,
+            "two_way_cluster_se": 0.022375136466816138,
+            "approx_95_interval": [
+              -0.044600494061645374,
+              0.04311004088827389
+            ]
+          },
+          "Start30": {
+            "beta": 0.20975706993879437,
+            "site_cluster_se": 0.0740811998515271,
+            "date_cluster_se": 0.0643465170565794,
+            "two_way_cluster_se": 0.07370939516878393,
+            "approx_95_interval": [
+              0.06528665540797787,
+              0.35422748446961083
+            ]
+          },
+          "Temp5": {
+            "beta": -0.13091636053324948,
+            "site_cluster_se": 0.08843142236804903,
+            "date_cluster_se": 0.08478768620369496,
+            "two_way_cluster_se": 0.09138116842186673,
+            "approx_95_interval": [
+              -0.3100234506401083,
+              0.048190729573609314
+            ]
+          },
+          "Jul30": {
+            "beta": -0.0336647115988366,
+            "site_cluster_se": 0.15428873838919482,
+            "date_cluster_se": 0.13096929238039484,
+            "two_way_cluster_se": 0.15393096862969374,
+            "approx_95_interval": [
+              -0.33536941011303634,
+              0.2680399869153631
+            ]
+          },
+          "Jul30sq": {
+            "beta": -0.10569085304788835,
+            "site_cluster_se": 0.04346284543648365,
+            "date_cluster_se": 0.039494732334993905,
+            "two_way_cluster_se": 0.04273438894521067,
+            "approx_95_interval": [
+              -0.18945025538050125,
+              -0.021931450715275427
+            ]
+          }
+        }
+      },
+      "leave_year_out": {
+        "2017": {
+          "n": 1103,
+          "sites": 129,
+          "dates": 464,
+          "fe": [
+            "SiteKey",
+            "YearMonth",
+            "BatCollector"
+          ],
+          "iterations": 49,
+          "within_r2": 0.030318440104447952,
+          "terms": {
+            "L_AquaDipCR": {
+              "beta": -0.00025581499273046347,
+              "site_cluster_se": 0.018322641031815544,
+              "date_cluster_se": 0.01923684431469282,
+              "two_way_cluster_se": 0.018397368269702674,
+              "approx_95_interval": [
+                -0.036314656801347704,
+                0.03580302681588678
+              ]
+            },
+            "L_AquaNonDip": {
+              "beta": 0.02513198062622883,
+              "site_cluster_se": 0.014143939225837336,
+              "date_cluster_se": 0.01276164038752321,
+              "two_way_cluster_se": 0.01378067733669213,
+              "approx_95_interval": [
+                -0.001878146953687744,
+                0.052142108206145406
+              ]
+            },
+            "L_TerrMothCR": {
+              "beta": 0.04820218409066607,
+              "site_cluster_se": 0.02333551676488862,
+              "date_cluster_se": 0.019629599306998854,
+              "two_way_cluster_se": 0.022873412453350166,
+              "approx_95_interval": [
+                0.00337029568209974,
+                0.0930340724992324
+              ]
+            },
+            "L_TerrOtherCR": {
+              "beta": -0.025930450395054587,
+              "site_cluster_se": 0.021204710677352596,
+              "date_cluster_se": 0.018480003119294423,
+              "two_way_cluster_se": 0.020534357251885668,
+              "approx_95_interval": [
+                -0.0661777906087505,
+                0.01431688981864132
+              ]
+            },
+            "Start30": {
+              "beta": 0.1600063848305907,
+              "site_cluster_se": 0.07375980910802155,
+              "date_cluster_se": 0.06954878667799984,
+              "two_way_cluster_se": 0.07217626857562216,
+              "approx_95_interval": [
+                0.018540898422371277,
+                0.30147187123881014
+              ]
+            },
+            "Temp5": {
+              "beta": -0.029237751503383244,
+              "site_cluster_se": 0.07400174286302176,
+              "date_cluster_se": 0.08519014051830144,
+              "two_way_cluster_se": 0.08560528280802848,
+              "approx_95_interval": [
+                -0.19702410580711904,
+                0.13854860280035258
+              ]
+            },
+            "Jul30": {
+              "beta": -0.13178339632070396,
+              "site_cluster_se": 0.1438843543973717,
+              "date_cluster_se": 0.1313566125444727,
+              "two_way_cluster_se": 0.14974045492215626,
+              "approx_95_interval": [
+                -0.4252746879681302,
+                0.1617078953267223
+              ]
+            },
+            "Jul30sq": {
+              "beta": -0.12434739141130856,
+              "site_cluster_se": 0.04048235363931575,
+              "date_cluster_se": 0.03700621120636958,
+              "two_way_cluster_se": 0.041835770743207365,
+              "approx_95_interval": [
+                -0.206345502067995,
+                -0.04234928075462212
+              ]
+            }
+          }
+        },
+        "2018": {
+          "n": 985,
+          "sites": 132,
+          "dates": 435,
+          "fe": [
+            "SiteKey",
+            "YearMonth",
+            "BatCollector"
+          ],
+          "iterations": 70,
+          "within_r2": 0.026844268766570867,
+          "terms": {
+            "L_AquaDipCR": {
+              "beta": 0.003733059538414899,
+              "site_cluster_se": 0.018834459132530672,
+              "date_cluster_se": 0.020122186161879167,
+              "two_way_cluster_se": 0.01984485862813677,
+              "approx_95_interval": [
+                -0.03516286337273317,
+                0.04262898244956297
+              ]
+            },
+            "L_AquaNonDip": {
+              "beta": 0.016614311911100115,
+              "site_cluster_se": 0.015129883820924369,
+              "date_cluster_se": 0.013270156290108024,
+              "two_way_cluster_se": 0.014645536310039838,
+              "approx_95_interval": [
+                -0.012090939256577966,
+                0.0453195630787782
+              ]
+            },
+            "L_TerrMothCR": {
+              "beta": 0.032816311461149224,
+              "site_cluster_se": 0.022876128253323566,
+              "date_cluster_se": 0.020301596524921663,
+              "two_way_cluster_se": 0.022383376193520717,
+              "approx_95_interval": [
+                -0.01105510587815138,
+                0.07668772880044983
+              ]
+            },
+            "L_TerrOtherCR": {
+              "beta": 0.007537365159726178,
+              "site_cluster_se": 0.023613170383679574,
+              "date_cluster_se": 0.01987253587281457,
+              "two_way_cluster_se": 0.02342103827539548,
+              "approx_95_interval": [
+                -0.038367869860048955,
+                0.053442600179501316
+              ]
+            },
+            "Start30": {
+              "beta": 0.12609307203163472,
+              "site_cluster_se": 0.0696175113025739,
+              "date_cluster_se": 0.07049248908715658,
+              "two_way_cluster_se": 0.07043479451602808,
+              "approx_95_interval": [
+                -0.011959125219780292,
+                0.2641452692830497
+              ]
+            },
+            "Temp5": {
+              "beta": -0.1674745740901462,
+              "site_cluster_se": 0.07546607942027096,
+              "date_cluster_se": 0.0781175990678278,
+              "two_way_cluster_se": 0.08108839047793052,
+              "approx_95_interval": [
+                -0.32640781942689,
+                -0.008541328753402383
+              ]
+            },
+            "Jul30": {
+              "beta": 0.17834753073721038,
+              "site_cluster_se": 0.164104555292562,
+              "date_cluster_se": 0.14305806358218998,
+              "two_way_cluster_se": 0.17048883676646553,
+              "approx_95_interval": [
+                -0.1558105893250621,
+                0.5125056507994828
+              ]
+            },
+            "Jul30sq": {
+              "beta": -0.11287304916621875,
+              "site_cluster_se": 0.04392498269408244,
+              "date_cluster_se": 0.03773210459046115,
+              "two_way_cluster_se": 0.04392055844103357,
+              "approx_95_interval": [
+                -0.19895734371064455,
+                -0.026788754621792962
+              ]
+            }
+          }
+        },
+        "2019": {
+          "n": 893,
+          "sites": 120,
+          "dates": 411,
+          "fe": [
+            "SiteKey",
+            "YearMonth",
+            "BatCollector"
+          ],
+          "iterations": 49,
+          "within_r2": 0.032152435327212125,
+          "terms": {
+            "L_AquaDipCR": {
+              "beta": -0.022871130458866757,
+              "site_cluster_se": 0.01883554135771887,
+              "date_cluster_se": 0.019825524131639537,
+              "two_way_cluster_se": 0.019150871941891967,
+              "approx_95_interval": [
+                -0.06040683946497501,
+                0.014664578547241496
+              ]
+            },
+            "L_AquaNonDip": {
+              "beta": 0.021826079285711897,
+              "site_cluster_se": 0.018252652916942322,
+              "date_cluster_se": 0.01432789858980502,
+              "two_way_cluster_se": 0.01813093967520875,
+              "approx_95_interval": [
+                -0.013710562477697252,
+                0.057362721049121046
+              ]
+            },
+            "L_TerrMothCR": {
+              "beta": 0.033493652578319905,
+              "site_cluster_se": 0.026442928656337263,
+              "date_cluster_se": 0.023378239228946593,
+              "two_way_cluster_se": 0.026708313826042638,
+              "approx_95_interval": [
+                -0.018854642520723663,
+                0.08584194767736347
+              ]
+            },
+            "L_TerrOtherCR": {
+              "beta": -0.0038826422178077657,
+              "site_cluster_se": 0.022422071258452407,
+              "date_cluster_se": 0.02054947305835881,
+              "two_way_cluster_se": 0.0223726055253696,
+              "approx_95_interval": [
+                -0.047732949047532176,
+                0.03996766461191665
+              ]
+            },
+            "Start30": {
+              "beta": 0.30035454443285814,
+              "site_cluster_se": 0.07043015374964734,
+              "date_cluster_se": 0.06854302544889221,
+              "two_way_cluster_se": 0.06769121452338943,
+              "approx_95_interval": [
+                0.16767976396701487,
+                0.4330293248987014
+              ]
+            },
+            "Temp5": {
+              "beta": -0.0268034555096363,
+              "site_cluster_se": 0.0786106619363338,
+              "date_cluster_se": 0.0927884745500819,
+              "two_way_cluster_se": 0.0857604886693873,
+              "approx_95_interval": [
+                -0.19489401330163542,
+                0.1412871022823628
+              ]
+            },
+            "Jul30": {
+              "beta": -0.19275221978616636,
+              "site_cluster_se": 0.13708515264309337,
+              "date_cluster_se": 0.15215324194214747,
+              "two_way_cluster_se": 0.14574931198067936,
+              "approx_95_interval": [
+                -0.4784208712682979,
+                0.0929164316959652
+              ]
+            },
+            "Jul30sq": {
+              "beta": -0.06212586886396497,
+              "site_cluster_se": 0.04559054359215422,
+              "date_cluster_se": 0.044035832526913884,
+              "two_way_cluster_se": 0.046398518941440585,
+              "approx_95_interval": [
+                -0.1530669659891885,
+                0.02881522826125857
+              ]
+            }
+          }
+        },
+        "2020": {
+          "n": 1144,
+          "sites": 134,
+          "dates": 490,
+          "fe": [
+            "SiteKey",
+            "YearMonth",
+            "BatCollector"
+          ],
+          "iterations": 54,
+          "within_r2": 0.019490826766502267,
+          "terms": {
+            "L_AquaDipCR": {
+              "beta": -0.013767372768671482,
+              "site_cluster_se": 0.017428878900475595,
+              "date_cluster_se": 0.017482118332040667,
+              "two_way_cluster_se": 0.017637084252634706,
+              "approx_95_interval": [
+                -0.0483360579038355,
+                0.02080131236649254
+              ]
+            },
+            "L_AquaNonDip": {
+              "beta": 0.014716196258644869,
+              "site_cluster_se": 0.014795604938557392,
+              "date_cluster_se": 0.012087747407484114,
+              "two_way_cluster_se": 0.014181092944400227,
+              "approx_95_interval": [
+                -0.013078745912379576,
+                0.04251113842966931
+              ]
+            },
+            "L_TerrMothCR": {
+              "beta": 0.029469326651609062,
+              "site_cluster_se": 0.022989135887360995,
+              "date_cluster_se": 0.019522252098149877,
+              "two_way_cluster_se": 0.022953041167559547,
+              "approx_95_interval": [
+                -0.01551863403680765,
+                0.07445728734002577
+              ]
+            },
+            "L_TerrOtherCR": {
+              "beta": -0.00882079466045984,
+              "site_cluster_se": 0.021164026508583077,
+              "date_cluster_se": 0.018373865566566772,
+              "two_way_cluster_se": 0.0209191961668527,
+              "approx_95_interval": [
+                -0.04982241914749113,
+                0.03218082982657145
+              ]
+            },
+            "Start30": {
+              "beta": 0.25533979162195275,
+              "site_cluster_se": 0.07044186026992265,
+              "date_cluster_se": 0.06601000697859602,
+              "two_way_cluster_se": 0.0691135505208074,
+              "approx_95_interval": [
+                0.11987723260117022,
+                0.3908023506427353
+              ]
+            },
+            "Temp5": {
+              "beta": -0.01762271727540198,
+              "site_cluster_se": 0.06386759545007774,
+              "date_cluster_se": 0.07983882155932641,
+              "two_way_cluster_se": 0.07365543010980138,
+              "approx_95_interval": [
+                -0.1619873602906127,
+                0.12674192573980872
+              ]
+            },
+            "Jul30": {
+              "beta": -0.026357572755951728,
+              "site_cluster_se": 0.1285646173451998,
+              "date_cluster_se": 0.12892858397688658,
+              "two_way_cluster_se": 0.1340187160341892,
+              "approx_95_interval": [
+                -0.2890342561829625,
+                0.23631911067105904
+              ]
+            },
+            "Jul30sq": {
+              "beta": -0.06332042579390212,
+              "site_cluster_se": 0.04281007424374306,
+              "date_cluster_se": 0.0388864791010132,
+              "two_way_cluster_se": 0.043469121552056414,
+              "approx_95_interval": [
+                -0.14851990403593268,
+                0.021879052448128447
+              ]
+            }
+          }
+        }
+      }
+    },
+    "canyon_bat_aquatic_terrestrial": {
+      "no_collector_FE": {
+        "n": 1391,
+        "sites": 141,
+        "dates": 602,
+        "fe": [
+          "SiteKey",
+          "YearMonth"
+        ],
+        "iterations": 17,
+        "within_r2": 0.045981607697945015,
+        "terms": {
+          "L_AquaticPreyRate": {
+            "beta": -0.024575425739050666,
+            "site_cluster_se": 0.016175048252614784,
+            "date_cluster_se": 0.015182963457230152,
+            "two_way_cluster_se": 0.016047286437841927,
+            "approx_95_interval": [
+              -0.05602810715722084,
+              0.006877255679119509
+            ]
+          },
+          "L_TerrestrialPreyRate": {
+            "beta": 0.043782392745026565,
+            "site_cluster_se": 0.019103288764829453,
+            "date_cluster_se": 0.016052567901332002,
+            "two_way_cluster_se": 0.018825422624931865,
+            "approx_95_interval": [
+              0.006884564400160109,
+              0.08068022108989302
+            ]
+          },
+          "Start30": {
+            "beta": -0.24380181656624353,
+            "site_cluster_se": 0.0616902866702014,
+            "date_cluster_se": 0.05219193381496899,
+            "two_way_cluster_se": 0.060798535618105845,
+            "approx_95_interval": [
+              -0.36296694637773097,
+              -0.12463668675475607
+            ]
+          },
+          "Temp5": {
+            "beta": 0.2073784030645996,
+            "site_cluster_se": 0.06885021841327874,
+            "date_cluster_se": 0.0788933140479377,
+            "two_way_cluster_se": 0.07872981810349966,
+            "approx_95_interval": [
+              0.053067959581740265,
+              0.3616888465474589
+            ]
+          },
+          "Jul30": {
+            "beta": 0.496670022585361,
+            "site_cluster_se": 0.10969999571756395,
+            "date_cluster_se": 0.1206708593256839,
+            "two_way_cluster_se": 0.11969049396897795,
+            "approx_95_interval": [
+              0.26207665440616423,
+              0.7312633907645578
+            ]
+          },
+          "Jul30sq": {
+            "beta": -0.03160382685994414,
+            "site_cluster_se": 0.03713320353883982,
+            "date_cluster_se": 0.036852119540748574,
+            "two_way_cluster_se": 0.04052969231279009,
+            "approx_95_interval": [
+              -0.11104202379301273,
+              0.047834370073124445
+            ]
+          }
+        }
+      },
+      "exact_coordinate_FE": {
+        "n": 1030,
+        "sites": 238,
+        "dates": 528,
+        "fe": [
+          "SiteKey",
+          "YearMonth",
+          "BatCollector"
+        ],
+        "iterations": 86,
+        "within_r2": 0.036525815465418,
+        "terms": {
+          "L_AquaticPreyRate": {
+            "beta": -0.019438301906439505,
+            "site_cluster_se": 0.018206229874373547,
+            "date_cluster_se": 0.0182008285955872,
+            "two_way_cluster_se": 0.018354696387753087,
+            "approx_95_interval": [
+              -0.05541350682643555,
+              0.016536903013556543
+            ]
+          },
+          "L_TerrestrialPreyRate": {
+            "beta": 0.02341135132944273,
+            "site_cluster_se": 0.024048659107483734,
+            "date_cluster_se": 0.019658120669657848,
+            "two_way_cluster_se": 0.02394495203201215,
+            "approx_95_interval": [
+              -0.02352075465330108,
+              0.07034345731218654
+            ]
+          },
+          "Start30": {
+            "beta": -0.2719906706656055,
+            "site_cluster_se": 0.07235939792521985,
+            "date_cluster_se": 0.06872834969064144,
+            "two_way_cluster_se": 0.07477150899021098,
+            "approx_95_interval": [
+              -0.41854282828641903,
+              -0.12543851304479198
+            ]
+          },
+          "Temp5": {
+            "beta": 0.15008932730856234,
+            "site_cluster_se": 0.08559528363885847,
+            "date_cluster_se": 0.07753081328828627,
+            "two_way_cluster_se": 0.08460743853467206,
+            "approx_95_interval": [
+              -0.015741252219394902,
+              0.3159199068365196
+            ]
+          },
+          "Jul30": {
+            "beta": 0.35937704534627635,
+            "site_cluster_se": 0.14424383225119158,
+            "date_cluster_se": 0.14636625425401023,
+            "two_way_cluster_se": 0.15183609104899928,
+            "approx_95_interval": [
+              0.06177830689023778,
+              0.6569757838023149
+            ]
+          },
+          "Jul30sq": {
+            "beta": -0.08658320004319629,
+            "site_cluster_se": 0.05262400573079802,
+            "date_cluster_se": 0.04337203142005157,
+            "two_way_cluster_se": 0.05417039561107229,
+            "approx_95_interval": [
+              -0.192757175440898,
+              0.019590775354505402
+            ]
+          }
+        }
+      },
+      "leave_year_out": {
+        "2017": {
+          "n": 1103,
+          "sites": 129,
+          "dates": 464,
+          "fe": [
+            "SiteKey",
+            "YearMonth",
+            "BatCollector"
+          ],
+          "iterations": 49,
+          "within_r2": 0.05645195694183114,
+          "terms": {
+            "L_AquaticPreyRate": {
+              "beta": -0.0347086526823537,
+              "site_cluster_se": 0.017132684022596226,
+              "date_cluster_se": 0.01681383197478436,
+              "two_way_cluster_se": 0.016955316661159483,
+              "approx_95_interval": [
+                -0.06794107333822628,
+                -0.0014762320264811168
+              ]
+            },
+            "L_TerrestrialPreyRate": {
+              "beta": 0.05289384902322981,
+              "site_cluster_se": 0.02148297713160987,
+              "date_cluster_se": 0.019555974210760867,
+              "two_way_cluster_se": 0.021811493706845347,
+              "approx_95_interval": [
+                0.010143321357812929,
+                0.09564437668864668
+              ]
+            },
+            "Start30": {
+              "beta": -0.27504913736154324,
+              "site_cluster_se": 0.07362282689086602,
+              "date_cluster_se": 0.06406728775835807,
+              "two_way_cluster_se": 0.06982573491455471,
+              "approx_95_interval": [
+                -0.4119075777940705,
+                -0.138190696929016
+              ]
+            },
+            "Temp5": {
+              "beta": 0.2292427242953713,
+              "site_cluster_se": 0.07816853902683119,
+              "date_cluster_se": 0.08655800884992923,
+              "two_way_cluster_se": 0.09156843537251821,
+              "approx_95_interval": [
+                0.04976859096523559,
+                0.408716857625507
+              ]
+            },
+            "Jul30": {
+              "beta": 0.5070509183765005,
+              "site_cluster_se": 0.13123489161846175,
+              "date_cluster_se": 0.14132914877691516,
+              "two_way_cluster_se": 0.142533726825628,
+              "approx_95_interval": [
+                0.2276848137982696,
+                0.7864170229547314
+              ]
+            },
+            "Jul30sq": {
+              "beta": -0.07342669975201986,
+              "site_cluster_se": 0.04481410194988386,
+              "date_cluster_se": 0.04218610467264404,
+              "two_way_cluster_se": 0.04809876233530741,
+              "approx_95_interval": [
+                -0.16770027392922238,
+                0.020846874425182654
+              ]
+            }
+          }
+        },
+        "2018": {
+          "n": 985,
+          "sites": 132,
+          "dates": 435,
+          "fe": [
+            "SiteKey",
+            "YearMonth",
+            "BatCollector"
+          ],
+          "iterations": 67,
+          "within_r2": 0.03688912997415639,
+          "terms": {
+            "L_AquaticPreyRate": {
+              "beta": -0.0032022633802622864,
+              "site_cluster_se": 0.018297102516485305,
+              "date_cluster_se": 0.017796263476178957,
+              "two_way_cluster_se": 0.018252356080300236,
+              "approx_95_interval": [
+                -0.03897688129765075,
+                0.03257235453712618
+              ]
+            },
+            "L_TerrestrialPreyRate": {
+              "beta": 0.029615146401057522,
+              "site_cluster_se": 0.02082870290726164,
+              "date_cluster_se": 0.01993196884031688,
+              "two_way_cluster_se": 0.020456673944924408,
+              "approx_95_interval": [
+                -0.010479934530994314,
+                0.06971022733310936
+              ]
+            },
+            "Start30": {
+              "beta": -0.24492864840384043,
+              "site_cluster_se": 0.07865655002737355,
+              "date_cluster_se": 0.06700256837492434,
+              "two_way_cluster_se": 0.07717728867465894,
+              "approx_95_interval": [
+                -0.39619613420617195,
+                -0.09366116260150892
+              ]
+            },
+            "Temp5": {
+              "beta": 0.24535567888793436,
+              "site_cluster_se": 0.08566472133336411,
+              "date_cluster_se": 0.08113085427072295,
+              "two_way_cluster_se": 0.08626102384520286,
+              "approx_95_interval": [
+                0.07628407215133676,
+                0.41442728562453196
+              ]
+            },
+            "Jul30": {
+              "beta": 0.29991195222405564,
+              "site_cluster_se": 0.1451528161833254,
+              "date_cluster_se": 0.14802122913484453,
+              "two_way_cluster_se": 0.15705858306056303,
+              "approx_95_interval": [
+                -0.007922870574647911,
+                0.6077467750227592
+              ]
+            },
+            "Jul30sq": {
+              "beta": -0.0504599247686177,
+              "site_cluster_se": 0.04790780635674435,
+              "date_cluster_se": 0.04502818623449752,
+              "two_way_cluster_se": 0.051503237277729146,
+              "approx_95_interval": [
+                -0.15140626983296684,
+                0.05048642029573143
+              ]
+            }
+          }
+        },
+        "2019": {
+          "n": 893,
+          "sites": 120,
+          "dates": 411,
+          "fe": [
+            "SiteKey",
+            "YearMonth",
+            "BatCollector"
+          ],
+          "iterations": 50,
+          "within_r2": 0.05031270227284479,
+          "terms": {
+            "L_AquaticPreyRate": {
+              "beta": -0.031151274334137218,
+              "site_cluster_se": 0.020333556192505004,
+              "date_cluster_se": 0.016446714812828805,
+              "two_way_cluster_se": 0.019227495360351197,
+              "approx_95_interval": [
+                -0.06883716524042557,
+                0.006534616572151132
+              ]
+            },
+            "L_TerrestrialPreyRate": {
+              "beta": 0.02243702448675355,
+              "site_cluster_se": 0.02315621713048301,
+              "date_cluster_se": 0.018427501594554443,
+              "two_way_cluster_se": 0.022106608083127133,
+              "approx_95_interval": [
+                -0.020891927356175632,
+                0.06576597632968273
+              ]
+            },
+            "Start30": {
+              "beta": -0.3169380828833852,
+              "site_cluster_se": 0.07530966531553793,
+              "date_cluster_se": 0.07380202475915972,
+              "two_way_cluster_se": 0.07318754706940062,
+              "approx_95_interval": [
+                -0.4603856751394104,
+                -0.17349049062736
+              ]
+            },
+            "Temp5": {
+              "beta": 0.027279148096322682,
+              "site_cluster_se": 0.06895530008591629,
+              "date_cluster_se": 0.09875366648581896,
+              "two_way_cluster_se": 0.08920286130966956,
+              "approx_95_interval": [
+                -0.14755846007062967,
+                0.20211675626327502
+              ]
+            },
+            "Jul30": {
+              "beta": 0.6153609063457304,
+              "site_cluster_se": 0.16932027971125976,
+              "date_cluster_se": 0.1630111116617586,
+              "two_way_cluster_se": 0.17464794508717585,
+              "approx_95_interval": [
+                0.27305093397486574,
+                0.9576708787165951
+              ]
+            },
+            "Jul30sq": {
+              "beta": -0.12544771438986646,
+              "site_cluster_se": 0.04288767134999768,
+              "date_cluster_se": 0.04538049474034302,
+              "two_way_cluster_se": 0.044999415172818566,
+              "approx_95_interval": [
+                -0.21364656812859084,
+                -0.03724886065114208
+              ]
+            }
+          }
+        },
+        "2020": {
+          "n": 1144,
+          "sites": 134,
+          "dates": 490,
+          "fe": [
+            "SiteKey",
+            "YearMonth",
+            "BatCollector"
+          ],
+          "iterations": 54,
+          "within_r2": 0.046461337340436004,
+          "terms": {
+            "L_AquaticPreyRate": {
+              "beta": -0.0038959275188957766,
+              "site_cluster_se": 0.018130616406137536,
+              "date_cluster_se": 0.0173776974348066,
+              "two_way_cluster_se": 0.017873866760478675,
+              "approx_95_interval": [
+                -0.03892870636943398,
+                0.031136851331642425
+              ]
+            },
+            "L_TerrestrialPreyRate": {
+              "beta": 0.028538451439299055,
+              "site_cluster_se": 0.01867144538259054,
+              "date_cluster_se": 0.0175412798087051,
+              "two_way_cluster_se": 0.018073882732347148,
+              "approx_95_interval": [
+                -0.006886358716101354,
+                0.06396326159469946
+              ]
+            },
+            "Start30": {
+              "beta": -0.3007388489732572,
+              "site_cluster_se": 0.07783277339717892,
+              "date_cluster_se": 0.0665526714088531,
+              "two_way_cluster_se": 0.0752933163881164,
+              "approx_95_interval": [
+                -0.4483137490939654,
+                -0.15316394885254905
+              ]
+            },
+            "Temp5": {
+              "beta": 0.19661335704397104,
+              "site_cluster_se": 0.07148103127637906,
+              "date_cluster_se": 0.08269253166906919,
+              "two_way_cluster_se": 0.08170916538276961,
+              "approx_95_interval": [
+                0.03646339289374262,
+                0.35676332119419946
+              ]
+            },
+            "Jul30": {
+              "beta": 0.3925328774420203,
+              "site_cluster_se": 0.1299860029671791,
+              "date_cluster_se": 0.13273128355008568,
+              "two_way_cluster_se": 0.13623146156555974,
+              "approx_95_interval": [
+                0.12551921277352324,
+                0.6595465421105173
+              ]
+            },
+            "Jul30sq": {
+              "beta": -0.08540313599590371,
+              "site_cluster_se": 0.041059630387914076,
+              "date_cluster_se": 0.04136450136567277,
+              "two_way_cluster_se": 0.04281260347514237,
+              "approx_95_interval": [
+                -0.16931583880718276,
+                -0.001490433184624676
+              ]
+            }
+          }
+        }
+      }
+    },
+    "canyon_bat_disjoint_prey": {
+      "no_collector_FE": {
+        "n": 1391,
+        "sites": 141,
+        "dates": 602,
+        "fe": [
+          "SiteKey",
+          "YearMonth"
+        ],
+        "iterations": 17,
+        "within_r2": 0.04734171129461562,
+        "terms": {
+          "L_AquaDipCR": {
+            "beta": -0.02120235745870316,
+            "site_cluster_se": 0.014671018345764817,
+            "date_cluster_se": 0.014714571147589565,
+            "two_way_cluster_se": 0.013773338965924264,
+            "approx_95_interval": [
+              -0.04819810183191472,
+              0.005793386914508397
+            ]
+          },
+          "L_AquaNonDip": {
+            "beta": -0.000455934497043903,
+            "site_cluster_se": 0.012061437502515362,
+            "date_cluster_se": 0.011777035329864153,
+            "two_way_cluster_se": 0.012085143885667322,
+            "approx_95_interval": [
+              -0.024142816512951856,
+              0.023230947518864047
+            ]
+          },
+          "L_TerrMothCR": {
+            "beta": 0.003993278781055717,
+            "site_cluster_se": 0.020496437831016026,
+            "date_cluster_se": 0.01973902625876799,
+            "two_way_cluster_se": 0.021187899841098503,
+            "approx_95_interval": [
+              -0.03753500490749735,
+              0.045521562469608784
+            ]
+          },
+          "L_TerrOtherCR": {
+            "beta": 0.04566572290022661,
+            "site_cluster_se": 0.018321380955102,
+            "date_cluster_se": 0.016221330314946013,
+            "two_way_cluster_se": 0.01766496427557166,
+            "approx_95_interval": [
+              0.011042392920106149,
+              0.08028905288034707
+            ]
+          },
+          "Start30": {
+            "beta": -0.24231394067416298,
+            "site_cluster_se": 0.0630647298678416,
+            "date_cluster_se": 0.05242895307169482,
+            "two_way_cluster_se": 0.06180810974281632,
+            "approx_95_interval": [
+              -0.36345783577008295,
+              -0.12117004557824299
+            ]
+          },
+          "Temp5": {
+            "beta": 0.20378495870632335,
+            "site_cluster_se": 0.06877720794174767,
+            "date_cluster_se": 0.07909182736050302,
+            "two_way_cluster_se": 0.07868951515933215,
+            "approx_95_interval": [
+              0.04955350899403235,
+              0.3580164084186144
+            ]
+          },
+          "Jul30": {
+            "beta": 0.49218235861773607,
+            "site_cluster_se": 0.11007065979528391,
+            "date_cluster_se": 0.12004350409371115,
+            "two_way_cluster_se": 0.11992008620900968,
+            "approx_95_interval": [
+              0.25713898964807713,
+              0.727225727587395
+            ]
+          },
+          "Jul30sq": {
+            "beta": -0.029909953070686262,
+            "site_cluster_se": 0.03701848799718874,
+            "date_cluster_se": 0.03678004765819249,
+            "two_way_cluster_se": 0.040421962607503206,
+            "approx_95_interval": [
+              -0.10913699978139255,
+              0.049317093640020015
+            ]
+          }
+        }
+      },
+      "exact_coordinate_FE": {
+        "n": 1030,
+        "sites": 238,
+        "dates": 528,
+        "fe": [
+          "SiteKey",
+          "YearMonth",
+          "BatCollector"
+        ],
+        "iterations": 87,
+        "within_r2": 0.04099594003391349,
+        "terms": {
+          "L_AquaDipCR": {
+            "beta": -0.029145103029470834,
+            "site_cluster_se": 0.017100276521680773,
+            "date_cluster_se": 0.01703362519395149,
+            "two_way_cluster_se": 0.016469631409556342,
+            "approx_95_interval": [
+              -0.06142558059220126,
+              0.0031353745332595925
+            ]
+          },
+          "L_AquaNonDip": {
+            "beta": 0.01367384367134993,
+            "site_cluster_se": 0.015477668448476317,
+            "date_cluster_se": 0.013052308572121555,
+            "two_way_cluster_se": 0.01537378215220449,
+            "approx_95_interval": [
+              -0.016458769346970867,
+              0.04380645668967073
+            ]
+          },
+          "L_TerrMothCR": {
+            "beta": -0.01749912561687684,
+            "site_cluster_se": 0.025841203976611434,
+            "date_cluster_se": 0.022964009967120457,
+            "two_way_cluster_se": 0.0264241306003584,
+            "approx_95_interval": [
+              -0.0692904215935793,
+              0.034292170359825624
+            ]
+          },
+          "L_TerrOtherCR": {
+            "beta": 0.03943613399485739,
+            "site_cluster_se": 0.02221318564028849,
+            "date_cluster_se": 0.019008240379346127,
+            "two_way_cluster_se": 0.02161861281897047,
+            "approx_95_interval": [
+              -0.002936347130324729,
+              0.08180861512003951
+            ]
+          },
+          "Start30": {
+            "beta": -0.2707311904354049,
+            "site_cluster_se": 0.0719036944091026,
+            "date_cluster_se": 0.06762790965346628,
+            "two_way_cluster_se": 0.07350445090783479,
+            "approx_95_interval": [
+              -0.4147999142147611,
+              -0.1266624666560487
+            ]
+          },
+          "Temp5": {
+            "beta": 0.14889285051530277,
+            "site_cluster_se": 0.08670391030669845,
+            "date_cluster_se": 0.07826494235498684,
+            "two_way_cluster_se": 0.08616524826328663,
+            "approx_95_interval": [
+              -0.019991036080739016,
+              0.3177767371113446
+            ]
+          },
+          "Jul30": {
+            "beta": 0.35141278025579203,
+            "site_cluster_se": 0.14327856812779047,
+            "date_cluster_se": 0.14653586097757917,
+            "two_way_cluster_se": 0.1514878849476979,
+            "approx_95_interval": [
+              0.05449652575830416,
+              0.64832903475328
+            ]
+          },
+          "Jul30sq": {
+            "beta": -0.07896856684927743,
+            "site_cluster_se": 0.05224678287921797,
+            "date_cluster_se": 0.04366051778536177,
+            "two_way_cluster_se": 0.05374792583765484,
+            "approx_95_interval": [
+              -0.18431450149108092,
+              0.026377367792526057
+            ]
+          }
+        }
+      },
+      "leave_year_out": {
+        "2017": {
+          "n": 1103,
+          "sites": 129,
+          "dates": 464,
+          "fe": [
+            "SiteKey",
+            "YearMonth",
+            "BatCollector"
+          ],
+          "iterations": 49,
+          "within_r2": 0.05780509531636102,
+          "terms": {
+            "L_AquaDipCR": {
+              "beta": -0.009661038915241097,
+              "site_cluster_se": 0.016301708855878127,
+              "date_cluster_se": 0.017474749474338705,
+              "two_way_cluster_se": 0.015593034521577225,
+              "approx_95_interval": [
+                -0.04022338657753246,
+                0.020901308747050262
+              ]
+            },
+            "L_AquaNonDip": {
+              "beta": -0.01861944773894636,
+              "site_cluster_se": 0.01402273257946189,
+              "date_cluster_se": 0.013286592267191076,
+              "two_way_cluster_se": 0.014082591245993138,
+              "approx_95_interval": [
+                -0.04622132658109291,
+                0.00898243110320019
+              ]
+            },
+            "L_TerrMothCR": {
+              "beta": 0.005725812832699268,
+              "site_cluster_se": 0.021429654017970295,
+              "date_cluster_se": 0.021182031702154158,
+              "two_way_cluster_se": 0.02214527066123696,
+              "approx_95_interval": [
+                -0.03767891766332517,
+                0.04913054332872371
+              ]
+            },
+            "L_TerrOtherCR": {
+              "beta": 0.05183821550620974,
+              "site_cluster_se": 0.020647022965331212,
+              "date_cluster_se": 0.0197589883939735,
+              "two_way_cluster_se": 0.02107464625544294,
+              "approx_95_interval": [
+                0.01053190884554158,
+                0.09314452216687791
+              ]
+            },
+            "Start30": {
+              "beta": -0.28282875018512277,
+              "site_cluster_se": 0.07493688990483596,
+              "date_cluster_se": 0.06489501416695385,
+              "two_way_cluster_se": 0.07137214693116423,
+              "approx_95_interval": [
+                -0.42271815817020464,
+                -0.1429393422000409
+              ]
+            },
+            "Temp5": {
+              "beta": 0.2234094612593323,
+              "site_cluster_se": 0.07800402219153273,
+              "date_cluster_se": 0.08656446688803487,
+              "two_way_cluster_se": 0.09109607019010606,
+              "approx_95_interval": [
+                0.04486116368672444,
+                0.4019577588319402
+              ]
+            },
+            "Jul30": {
+              "beta": 0.5083267900309291,
+              "site_cluster_se": 0.13064176230994903,
+              "date_cluster_se": 0.14025351185133983,
+              "two_way_cluster_se": 0.14144587316757948,
+              "approx_95_interval": [
+                0.2310928786224733,
+                0.7855607014393848
+              ]
+            },
+            "Jul30sq": {
+              "beta": -0.06991363061534503,
+              "site_cluster_se": 0.0444493057523527,
+              "date_cluster_se": 0.042100410020193435,
+              "two_way_cluster_se": 0.04764721026550194,
+              "approx_95_interval": [
+                -0.16330216273572884,
+                0.02347490150503878
+              ]
+            }
+          }
+        },
+        "2018": {
+          "n": 985,
+          "sites": 132,
+          "dates": 435,
+          "fe": [
+            "SiteKey",
+            "YearMonth",
+            "BatCollector"
+          ],
+          "iterations": 70,
+          "within_r2": 0.04801359987875908,
+          "terms": {
+            "L_AquaDipCR": {
+              "beta": -0.024583197149053104,
+              "site_cluster_se": 0.017024809797133902,
+              "date_cluster_se": 0.016916896826886848,
+              "two_way_cluster_se": 0.016388038069172505,
+              "approx_95_interval": [
+                -0.056703751764631216,
+                0.007537357466525008
+              ]
+            },
+            "L_AquaNonDip": {
+              "beta": 0.027097993559475866,
+              "site_cluster_se": 0.014527697809911623,
+              "date_cluster_se": 0.014018643786815275,
+              "two_way_cluster_se": 0.014739190558767113,
+              "approx_95_interval": [
+                -0.001790819935707677,
+                0.05598680705465941
+              ]
+            },
+            "L_TerrMothCR": {
+              "beta": -0.03277050329684016,
+              "site_cluster_se": 0.019802598436273716,
+              "date_cluster_se": 0.02288299440765269,
+              "two_way_cluster_se": 0.02104393610577016,
+              "approx_95_interval": [
+                -0.07401661806414966,
+                0.008475611470469345
+              ]
+            },
+            "L_TerrOtherCR": {
+              "beta": 0.05623985103240703,
+              "site_cluster_se": 0.01972033257457517,
+              "date_cluster_se": 0.018952685493160648,
+              "two_way_cluster_se": 0.019318616032064,
+              "approx_95_interval": [
+                0.018375363609561587,
+                0.09410433845525247
+              ]
+            },
+            "Start30": {
+              "beta": -0.24999286585612046,
+              "site_cluster_se": 0.07891916884045162,
+              "date_cluster_se": 0.06768342505670877,
+              "two_way_cluster_se": 0.07713886798804402,
+              "approx_95_interval": [
+                -0.40118504711268677,
+                -0.09880068459955418
+              ]
+            },
+            "Temp5": {
+              "beta": 0.24299832281901082,
+              "site_cluster_se": 0.08670039951060625,
+              "date_cluster_se": 0.0829463767087648,
+              "two_way_cluster_se": 0.0888027332603315,
+              "approx_95_interval": [
+                0.06894496562876107,
+                0.4170516800092606
+              ]
+            },
+            "Jul30": {
+              "beta": 0.3018476362680388,
+              "site_cluster_se": 0.1477301885349022,
+              "date_cluster_se": 0.14826121584940957,
+              "two_way_cluster_se": 0.15933478914349197,
+              "approx_95_interval": [
+                -0.010448550453205474,
+                0.614143822989283
+              ]
+            },
+            "Jul30sq": {
+              "beta": -0.04524808544533162,
+              "site_cluster_se": 0.04792884911308023,
+              "date_cluster_se": 0.045042033518792796,
+              "two_way_cluster_se": 0.05140455949446872,
+              "approx_95_interval": [
+                -0.1460010220544903,
+                0.055504851163827064
+              ]
+            }
+          }
+        },
+        "2019": {
+          "n": 893,
+          "sites": 120,
+          "dates": 411,
+          "fe": [
+            "SiteKey",
+            "YearMonth",
+            "BatCollector"
+          ],
+          "iterations": 49,
+          "within_r2": 0.04863255292576896,
+          "terms": {
+            "L_AquaDipCR": {
+              "beta": -0.02111130080906276,
+              "site_cluster_se": 0.019652857028851837,
+              "date_cluster_se": 0.017188850423772304,
+              "two_way_cluster_se": 0.018009732368057058,
+              "approx_95_interval": [
+                -0.05641037625045459,
+                0.014187774632329071
+              ]
+            },
+            "L_AquaNonDip": {
+              "beta": 0.0029992956370133933,
+              "site_cluster_se": 0.014976849798077185,
+              "date_cluster_se": 0.014841503354739183,
+              "two_way_cluster_se": 0.015099176936838283,
+              "approx_95_interval": [
+                -0.026595091159189642,
+                0.03259368243321643
+              ]
+            },
+            "L_TerrMothCR": {
+              "beta": 0.007973131061722859,
+              "site_cluster_se": 0.026302060846390057,
+              "date_cluster_se": 0.022798516498955593,
+              "two_way_cluster_se": 0.026175317612360856,
+              "approx_95_interval": [
+                -0.04333049145850442,
+                0.059276753581950135
+              ]
+            },
+            "L_TerrOtherCR": {
+              "beta": 0.012496247826672595,
+              "site_cluster_se": 0.02424555723417905,
+              "date_cluster_se": 0.019593200001006346,
+              "two_way_cluster_se": 0.022738912236210544,
+              "approx_95_interval": [
+                -0.03207202015630007,
+                0.05706451580964526
+              ]
+            },
+            "Start30": {
+              "beta": -0.31722408335879726,
+              "site_cluster_se": 0.07586311784745635,
+              "date_cluster_se": 0.07383776318687375,
+              "two_way_cluster_se": 0.07350492895096288,
+              "approx_95_interval": [
+                -0.46129374410268453,
+                -0.17315442261491001
+              ]
+            },
+            "Temp5": {
+              "beta": 0.033563368015562166,
+              "site_cluster_se": 0.06959460263831858,
+              "date_cluster_se": 0.09935329169685592,
+              "two_way_cluster_se": 0.09007951150712899,
+              "approx_95_interval": [
+                -0.14299247453841066,
+                0.210119210569535
+              ]
+            },
+            "Jul30": {
+              "beta": 0.6061981405383157,
+              "site_cluster_se": 0.17138034408153294,
+              "date_cluster_se": 0.1627866928367612,
+              "two_way_cluster_se": 0.1764441470673987,
+              "approx_95_interval": [
+                0.26036761228621425,
+                0.9520286687904171
+              ]
+            },
+            "Jul30sq": {
+              "beta": -0.12017813889930662,
+              "site_cluster_se": 0.04277793584161651,
+              "date_cluster_se": 0.04558901026791699,
+              "two_way_cluster_se": 0.044920370346435895,
+              "approx_95_interval": [
+                -0.20822206477832098,
+                -0.03213421302029226
+              ]
+            }
+          }
+        },
+        "2020": {
+          "n": 1144,
+          "sites": 134,
+          "dates": 490,
+          "fe": [
+            "SiteKey",
+            "YearMonth",
+            "BatCollector"
+          ],
+          "iterations": 54,
+          "within_r2": 0.04864639240860613,
+          "terms": {
+            "L_AquaDipCR": {
+              "beta": -0.006901657875961521,
+              "site_cluster_se": 0.015151681303736422,
+              "date_cluster_se": 0.015841347892010475,
+              "two_way_cluster_se": 0.01428090045138078,
+              "approx_95_interval": [
+                -0.03489222276066785,
+                0.02108890700874481
+              ]
+            },
+            "L_AquaNonDip": {
+              "beta": 0.018256316549616965,
+              "site_cluster_se": 0.014170281722179875,
+              "date_cluster_se": 0.013719244325721313,
+              "two_way_cluster_se": 0.014462210473957262,
+              "approx_95_interval": [
+                -0.010089615979339269,
+                0.0466022490785732
+              ]
+            },
+            "L_TerrMothCR": {
+              "beta": -0.0070302509799110915,
+              "site_cluster_se": 0.02192835167970957,
+              "date_cluster_se": 0.021131037470784462,
+              "two_way_cluster_se": 0.02246614577095605,
+              "approx_95_interval": [
+                -0.05106389669098495,
+                0.037003394731162764
+              ]
+            },
+            "L_TerrOtherCR": {
+              "beta": 0.027779648501315264,
+              "site_cluster_se": 0.019512393152530824,
+              "date_cluster_se": 0.0181186708126376,
+              "two_way_cluster_se": 0.019201980468787638,
+              "approx_95_interval": [
+                -0.009856233217508503,
+                0.06541553022013903
+              ]
+            },
+            "Start30": {
+              "beta": -0.30222898033366197,
+              "site_cluster_se": 0.07818999879191903,
+              "date_cluster_se": 0.06715825675369434,
+              "two_way_cluster_se": 0.07562496564350343,
+              "approx_95_interval": [
+                -0.4504539129949287,
+                -0.15400404767239523
+              ]
+            },
+            "Temp5": {
+              "beta": 0.19258720731928256,
+              "site_cluster_se": 0.07162249558720639,
+              "date_cluster_se": 0.08339723679721107,
+              "two_way_cluster_se": 0.0824769075969857,
+              "approx_95_interval": [
+                0.03093246842919059,
+                0.35424194620937455
+              ]
+            },
+            "Jul30": {
+              "beta": 0.3925579986192642,
+              "site_cluster_se": 0.130854410362329,
+              "date_cluster_se": 0.13223122199287296,
+              "two_way_cluster_se": 0.13704504436328646,
+              "approx_95_interval": [
+                0.12394971166722274,
+                0.6611662855713056
+              ]
+            },
+            "Jul30sq": {
+              "beta": -0.08434978504177917,
+              "site_cluster_se": 0.04070013640822256,
+              "date_cluster_se": 0.041290111288723744,
+              "two_way_cluster_se": 0.042495993660508005,
+              "approx_95_interval": [
+                -0.16764193261637486,
+                -0.0010576374671834865
+              ]
+            }
+          }
+        }
+      }
+    }
+  },
+  "estimand": "OLS of natural log(1+calls/hour); prey predictors log2(1+catch/hour). Beta per doubling of 1+catch/hour, not raw prey count; composition per 10pp aquatic share at fixed total catch rate. Within site/calendar month/collector; timing, temperature and ordinal date controls. Site and date clustered approximate intervals, no adjustment for absorbed-FE degrees of freedom, not original Bayesian model. Exploratory, one river programme; all capture-rate observations not independent, acoustic calls not animals or consumption; no light manipulation or pollination measurements. No causal effect or actual predation probability."
+}
