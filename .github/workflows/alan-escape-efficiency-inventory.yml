@@ -1,0 +1,24 @@
+name: ALAN moth escape and diet source audit
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/alan-escape-efficiency-inventory.yml'
+      - 'database/alan_experiments/escape_efficiency_sources/*.py'
+permissions:
+  contents: read
+jobs:
+  inventory:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python database/alan_experiments/escape_efficiency_sources/acquire.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: moth-escape-source-audit
+          path: escape_sources/
+          retention-days: 30
