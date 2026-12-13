@@ -26,7 +26,7 @@ We first screened vascular plants for a decline in recording frequency at bright
 
 ### Reconstructing recording histories
 
-We used a worldwide GBIF occurrence snapshot and restricted the analysis to 1992–2024. We retained present vascular-plant records with a species key, complete date and coordinates, reported positional uncertainty of at most 1 km, and eligible observation or preserved-specimen status. We excluded flagged coordinate errors and 1 January records, for which an assigned date can obscure the actual collection day. The resulting archive comprised 134,288,599 records and 148,786 species keys. A source station had constant dataset identity, basis of record and coordinates. A survey day required at least five distinct vascular-plant species at that station. We required surveys in at least five different years spanning at least 20 years and sampled the satellite series at the station coordinates. These criteria yielded 5,392 source stations at 5,360 distinct coordinates (Figure 1).
+We used the worldwide GBIF occurrence snapshot of 1 November 2026 and restricted the analysis to 1992–2024. We retained present vascular-plant records with a species key, complete date and coordinates, reported positional uncertainty of at most 1 km, and eligible observation or preserved-specimen status. We excluded flagged coordinate errors and 1 January records, for which an assigned date can obscure the actual collection day. The resulting archive comprised 134,288,599 records and 148,786 species keys. A source station had constant dataset identity, basis of record and coordinates. A survey day required at least five distinct vascular-plant species at that station. We required surveys in at least five different years spanning at least 20 years and sampled the satellite series at the station coordinates. These criteria yielded 5,392 source stations at 5,360 distinct coordinates (Figure 1).
 
 For each species recorded at least once at a station, annual frequency was the percentage of qualifying survey days on which it was recorded. A surveyed year with no record of that species contributed zero, including years after its last detection. Years without a qualifying survey contributed no observation. We estimated the linear trend in frequency, expressed in percentage points per decade, and averaged source-specific slopes where multiple sources shared coordinates. This design keeps the opportunity to record the species in the denominator. A five-species day is an operational proxy for plant recording effort and does not guarantee a complete inventory.
 
@@ -42,7 +42,7 @@ We fitted a separate random-forest regression for each evaluable species to pred
 
 ### Comparing species and reference floras
 
-We harmonized names using the World Checklist of Vascular Plants, retaining unique accepted-name matches. We used the European Ellenberg-type moisture values of Tichý et al. (2023). Larger values denote affinity for wetter growing conditions. We treated unresolved or conflicting values as missing. We compared candidates against other evaluable species within strata defined by the most frequently sampled 5° cell for each species, its proportion of island coordinates (cut points 25% and 75%), and its number of sampled coordinates (cut points 10, 30, 100, 300 and 1,000). Within each stratum, reference weights summed to the number of candidates. We gave each supported candidate equal weight.
+We harmonized names using the World Checklist of Vascular Plants (Govaerts et al. 2021), retaining unique accepted-name matches. We used the European Ellenberg-type moisture values of Tichý et al. (2023). Larger values denote affinity for wetter growing conditions. We treated unresolved or conflicting values as missing. We compared candidates against other evaluable species within strata defined by the most frequently sampled 5° cell for each species, its proportion of island coordinates (cut points 25% and 75%), and its number of sampled coordinates (cut points 10, 30, 100, 300 and 1,000). Within each stratum, reference weights summed to the number of candidates. We gave each supported candidate equal weight.
 
 The discovery analysis evaluated 17 estimable indicators using 3,999 within-stratum label permutations and Benjamini–Hochberg adjustment across indicators. For moisture, we estimated an environmentally adjusted difference using a weighted linear model with stratum fixed effects and species-level median changes in light, temperature, precipitation and built surface across sampled coordinates. We used a leave-one-primary-region-out jackknife and a *t* reference with 11 degrees of freedom. This interval conditions on the selected candidates and does not propagate uncertainty in their selection or all phylogenetic and spatial dependence. In the declining-only comparison we repeated the matched permutation analysis among species with a negative mean observed trend at brightening coordinates. Its estimand is a matched, environmentally unadjusted contrast in a narrower flora. We also inspected within-family comparisons and regional differences.
 
@@ -126,15 +126,17 @@ Occurrence records were derived from the [GBIF snapshot](https://doi.org/10.1546
 
 ## References
 
-Bennie, J., T. W. Davies, D. Cruse, et al. 2018. Artificial light at night alters grassland vegetation species composition and phenology. *Journal of Applied Ecology* 55, 442–450. [Article](https://doi.org/10.1111/1365-2664.12927).
+Bennie, J., T. W. Davies, D. Cruse, F. Bell, and K. J. Gaston. 2018. Artificial light at night alters grassland vegetation species composition and phenology. *Journal of Applied Ecology* 55, 442–450. [Article](https://doi.org/10.1111/1365-2664.12927).
 
 Fluet-Chouinard, E., B. D. Stocker, Z. Zhang, et al. 2023. Extensive global wetland loss over the past three centuries. *Nature* 614, 281–286. [Article](https://doi.org/10.1038/s41586-022-05572-6).
 
 Giavi, S., S. Blösch, G. Schuster, and E. Knop. 2020. Artificial light at night can modify ecosystem functioning beyond the lit area. *Scientific Reports* 10, 11870. [Article](https://doi.org/10.1038/s41598-020-68667-y).
 
+Govaerts, R., E. Nic Lughadha, N. Black, R. Turner, and A. Paton. 2021. The World Checklist of Vascular Plants, a continuously updated resource for exploring global plant diversity. *Scientific Data* 8, 215. [Article](https://doi.org/10.1038/s41597-021-00997-6).
+
 Jandt, U., H. von Wehrden, and H. Bruelheide. 2011. Exploring large vegetation databases to detect temporal trends in species occurrences. *Journal of Vegetation Science* 22, 957–972. [Article](https://doi.org/10.1111/j.1654-1103.2011.01318.x).
 
-Knop, E., L. Zoller, R. Ryser, et al. 2017. Artificial light at night as a new threat to pollination. *Nature* 548, 206–209. [Article](https://doi.org/10.1038/nature23288).
+Knop, E., L. Zoller, R. Ryser, C. Gerpe, M. Hörler, and C. Fontaine. 2017. Artificial light at night as a new threat to pollination. *Nature* 548, 206–209. [Article](https://doi.org/10.1038/nature23288).
 
 Küchler, O. 2017. Effects of artificial light at night on plant reproductive success. MSc thesis, University of Bern. [Thesis](https://www.parcs.ch/frg/pdf_public/2022/51204_20220906_150635_2017_MasterThesis_OKuechler_final.pdf).
 
