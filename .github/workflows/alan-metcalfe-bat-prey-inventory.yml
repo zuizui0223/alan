@@ -1,0 +1,25 @@
+name: ALAN Metcalfe bat prey inventory
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/alan-metcalfe-bat-prey-inventory.yml'
+      - 'database/alan_experiments/metcalfe2023_sources/*.py'
+permissions:
+  contents: read
+jobs:
+  inventory:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python database/alan_experiments/metcalfe2023_sources/inventory.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: metcalfe-inventory
+          path: metcalfe_inventory/
+          retention-days: 30
