@@ -1,0 +1,1497 @@
+{
+  "workflow": "https://github.com/zuizui0223/alan/actions/runs/49069325161",
+  "source_commit": "6f802889bef42f57f7812caf52503b824e9a0e80",
+  "source_rows": 1512,
+  "author_meta_rows": 331,
+  "raw_row_strata": [
+    {
+      "habitat": "aquatic_sample",
+      "stratum": "in_water_method",
+      "rows": 527
+    },
+    {
+      "habitat": "aquatic_sample",
+      "stratum": "other_aquatic_stage_unresolved",
+      "rows": 15
+    },
+    {
+      "habitat": "terrestrial_other",
+      "stratum": "air_or_flower_method_stage_unverified",
+      "rows": 387
+    },
+    {
+      "habitat": "terrestrial_other",
+      "stratum": "other_terrestrial_stage_unverified",
+      "rows": 583
+    }
+  ],
+  "raw_taxon_inventory": [
+    {
+      "habitat": "aquatic_sample",
+      "taxon": "baetidae",
+      "rank": "family",
+      "candidate": "EPT_aquatic_life_history_proxy",
+      "rows": 12
+    },
+    {
+      "habitat": "aquatic_sample",
+      "taxon": "blepharoceridae",
+      "rank": "family",
+      "candidate": "diptera_unresolved",
+      "rows": 2
+    },
+    {
+      "habitat": "aquatic_sample",
+      "taxon": "chironomidae",
+      "rank": "family",
+      "candidate": "aquatic_or_semiaquatic_fly_family_proxy",
+      "rows": 74
+    },
+    {
+      "habitat": "aquatic_sample",
+      "taxon": "chironominae",
+      "rank": "subfamily",
+      "candidate": "diptera_unresolved",
+      "rows": 2
+    },
+    {
+      "habitat": "aquatic_sample",
+      "taxon": "coleoptera",
+      "rank": "order",
+      "candidate": "other_or_mixed",
+      "rows": 20
+    },
+    {
+      "habitat": "aquatic_sample",
+      "taxon": "diptera",
+      "rank": "order",
+      "candidate": "diptera_unresolved",
+      "rows": 42
+    },
+    {
+      "habitat": "aquatic_sample",
+      "taxon": "elmidae",
+      "rank": "family",
+      "candidate": "other_or_mixed",
+      "rows": 11
+    },
+    {
+      "habitat": "aquatic_sample",
+      "taxon": "ephemeroptera",
+      "rank": "order",
+      "candidate": "EPT_aquatic_life_history_proxy",
+      "rows": 56
+    },
+    {
+      "habitat": "aquatic_sample",
+      "taxon": "heptageniidae",
+      "rank": "family",
+      "candidate": "EPT_aquatic_life_history_proxy",
+      "rows": 4
+    },
+    {
+      "habitat": "aquatic_sample",
+      "taxon": "heteroptera",
+      "rank": "order",
+      "candidate": "other_or_mixed",
+      "rows": 3
+    },
+    {
+      "habitat": "aquatic_sample",
+      "taxon": "hydracarina",
+      "rank": "suborder",
+      "candidate": "other_or_mixed",
+      "rows": 2
+    },
+    {
+      "habitat": "aquatic_sample",
+      "taxon": "hydropsychidae",
+      "rank": "family",
+      "candidate": "EPT_aquatic_life_history_proxy",
+      "rows": 4
+    },
+    {
+      "habitat": "aquatic_sample",
+      "taxon": "hydroptilidae",
+      "rank": "family",
+      "candidate": "EPT_aquatic_life_history_proxy",
+      "rows": 2
+    },
+    {
+      "habitat": "aquatic_sample",
+      "taxon": "insecta",
+      "rank": "class",
+      "candidate": "other_or_mixed",
+      "rows": 32
+    },
+    {
+      "habitat": "aquatic_sample",
+      "taxon": "insecta: coleoptera, diptera, ephemeroptera, lepidoptera, megaloptera, odonata, plecoptera, trichoptera",
+      "rank": "class",
+      "candidate": "other_or_mixed",
+      "rows": 32
+    },
+    {
+      "habitat": "aquatic_sample",
+      "taxon": "insecta: coleoptera, diptera, ephemeroptera, lepidoptera, neuroptera, odonata, plecoptera, heteroptera, trichoptera",
+      "rank": "class",
+      "candidate": "other_or_mixed",
+      "rows": 48
+    },
+    {
+      "habitat": "aquatic_sample",
+      "taxon": "insecta: coleoptera, diptera, ephemeroptera, odonata, plecoptera, trichoptera",
+      "rank": "class",
+      "candidate": "other_or_mixed",
+      "rows": 16
+    },
+    {
+      "habitat": "aquatic_sample",
+      "taxon": "insecta: coleoptera, diptera, ephemeroptera, odonata, trichoptera",
+      "rank": "class",
+      "candidate": "other_or_mixed",
+      "rows": 16
+    },
+    {
+      "habitat": "aquatic_sample",
+      "taxon": "insecta: coleoptera, diptera, ephemeroptera, trichoptera",
+      "rank": "class",
+      "candidate": "other_or_mixed",
+      "rows": 16
+    },
+    {
+      "habitat": "aquatic_sample",
+      "taxon": "insecta: diptera, ephemeroptera, plecoptera",
+      "rank": "class",
+      "candidate": "other_or_mixed",
+      "rows": 56
+    },
+    {
+      "habitat": "aquatic_sample",
+      "taxon": "insecta: diptera, ephemeroptera, trichoptera",
+      "rank": "class",
+      "candidate": "other_or_mixed",
+      "rows": 4
+    },
+    {
+      "habitat": "aquatic_sample",
+      "taxon": "insecta: ephemeroptera, plecoptera, trichoptera",
+      "rank": "class",
+      "candidate": "other_or_mixed",
+      "rows": 4
+    },
+    {
+      "habitat": "aquatic_sample",
+      "taxon": "lampyridae",
+      "rank": "family",
+      "candidate": "other_or_mixed",
+      "rows": 2
+    },
+    {
+      "habitat": "aquatic_sample",
+      "taxon": "limnephilidae",
+      "rank": "family",
+      "candidate": "EPT_aquatic_life_history_proxy",
+      "rows": 2
+    },
+    {
+      "habitat": "aquatic_sample",
+      "taxon": "odonata",
+      "rank": "order",
+      "candidate": "predator_taxon_proxy",
+      "rows": 6
+    },
+    {
+      "habitat": "aquatic_sample",
+      "taxon": "perlidae",
+      "rank": "family",
+      "candidate": "EPT_aquatic_life_history_proxy",
+      "rows": 2
+    },
+    {
+      "habitat": "aquatic_sample",
+      "taxon": "plecoptera",
+      "rank": "order",
+      "candidate": "EPT_aquatic_life_history_proxy",
+      "rows": 6
+    },
+    {
+      "habitat": "aquatic_sample",
+      "taxon": "psychodidae",
+      "rank": "family",
+      "candidate": "diptera_unresolved",
+      "rows": 2
+    },
+    {
+      "habitat": "aquatic_sample",
+      "taxon": "simuliidae",
+      "rank": "family",
+      "candidate": "aquatic_or_semiaquatic_fly_family_proxy",
+      "rows": 26
+    },
+    {
+      "habitat": "aquatic_sample",
+      "taxon": "staphylinidae",
+      "rank": "family",
+      "candidate": "other_or_mixed",
+      "rows": 2
+    },
+    {
+      "habitat": "aquatic_sample",
+      "taxon": "stratiomyidae",
+      "rank": "family",
+      "candidate": "diptera_unresolved",
+      "rows": 2
+    },
+    {
+      "habitat": "aquatic_sample",
+      "taxon": "trichoptera",
+      "rank": "order",
+      "candidate": "EPT_aquatic_life_history_proxy",
+      "rows": 34
+    },
+    {
+      "habitat": "terrestrial_other",
+      "taxon": "anthribidae",
+      "rank": "family",
+      "candidate": "other_or_mixed",
+      "rows": 4
+    },
+    {
+      "habitat": "terrestrial_other",
+      "taxon": "apidae",
+      "rank": "family",
+      "candidate": "flower_visitor_family_proxy",
+      "rows": 8
+    },
+    {
+      "habitat": "terrestrial_other",
+      "taxon": "apterygota",
+      "rank": "order",
+      "candidate": "other_or_mixed",
+      "rows": 5
+    },
+    {
+      "habitat": "terrestrial_other",
+      "taxon": "araneae",
+      "rank": "order",
+      "candidate": "predator_taxon_proxy",
+      "rows": 21
+    },
+    {
+      "habitat": "terrestrial_other",
+      "taxon": "biphyllidae",
+      "rank": "family",
+      "candidate": "other_or_mixed",
+      "rows": 3
+    },
+    {
+      "habitat": "terrestrial_other",
+      "taxon": "blattellidae",
+      "rank": "family",
+      "candidate": "other_or_mixed",
+      "rows": 3
+    },
+    {
+      "habitat": "terrestrial_other",
+      "taxon": "blattodea",
+      "rank": "order",
+      "candidate": "other_or_mixed",
+      "rows": 15
+    },
+    {
+      "habitat": "terrestrial_other",
+      "taxon": "brachycera",
+      "rank": "suborder",
+      "candidate": "diptera_unresolved",
+      "rows": 4
+    },
+    {
+      "habitat": "terrestrial_other",
+      "taxon": "calliphoridae",
+      "rank": "family",
+      "candidate": "diptera_unresolved",
+      "rows": 8
+    },
+    {
+      "habitat": "terrestrial_other",
+      "taxon": "cantharidae",
+      "rank": "family",
+      "candidate": "other_or_mixed",
+      "rows": 3
+    },
+    {
+      "habitat": "terrestrial_other",
+      "taxon": "carabidae",
+      "rank": "family",
+      "candidate": "other_or_mixed",
+      "rows": 35
+    },
+    {
+      "habitat": "terrestrial_other",
+      "taxon": "cecidomyiidae",
+      "rank": "family",
+      "candidate": "diptera_unresolved",
+      "rows": 7
+    },
+    {
+      "habitat": "terrestrial_other",
+      "taxon": "cecidomyiidae (juveniles)",
+      "rank": "family",
+      "candidate": "explicit_immature_not_adult_proxy",
+      "rows": 3
+    },
+    {
+      "habitat": "terrestrial_other",
+      "taxon": "cerambycidae",
+      "rank": "family",
+      "candidate": "other_or_mixed",
+      "rows": 3
+    },
+    {
+      "habitat": "terrestrial_other",
+      "taxon": "ceratopogonidae",
+      "rank": "family",
+      "candidate": "diptera_unresolved",
+      "rows": 4
+    },
+    {
+      "habitat": "terrestrial_other",
+      "taxon": "chironomidae",
+      "rank": "family",
+      "candidate": "aquatic_or_semiaquatic_fly_family_proxy",
+      "rows": 7
+    },
+    {
+      "habitat": "terrestrial_other",
+      "taxon": "chrysomelidae",
+      "rank": "family",
+      "candidate": "other_or_mixed",
+      "rows": 11
+    },
+    {
+      "habitat": "terrestrial_other",
+      "taxon": "cicadellidae",
+      "rank": "family",
+      "candidate": "other_or_mixed",
+      "rows": 11
+    },
+    {
+      "habitat": "terrestrial_other",
+      "taxon": "coccinellidae",
+      "rank": "family",
+      "candidate": "other_or_mixed",
+      "rows": 3
+    },
+    {
+      "habitat": "terrestrial_other",
+      "taxon": "coleoptera",
+      "rank": "order",
+      "candidate": "other_or_mixed",
+      "rows": 47
+    },
+    {
+      "habitat": "terrestrial_other",
+      "taxon": "collembola",
+      "rank": "subclass",
+      "candidate": "other_or_mixed",
+      "rows": 10
+    },
+    {
+      "habitat": "terrestrial_other",
+      "taxon": "culicidae",
+      "rank": "family",
+      "candidate": "aquatic_or_semiaquatic_fly_family_proxy",
+      "rows": 24
+    },
+    {
+      "habitat": "terrestrial_other",
+      "taxon": "curculionidae",
+      "rank": "family",
+      "candidate": "other_or_mixed",
+      "rows": 7
+    },
+    {
+      "habitat": "terrestrial_other",
+      "taxon": "dermaptera",
+      "rank": "order",
+      "candidate": "other_or_mixed",
+      "rows": 4
+    },
+    {
+      "habitat": "terrestrial_other",
+      "taxon": "diptera",
+      "rank": "order",
+      "candidate": "diptera_unresolved",
+      "rows": 47
+    },
+    {
+      "habitat": "terrestrial_other",
+      "taxon": "encyrtidae",
+      "rank": "family",
+      "candidate": "parasitoid_family_proxy",
+      "rows": 3
+    },
+    {
+      "habitat": "terrestrial_other",
+      "taxon": "entomobryidae",
+      "rank": "family",
+      "candidate": "other_or_mixed",
+      "rows": 3
+    },
+    {
+      "habitat": "terrestrial_other",
+      "taxon": "eulophidae",
+      "rank": "family",
+      "candidate": "parasitoid_family_proxy",
+      "rows": 3
+    },
+    {
+      "habitat": "terrestrial_other",
+      "taxon": "formicidae",
+      "rank": "family",
+      "candidate": "other_or_mixed",
+      "rows": 179
+    },
+    {
+      "habitat": "terrestrial_other",
+      "taxon": "fulgoroidea (juveniles)",
+      "rank": "superfamily",
+      "candidate": "explicit_immature_not_adult_proxy",
+      "rows": 3
+    },
+    {
+      "habitat": "terrestrial_other",
+      "taxon": "geometridae (juveniles)",
+      "rank": "family",
+      "candidate": "explicit_immature_not_adult_proxy",
+      "rows": 3
+    },
+    {
+      "habitat": "terrestrial_other",
+      "taxon": "hemiptera",
+      "rank": "order",
+      "candidate": "other_or_mixed",
+      "rows": 8
+    },
+    {
+      "habitat": "terrestrial_other",
+      "taxon": "hemiptera/homoptera",
+      "rank": "order",
+      "candidate": "other_or_mixed",
+      "rows": 15
+    },
+    {
+      "habitat": "terrestrial_other",
+      "taxon": "heteroptera (juveniles)",
+      "rank": "suborder",
+      "candidate": "explicit_immature_not_adult_proxy",
+      "rows": 3
+    },
+    {
+      "habitat": "terrestrial_other",
+      "taxon": "homoptera",
+      "rank": "order",
+      "candidate": "other_or_mixed",
+      "rows": 13
+    },
+    {
+      "habitat": "terrestrial_other",
+      "taxon": "hymenoptera",
+      "rank": "order",
+      "candidate": "hymenoptera_unresolved",
+      "rows": 31
+    },
+    {
+      "habitat": "terrestrial_other",
+      "taxon": "insecta",
+      "rank": "class",
+      "candidate": "other_or_mixed",
+      "rows": 5
+    },
+    {
+      "habitat": "terrestrial_other",
+      "taxon": "lepidoptera",
+      "rank": "order",
+      "candidate": "lepidoptera_mixed_stage_proxy",
+      "rows": 24
+    },
+    {
+      "habitat": "terrestrial_other",
+      "taxon": "lepidoptera (juveniles)",
+      "rank": "order",
+      "candidate": "explicit_immature_not_adult_proxy",
+      "rows": 8
+    },
+    {
+      "habitat": "terrestrial_other",
+      "taxon": "lygaeidae",
+      "rank": "family",
+      "candidate": "other_or_mixed",
+      "rows": 3
+    },
+    {
+      "habitat": "terrestrial_other",
+      "taxon": "melandryidae",
+      "rank": "family",
+      "candidate": "other_or_mixed",
+      "rows": 4
+    },
+    {
+      "habitat": "terrestrial_other",
+      "taxon": "melolonthinae",
+      "rank": "subfamily",
+      "candidate": "other_or_mixed",
+      "rows": 3
+    },
+    {
+      "habitat": "terrestrial_other",
+      "taxon": "membracidae",
+      "rank": "family",
+      "candidate": "other_or_mixed",
+      "rows": 4
+    },
+    {
+      "habitat": "terrestrial_other",
+      "taxon": "microlepidoptera",
+      "rank": "order",
+      "candidate": "lepidoptera_mixed_stage_proxy",
+      "rows": 3
+    },
+    {
+      "habitat": "terrestrial_other",
+      "taxon": "milichiidae",
+      "rank": "family",
+      "candidate": "diptera_unresolved",
+      "rows": 5
+    },
+    {
+      "habitat": "terrestrial_other",
+      "taxon": "miridae",
+      "rank": "family",
+      "candidate": "other_or_mixed",
+      "rows": 3
+    },
+    {
+      "habitat": "terrestrial_other",
+      "taxon": "nematocera",
+      "rank": "suborder",
+      "candidate": "diptera_unresolved",
+      "rows": 4
+    },
+    {
+      "habitat": "terrestrial_other",
+      "taxon": "neuroptera",
+      "rank": "order",
+      "candidate": "other_or_mixed",
+      "rows": 8
+    },
+    {
+      "habitat": "terrestrial_other",
+      "taxon": "oribatida",
+      "rank": "order",
+      "candidate": "other_or_mixed",
+      "rows": 10
+    },
+    {
+      "habitat": "terrestrial_other",
+      "taxon": "orthoptera",
+      "rank": "order",
+      "candidate": "other_or_mixed",
+      "rows": 28
+    },
+    {
+      "habitat": "terrestrial_other",
+      "taxon": "phoridae",
+      "rank": "family",
+      "candidate": "diptera_unresolved",
+      "rows": 9
+    },
+    {
+      "habitat": "terrestrial_other",
+      "taxon": "psocoptera",
+      "rank": "order",
+      "candidate": "other_or_mixed",
+      "rows": 8
+    },
+    {
+      "habitat": "terrestrial_other",
+      "taxon": "psychodidae",
+      "rank": "family",
+      "candidate": "diptera_unresolved",
+      "rows": 3
+    },
+    {
+      "habitat": "terrestrial_other",
+      "taxon": "psyllidae",
+      "rank": "family",
+      "candidate": "other_or_mixed",
+      "rows": 4
+    },
+    {
+      "habitat": "terrestrial_other",
+      "taxon": "psylloidea",
+      "rank": "superfamily",
+      "candidate": "other_or_mixed",
+      "rows": 7
+    },
+    {
+      "habitat": "terrestrial_other",
+      "taxon": "scarabaeidae",
+      "rank": "family",
+      "candidate": "other_or_mixed",
+      "rows": 35
+    },
+    {
+      "habitat": "terrestrial_other",
+      "taxon": "scarabaeinae",
+      "rank": "subfamily",
+      "candidate": "other_or_mixed",
+      "rows": 19
+    },
+    {
+      "habitat": "terrestrial_other",
+      "taxon": "scarabaeoidea",
+      "rank": "superfamily",
+      "candidate": "other_or_mixed",
+      "rows": 132
+    },
+    {
+      "habitat": "terrestrial_other",
+      "taxon": "scatopsidae",
+      "rank": "family",
+      "candidate": "diptera_unresolved",
+      "rows": 5
+    },
+    {
+      "habitat": "terrestrial_other",
+      "taxon": "scelionidae",
+      "rank": "family",
+      "candidate": "parasitoid_family_proxy",
+      "rows": 7
+    },
+    {
+      "habitat": "terrestrial_other",
+      "taxon": "sciaridae",
+      "rank": "family",
+      "candidate": "diptera_unresolved",
+      "rows": 4
+    },
+    {
+      "habitat": "terrestrial_other",
+      "taxon": "scolytidae",
+      "rank": "family",
+      "candidate": "other_or_mixed",
+      "rows": 3
+    },
+    {
+      "habitat": "terrestrial_other",
+      "taxon": "scolytinae",
+      "rank": "subfamily",
+      "candidate": "other_or_mixed",
+      "rows": 4
+    },
+    {
+      "habitat": "terrestrial_other",
+      "taxon": "silvanidae",
+      "rank": "family",
+      "candidate": "other_or_mixed",
+      "rows": 4
+    },
+    {
+      "habitat": "terrestrial_other",
+      "taxon": "simuliidae",
+      "rank": "family",
+      "candidate": "aquatic_or_semiaquatic_fly_family_proxy",
+      "rows": 6
+    },
+    {
+      "habitat": "terrestrial_other",
+      "taxon": "staphylinidae",
+      "rank": "family",
+      "candidate": "other_or_mixed",
+      "rows": 15
+    },
+    {
+      "habitat": "terrestrial_other",
+      "taxon": "tenebrionidae",
+      "rank": "family",
+      "candidate": "other_or_mixed",
+      "rows": 9
+    },
+    {
+      "habitat": "terrestrial_other",
+      "taxon": "thysanoptera",
+      "rank": "order",
+      "candidate": "other_or_mixed",
+      "rows": 15
+    },
+    {
+      "habitat": "terrestrial_other",
+      "taxon": "thysanura",
+      "rank": "order",
+      "candidate": "other_or_mixed",
+      "rows": 8
+    }
+  ],
+  "abundance_mean_day_night_source_rows": 718,
+  "eligible_unique_mean_pairs": 356,
+  "pair_exclusions": {
+    "invalid_or_both_zero": 3
+  },
+  "exact_record_contexts": 159,
+  "pair_summaries": [
+    {
+      "habitat": "aquatic_sample",
+      "stratum": "in_water_method",
+      "candidate": "EPT_aquatic_life_history_proxy",
+      "pairs": 43,
+      "references": 9,
+      "reference_equal_median_night_fraction": 0.7032967837216924,
+      "taxa": [
+        "baetidae",
+        "ephemeroptera",
+        "heptageniidae",
+        "hydropsychidae",
+        "hydroptilidae",
+        "limnephilidae",
+        "perlidae",
+        "plecoptera",
+        "trichoptera"
+      ]
+    },
+    {
+      "habitat": "aquatic_sample",
+      "stratum": "in_water_method",
+      "candidate": "aquatic_or_semiaquatic_fly_family_proxy",
+      "pairs": 36,
+      "references": 10,
+      "reference_equal_median_night_fraction": 0.5419555027079804,
+      "taxa": [
+        "chironomidae",
+        "simuliidae"
+      ]
+    },
+    {
+      "habitat": "aquatic_sample",
+      "stratum": "in_water_method",
+      "candidate": "diptera_unresolved",
+      "pairs": 9,
+      "references": 6,
+      "reference_equal_median_night_fraction": 0.5674389802706792,
+      "taxa": [
+        "blepharoceridae",
+        "chironominae",
+        "diptera",
+        "psychodidae",
+        "stratiomyidae"
+      ]
+    },
+    {
+      "habitat": "aquatic_sample",
+      "stratum": "in_water_method",
+      "candidate": "other_or_mixed",
+      "pairs": 80,
+      "references": 22,
+      "reference_equal_median_night_fraction": 0.7257322041088701,
+      "taxa": [
+        "coleoptera",
+        "elmidae",
+        "hydracarina",
+        "insecta",
+        "insecta: coleoptera, diptera, ephemeroptera, lepidoptera, megaloptera, odonata, plecoptera, trichoptera",
+        "insecta: coleoptera, diptera, ephemeroptera, lepidoptera, neuroptera, odonata, plecoptera, heteroptera, trichoptera",
+        "insecta: coleoptera, diptera, ephemeroptera, odonata, plecoptera, trichoptera",
+        "insecta: coleoptera, diptera, ephemeroptera, odonata, trichoptera",
+        "insecta: coleoptera, diptera, ephemeroptera, trichoptera",
+        "insecta: diptera, ephemeroptera, plecoptera",
+        "insecta: diptera, ephemeroptera, trichoptera",
+        "insecta: ephemeroptera, plecoptera, trichoptera",
+        "lampyridae",
+        "staphylinidae"
+      ]
+    },
+    {
+      "habitat": "aquatic_sample",
+      "stratum": "in_water_method",
+      "candidate": "predator_taxon_proxy",
+      "pairs": 1,
+      "references": 1,
+      "reference_equal_median_night_fraction": 0.8148148202560586,
+      "taxa": [
+        "odonata"
+      ]
+    },
+    {
+      "habitat": "aquatic_sample",
+      "stratum": "other_aquatic_stage_unresolved",
+      "candidate": "diptera_unresolved",
+      "pairs": 1,
+      "references": 1,
+      "reference_equal_median_night_fraction": 0.22486772486772486,
+      "taxa": [
+        "diptera"
+      ]
+    },
+    {
+      "habitat": "terrestrial_other",
+      "stratum": "air_or_flower_method_stage_unverified",
+      "candidate": "aquatic_or_semiaquatic_fly_family_proxy",
+      "pairs": 7,
+      "references": 6,
+      "reference_equal_median_night_fraction": 0.4580475759735394,
+      "taxa": [
+        "chironomidae",
+        "culicidae",
+        "simuliidae"
+      ]
+    },
+    {
+      "habitat": "terrestrial_other",
+      "stratum": "air_or_flower_method_stage_unverified",
+      "candidate": "diptera_unresolved",
+      "pairs": 22,
+      "references": 6,
+      "reference_equal_median_night_fraction": 0.4067388402907707,
+      "taxa": [
+        "brachycera",
+        "calliphoridae",
+        "cecidomyiidae",
+        "ceratopogonidae",
+        "diptera",
+        "milichiidae",
+        "nematocera",
+        "phoridae",
+        "psychodidae",
+        "scatopsidae",
+        "sciaridae"
+      ]
+    },
+    {
+      "habitat": "terrestrial_other",
+      "stratum": "air_or_flower_method_stage_unverified",
+      "candidate": "explicit_immature_not_adult_proxy",
+      "pairs": 5,
+      "references": 1,
+      "reference_equal_median_night_fraction": 0.3954659949622167,
+      "taxa": [
+        "cecidomyiidae (juveniles)",
+        "fulgoroidea (juveniles)",
+        "geometridae (juveniles)",
+        "heteroptera (juveniles)",
+        "lepidoptera (juveniles)"
+      ]
+    },
+    {
+      "habitat": "terrestrial_other",
+      "stratum": "air_or_flower_method_stage_unverified",
+      "candidate": "flower_visitor_family_proxy",
+      "pairs": 4,
+      "references": 1,
+      "reference_equal_median_night_fraction": 0.07594645636246,
+      "taxa": [
+        "apidae"
+      ]
+    },
+    {
+      "habitat": "terrestrial_other",
+      "stratum": "air_or_flower_method_stage_unverified",
+      "candidate": "hymenoptera_unresolved",
+      "pairs": 4,
+      "references": 2,
+      "reference_equal_median_night_fraction": 0.3806267806267806,
+      "taxa": [
+        "hymenoptera"
+      ]
+    },
+    {
+      "habitat": "terrestrial_other",
+      "stratum": "air_or_flower_method_stage_unverified",
+      "candidate": "lepidoptera_mixed_stage_proxy",
+      "pairs": 6,
+      "references": 3,
+      "reference_equal_median_night_fraction": 0.5892857142857143,
+      "taxa": [
+        "lepidoptera",
+        "microlepidoptera"
+      ]
+    },
+    {
+      "habitat": "terrestrial_other",
+      "stratum": "air_or_flower_method_stage_unverified",
+      "candidate": "other_or_mixed",
+      "pairs": 60,
+      "references": 4,
+      "reference_equal_median_night_fraction": 0.39035812672176307,
+      "taxa": [
+        "anthribidae",
+        "biphyllidae",
+        "blattellidae",
+        "blattodea",
+        "cantharidae",
+        "cerambycidae",
+        "chrysomelidae",
+        "cicadellidae",
+        "coccinellidae",
+        "coleoptera",
+        "curculionidae",
+        "dermaptera",
+        "entomobryidae",
+        "formicidae",
+        "hemiptera/homoptera",
+        "lygaeidae",
+        "melandryidae",
+        "melolonthinae",
+        "membracidae",
+        "miridae",
+        "orthoptera",
+        "psyllidae",
+        "psylloidea",
+        "scolytidae",
+        "scolytinae",
+        "silvanidae",
+        "staphylinidae",
+        "tenebrionidae",
+        "thysanoptera"
+      ]
+    },
+    {
+      "habitat": "terrestrial_other",
+      "stratum": "air_or_flower_method_stage_unverified",
+      "candidate": "parasitoid_family_proxy",
+      "pairs": 5,
+      "references": 2,
+      "reference_equal_median_night_fraction": 0.2266096611649729,
+      "taxa": [
+        "encyrtidae",
+        "eulophidae",
+        "scelionidae"
+      ]
+    },
+    {
+      "habitat": "terrestrial_other",
+      "stratum": "air_or_flower_method_stage_unverified",
+      "candidate": "predator_taxon_proxy",
+      "pairs": 5,
+      "references": 2,
+      "reference_equal_median_night_fraction": 0.43805230258539907,
+      "taxa": [
+        "araneae"
+      ]
+    },
+    {
+      "habitat": "terrestrial_other",
+      "stratum": "other_terrestrial_stage_unverified",
+      "candidate": "diptera_unresolved",
+      "pairs": 3,
+      "references": 3,
+      "reference_equal_median_night_fraction": 0.736842105240414,
+      "taxa": [
+        "diptera"
+      ]
+    },
+    {
+      "habitat": "terrestrial_other",
+      "stratum": "other_terrestrial_stage_unverified",
+      "candidate": "explicit_immature_not_adult_proxy",
+      "pairs": 1,
+      "references": 1,
+      "reference_equal_median_night_fraction": 0.5471698117693129,
+      "taxa": [
+        "lepidoptera (juveniles)"
+      ]
+    },
+    {
+      "habitat": "terrestrial_other",
+      "stratum": "other_terrestrial_stage_unverified",
+      "candidate": "hymenoptera_unresolved",
+      "pairs": 1,
+      "references": 1,
+      "reference_equal_median_night_fraction": 0.611111112,
+      "taxa": [
+        "hymenoptera"
+      ]
+    },
+    {
+      "habitat": "terrestrial_other",
+      "stratum": "other_terrestrial_stage_unverified",
+      "candidate": "lepidoptera_mixed_stage_proxy",
+      "pairs": 1,
+      "references": 1,
+      "reference_equal_median_night_fraction": 0.8636363617768595,
+      "taxa": [
+        "lepidoptera"
+      ]
+    },
+    {
+      "habitat": "terrestrial_other",
+      "stratum": "other_terrestrial_stage_unverified",
+      "candidate": "other_or_mixed",
+      "pairs": 60,
+      "references": 35,
+      "reference_equal_median_night_fraction": 0.49399399601899197,
+      "taxa": [
+        "apterygota",
+        "carabidae",
+        "coleoptera",
+        "collembola",
+        "formicidae",
+        "hemiptera",
+        "homoptera",
+        "insecta",
+        "neuroptera",
+        "oribatida",
+        "orthoptera",
+        "psocoptera",
+        "scarabaeidae",
+        "scarabaeinae",
+        "scarabaeoidea",
+        "tenebrionidae",
+        "thysanoptera",
+        "thysanura"
+      ]
+    },
+    {
+      "habitat": "terrestrial_other",
+      "stratum": "other_terrestrial_stage_unverified",
+      "candidate": "predator_taxon_proxy",
+      "pairs": 2,
+      "references": 2,
+      "reference_equal_median_night_fraction": 0.5363060004663854,
+      "taxa": [
+        "araneae"
+      ]
+    }
+  ],
+  "co_coverage": [
+    {
+      "a": "flower_visitor_family_proxy",
+      "b": "predator_taxon_proxy",
+      "n_contexts": 4,
+      "n_references": 1,
+      "by_habitat": {
+        "terrestrial_other": 4
+      },
+      "contexts": [
+        {
+          "reference": "76",
+          "habitat": "terrestrial_other",
+          "stratum": "air_or_flower_method_stage_unverified",
+          "locality": "foret des abeilles",
+          "taxa_a": [
+            "apidae"
+          ],
+          "taxa_b": [
+            "araneae"
+          ],
+          "a_median_night_fraction": 0.05755329008341057,
+          "b_median_night_fraction": 0.5276073619631902
+        },
+        {
+          "reference": "76",
+          "habitat": "terrestrial_other",
+          "stratum": "air_or_flower_method_stage_unverified",
+          "locality": "foret des abeilles",
+          "taxa_a": [
+            "apidae"
+          ],
+          "taxa_b": [
+            "araneae"
+          ],
+          "a_median_night_fraction": 0.19824465167306637,
+          "b_median_night_fraction": 0.5728643216080402
+        },
+        {
+          "reference": "76",
+          "habitat": "terrestrial_other",
+          "stratum": "air_or_flower_method_stage_unverified",
+          "locality": "foret des abeilles",
+          "taxa_a": [
+            "apidae"
+          ],
+          "taxa_b": [
+            "araneae"
+          ],
+          "a_median_night_fraction": 0.09433962264150944,
+          "b_median_night_fraction": 0.3050847457627119
+        },
+        {
+          "reference": "76",
+          "habitat": "terrestrial_other",
+          "stratum": "air_or_flower_method_stage_unverified",
+          "locality": "foret des abeilles",
+          "taxa_a": [
+            "apidae"
+          ],
+          "taxa_b": [
+            "araneae"
+          ],
+          "a_median_night_fraction": 0.031138790035587196,
+          "b_median_night_fraction": 0.1921182266009852
+        }
+      ]
+    },
+    {
+      "a": "flower_visitor_family_proxy",
+      "b": "parasitoid_family_proxy",
+      "n_contexts": 2,
+      "n_references": 1,
+      "by_habitat": {
+        "terrestrial_other": 2
+      },
+      "contexts": [
+        {
+          "reference": "76",
+          "habitat": "terrestrial_other",
+          "stratum": "air_or_flower_method_stage_unverified",
+          "locality": "foret des abeilles",
+          "taxa_a": [
+            "apidae"
+          ],
+          "taxa_b": [
+            "scelionidae"
+          ],
+          "a_median_night_fraction": 0.09433962264150944,
+          "b_median_night_fraction": 0.1081081081081081
+        },
+        {
+          "reference": "76",
+          "habitat": "terrestrial_other",
+          "stratum": "air_or_flower_method_stage_unverified",
+          "locality": "foret des abeilles",
+          "taxa_a": [
+            "apidae"
+          ],
+          "taxa_b": [
+            "scelionidae"
+          ],
+          "a_median_night_fraction": 0.031138790035587196,
+          "b_median_night_fraction": 0.01092896174863388
+        }
+      ]
+    },
+    {
+      "a": "lepidoptera_mixed_stage_proxy",
+      "b": "predator_taxon_proxy",
+      "n_contexts": 4,
+      "n_references": 3,
+      "by_habitat": {
+        "terrestrial_other": 4
+      },
+      "contexts": [
+        {
+          "reference": "59",
+          "habitat": "terrestrial_other",
+          "stratum": "air_or_flower_method_stage_unverified",
+          "locality": "mount kaindi",
+          "taxa_a": [
+            "microlepidoptera"
+          ],
+          "taxa_b": [
+            "araneae"
+          ],
+          "a_median_night_fraction": 0.5892857142857143,
+          "b_median_night_fraction": 0.45975855130784704
+        },
+        {
+          "reference": "61",
+          "habitat": "terrestrial_other",
+          "stratum": "other_terrestrial_stage_unverified",
+          "locality": "franklin",
+          "taxa_a": [
+            "lepidoptera"
+          ],
+          "taxa_b": [
+            "araneae"
+          ],
+          "a_median_night_fraction": 0.8636363617768595,
+          "b_median_night_fraction": 0.5572916665983073
+        },
+        {
+          "reference": "76",
+          "habitat": "terrestrial_other",
+          "stratum": "air_or_flower_method_stage_unverified",
+          "locality": "foret des abeilles",
+          "taxa_a": [
+            "lepidoptera"
+          ],
+          "taxa_b": [
+            "araneae"
+          ],
+          "a_median_night_fraction": 0.8917647058823529,
+          "b_median_night_fraction": 0.5276073619631902
+        },
+        {
+          "reference": "76",
+          "habitat": "terrestrial_other",
+          "stratum": "air_or_flower_method_stage_unverified",
+          "locality": "foret des abeilles",
+          "taxa_a": [
+            "lepidoptera"
+          ],
+          "taxa_b": [
+            "araneae"
+          ],
+          "a_median_night_fraction": 0.8354978354978354,
+          "b_median_night_fraction": 0.5728643216080402
+        }
+      ]
+    },
+    {
+      "a": "lepidoptera_mixed_stage_proxy",
+      "b": "parasitoid_family_proxy",
+      "n_contexts": 1,
+      "n_references": 1,
+      "by_habitat": {
+        "terrestrial_other": 1
+      },
+      "contexts": [
+        {
+          "reference": "59",
+          "habitat": "terrestrial_other",
+          "stratum": "air_or_flower_method_stage_unverified",
+          "locality": "mount kaindi",
+          "taxa_a": [
+            "microlepidoptera"
+          ],
+          "taxa_b": [
+            "encyrtidae",
+            "eulophidae",
+            "scelionidae"
+          ],
+          "a_median_night_fraction": 0.5892857142857143,
+          "b_median_night_fraction": 0.39370078740157477
+        }
+      ]
+    },
+    {
+      "a": "EPT_aquatic_life_history_proxy",
+      "b": "predator_taxon_proxy",
+      "n_contexts": 1,
+      "n_references": 1,
+      "by_habitat": {
+        "aquatic_sample": 1
+      },
+      "contexts": [
+        {
+          "reference": "82",
+          "habitat": "aquatic_sample",
+          "stratum": "in_water_method",
+          "locality": "la selva biological station",
+          "taxa_a": [
+            "ephemeroptera",
+            "trichoptera"
+          ],
+          "taxa_b": [
+            "odonata"
+          ],
+          "a_median_night_fraction": 0.8652033803537875,
+          "b_median_night_fraction": 0.8148148202560586
+        }
+      ]
+    },
+    {
+      "a": "aquatic_or_semiaquatic_fly_family_proxy",
+      "b": "predator_taxon_proxy",
+      "n_contexts": 3,
+      "n_references": 2,
+      "by_habitat": {
+        "terrestrial_other": 3
+      },
+      "contexts": [
+        {
+          "reference": "59",
+          "habitat": "terrestrial_other",
+          "stratum": "air_or_flower_method_stage_unverified",
+          "locality": "mount kaindi",
+          "taxa_a": [
+            "chironomidae"
+          ],
+          "taxa_b": [
+            "araneae"
+          ],
+          "a_median_night_fraction": 0.5232758620689655,
+          "b_median_night_fraction": 0.45975855130784704
+        },
+        {
+          "reference": "76",
+          "habitat": "terrestrial_other",
+          "stratum": "air_or_flower_method_stage_unverified",
+          "locality": "foret des abeilles",
+          "taxa_a": [
+            "chironomidae"
+          ],
+          "taxa_b": [
+            "araneae"
+          ],
+          "a_median_night_fraction": 0.24509803921568626,
+          "b_median_night_fraction": 0.5276073619631902
+        },
+        {
+          "reference": "76",
+          "habitat": "terrestrial_other",
+          "stratum": "air_or_flower_method_stage_unverified",
+          "locality": "foret des abeilles",
+          "taxa_a": [
+            "chironomidae"
+          ],
+          "taxa_b": [
+            "araneae"
+          ],
+          "a_median_night_fraction": 0.5405405405405405,
+          "b_median_night_fraction": 0.5728643216080402
+        }
+      ]
+    }
+  ],
+  "author_meta_descriptive": [
+    {
+      "system": "aquatic",
+      "taxa": "coleoptera",
+      "rows": 12,
+      "studies": 6,
+      "study_equal_median_night_fraction": 0.7856948748714994
+    },
+    {
+      "system": "aquatic",
+      "taxa": "diptera",
+      "rows": 46,
+      "studies": 16,
+      "study_equal_median_night_fraction": 0.5487906943716354
+    },
+    {
+      "system": "aquatic",
+      "taxa": "ephemeroptera",
+      "rows": 20,
+      "studies": 9,
+      "study_equal_median_night_fraction": 0.7347575330203427
+    },
+    {
+      "system": "aquatic",
+      "taxa": "multiple_insecta",
+      "rows": 61,
+      "studies": 16,
+      "study_equal_median_night_fraction": 0.6805396573309448
+    },
+    {
+      "system": "aquatic",
+      "taxa": "odonata",
+      "rows": 1,
+      "studies": 1,
+      "study_equal_median_night_fraction": 0.8148148202560586
+    },
+    {
+      "system": "aquatic",
+      "taxa": "plecoptera",
+      "rows": 3,
+      "studies": 3,
+      "study_equal_median_night_fraction": 0.6484498591128623
+    },
+    {
+      "system": "aquatic",
+      "taxa": "trichoptera",
+      "rows": 18,
+      "studies": 6,
+      "study_equal_median_night_fraction": 0.6945474613752831
+    },
+    {
+      "system": "terrestrial",
+      "taxa": "apterygota",
+      "rows": 2,
+      "studies": 2,
+      "study_equal_median_night_fraction": 0.5684536046402602
+    },
+    {
+      "system": "terrestrial",
+      "taxa": "blattodea",
+      "rows": 4,
+      "studies": 2,
+      "study_equal_median_night_fraction": 0.4943181818181818
+    },
+    {
+      "system": "terrestrial",
+      "taxa": "coleoptera",
+      "rows": 60,
+      "studies": 29,
+      "study_equal_median_night_fraction": 0.501372255489022
+    },
+    {
+      "system": "terrestrial",
+      "taxa": "dermaptera",
+      "rows": 1,
+      "studies": 1,
+      "study_equal_median_night_fraction": 0.8711864406779661
+    },
+    {
+      "system": "terrestrial",
+      "taxa": "diptera",
+      "rows": 33,
+      "studies": 13,
+      "study_equal_median_night_fraction": 0.49624060188026453
+    },
+    {
+      "system": "terrestrial",
+      "taxa": "hemiptera",
+      "rows": 19,
+      "studies": 5,
+      "study_equal_median_night_fraction": 0.5
+    },
+    {
+      "system": "terrestrial",
+      "taxa": "hymenoptera_formicidae",
+      "rows": 15,
+      "studies": 10,
+      "study_equal_median_night_fraction": 0.44206754562601414
+    },
+    {
+      "system": "terrestrial",
+      "taxa": "hymenoptera_other",
+      "rows": 14,
+      "studies": 5,
+      "study_equal_median_night_fraction": 0.39370078740157477
+    },
+    {
+      "system": "terrestrial",
+      "taxa": "lepidoptera",
+      "rows": 11,
+      "studies": 4,
+      "study_equal_median_night_fraction": 0.5730405264373906
+    },
+    {
+      "system": "terrestrial",
+      "taxa": "multiple_insecta",
+      "rows": 1,
+      "studies": 1,
+      "study_equal_median_night_fraction": 0.34160873885315207
+    },
+    {
+      "system": "terrestrial",
+      "taxa": "neuroptera",
+      "rows": 1,
+      "studies": 1,
+      "study_equal_median_night_fraction": 0.55555556
+    },
+    {
+      "system": "terrestrial",
+      "taxa": "orthoptera",
+      "rows": 4,
+      "studies": 3,
+      "study_equal_median_night_fraction": 0.4324324320379839
+    },
+    {
+      "system": "terrestrial",
+      "taxa": "psocoptera",
+      "rows": 1,
+      "studies": 1,
+      "study_equal_median_night_fraction": 0.3333333533333329
+    },
+    {
+      "system": "terrestrial",
+      "taxa": "thysanoptera",
+      "rows": 4,
+      "studies": 3,
+      "study_equal_median_night_fraction": 0.19499999999999998
+    }
+  ],
+  "limits": "Candidate taxonomic guilds only; no lifeStage field, true floral visits, host/prey identity, hourly exposure or shared interaction evidence. No meta-analysis refit, no ALAN treatment, unweighted descriptive study/reference medians. Same-context groups are not independent or verified same traps. No missing taxa interpreted as absence. Raw and meta source not independent."
+}
