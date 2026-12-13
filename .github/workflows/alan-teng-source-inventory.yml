@@ -4,6 +4,7 @@ on:
   push:
     paths:
       - '.github/workflows/alan-teng-source-inventory.yml'
+      - 'database/alan_experiments/teng_sources/*.py'
 permissions:
   contents: read
 jobs:
