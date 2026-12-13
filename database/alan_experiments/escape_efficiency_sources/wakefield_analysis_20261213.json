@@ -1,0 +1,741 @@
+{
+  "workflow": "https://github.com/zuizui0223/alan/actions/runs/49073139319",
+  "source_acquisition_run": "https://github.com/zuizui0223/alan/actions/runs/49072924948",
+  "source_commit": "54f9a4ed4f3d862797c6d72a15e37fc5f4151183",
+  "source_sha256": "070afe59b46ea77a43c2a83ce034684f40d728950104346c1d1ae02868f314b1",
+  "raw_n": 151,
+  "use_y": 112,
+  "included_n": 94,
+  "n_nights": 16,
+  "n_sites": 4,
+  "pooled": {
+    "control": {
+      "n": 14,
+      "powerdives": 2,
+      "any_response": 6,
+      "powerdive_rate": 0.14285714285714285,
+      "any_response_rate": 0.42857142857142855
+    },
+    "bat": {
+      "n": 15,
+      "powerdives": 9,
+      "any_response": 13,
+      "powerdive_rate": 0.6,
+      "any_response_rate": 0.8666666666666667
+    },
+    "LED": {
+      "n": 27,
+      "powerdives": 1,
+      "any_response": 10,
+      "powerdive_rate": 0.037037037037037035,
+      "any_response_rate": 0.37037037037037035
+    },
+    "LED_bat": {
+      "n": 38,
+      "powerdives": 9,
+      "any_response": 22,
+      "powerdive_rate": 0.23684210526315788,
+      "any_response_rate": 0.5789473684210527
+    }
+  },
+  "site_nights": [
+    {
+      "site": "DP",
+      "date": "06.08.13",
+      "treatment": "LED_bat",
+      "raw": 11,
+      "n": 7,
+      "powerdives": 4,
+      "any_response": 7,
+      "powerdive_rate": 0.5714285714285714,
+      "any_response_rate": 1
+    },
+    {
+      "site": "DP",
+      "date": "07.08.13",
+      "treatment": "bat",
+      "raw": 6,
+      "n": 3,
+      "powerdives": 3,
+      "any_response": 3,
+      "powerdive_rate": 1,
+      "any_response_rate": 1
+    },
+    {
+      "site": "DP",
+      "date": "16.08.13",
+      "treatment": "LED",
+      "raw": 4,
+      "n": 4,
+      "powerdives": 0,
+      "any_response": 2,
+      "powerdive_rate": 0,
+      "any_response_rate": 0.5
+    },
+    {
+      "site": "DP",
+      "date": "18.08.13",
+      "treatment": "control",
+      "raw": 5,
+      "n": 3,
+      "powerdives": 1,
+      "any_response": 2,
+      "powerdive_rate": 0.3333333333333333,
+      "any_response_rate": 0.6666666666666666
+    },
+    {
+      "site": "FF",
+      "date": "01.08.13",
+      "treatment": "LED_bat",
+      "raw": 28,
+      "n": 18,
+      "powerdives": 0,
+      "any_response": 8,
+      "powerdive_rate": 0,
+      "any_response_rate": 0.4444444444444444
+    },
+    {
+      "site": "FF",
+      "date": "02.08.13",
+      "treatment": "LED",
+      "raw": 21,
+      "n": 8,
+      "powerdives": 0,
+      "any_response": 2,
+      "powerdive_rate": 0,
+      "any_response_rate": 0.25
+    },
+    {
+      "site": "FF",
+      "date": "29.07.13",
+      "treatment": "bat",
+      "raw": 6,
+      "n": 4,
+      "powerdives": 4,
+      "any_response": 4,
+      "powerdive_rate": 1,
+      "any_response_rate": 1
+    },
+    {
+      "site": "FF",
+      "date": "31.07.13",
+      "treatment": "control",
+      "raw": 13,
+      "n": 6,
+      "powerdives": 0,
+      "any_response": 2,
+      "powerdive_rate": 0,
+      "any_response_rate": 0.3333333333333333
+    },
+    {
+      "site": "HE",
+      "date": "02.09.13",
+      "treatment": "control",
+      "raw": 5,
+      "n": 3,
+      "powerdives": 1,
+      "any_response": 2,
+      "powerdive_rate": 0.3333333333333333,
+      "any_response_rate": 0.6666666666666666
+    },
+    {
+      "site": "HE",
+      "date": "03.09.13",
+      "treatment": "bat",
+      "raw": 5,
+      "n": 4,
+      "powerdives": 1,
+      "any_response": 2,
+      "powerdive_rate": 0.25,
+      "any_response_rate": 0.5
+    },
+    {
+      "site": "HE",
+      "date": "04.09.13",
+      "treatment": "LED",
+      "raw": 8,
+      "n": 7,
+      "powerdives": 0,
+      "any_response": 2,
+      "powerdive_rate": 0,
+      "any_response_rate": 0.2857142857142857
+    },
+    {
+      "site": "HE",
+      "date": "05.09.13",
+      "treatment": "LED_bat",
+      "raw": 8,
+      "n": 6,
+      "powerdives": 1,
+      "any_response": 1,
+      "powerdive_rate": 0.16666666666666666,
+      "any_response_rate": 0.16666666666666666
+    },
+    {
+      "site": "JW",
+      "date": "19.08.13",
+      "treatment": "LED",
+      "raw": 10,
+      "n": 8,
+      "powerdives": 1,
+      "any_response": 4,
+      "powerdive_rate": 0.125,
+      "any_response_rate": 0.5
+    },
+    {
+      "site": "JW",
+      "date": "20.08.13",
+      "treatment": "bat",
+      "raw": 6,
+      "n": 4,
+      "powerdives": 1,
+      "any_response": 4,
+      "powerdive_rate": 0.25,
+      "any_response_rate": 1
+    },
+    {
+      "site": "JW",
+      "date": "28.08.13",
+      "treatment": "LED_bat",
+      "raw": 12,
+      "n": 7,
+      "powerdives": 4,
+      "any_response": 6,
+      "powerdive_rate": 0.5714285714285714,
+      "any_response_rate": 0.8571428571428571
+    },
+    {
+      "site": "JW",
+      "date": "29.08.13",
+      "treatment": "control",
+      "raw": 3,
+      "n": 2,
+      "powerdives": 0,
+      "any_response": 0,
+      "powerdive_rate": 0,
+      "any_response_rate": 0
+    }
+  ],
+  "main": {
+    "site_arms": {
+      "DP": {
+        "control": {
+          "n": 3,
+          "powerdives": 1,
+          "any_response": 2,
+          "powerdive_rate": 0.3333333333333333,
+          "any_response_rate": 0.6666666666666666
+        },
+        "bat": {
+          "n": 3,
+          "powerdives": 3,
+          "any_response": 3,
+          "powerdive_rate": 1,
+          "any_response_rate": 1
+        },
+        "LED": {
+          "n": 4,
+          "powerdives": 0,
+          "any_response": 2,
+          "powerdive_rate": 0,
+          "any_response_rate": 0.5
+        },
+        "LED_bat": {
+          "n": 7,
+          "powerdives": 4,
+          "any_response": 7,
+          "powerdive_rate": 0.5714285714285714,
+          "any_response_rate": 1
+        }
+      },
+      "FF": {
+        "control": {
+          "n": 6,
+          "powerdives": 0,
+          "any_response": 2,
+          "powerdive_rate": 0,
+          "any_response_rate": 0.3333333333333333
+        },
+        "bat": {
+          "n": 4,
+          "powerdives": 4,
+          "any_response": 4,
+          "powerdive_rate": 1,
+          "any_response_rate": 1
+        },
+        "LED": {
+          "n": 8,
+          "powerdives": 0,
+          "any_response": 2,
+          "powerdive_rate": 0,
+          "any_response_rate": 0.25
+        },
+        "LED_bat": {
+          "n": 18,
+          "powerdives": 0,
+          "any_response": 8,
+          "powerdive_rate": 0,
+          "any_response_rate": 0.4444444444444444
+        }
+      },
+      "HE": {
+        "control": {
+          "n": 3,
+          "powerdives": 1,
+          "any_response": 2,
+          "powerdive_rate": 0.3333333333333333,
+          "any_response_rate": 0.6666666666666666
+        },
+        "bat": {
+          "n": 4,
+          "powerdives": 1,
+          "any_response": 2,
+          "powerdive_rate": 0.25,
+          "any_response_rate": 0.5
+        },
+        "LED": {
+          "n": 7,
+          "powerdives": 0,
+          "any_response": 2,
+          "powerdive_rate": 0,
+          "any_response_rate": 0.2857142857142857
+        },
+        "LED_bat": {
+          "n": 6,
+          "powerdives": 1,
+          "any_response": 1,
+          "powerdive_rate": 0.16666666666666666,
+          "any_response_rate": 0.16666666666666666
+        }
+      },
+      "JW": {
+        "control": {
+          "n": 2,
+          "powerdives": 0,
+          "any_response": 0,
+          "powerdive_rate": 0,
+          "any_response_rate": 0
+        },
+        "bat": {
+          "n": 4,
+          "powerdives": 1,
+          "any_response": 4,
+          "powerdive_rate": 0.25,
+          "any_response_rate": 1
+        },
+        "LED": {
+          "n": 8,
+          "powerdives": 1,
+          "any_response": 4,
+          "powerdive_rate": 0.125,
+          "any_response_rate": 0.5
+        },
+        "LED_bat": {
+          "n": 7,
+          "powerdives": 4,
+          "any_response": 6,
+          "powerdive_rate": 0.5714285714285714,
+          "any_response_rate": 0.8571428571428571
+        }
+      }
+    },
+    "contrasts": {
+      "powerdive_rate": {
+        "site_differences": [
+          {
+            "site": "DP",
+            "LED_minus_dark": -0.4285714285714286
+          },
+          {
+            "site": "FF",
+            "LED_minus_dark": -1
+          },
+          {
+            "site": "HE",
+            "LED_minus_dark": -0.08333333333333334
+          },
+          {
+            "site": "JW",
+            "LED_minus_dark": 0.3214285714285714
+          }
+        ],
+        "equal_site_mean": -0.2976190476190476,
+        "loo_means": [
+          -0.25396825396825395,
+          -0.06349206349206352,
+          -0.36904761904761907,
+          -0.503968253968254
+        ],
+        "factorial_site_differences": [
+          {
+            "site": "DP",
+            "difference_in_differences": -0.09523809523809534
+          },
+          {
+            "site": "FF",
+            "difference_in_differences": -1
+          },
+          {
+            "site": "HE",
+            "difference_in_differences": 0.24999999999999997
+          },
+          {
+            "site": "JW",
+            "difference_in_differences": 0.1964285714285714
+          }
+        ],
+        "equal_site_factorial_mean": -0.162202380952381
+      },
+      "any_response_rate": {
+        "site_differences": [
+          {
+            "site": "DP",
+            "LED_minus_dark": 0
+          },
+          {
+            "site": "FF",
+            "LED_minus_dark": -0.5555555555555556
+          },
+          {
+            "site": "HE",
+            "LED_minus_dark": -0.33333333333333337
+          },
+          {
+            "site": "JW",
+            "LED_minus_dark": -0.1428571428571429
+          }
+        ],
+        "equal_site_mean": -0.25793650793650796,
+        "loo_means": [
+          -0.34391534391534395,
+          -0.15873015873015875,
+          -0.23280423280423282,
+          -0.29629629629629634
+        ],
+        "factorial_site_differences": [
+          {
+            "site": "DP",
+            "difference_in_differences": 0.16666666666666663
+          },
+          {
+            "site": "FF",
+            "difference_in_differences": -0.4722222222222223
+          },
+          {
+            "site": "HE",
+            "difference_in_differences": 0.04761904761904759
+          },
+          {
+            "site": "JW",
+            "difference_in_differences": -0.6428571428571429
+          }
+        ],
+        "equal_site_factorial_mean": -0.22519841269841276
+      }
+    }
+  },
+  "strict_no_wild_bats": {
+    "pooled": {
+      "control": {
+        "n": 14,
+        "powerdives": 2,
+        "any_response": 6,
+        "powerdive_rate": 0.14285714285714285,
+        "any_response_rate": 0.42857142857142855
+      },
+      "bat": {
+        "n": 12,
+        "powerdives": 6,
+        "any_response": 10,
+        "powerdive_rate": 0.5,
+        "any_response_rate": 0.8333333333333334
+      },
+      "LED": {
+        "n": 26,
+        "powerdives": 1,
+        "any_response": 10,
+        "powerdive_rate": 0.038461538461538464,
+        "any_response_rate": 0.38461538461538464
+      },
+      "LED_bat": {
+        "n": 32,
+        "powerdives": 9,
+        "any_response": 21,
+        "powerdive_rate": 0.28125,
+        "any_response_rate": 0.65625
+      }
+    },
+    "site_arms": {
+      "DP": {
+        "control": {
+          "n": 3,
+          "powerdives": 1,
+          "any_response": 2,
+          "powerdive_rate": 0.3333333333333333,
+          "any_response_rate": 0.6666666666666666
+        },
+        "bat": {
+          "n": 3,
+          "powerdives": 3,
+          "any_response": 3,
+          "powerdive_rate": 1,
+          "any_response_rate": 1
+        },
+        "LED": {
+          "n": 4,
+          "powerdives": 0,
+          "any_response": 2,
+          "powerdive_rate": 0,
+          "any_response_rate": 0.5
+        },
+        "LED_bat": {
+          "n": 7,
+          "powerdives": 4,
+          "any_response": 7,
+          "powerdive_rate": 0.5714285714285714,
+          "any_response_rate": 1
+        }
+      },
+      "FF": {
+        "control": {
+          "n": 6,
+          "powerdives": 0,
+          "any_response": 2,
+          "powerdive_rate": 0,
+          "any_response_rate": 0.3333333333333333
+        },
+        "bat": {
+          "n": 1,
+          "powerdives": 1,
+          "any_response": 1,
+          "powerdive_rate": 1,
+          "any_response_rate": 1
+        },
+        "LED": {
+          "n": 7,
+          "powerdives": 0,
+          "any_response": 2,
+          "powerdive_rate": 0,
+          "any_response_rate": 0.2857142857142857
+        },
+        "LED_bat": {
+          "n": 12,
+          "powerdives": 0,
+          "any_response": 7,
+          "powerdive_rate": 0,
+          "any_response_rate": 0.5833333333333334
+        }
+      },
+      "HE": {
+        "control": {
+          "n": 3,
+          "powerdives": 1,
+          "any_response": 2,
+          "powerdive_rate": 0.3333333333333333,
+          "any_response_rate": 0.6666666666666666
+        },
+        "bat": {
+          "n": 4,
+          "powerdives": 1,
+          "any_response": 2,
+          "powerdive_rate": 0.25,
+          "any_response_rate": 0.5
+        },
+        "LED": {
+          "n": 7,
+          "powerdives": 0,
+          "any_response": 2,
+          "powerdive_rate": 0,
+          "any_response_rate": 0.2857142857142857
+        },
+        "LED_bat": {
+          "n": 6,
+          "powerdives": 1,
+          "any_response": 1,
+          "powerdive_rate": 0.16666666666666666,
+          "any_response_rate": 0.16666666666666666
+        }
+      },
+      "JW": {
+        "control": {
+          "n": 2,
+          "powerdives": 0,
+          "any_response": 0,
+          "powerdive_rate": 0,
+          "any_response_rate": 0
+        },
+        "bat": {
+          "n": 4,
+          "powerdives": 1,
+          "any_response": 4,
+          "powerdive_rate": 0.25,
+          "any_response_rate": 1
+        },
+        "LED": {
+          "n": 8,
+          "powerdives": 1,
+          "any_response": 4,
+          "powerdive_rate": 0.125,
+          "any_response_rate": 0.5
+        },
+        "LED_bat": {
+          "n": 7,
+          "powerdives": 4,
+          "any_response": 6,
+          "powerdive_rate": 0.5714285714285714,
+          "any_response_rate": 0.8571428571428571
+        }
+      }
+    },
+    "contrasts": {
+      "powerdive_rate": {
+        "site_differences": [
+          {
+            "site": "DP",
+            "LED_minus_dark": -0.4285714285714286
+          },
+          {
+            "site": "FF",
+            "LED_minus_dark": -1
+          },
+          {
+            "site": "HE",
+            "LED_minus_dark": -0.08333333333333334
+          },
+          {
+            "site": "JW",
+            "LED_minus_dark": 0.3214285714285714
+          }
+        ],
+        "equal_site_mean": -0.2976190476190476,
+        "loo_means": [
+          -0.25396825396825395,
+          -0.06349206349206352,
+          -0.36904761904761907,
+          -0.503968253968254
+        ],
+        "factorial_site_differences": [
+          {
+            "site": "DP",
+            "difference_in_differences": -0.09523809523809534
+          },
+          {
+            "site": "FF",
+            "difference_in_differences": -1
+          },
+          {
+            "site": "HE",
+            "difference_in_differences": 0.24999999999999997
+          },
+          {
+            "site": "JW",
+            "difference_in_differences": 0.1964285714285714
+          }
+        ],
+        "equal_site_factorial_mean": -0.162202380952381
+      },
+      "any_response_rate": {
+        "site_differences": [
+          {
+            "site": "DP",
+            "LED_minus_dark": 0
+          },
+          {
+            "site": "FF",
+            "LED_minus_dark": -0.41666666666666663
+          },
+          {
+            "site": "HE",
+            "LED_minus_dark": -0.33333333333333337
+          },
+          {
+            "site": "JW",
+            "LED_minus_dark": -0.1428571428571429
+          }
+        ],
+        "equal_site_mean": -0.22321428571428573,
+        "loo_means": [
+          -0.2976190476190476,
+          -0.15873015873015875,
+          -0.1865079365079365,
+          -0.25
+        ],
+        "factorial_site_differences": [
+          {
+            "site": "DP",
+            "difference_in_differences": 0.16666666666666663
+          },
+          {
+            "site": "FF",
+            "difference_in_differences": -0.36904761904761907
+          },
+          {
+            "site": "HE",
+            "difference_in_differences": 0.04761904761904759
+          },
+          {
+            "site": "JW",
+            "difference_in_differences": -0.6428571428571429
+          }
+        ],
+        "equal_site_factorial_mean": -0.19940476190476195
+      }
+    }
+  },
+  "ambiguous_bounds": {
+    "control": {
+      "n_flag_y": 19,
+      "ambiguous": 5,
+      "powerdive_min": 0.10526315789473684,
+      "powerdive_max": 0.3684210526315789
+    },
+    "bat": {
+      "n_flag_y": 18,
+      "ambiguous": 3,
+      "powerdive_min": 0.5,
+      "powerdive_max": 0.6666666666666666
+    },
+    "LED": {
+      "n_flag_y": 33,
+      "ambiguous": 6,
+      "powerdive_min": 0.030303030303030304,
+      "powerdive_max": 0.21212121212121213
+    },
+    "LED_bat": {
+      "n_flag_y": 42,
+      "ambiguous": 4,
+      "powerdive_min": 0.21428571428571427,
+      "powerdive_max": 0.30952380952380953
+    }
+  },
+  "pooled_powerdive_rr": 0.39473684210526316,
+  "pooled_powerdive_difference": -0.3631578947368421,
+  "scenario": [
+    {
+      "efficacy": 0,
+      "capture_given_attack_multiplier": 1,
+      "encounter_ratio_threshold": 1
+    },
+    {
+      "efficacy": 0.25,
+      "capture_given_attack_multiplier": 1.1068111455108358,
+      "encounter_ratio_threshold": 0.9034965034965035
+    },
+    {
+      "efficacy": 0.5,
+      "capture_given_attack_multiplier": 1.2593984962406015,
+      "encounter_ratio_threshold": 0.7940298507462686
+    },
+    {
+      "efficacy": 0.75,
+      "capture_given_attack_multiplier": 1.4952153110047848,
+      "encounter_ratio_threshold": 0.6688000000000001
+    },
+    {
+      "efficacy": 1,
+      "capture_given_attack_multiplier": 1.9078947368421053,
+      "encounter_ratio_threshold": 0.5241379310344828
+    }
+  ],
+  "limitations": "One treatment per site-night, one night per treatment in each of four sites; pooled individual counts are not independent light allocations. Site-equal paired and factorial contrasts descriptive; no refit or new significance claim. Source flags used; strict no-wild-bat analysis is sensitivity, not paper inclusion. Unknown reactions bounded rather than imputed. Playback measures behaviour, not attack success or mortality. Sites are field-woodland boundaries, not confirmed waterside. Scenario assumes equal baseline conditional capture probability and fixed efficacy and other attack processes."
+}
