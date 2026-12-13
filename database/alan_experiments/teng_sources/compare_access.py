@@ -58,6 +58,28 @@ def main():
             contrasts.append(dict(plant=p,endpoint=key,A=a,D=d,N=n,O=o,day_increment=d-a,night_increment=n-a,open_minus_day=o-d,open_minus_night=o-n,additive_expected=d+n-a,additivity_residual=o-(d+n-a),night_removal_relative_to_open=(o-d)/o if o>0 else None,night_removal_fraction_of_open_increment=(o-d)/(o-a) if o>a else None))
     # These are group means, not paired IDs or exact per-plant causal effects.
     out={"source_sha256":EXPECTED,"source_rows":len(rows),"plants":len({r["plant"] for r in rows}),"treatments":treatments,"group_count":len(groups),"count_identity_error_rows":identity_errors,"missing_values":{k:sum(r[k] is None for r in rows) for k in ("deposited","germinated","ungerminated")},"group_summary":summary,"contrasts":contrasts,"limitations":"No SE, p-value, or independence inferred from row count; ID uniqueness audited within groups but cross-treatment matching is not assumed. No ALAN manipulation, no seed set or moisture moderator. Contrast of group means only; open-day is observed difference, not pure night contribution under interactions."}
+    # Sensitivity: repeated labels within an arm are not necessarily true replicates.
+    # Equal-ID weighting is a descriptive alternative only; no pairing across arms.
+    sensitivity=[]
+    for scheme in ("exclude_identity_errors","equal_id_excluding_identity_errors"):
+        per_group=defaultdict(lambda: defaultdict(list))
+        for x in rows:
+            if x["source_row"] in identity_errors:continue
+            ident=x["source_plant_id"] if scheme.startswith("equal_id") and x["source_plant_id"] else str(x["source_row"])
+            per_group[x["plant"],x["treatment"]][ident].append(x)
+        means={}
+        for (p,t),ids in per_group.items():
+            for key in ("deposited","germinated"):
+                mm=[mean([r[key] for r in rr if r[key] is not None]) for rr in ids.values()]
+                means[p,t,key]=mean([v for v in mm if v is not None])
+        for p in sorted(mapped):
+            if set(mapped[p])!={"A","D","N","O"}:continue
+            for key in ("deposited","germinated"):
+                ts={role:s["treatment"] for role,s in mapped[p].items()}
+                a,d,n,o=[means[p,ts[role],key] for role in ("A","D","N","O")]
+                sensitivity.append(dict(scheme=scheme,plant=p,endpoint=key,A=a,D=d,N=n,O=o,night_removal_relative_to_open=(o-d)/o if o>0 else None,additivity_residual=o-(d+n-a)))
+    out["sensitivity"]=sensitivity
+    out["identity_error_details"]=[r for r in rows if r["source_row"] in identity_errors]
     (OUT/"access_summary.json").write_text(json.dumps(out,ensure_ascii=False,indent=2))
     for name,data in [("access_rows.csv",rows),("access_group_summary.csv",summary),("access_contrasts.csv",contrasts)]:
         if data:
