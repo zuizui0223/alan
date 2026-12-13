@@ -42,14 +42,14 @@ def main():
         if family in {"Apidae","Andrenidae","Halictidae","Megachilidae","Colletidae","Melittidae"}:groups+=["bee_families"]
         if family in {"Chironomidae","Simuliidae","Culicidae","Ptychopteridae","Dixidae"} or order in {"Ephemeroptera","Plecoptera","Trichoptera","Megaloptera"}:groups+=["strict_aquatic_proxy"]
         if family=="Chironomidae":groups+=["chironomidae"]
-        pos=[];n=0
+        pos=[];n=0;otu_n=0
         for i in ids:
             val=float(r[i]);assert val>=0 and val==int(val)
             if val and i in sample:
-                pos.append(i);n+=int(val)
-                for g in groups:sample[i][g]+=int(val)
+                pos.append(i);n+=1;otu_n+=int(val)
+                for g in groups:sample[i][g]+=1
         if pos:
-            taxon.append({"order":order,"family":family,"name":preyname(r),"detections":n,"sample_columns":len(pos),"streams":sorted({clean(mapped[i]["Stream"]) for i in pos})})
+            taxon.append({"order":order,"family":family,"name":preyname(r),"detections":n,"summed_otu_values":otu_n,"sample_columns":len(pos),"streams":sorted({clean(mapped[i]["Stream"]) for i in pos})})
     targets=["lepidoptera","hymenoptera","syrphidae","bee_families","strict_aquatic_proxy","chironomidae"]
     def summarize(ss):
         positive=[v for v in ss if v["all"]>0]
@@ -88,7 +88,7 @@ def main():
     mothcols=[c for c in spcols if tax_lookup[norm(c)]=={"Lepidoptera"}]
     spcheck=[{"site":r["Row Labels"],"matched_moth_columns":len(mothcols),"moth_share_from_author_table":sum(float(r[c]) for c in mothcols if r[c] not in ("NA",""))} for r in species if clean(r["Row Labels"]) in by]
     out={"source_doi":"10.6084/m9.figshare.24161229.v3","checksums":FILES,"matrix_taxa":len(a),"matrix_columns":len(ids),"metadata_rows":len(meta),"mapped_FM_sample_columns":len(mapped),"unmapped_columns":[i for i in ids if i not in mapped],"metadata_sex_counts":dict(Counter(clean(r["Sex"]) for r in meta)),"duplicate_metadata_ids":{i:len(v) for i,v in md.items() if len(v)>1},"pooled":summarize(list(sample.values())),"sites":site,"author_site_contrasts":contrasts,"moth_taxa":[r for r in taxon if r["order"]=="Lepidoptera"],"hymenoptera_taxa":[r for r in taxon if r["order"]=="Hymenoptera"],"syrphid_taxa":[r for r in taxon if r["family"]=="Syrphidae"],"species_table_moth_check":spcheck,
-    "limits":"DNA taxon/OTU detections are not prey counts, mortality, adult stages or confirmed flower visitation. Source sample columns are not necessarily unique spiders; reconcile against paper n=196 before individual-level inference. No light treatment or hunting-mode comparison (T. montana only). Strict aquatic proxy based on taxonomic groups, not source full aquatic classification. Site proportions compare unlike sampling processes and are not electivity; no inferential p-values. ERB zero-prey site retained in inventory, excluded from undefined composition comparisons. Co-detections do not establish simultaneous capture."}
+    "limits":"One positive taxon-by-sample cell counted once; original summed OTU values retained separately for named taxa. DNA taxon/OTU detections are not prey counts, mortality, adult stages or confirmed flower visitation. Source sample columns are not necessarily unique spiders; reconcile against paper n=196 before individual-level inference. No light treatment or hunting-mode comparison (T. montana only). Strict aquatic proxy based on taxonomic groups, not source full aquatic classification. Site proportions compare unlike sampling processes and are not electivity; no inferential p-values. ERB zero-prey site retained in inventory, excluded from undefined composition comparisons. Co-detections do not establish simultaneous capture."}
     (P/"diet_screen.json").write_text(json.dumps(out,ensure_ascii=False,indent=2,allow_nan=False))
     print("HUSZARIK_DIET "+json.dumps(out,ensure_ascii=False,allow_nan=False))
 if __name__=="__main__":main()
