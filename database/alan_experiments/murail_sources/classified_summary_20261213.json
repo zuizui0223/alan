@@ -1,0 +1,924 @@
+{
+  "workflow_run": "https://github.com/zuizui0223/alan/actions/runs/49067524361",
+  "source_commit": "ab3ddc4bbb13ab7abdf8f05ac4693db8e5debace",
+  "workbook_sha256": "5ca9ee0f34e87f27e700db10bd4612f322d978b0ba5c6132eac5c74c421a7fc7",
+  "source_doi": "10.5281/zenodo.13935097",
+  "source_md5": "e8442a46391f8e2e80794ce08b15d7ad",
+  "global": {
+    "total_rows": 289,
+    "matched_rows": 50,
+    "matched_plants": {
+      "True": 4,
+      "False": 16
+    },
+    "all_categories": {
+      "flexible_semiaquatic": 201,
+      "aquatic_larva": 39,
+      "predator_or_perch": 5,
+      "chironomid_unresolved": 10,
+      "other_diptera_unresolved": 32,
+      "moist_soil_terrestrial": 1,
+      "other_visitor_unclassified": 1
+    },
+    "matched_categories": {
+      "predator_or_perch": 4,
+      "other_diptera_unresolved": 11,
+      "flexible_semiaquatic": 31,
+      "aquatic_larva": 4
+    },
+    "aquatic_or_semiaquatic_plants": {
+      "True": 3,
+      "False": 15
+    },
+    "strict_aquatic_plants": {
+      "True": 0,
+      "False": 3
+    },
+    "qualified_study_plant_insect_links": 32
+  },
+  "riparian": {
+    "total_rows": 1477,
+    "matched_rows": 719,
+    "matched_plants": {
+      "True": 8,
+      "False": 32
+    },
+    "all_categories": {
+      "other_visitor_unclassified": 997,
+      "other_diptera_unresolved": 435,
+      "flexible_semiaquatic": 31,
+      "aquatic_larva": 8,
+      "chironomid_unresolved": 1,
+      "predator_or_perch": 5
+    },
+    "matched_categories": {
+      "other_visitor_unclassified": 454,
+      "other_diptera_unresolved": 234,
+      "flexible_semiaquatic": 25,
+      "aquatic_larva": 3,
+      "predator_or_perch": 3
+    },
+    "aquatic_or_semiaquatic_plants": {
+      "True": 2,
+      "False": 13
+    },
+    "strict_aquatic_plants": {
+      "True": 0,
+      "False": 3
+    },
+    "qualified_study_plant_insect_links": 26
+  },
+  "combined_exact_plant_matches": {
+    "True": 9,
+    "False": 33
+  },
+  "combined_qualified_plants": {
+    "True": 3,
+    "False": 15
+  },
+  "combined_strict_plants": {
+    "True": 0,
+    "False": 3
+  },
+  "global_pollen_yes_plants": {
+    "True": 1,
+    "False": 5
+  },
+  "global_pollen_yes_methods": {
+    "Light microscope": 1,
+    "Metabarcoding": 11
+  },
+  "global_author_flags": {
+    "Yes": 255,
+    "Plausibly aquatic": 19,
+    "?": 13,
+    "": 2
+  },
+  "global_pollen_flags": {
+    "Yes": 121,
+    "No": 7,
+    "DD": 145,
+    "?": 15,
+    "": 1
+  },
+  "qualified_plant_list": [
+    {
+      "id": "33WM7",
+      "groups": [
+        "aquatic_larva"
+      ],
+      "studies": [
+        "OST19"
+      ],
+      "insects": [
+        ""
+      ],
+      "candidate": "False",
+      "accepted": "Dactylorhiza majalis"
+    },
+    {
+      "id": "3CJKF",
+      "groups": [
+        "flexible_semiaquatic"
+      ],
+      "studies": [
+        "CAR08"
+      ],
+      "insects": [
+        "Eristalis tenax"
+      ],
+      "candidate": "False",
+      "accepted": "Eupatorium cannabinum"
+    },
+    {
+      "id": "3FMM8",
+      "groups": [
+        "flexible_semiaquatic"
+      ],
+      "studies": [
+        "PET95"
+      ],
+      "insects": [
+        "Eristalis tenax"
+      ],
+      "candidate": "False",
+      "accepted": "Gentiana pneumonanthe"
+    },
+    {
+      "id": "3W86D",
+      "groups": [
+        "flexible_semiaquatic"
+      ],
+      "studies": [
+        "LUC18"
+      ],
+      "insects": [
+        "Eristalis nemorum",
+        "Eristalis tenax"
+      ],
+      "candidate": "False",
+      "accepted": "Lotus pedunculatus"
+    },
+    {
+      "id": "3WVHJ",
+      "groups": [
+        "flexible_semiaquatic"
+      ],
+      "studies": [
+        "STI17"
+      ],
+      "insects": [
+        "Eristalis tenax"
+      ],
+      "candidate": "True",
+      "accepted": "Lythrum salicaria"
+    },
+    {
+      "id": "3ZRLS",
+      "groups": [
+        "flexible_semiaquatic"
+      ],
+      "studies": [
+        "WAL20"
+      ],
+      "insects": [
+        "Eristalis arbustorum",
+        "Eristalis nemorum"
+      ],
+      "candidate": "True",
+      "accepted": "Mentha aquatica"
+    },
+    {
+      "id": "3ZSPG",
+      "groups": [
+        "flexible_semiaquatic"
+      ],
+      "studies": [
+        "LUC18"
+      ],
+      "insects": [
+        "Eristalis nemorum"
+      ],
+      "candidate": "False",
+      "accepted": "Menyanthes trifoliata"
+    },
+    {
+      "id": "486R7",
+      "groups": [
+        "aquatic_larva",
+        "flexible_semiaquatic"
+      ],
+      "studies": [
+        "VAN81"
+      ],
+      "insects": [
+        "Eristalis arbustorum",
+        "Eristalis nemorum",
+        "Holocentropus picicornis"
+      ],
+      "candidate": "False",
+      "accepted": "Nymphoides peltata"
+    },
+    {
+      "id": "4RHKY",
+      "groups": [
+        "flexible_semiaquatic"
+      ],
+      "studies": [
+        "ORF16",
+        "WAL20"
+      ],
+      "insects": [
+        "Eristalis arbustorum"
+      ],
+      "candidate": "False",
+      "accepted": "Ranunculus repens"
+    },
+    {
+      "id": "6J2MQ",
+      "groups": [
+        "flexible_semiaquatic"
+      ],
+      "studies": [
+        "DIC02",
+        "LUC18"
+      ],
+      "insects": [
+        "Eristalis arbustorum",
+        "Eristalis nemorum",
+        "Eristalis tenax"
+      ],
+      "candidate": "False",
+      "accepted": "Filipendula ulmaria"
+    },
+    {
+      "id": "6LC3Q",
+      "groups": [
+        "aquatic_larva"
+      ],
+      "studies": [
+        "TAT22"
+      ],
+      "insects": [
+        "Aedes sp."
+      ],
+      "candidate": "False",
+      "accepted": "Hammarbya paludosa"
+    },
+    {
+      "id": "746DD",
+      "groups": [
+        "flexible_semiaquatic"
+      ],
+      "studies": [
+        "LUC18"
+      ],
+      "insects": [
+        "Eristalis nemorum"
+      ],
+      "candidate": "False",
+      "accepted": "Narthecium ossifragum"
+    },
+    {
+      "id": "7B3N5",
+      "groups": [
+        "flexible_semiaquatic"
+      ],
+      "studies": [
+        "LUC18"
+      ],
+      "insects": [
+        "Eristalis arbustorum",
+        "Eristalis nemorum",
+        "Eristalis tenax"
+      ],
+      "candidate": "True",
+      "accepted": "Succisa pratensis"
+    },
+    {
+      "id": "7FQ95",
+      "groups": [
+        "flexible_semiaquatic"
+      ],
+      "studies": [
+        "SAI21"
+      ],
+      "insects": [
+        "Eristalis tenax"
+      ],
+      "candidate": "False",
+      "accepted": "Veronica anagallis-aquatica"
+    },
+    {
+      "id": "BSH4",
+      "groups": [
+        "flexible_semiaquatic"
+      ],
+      "studies": [
+        "THI12",
+        "WAL20"
+      ],
+      "insects": [
+        "Eristalis nemorum",
+        "Eristalis tenax"
+      ],
+      "candidate": "False",
+      "accepted": "Alisma plantago-aquatica"
+    },
+    {
+      "id": "DYRP",
+      "groups": [
+        "flexible_semiaquatic"
+      ],
+      "studies": [
+        "ZOL22"
+      ],
+      "insects": [
+        "Eristalis arbustorum"
+      ],
+      "candidate": "False",
+      "accepted": "Angelica archangelica"
+    },
+    {
+      "id": "VJ9F",
+      "groups": [
+        "flexible_semiaquatic"
+      ],
+      "studies": [
+        "BAU21",
+        "ORF16"
+      ],
+      "insects": [
+        "Eristalis arbustorum",
+        "Eristalis nemorum",
+        "Eristalis rupium",
+        "Eristalis tenax"
+      ],
+      "candidate": "False",
+      "accepted": "Cirsium palustre"
+    },
+    {
+      "id": "XDR2",
+      "groups": [
+        "flexible_semiaquatic"
+      ],
+      "studies": [
+        "SOM14"
+      ],
+      "insects": [
+        "Eristalis tenax"
+      ],
+      "candidate": "False",
+      "accepted": "Comarum palustre"
+    }
+  ],
+  "global_matched_target_rows": [
+    {
+      "source_row": 5,
+      "accepted": "Nymphoides peltata",
+      "candidate": "False",
+      "insect": "Ischnura elegans",
+      "category": "predator_or_perch",
+      "reference": "Van der Velde & Van der Heijden, 1981",
+      "country": "Netherlands",
+      "author_aquatic": "Yes",
+      "sampling": "Individual capture",
+      "pollen": "DD",
+      "pollen_method": "",
+      "pollen_load": ""
+    },
+    {
+      "source_row": 16,
+      "accepted": "Gentiana pneumonanthe",
+      "candidate": "False",
+      "insect": "Eristalis tenax",
+      "category": "flexible_semiaquatic",
+      "reference": "Petanidou et al., 1995",
+      "country": "Netherlands",
+      "author_aquatic": "Yes",
+      "sampling": "Individual capture",
+      "pollen": "Yes",
+      "pollen_method": "Light microscope",
+      "pollen_load": "597"
+    },
+    {
+      "source_row": 28,
+      "accepted": "Eupatorium cannabinum",
+      "candidate": "False",
+      "insect": "Eristalis tenax",
+      "category": "flexible_semiaquatic",
+      "reference": "Carvalheiro et al., 2008",
+      "country": "England",
+      "author_aquatic": "Yes",
+      "sampling": "Individual capture",
+      "pollen": "DD",
+      "pollen_method": "",
+      "pollen_load": ""
+    },
+    {
+      "source_row": 34,
+      "accepted": "Lythrum salicaria",
+      "candidate": "True",
+      "insect": "Eristalis tenax",
+      "category": "flexible_semiaquatic",
+      "reference": "Stiers & Triest, 2017",
+      "country": "Belgium",
+      "author_aquatic": "Yes",
+      "sampling": "Visual",
+      "pollen": "DD",
+      "pollen_method": "",
+      "pollen_load": ""
+    },
+    {
+      "source_row": 42,
+      "accepted": "Cirsium palustre",
+      "candidate": "False",
+      "insect": "Eristalis tenax",
+      "category": "flexible_semiaquatic",
+      "reference": "Orford et al., 2016",
+      "country": "England",
+      "author_aquatic": "Yes",
+      "sampling": "Individual capture",
+      "pollen": "DD",
+      "pollen_method": "",
+      "pollen_load": ""
+    },
+    {
+      "source_row": 52,
+      "accepted": "Ranunculus repens",
+      "candidate": "False",
+      "insect": "Eristalis arbustorum",
+      "category": "flexible_semiaquatic",
+      "reference": "Orford et al., 2016",
+      "country": "England",
+      "author_aquatic": "Yes",
+      "sampling": "Individual capture",
+      "pollen": "DD",
+      "pollen_method": "",
+      "pollen_load": ""
+    },
+    {
+      "source_row": 53,
+      "accepted": "Ranunculus repens",
+      "candidate": "False",
+      "insect": "Eristalis arbustorum",
+      "category": "flexible_semiaquatic",
+      "reference": "Orford et al., 2016",
+      "country": "England",
+      "author_aquatic": "Yes",
+      "sampling": "Individual capture",
+      "pollen": "DD",
+      "pollen_method": "",
+      "pollen_load": ""
+    },
+    {
+      "source_row": 61,
+      "accepted": "Veronica anagallis-aquatica",
+      "candidate": "False",
+      "insect": "Eristalis tenax",
+      "category": "flexible_semiaquatic",
+      "reference": "Saito & Kadono, 2021",
+      "country": "Japan",
+      "author_aquatic": "Yes",
+      "sampling": "Visual, individual capture",
+      "pollen": "DD",
+      "pollen_method": "",
+      "pollen_load": ""
+    },
+    {
+      "source_row": 73,
+      "accepted": "Filipendula ulmaria",
+      "candidate": "False",
+      "insect": "Eristalis arbustorum",
+      "category": "flexible_semiaquatic",
+      "reference": "Lucas et al., 2018",
+      "country": "Wales",
+      "author_aquatic": "Yes",
+      "sampling": "Individual capture",
+      "pollen": "Yes",
+      "pollen_method": "Metabarcoding",
+      "pollen_load": "Trace"
+    },
+    {
+      "source_row": 74,
+      "accepted": "Filipendula ulmaria",
+      "candidate": "False",
+      "insect": "Eristalis nemorum",
+      "category": "flexible_semiaquatic",
+      "reference": "Lucas et al., 2018",
+      "country": "Wales",
+      "author_aquatic": "Yes",
+      "sampling": "Individual capture",
+      "pollen": "Yes",
+      "pollen_method": "Metabarcoding",
+      "pollen_load": "Trace"
+    },
+    {
+      "source_row": 75,
+      "accepted": "Filipendula ulmaria",
+      "candidate": "False",
+      "insect": "Eristalis tenax",
+      "category": "flexible_semiaquatic",
+      "reference": "Lucas et al., 2018",
+      "country": "Wales",
+      "author_aquatic": "Yes",
+      "sampling": "Individual capture",
+      "pollen": "Yes",
+      "pollen_method": "Metabarcoding",
+      "pollen_load": "Trace"
+    },
+    {
+      "source_row": 91,
+      "accepted": "Lotus pedunculatus",
+      "candidate": "False",
+      "insect": "Eristalis nemorum",
+      "category": "flexible_semiaquatic",
+      "reference": "Lucas et al., 2018",
+      "country": "Wales",
+      "author_aquatic": "Yes",
+      "sampling": "Individual capture",
+      "pollen": "Yes",
+      "pollen_method": "Metabarcoding",
+      "pollen_load": "Trace"
+    },
+    {
+      "source_row": 92,
+      "accepted": "Lotus pedunculatus",
+      "candidate": "False",
+      "insect": "Eristalis tenax",
+      "category": "flexible_semiaquatic",
+      "reference": "Lucas et al., 2018",
+      "country": "Wales",
+      "author_aquatic": "Yes",
+      "sampling": "Individual capture",
+      "pollen": "Yes",
+      "pollen_method": "Metabarcoding",
+      "pollen_load": "Trace"
+    },
+    {
+      "source_row": 95,
+      "accepted": "Menyanthes trifoliata",
+      "candidate": "False",
+      "insect": "Eristalis nemorum",
+      "category": "flexible_semiaquatic",
+      "reference": "Lucas et al., 2018",
+      "country": "Wales",
+      "author_aquatic": "Yes",
+      "sampling": "Individual capture",
+      "pollen": "Yes",
+      "pollen_method": "Metabarcoding",
+      "pollen_load": "Trace"
+    },
+    {
+      "source_row": 96,
+      "accepted": "Menyanthes trifoliata",
+      "candidate": "False",
+      "insect": "Eristalis nemorum",
+      "category": "flexible_semiaquatic",
+      "reference": "Lucas et al., 2018",
+      "country": "Wales",
+      "author_aquatic": "Yes",
+      "sampling": "Individual capture",
+      "pollen": "Yes",
+      "pollen_method": "Metabarcoding",
+      "pollen_load": "Trace"
+    },
+    {
+      "source_row": 97,
+      "accepted": "Narthecium ossifragum",
+      "candidate": "False",
+      "insect": "Eristalis nemorum",
+      "category": "flexible_semiaquatic",
+      "reference": "Lucas et al., 2018",
+      "country": "Wales",
+      "author_aquatic": "Yes",
+      "sampling": "Individual capture",
+      "pollen": "Yes",
+      "pollen_method": "Metabarcoding",
+      "pollen_load": "Trace"
+    },
+    {
+      "source_row": 114,
+      "accepted": "Succisa pratensis",
+      "candidate": "True",
+      "insect": "Eristalis arbustorum",
+      "category": "flexible_semiaquatic",
+      "reference": "Lucas et al., 2018",
+      "country": "Wales",
+      "author_aquatic": "Yes",
+      "sampling": "Individual capture",
+      "pollen": "Yes",
+      "pollen_method": "Metabarcoding",
+      "pollen_load": "Trace"
+    },
+    {
+      "source_row": 115,
+      "accepted": "Succisa pratensis",
+      "candidate": "True",
+      "insect": "Eristalis nemorum",
+      "category": "flexible_semiaquatic",
+      "reference": "Lucas et al., 2018",
+      "country": "Wales",
+      "author_aquatic": "Yes",
+      "sampling": "Individual capture",
+      "pollen": "Yes",
+      "pollen_method": "Metabarcoding",
+      "pollen_load": "Trace"
+    },
+    {
+      "source_row": 116,
+      "accepted": "Succisa pratensis",
+      "candidate": "True",
+      "insect": "Eristalis tenax",
+      "category": "flexible_semiaquatic",
+      "reference": "Lucas et al., 2018",
+      "country": "Wales",
+      "author_aquatic": "Yes",
+      "sampling": "Individual capture",
+      "pollen": "Yes",
+      "pollen_method": "Metabarcoding",
+      "pollen_load": "Trace"
+    },
+    {
+      "source_row": 163,
+      "accepted": "Cirsium palustre",
+      "candidate": "False",
+      "insect": "Eristalis arbustorum",
+      "category": "flexible_semiaquatic",
+      "reference": "Baumann et al., 2021",
+      "country": "Germany",
+      "author_aquatic": "Yes",
+      "sampling": "Individual capture",
+      "pollen": "DD",
+      "pollen_method": "",
+      "pollen_load": ""
+    },
+    {
+      "source_row": 164,
+      "accepted": "Cirsium palustre",
+      "candidate": "False",
+      "insect": "Eristalis nemorum",
+      "category": "flexible_semiaquatic",
+      "reference": "Baumann et al., 2021",
+      "country": "Germany",
+      "author_aquatic": "Yes",
+      "sampling": "Individual capture",
+      "pollen": "DD",
+      "pollen_method": "",
+      "pollen_load": ""
+    },
+    {
+      "source_row": 165,
+      "accepted": "Cirsium palustre",
+      "candidate": "False",
+      "insect": "Eristalis rupium",
+      "category": "flexible_semiaquatic",
+      "reference": "Baumann et al., 2021",
+      "country": "Germany",
+      "author_aquatic": "Yes",
+      "sampling": "Individual capture",
+      "pollen": "DD",
+      "pollen_method": "",
+      "pollen_load": ""
+    },
+    {
+      "source_row": 166,
+      "accepted": "Cirsium palustre",
+      "candidate": "False",
+      "insect": "Eristalis tenax",
+      "category": "flexible_semiaquatic",
+      "reference": "Baumann et al., 2021",
+      "country": "Germany",
+      "author_aquatic": "Yes",
+      "sampling": "Individual capture",
+      "pollen": "DD",
+      "pollen_method": "",
+      "pollen_load": ""
+    },
+    {
+      "source_row": 175,
+      "accepted": "Angelica archangelica",
+      "candidate": "False",
+      "insect": "Eristalis arbustorum",
+      "category": "flexible_semiaquatic",
+      "reference": "Zoller & Knight, 2022",
+      "country": "Finland",
+      "author_aquatic": "Yes",
+      "sampling": "",
+      "pollen": "DD",
+      "pollen_method": "",
+      "pollen_load": ""
+    },
+    {
+      "source_row": 185,
+      "accepted": "Nymphoides peltata",
+      "candidate": "False",
+      "insect": "Holocentropus picicornis",
+      "category": "aquatic_larva",
+      "reference": "Van der Velde & Van der Heijden, 1981",
+      "country": "Netherlands",
+      "author_aquatic": "Yes",
+      "sampling": "Individual capture",
+      "pollen": "DD",
+      "pollen_method": "",
+      "pollen_load": ""
+    },
+    {
+      "source_row": 186,
+      "accepted": "Nymphoides peltata",
+      "candidate": "False",
+      "insect": "Erythromma najas",
+      "category": "predator_or_perch",
+      "reference": "Van der Velde & Van der Heijden, 1981",
+      "country": "Netherlands",
+      "author_aquatic": "Yes",
+      "sampling": "Individual capture",
+      "pollen": "DD",
+      "pollen_method": "",
+      "pollen_load": ""
+    },
+    {
+      "source_row": 187,
+      "accepted": "Nymphoides peltata",
+      "candidate": "False",
+      "insect": "Coenagrion pulchellum",
+      "category": "predator_or_perch",
+      "reference": "Van der Velde & Van der Heijden, 1981",
+      "country": "Netherlands",
+      "author_aquatic": "Yes",
+      "sampling": "Individual capture",
+      "pollen": "DD",
+      "pollen_method": "",
+      "pollen_load": ""
+    },
+    {
+      "source_row": 190,
+      "accepted": "Nymphoides peltata",
+      "candidate": "False",
+      "insect": "Eristalis arbustorum",
+      "category": "flexible_semiaquatic",
+      "reference": "Van der Velde & Van der Heijden, 1981",
+      "country": "Netherlands",
+      "author_aquatic": "Yes",
+      "sampling": "Individual capture",
+      "pollen": "DD",
+      "pollen_method": "",
+      "pollen_load": ""
+    },
+    {
+      "source_row": 191,
+      "accepted": "Nymphoides peltata",
+      "candidate": "False",
+      "insect": "Eristalis nemorum",
+      "category": "flexible_semiaquatic",
+      "reference": "Van der Velde & Van der Heijden, 1981",
+      "country": "Netherlands",
+      "author_aquatic": "Yes",
+      "sampling": "Individual capture",
+      "pollen": "DD",
+      "pollen_method": "",
+      "pollen_load": ""
+    },
+    {
+      "source_row": 236,
+      "accepted": "Comarum palustre",
+      "candidate": "False",
+      "insect": "Eristalis tenax",
+      "category": "flexible_semiaquatic",
+      "reference": "Somme et al., 2014",
+      "country": "Belgium",
+      "author_aquatic": "Yes",
+      "sampling": "Visual identification, Individual capture",
+      "pollen": "DD",
+      "pollen_method": "",
+      "pollen_load": ""
+    },
+    {
+      "source_row": 251,
+      "accepted": "Dactylorhiza majalis",
+      "candidate": "False",
+      "insect": "",
+      "category": "aquatic_larva",
+      "reference": "Ostrowiecka et al., 2019",
+      "country": "Poland",
+      "author_aquatic": "Yes",
+      "sampling": "Individual capture, Video recording",
+      "pollen": "DD",
+      "pollen_method": "",
+      "pollen_load": ""
+    },
+    {
+      "source_row": 252,
+      "accepted": "Dactylorhiza majalis",
+      "candidate": "False",
+      "insect": "",
+      "category": "predator_or_perch",
+      "reference": "Ostrowiecka et al., 2019",
+      "country": "Poland",
+      "author_aquatic": "Yes",
+      "sampling": "Individual capture, Video recording",
+      "pollen": "DD",
+      "pollen_method": "",
+      "pollen_load": ""
+    },
+    {
+      "source_row": 253,
+      "accepted": "Dactylorhiza majalis",
+      "candidate": "False",
+      "insect": "",
+      "category": "aquatic_larva",
+      "reference": "Ostrowiecka et al., 2019",
+      "country": "Poland",
+      "author_aquatic": "Yes",
+      "sampling": "Individual capture, Video recording",
+      "pollen": "DD",
+      "pollen_method": "",
+      "pollen_load": ""
+    },
+    {
+      "source_row": 261,
+      "accepted": "Mentha aquatica",
+      "candidate": "True",
+      "insect": "Eristalis nemorum",
+      "category": "flexible_semiaquatic",
+      "reference": "Walton et al., 2020",
+      "country": "England",
+      "author_aquatic": "Yes",
+      "sampling": "Visual identification, Photography",
+      "pollen": "DD",
+      "pollen_method": "",
+      "pollen_load": ""
+    },
+    {
+      "source_row": 262,
+      "accepted": "Mentha aquatica",
+      "candidate": "True",
+      "insect": "Eristalis arbustorum",
+      "category": "flexible_semiaquatic",
+      "reference": "Walton et al., 2020",
+      "country": "England",
+      "author_aquatic": "Yes",
+      "sampling": "Visual identification, Photography",
+      "pollen": "DD",
+      "pollen_method": "",
+      "pollen_load": ""
+    },
+    {
+      "source_row": 263,
+      "accepted": "Ranunculus repens",
+      "candidate": "False",
+      "insect": "Eristalis arbustorum",
+      "category": "flexible_semiaquatic",
+      "reference": "Walton et al., 2020",
+      "country": "England",
+      "author_aquatic": "Yes",
+      "sampling": "Visual identification, Photography",
+      "pollen": "DD",
+      "pollen_method": "",
+      "pollen_load": ""
+    },
+    {
+      "source_row": 271,
+      "accepted": "Hammarbya paludosa",
+      "candidate": "False",
+      "insect": "Aedes sp.",
+      "category": "aquatic_larva",
+      "reference": "Tatarenko et al., 2022",
+      "country": "USA",
+      "author_aquatic": "Yes",
+      "sampling": "Visual identification, Individual capture",
+      "pollen": "DD",
+      "pollen_method": "",
+      "pollen_load": ""
+    },
+    {
+      "source_row": 272,
+      "accepted": "Filipendula ulmaria",
+      "candidate": "False",
+      "insect": "Eristalis tenax",
+      "category": "flexible_semiaquatic",
+      "reference": "Dicks et al., 2002",
+      "country": "England",
+      "author_aquatic": "Yes",
+      "sampling": "Visual, individual capture",
+      "pollen": "DD",
+      "pollen_method": "",
+      "pollen_load": ""
+    },
+    {
+      "source_row": 278,
+      "accepted": "Alisma plantago-aquatica",
+      "candidate": "False",
+      "insect": "Eristalis tenax",
+      "category": "flexible_semiaquatic",
+      "reference": "Thijs et al., 2012",
+      "country": "Belgium",
+      "author_aquatic": "Yes",
+      "sampling": "Visual",
+      "pollen": "DD",
+      "pollen_method": "",
+      "pollen_load": ""
+    }
+  ],
+  "interpretation": "Literature coverage only. Known aquatic larvae or four flexible Eristalis species; Odonata, terrestrial Smittia and unresolved Diptera excluded. No nocturnality, pollinator dependence, local predation, or causal effect inferred. Author aquatic flag disagreements require row-level review."
+}
