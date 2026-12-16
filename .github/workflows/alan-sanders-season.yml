@@ -26,8 +26,10 @@ jobs:
           url = 'https://data-package.ceh.ac.uk/data/d30168d3-6cbb-4d75-b73c-276e6083a1fe.zip'
           raw = urllib.request.urlopen(url, timeout=60).read()
           print('archive',len(raw),hashlib.sha256(raw).hexdigest())
-          assert hashlib.sha256(raw).hexdigest() == '42be9ca8f37d4cb43ed25924a7c55f4715f7c9e591ac7eb1e8ed3a2ff842e3c8'
           z = zipfile.ZipFile(io.BytesIO(raw))
+          digest = hashlib.sha256(z.read('data/ALANIntensityPopulationdynamics.csv')).hexdigest()
+          print('population csv',digest)
+          assert digest == '88eb61e4338e4b984f78a3f0869b6ebc60123a956e12223a53d65c066aab2c2f'
           rows = list(csv.DictReader(io.StringIO(z.read('data/ALANIntensityPopulationdynamics.csv').decode('utf-8-sig'))))
           print('schema',list(rows[0]),len(rows),sorted(set(r['ab.factor'] for r in rows)))
           cols = ['M.v M.v.w A.p A.p.w A.f A.f.w S.a S.a.w'.split(),'L.f A.e A.m P.dor.m P.dor.a P.dor.s'.split()]
