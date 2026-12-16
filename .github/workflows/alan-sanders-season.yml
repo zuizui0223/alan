@@ -52,12 +52,15 @@ jobs:
               print('ENDPOINT',j,'weekly tuples (dark, low, high)')
               for w in weeks:
                   print('week',w,[round(mean(val(b,d,w) for b in blocks for d in band),3) for band in [[0],levels[1:],[10,20,50,100]]])
+              for start,end in [(1,9),(4,6)]:
+                  group = [mean(val(b,d,w) for b in blocks for d in ds for w in range(start,end+1)) for ds in [[0],levels[1:]]]
+                  print('period',start,end,group,group[1]/group[0])
               for scale in (float,math.log1p):
                   # Whole-cage assignments, same permuted control for all nine weeks.
                   dif = [[[mean(scale(val(b,x,w)) for x in levels if x!=d)-scale(val(b,d,w)) for w in weeks] for d in levels] for b in blocks]
                   def contrasts(perm):
                       a = [sum(t)/6 for t in zip(*(v[k] for v,k in zip(dif,perm)))]
-                      return a+[mean(a),mean(a[:3]),mean(a[3:6]),mean(a[6:]),mean(a[6:])-mean(a[:3])]
+                      return a+[mean(a),mean(a[:3]),mean(a[3:6]),mean(a[6:]),mean(a[6:])-mean(a[:3]),mean(a[3:6])-mean(a[:3]+a[6:])]
                   sims = [contrasts(p) for p in itertools.product(range(4),repeat=6)]
                   sd = [statistics.pstdev(x) or 1 for x in zip(*sims)]
                   maxima = [max(abs(a)/s for a,s in zip(sim,sd)) for sim in sims]
