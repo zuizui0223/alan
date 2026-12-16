@@ -1,0 +1,66 @@
+name: ALAN Sanders seasonal contrasts
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/alan-sanders-season.yml'
+permissions:
+  contents: read
+jobs:
+  season:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: database/alan_experiments/sanders_sources
+      - name: Recompute nine weeks from EIDC
+        run: |
+          python3 - <<'PY'
+          # Sanders, Gaston and van Veen (2018), EIDC, OGL
+          # https://doi.org/10.5285/d30168d3-6cbb-4d75-b73c-276e6083a1fe
+          import csv, hashlib, io, urllib.request, zipfile, itertools, math, statistics, json
+          from pathlib import Path
+          base = Path('database/alan_experiments/sanders_sources')
+          url = 'https://data-package.ceh.ac.uk/data/d30168d3-6cbb-4d75-b73c-276e6083a1fe.zip'
+          raw = urllib.request.urlopen(url, timeout=60).read()
+          print('archive',len(raw),hashlib.sha256(raw).hexdigest())
+          assert hashlib.sha256(raw).hexdigest() == '42be9ca8f37d4cb43ed25924a7c55f4715f7c9e591ac7eb1e8ed3a2ff842e3c8'
+          z = zipfile.ZipFile(io.BytesIO(raw))
+          rows = list(csv.DictReader(io.StringIO(z.read('data/ALANIntensityPopulationdynamics.csv').decode('utf-8-sig'))))
+          print('schema',list(rows[0]),len(rows),sorted(set(r['ab.factor'] for r in rows)))
+          cols = ['M.v M.v.w A.p A.p.w A.f A.f.w S.a S.a.w'.split(),'L.f A.e A.m P.dor.m P.dor.a P.dor.s'.split()]
+          data,units = {},{}
+          for r in rows:
+              w,b,d = int(r['Week']),int(r['Block']),float(r['Light.lux'])
+              assert units.setdefault(r['Cage'],(b,d))==(b,d)
+              assert (b,d,w) not in data
+              data[b,d,w] = [sum(float(r[k]) for k in seq)*float(r['ab.factor']) for seq in cols]
+          assert len(data)==432 and len(units)==48 and all(math.isfinite(x) and x>=0 for v in data.values() for x in v)
+          for r in csv.DictReader((base/'final_units.csv').open()):
+              assert data[*units[r['Cage']],9]==[float(r[k]) for k in ['aphid_abundance','parasitoid_mummy_abundance']]
+          blocks = range(1,7)
+          weeks = range(1,10)
+          levels = [0,.1,1,5]
+          mean = statistics.mean
+          for j in (0,1):
+              def val(b,d,w):
+                  return data[b,d,w][j]
+              print('ENDPOINT',j,'weekly tuples (dark, low, high)')
+              for w in weeks:
+                  print('week',w,[round(mean(val(b,d,w) for b in blocks for d in band),3) for band in [[0],levels[1:],[10,20,50,100]]])
+              for scale in (float,math.log1p):
+                  # Whole-cage assignments, same permuted control for all nine weeks.
+                  dif = [[[mean(scale(val(b,x,w)) for x in levels if x!=d)-scale(val(b,d,w)) for w in weeks] for d in levels] for b in blocks]
+                  def contrasts(perm):
+                      a = [sum(t)/6 for t in zip(*(v[k] for v,k in zip(dif,perm)))]
+                      return a+[mean(a),mean(a[:3]),mean(a[3:6]),mean(a[6:]),mean(a[6:])-mean(a[:3])]
+                  sims = [contrasts(p) for p in itertools.product(range(4),repeat=6)]
+                  sd = [statistics.pstdev(x) or 1 for x in zip(*sims)]
+                  maxima = [max(abs(a)/s for a,s in zip(sim,sd)) for sim in sims]
+                  print('SCALE',scale.__name__,'difference, exact p, within-scale max p')
+                  for k,x in enumerate(zip(*sims)):
+                      print('stat',k+1,round(x[0],5),round(mean(abs(y)>=abs(x[0])-1e-9 for y in x),5),round(mean(m>=abs(x[0])/sd[k]-1e-9 for m in maxima),5))
+                  print('block differences',[round(mean(v[0]),3) for v in dif])
+          PY
