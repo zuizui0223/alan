@@ -30,7 +30,7 @@ jobs:
           digest = hashlib.sha256(z.read('data/ALANIntensityPopulationdynamics.csv')).hexdigest()
           print('population csv',digest)
           assert digest == '88eb61e4338e4b984f78a3f0869b6ebc60123a956e12223a53d65c066aab2c2f'
-          rows = list(csv.DictReader(io.StringIO(z.read('data/ALANIntensityPopulationdynamics.csv').decode('utf-8-sig'))))
+          rows = list(csv.DictReader(io.StringIO(z.read('data/ALANIntensityPopulationdynamics.csv').decode('utf-8-sig'),newline='')))
           print('schema',list(rows[0]),len(rows),sorted(set(r['ab.factor'] for r in rows)))
           cols = ['M.v M.v.w A.p A.p.w A.f A.f.w S.a S.a.w'.split(),'L.f A.e A.m P.dor.m P.dor.a P.dor.s'.split()]
           data,units = {},{}
