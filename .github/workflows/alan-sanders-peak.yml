@@ -89,4 +89,22 @@ jobs:
               print('OMIT',taxa[i],round((res[-1][5]-res[i][5])/(res[-1][1]-res[i][1]),5))
           for b,block in enumerate(x,1):
               print('BLOCK',b,[[round(u,2) for u in y] for y in block])
+          # Exploratory follow-up after inspecting species decomposition
+          def extra(b,d):
+              mv = [counts[b,d,w][0] for w in weeks]
+              other = [sum(counts[b,d,w][1:]) for w in weeks]
+              total = [m+o for m,o in zip(mv,other)]
+              return [mean(other),max(other),max(mv),sum(mv)/sum(total),
+                      math.log1p(max(total)),math.log1p(mean(mv))-math.log1p(mean(other))]
+          y = [[extra(b,d) for d in levels] for b in blocks]
+          follow = []
+          for j,label in enumerate(['other_mean','other_peak','mv_peak','mv_share','log_peak','log_balance']):
+              a = [[v[j] for v in block] for block in y]
+              dif = [[(sum(v)-4*c)/3 for c in v] for v in a]
+              obs = avg([v[0] for v in dif])
+              p = sum(abs(avg(z))>=abs(obs)-1e-9 for z in itertools.product(*dif))/4096
+              follow.append([label,avg([v[0] for v in a]),avg([avg(v[1:]) for v in a]),obs,p])
+          for v,p in zip(follow,holm([v[-1] for v in follow])):
+              print('RESULT2',v[0],*[round(u,6) for u in v[1:]+[p]])
+          print('RESULT14',holm([v[7] for v in res]+[v[-1] for v in follow]))
           PY
