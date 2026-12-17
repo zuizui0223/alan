@@ -1,0 +1,92 @@
+name: ALAN Sanders peak and species contrasts
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/alan-sanders-peak.yml'
+permissions:
+  contents: read
+jobs:
+  season:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: database/alan_experiments/sanders_sources
+      - name: Recompute nine weeks from EIDC
+        run: |
+          python3 - <<'PY'
+          # Sanders, Gaston and van Veen (2018), EIDC, OGL
+          # https://doi.org/10.5285/d30168d3-6cbb-4d75-b73c-276e6083a1fe
+          import csv, hashlib, io, urllib.request, zipfile, itertools, math, statistics, json
+          from pathlib import Path
+          base = Path('database/alan_experiments/sanders_sources')
+          url = 'https://data-package.ceh.ac.uk/data/d30168d3-6cbb-4d75-b73c-276e6083a1fe.zip'
+          raw = urllib.request.urlopen(url, timeout=60).read()
+          print('archive',len(raw),hashlib.sha256(raw).hexdigest())
+          z = zipfile.ZipFile(io.BytesIO(raw))
+          digest = hashlib.sha256(z.read('data/ALANIntensityPopulationdynamics.csv')).hexdigest()
+          print('population csv',digest)
+          assert digest == '88eb61e4338e4b984f78a3f0869b6ebc60123a956e12223a53d65c066aab2c2f'
+          rows = list(csv.DictReader(io.StringIO(z.read('data/ALANIntensityPopulationdynamics.csv').decode('utf-8-sig'),newline='')))
+          print('schema',list(rows[0]),len(rows),sorted(set(r['ab.factor'] for r in rows)))
+          cols = ['M.v M.v.w A.p A.p.w A.f A.f.w S.a S.a.w'.split(),'L.f A.e A.m P.dor.m P.dor.a P.dor.s'.split()]
+          data,units = {},{}
+          for r in rows:
+              w,b,d = int(r['Week']),int(r['Block']),float(r['Light.lux'])
+              assert units.setdefault(r['Cage'],(b,d))==(b,d)
+              assert (b,d,w) not in data
+              data[b,d,w] = [sum(float(r[k]) for k in seq)*float(r['ab.factor']) for seq in cols]
+          assert len(data)==432 and len(units)==48 and all(math.isfinite(x) and x>=0 for v in data.values() for x in v)
+          for r in csv.DictReader((base/'final_units.csv').open()):
+              assert data[*units[r['Cage']],9]==[float(r[k]) for k in ['aphid_abundance','parasitoid_mummy_abundance']]
+          blocks = range(1,7)
+          weeks = range(1,10)
+          levels = [0,.1,1,5]
+          mean = statistics.mean
+          taxa = cols[0][::2]
+          counts = {}
+          for r in rows:
+              key = int(r['Block']),float(r['Light.lux']),int(r['Week'])
+              counts[key] = [(float(r[k])+float(r[k+'.w']))*float(r['ab.factor']) for k in taxa]
+              assert sum(counts[key])==data[key][0]
+          def features(b,d):
+              seq = [data[b,d,w][0] for w in weeks]
+              peaks = [w for w,x in zip(weeks,seq) if x==max(seq)]
+              species = [mean(counts[b,d,w][i] for w in weeks) for i in range(4)]
+              return species+[max(seq),mean(peaks),sum(w*x for w,x in zip(weeks,seq))/sum(seq),mean(seq)]
+          x = [[features(b,d) for d in levels] for b in blocks]
+          def avg(v):
+              return sum(v)/len(v)
+          def holm(ps):
+              order = sorted(range(len(ps)),key=ps.__getitem__)
+              out = [0]*len(ps)
+              last = 0
+              for rank,i in enumerate(order):
+                  last = min(1,max(last,(len(ps)-rank)*ps[i]))
+                  out[i] = last
+              return out
+          res = []
+          for j,label in enumerate(taxa+['peak','peak_week','centroid','mean']):
+              a = [[y[j] for y in block] for block in x]
+              means = [avg(col) for col in zip(*a)]
+              dif = [[(sum(v)-4*c)/3 for c in v] for v in a]
+              obs = avg([v[0] for v in dif])
+              p = sum(abs(avg(z))>=abs(obs)-1e-9 for z in itertools.product(*dif))/4096
+              loo = [avg([v[0] for k,v in enumerate(dif) if k!=i]) for i in range(6)]
+              res.append([label,*means,avg(means[1:]),obs,p,min(loo),max(loo)])
+          assert abs(res[-1][6]+243.69753)<.00001
+          for v,p in zip(res,holm([v[7] for v in res])):
+              print('RESULT',v[0],*[round(u,6) for u in v[1:]+[p]])
+          for j in [4,7]:
+              for k in range(1,4):
+                  dif = [block[k][j]-block[0][j] for block in x]
+                  p = sum(abs(sum(a*b for a,b in zip(dif,s)))>=abs(sum(dif))-1e-9 for s in itertools.product([-1,1],repeat=6))/64
+                  print('DOSE',j,levels[k],round(avg(dif),4),p)
+          for i in range(4):
+              print('OMIT',taxa[i],round((res[-1][5]-res[i][5])/(res[-1][1]-res[i][1]),5))
+          for b,block in enumerate(x,1):
+              print('BLOCK',b,[[round(u,2) for u in y] for y in block])
+          PY
