@@ -1,0 +1,39 @@
+name: JVS primary reproducibility and source citation check
+on:
+  push:
+    branches: [manuscript/jvs-moisture-affinity-20261201]
+    paths:
+      - 'manuscript/jvs_macro/export_adjusted_moisture_evidence.py'
+      - '.github/workflows/alan-jvs-primary-replay-fixtures.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - run: python -m pip install numpy pandas scipy requests
+      - name: Verify mathematical equivalence on synthetic data only
+        run: python manuscript/jvs_macro/export_adjusted_moisture_evidence.py --self-test
+      - name: Read original public citation metadata only
+        run: |
+          python - <<'PY'
+          import requests, json
+          for name,url in [
+            ("GBIF snapshot citation", "https://gbif-open-data-eu-central-1.s3.eu-central-1.amazonaws.com/occurrence/2026-11-01/citation.txt"),
+            ("Night-light version 10", "https://api.figshare.com/v2/articles/9828827/versions/10")]:
+              try:
+                  r=requests.get(url,timeout=20);r.raise_for_status()
+                  if name.startswith("GBIF"):
+                      print(name,repr(r.text[:2500]))
+                      print("Snapshot DOI matches", "10.15468/dl.jeesns" in r.text)
+                  else:
+                      d=r.json()
+                      print(name,json.dumps({k:d.get(k) for k in ["title","doi","version","published_date","authors","license"]},ensure_ascii=False))
+              except Exception as e:
+                  print(name,"not verified",type(e).__name__,str(e)[:200])
+          PY

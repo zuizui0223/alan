@@ -1,0 +1,34 @@
+name: JVS anonymous draft proof (no scientific reruns)
+on:
+  push:
+    branches:
+      - manuscript/jvs-moisture-affinity-20261201
+    paths:
+      - 'manuscript/jvs_macro/manuscript.md'
+      - 'manuscript/jvs_macro/SUPPLEMENT_PATHWAYS.md'
+      - 'manuscript/jvs_macro/build_review*.py'
+      - '.github/workflows/alan-jvs-review-proof-20261205.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  proof:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install render dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends pandoc texlive-xetex texlive-latex-extra texlive-fonts-recommended lmodern poppler-utils
+          python -m pip install pypandoc
+      - name: Compile provisional anonymous manuscript and supplement
+        run: |
+          python manuscript/jvs_macro/build_review_package.py --draft --pdf --out "${RUNNER_TEMP}/alan-jvs-review"
+      - name: Archive draft proof and build-status receipt
+        uses: actions/upload-artifact@v4
+        with:
+          name: alan-jvs-provisional-review
+          path: ${{ runner.temp }}/alan-jvs-review
+          if-no-files-found: error
+          retention-days: 30
