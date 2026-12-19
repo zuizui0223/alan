@@ -1,0 +1,277 @@
+{
+  "verified_run_id": 46634739145,
+  "verified_commit": "c4ddca199e7d61c74172fe2e3b682fe02b9729a1",
+  "artifact_id": 15481317552,
+  "artifact_sha256": "8936718bba2c032cbd9754722b15a81a0af42c6df52ecb4957d12ffb9e6804b2",
+  "summary_from_successful_job_log": {
+    "as_published": {
+      "fly_vs_other_insects": {
+        "networks": 39,
+        "studies": 15,
+        "finite_n": 39,
+        "finite_ratio_median": 0.445802939694182,
+        "zero_over_zero": 0,
+        "positive_over_zero": 0,
+        "conditional_threshold_checks": [
+          {
+            "threshold": 1,
+            "passing": 3,
+            "evaluable": 39,
+            "network_fraction": 0.07692307692307693,
+            "study_equal_fraction": 0.030555555555555555,
+            "study_equal_cluster_bootstrap95": [
+              0,
+              0.08333333333333333
+            ]
+          },
+          {
+            "threshold": 2.297201451702819,
+            "passing": 2,
+            "evaluable": 39,
+            "network_fraction": 0.05128205128205128,
+            "study_equal_fraction": 0.02638888888888889,
+            "study_equal_cluster_bootstrap95": [
+              0,
+              0.075
+            ]
+          },
+          {
+            "threshold": 2.5439093484419266,
+            "passing": 2,
+            "evaluable": 39,
+            "network_fraction": 0.05128205128205128,
+            "study_equal_fraction": 0.02638888888888889,
+            "study_equal_cluster_bootstrap95": [
+              0,
+              0.075
+            ]
+          }
+        ]
+      },
+      "fly_vs_bee": {
+        "networks": 39,
+        "studies": 15,
+        "finite_n": 39,
+        "finite_ratio_median": 0.4350150460412991,
+        "zero_over_zero": 0,
+        "positive_over_zero": 0,
+        "conditional_threshold_checks": [
+          {
+            "threshold": 1,
+            "passing": 3,
+            "evaluable": 39,
+            "network_fraction": 0.07692307692307693,
+            "study_equal_fraction": 0.030555555555555555,
+            "study_equal_cluster_bootstrap95": [
+              0,
+              0.08333333333333333
+            ]
+          }
+        ]
+      },
+      "fly_vs_lepidoptera": {
+        "networks": 5,
+        "studies": 5,
+        "finite_n": 4,
+        "finite_ratio_median": 0.4674299849793206,
+        "zero_over_zero": 1,
+        "positive_over_zero": 0,
+        "conditional_threshold_checks": [
+          {
+            "threshold": 1,
+            "passing": 1,
+            "evaluable": 4,
+            "network_fraction": 0.25,
+            "study_equal_fraction": 0.25,
+            "study_equal_cluster_bootstrap95": null
+          },
+          {
+            "threshold": 1.3019128902690624,
+            "passing": 1,
+            "evaluable": 4,
+            "network_fraction": 0.25,
+            "study_equal_fraction": 0.25,
+            "study_equal_cluster_bootstrap95": null
+          },
+          {
+            "threshold": 4.56287056879006,
+            "passing": 0,
+            "evaluable": 4,
+            "network_fraction": 0,
+            "study_equal_fraction": 0,
+            "study_equal_cluster_bootstrap95": null
+          }
+        ]
+      },
+      "fly_vs_moth": {
+        "networks": 4,
+        "studies": 4,
+        "finite_n": 3,
+        "finite_ratio_median": 0.41025641025641024,
+        "zero_over_zero": 1,
+        "positive_over_zero": 0,
+        "conditional_threshold_checks": [
+          {
+            "threshold": 1,
+            "passing": 1,
+            "evaluable": 3,
+            "network_fraction": 0.3333333333333333,
+            "study_equal_fraction": 0.3333333333333333,
+            "study_equal_cluster_bootstrap95": null
+          },
+          {
+            "threshold": 1.3019128902690624,
+            "passing": 1,
+            "evaluable": 3,
+            "network_fraction": 0.3333333333333333,
+            "study_equal_fraction": 0.3333333333333333,
+            "study_equal_cluster_bootstrap95": null
+          },
+          {
+            "threshold": 4.56287056879006,
+            "passing": 0,
+            "evaluable": 3,
+            "network_fraction": 0,
+            "study_equal_fraction": 0,
+            "study_equal_cluster_bootstrap95": null
+          }
+        ]
+      }
+    },
+    "verified_butterfly_excluded": {
+      "fly_vs_other_insects": {
+        "networks": 39,
+        "studies": 15,
+        "finite_n": 39,
+        "finite_ratio_median": 0.445802939694182,
+        "zero_over_zero": 0,
+        "positive_over_zero": 0,
+        "conditional_threshold_checks": [
+          {
+            "threshold": 1,
+            "passing": 3,
+            "evaluable": 39,
+            "network_fraction": 0.07692307692307693,
+            "study_equal_fraction": 0.030555555555555555,
+            "study_equal_cluster_bootstrap95": [
+              0,
+              0.08333333333333333
+            ]
+          },
+          {
+            "threshold": 2.297201451702819,
+            "passing": 2,
+            "evaluable": 39,
+            "network_fraction": 0.05128205128205128,
+            "study_equal_fraction": 0.02638888888888889,
+            "study_equal_cluster_bootstrap95": [
+              0,
+              0.075
+            ]
+          },
+          {
+            "threshold": 2.5439093484419266,
+            "passing": 2,
+            "evaluable": 39,
+            "network_fraction": 0.05128205128205128,
+            "study_equal_fraction": 0.02638888888888889,
+            "study_equal_cluster_bootstrap95": [
+              0,
+              0.075
+            ]
+          }
+        ]
+      },
+      "fly_vs_bee": {
+        "networks": 39,
+        "studies": 15,
+        "finite_n": 39,
+        "finite_ratio_median": 0.4350150460412991,
+        "zero_over_zero": 0,
+        "positive_over_zero": 0,
+        "conditional_threshold_checks": [
+          {
+            "threshold": 1,
+            "passing": 3,
+            "evaluable": 39,
+            "network_fraction": 0.07692307692307693,
+            "study_equal_fraction": 0.030555555555555555,
+            "study_equal_cluster_bootstrap95": [
+              0,
+              0.08333333333333333
+            ]
+          }
+        ]
+      },
+      "fly_vs_lepidoptera": {
+        "networks": 5,
+        "studies": 5,
+        "finite_n": 4,
+        "finite_ratio_median": 0.4674299849793206,
+        "zero_over_zero": 1,
+        "positive_over_zero": 0,
+        "conditional_threshold_checks": [
+          {
+            "threshold": 1,
+            "passing": 1,
+            "evaluable": 4,
+            "network_fraction": 0.25,
+            "study_equal_fraction": 0.25,
+            "study_equal_cluster_bootstrap95": null
+          },
+          {
+            "threshold": 1.3019128902690624,
+            "passing": 1,
+            "evaluable": 4,
+            "network_fraction": 0.25,
+            "study_equal_fraction": 0.25,
+            "study_equal_cluster_bootstrap95": null
+          },
+          {
+            "threshold": 4.56287056879006,
+            "passing": 0,
+            "evaluable": 4,
+            "network_fraction": 0,
+            "study_equal_fraction": 0,
+            "study_equal_cluster_bootstrap95": null
+          }
+        ]
+      },
+      "fly_vs_moth": {
+        "networks": 4,
+        "studies": 4,
+        "finite_n": 3,
+        "finite_ratio_median": 0.41025641025641024,
+        "zero_over_zero": 1,
+        "positive_over_zero": 0,
+        "conditional_threshold_checks": [
+          {
+            "threshold": 1,
+            "passing": 1,
+            "evaluable": 3,
+            "network_fraction": 0.3333333333333333,
+            "study_equal_fraction": 0.3333333333333333,
+            "study_equal_cluster_bootstrap95": null
+          },
+          {
+            "threshold": 1.3019128902690624,
+            "passing": 1,
+            "evaluable": 3,
+            "network_fraction": 0.3333333333333333,
+            "study_equal_fraction": 0.3333333333333333,
+            "study_equal_cluster_bootstrap95": null
+          },
+          {
+            "threshold": 4.56287056879006,
+            "passing": 0,
+            "evaluable": 3,
+            "network_fraction": 0,
+            "study_equal_fraction": 0,
+            "study_equal_cluster_bootstrap95": null
+          }
+        ]
+      }
+    }
+  },
+  "scope": "Cross-plant observational plausibility; not an independent ALAN effect estimate or observed reproductive compensation."
+}

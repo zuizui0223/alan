@@ -1,0 +1,57 @@
+{
+  "input_blob": "93bd83427c6628b5dda8aea0949aa8357aa5fd64",
+  "canopy": {
+    "block_differences": [
+      0.09025055047958563,
+      0.022056343630154074,
+      0.1639543568319426,
+      0.11597580978744204
+    ],
+    "mean": 0.09805926518228109,
+    "sign_flip_reference_p": 0.125,
+    "units": 4,
+    "scope": "Descriptive sign symmetry reference, not an exact assignment-randomization test; no adjustment."
+  },
+  "main": {
+    "spiders_identified": {
+      "block_differences": [
+        6,
+        -17,
+        -2,
+        -20,
+        -21
+      ],
+      "mean": -10.8,
+      "sign_flip_reference_p": 0.1875,
+      "units": 5,
+      "scope": "Descriptive sign symmetry reference, not an exact assignment-randomization test; no adjustment."
+    },
+    "predators": {
+      "block_differences": [
+        -19,
+        49,
+        9,
+        -26,
+        -76
+      ],
+      "mean": -12.6,
+      "sign_flip_reference_p": 0.625,
+      "units": 5,
+      "scope": "Descriptive sign symmetry reference, not an exact assignment-randomization test; no adjustment."
+    },
+    "herbivores": {
+      "block_differences": [
+        6,
+        -11,
+        -10,
+        -4,
+        18
+      ],
+      "mean": -0.2,
+      "sign_flip_reference_p": 1,
+      "units": 5,
+      "scope": "Descriptive sign symmetry reference, not an exact assignment-randomization test; no adjustment."
+    }
+  },
+  "scope": "Small-sample sign-flip sensitivity of additive contrast; not confirmation. Spider endpoint sums source Araneae and listed spider-family columns, is not a direct predation or ALAN response."
+}

@@ -1,0 +1,1202 @@
+{
+  "source": {
+    "repository": "mmccar26/KAL_Iceland_2021_Manuscript",
+    "ref": "8fd7fb91da66246df06b2f73396bcb47f1219609",
+    "inputs": [
+      {
+        "path": "Data/Midge Deposition Data Experiment 2.csv",
+        "git_blob_sha": "e6f433ed09d7a8828ff58877954bc108ca7db940"
+      },
+      {
+        "path": "Data/Canopy Interception Data Experiment 2.csv",
+        "git_blob_sha": "9973298cb8f2276dbc2c7e493c8ea0c888cb5c0d"
+      },
+      {
+        "path": "Data/Arthropod Data Main Experiment.csv",
+        "git_blob_sha": "9126592765f2233d579e8cdc366bdfcbfebceadf"
+      },
+      {
+        "path": "Data/Infall Trap Abundance Data Main Experiment.csv",
+        "git_blob_sha": "3513873bfca46b1f45c8df6f12f07eda485cbfe2"
+      }
+    ],
+    "doi": "10.1002/ecs2.3483"
+  },
+  "source_rows": {
+    "deposition": 48,
+    "interception": 24,
+    "arthropods": 48,
+    "main_infall": 144
+  },
+  "bootstrap_draws": 19999,
+  "canopy": {
+    "plot_values": [
+      {
+        "plot": 1,
+        "pair": 1,
+        "structure": "Tall",
+        "days": 22,
+        "infall_rate": 129.8181818181818,
+        "pitfall_rate": 3.3636363636363638,
+        "mean_interception": 0.9560810514208896,
+        "pooled_interception": 0.9494880546075085,
+        "pitfall_to_infall": 0.025910364145658265
+      },
+      {
+        "plot": 2,
+        "pair": 1,
+        "structure": "Short",
+        "days": 22,
+        "infall_rate": 199.63636363636363,
+        "pitfall_rate": 16.681818181818183,
+        "mean_interception": 0.865830500941304,
+        "pooled_interception": 0.8457659172094978,
+        "pitfall_to_infall": 0.08356102003642987
+      },
+      {
+        "plot": 3,
+        "pair": 2,
+        "structure": "Short",
+        "days": 22,
+        "infall_rate": 235.63636363636363,
+        "pitfall_rate": 10.545454545454545,
+        "mean_interception": 0.9187326553560635,
+        "pooled_interception": 0.914327917282127,
+        "pitfall_to_infall": 0.044753086419753084
+      },
+      {
+        "plot": 4,
+        "pair": 2,
+        "structure": "Tall",
+        "days": 22,
+        "infall_rate": 165.0909090909091,
+        "pitfall_rate": 4.954545454545454,
+        "mean_interception": 0.9407889989862176,
+        "pooled_interception": 0.9417268110130981,
+        "pitfall_to_infall": 0.03001101321585903
+      },
+      {
+        "plot": 5,
+        "pair": 3,
+        "structure": "Tall",
+        "days": 22,
+        "infall_rate": 111.45454545454545,
+        "pitfall_rate": 5,
+        "mean_interception": 0.9150941802543967,
+        "pooled_interception": 0.9141295862607338,
+        "pitfall_to_infall": 0.044861337683523655
+      },
+      {
+        "plot": 6,
+        "pair": 3,
+        "structure": "Short",
+        "days": 22,
+        "infall_rate": 159.8181818181818,
+        "pitfall_rate": 18.636363636363637,
+        "mean_interception": 0.7511398234224541,
+        "pooled_interception": 0.7911360163015793,
+        "pitfall_to_infall": 0.11660978384527873
+      },
+      {
+        "plot": 7,
+        "pair": 4,
+        "structure": "Short",
+        "days": 22,
+        "infall_rate": 181.27272727272728,
+        "pitfall_rate": 13.181818181818182,
+        "mean_interception": 0.8664407698457071,
+        "pooled_interception": 0.8644226273959794,
+        "pitfall_to_infall": 0.07271815446339017
+      },
+      {
+        "plot": 8,
+        "pair": 4,
+        "structure": "Tall",
+        "days": 22,
+        "infall_rate": 169.0909090909091,
+        "pitfall_rate": 1.7727272727272727,
+        "mean_interception": 0.9824165796331491,
+        "pooled_interception": 0.9792498004788508,
+        "pitfall_to_infall": 0.010483870967741936
+      }
+    ],
+    "paired_plot_sets": 4,
+    "audit": {
+      "interception_mismatch": [],
+      "pitfall_proportion_mismatch": [
+        {
+          "plot": 8,
+          "pair": 4,
+          "structure": "Tall",
+          "date": "2018-08-01",
+          "days": 7,
+          "infall": 1984,
+          "pitfall": 22,
+          "source_interception": 0.978065803,
+          "recalculated_interception": 0.9780658025922233,
+          "reported_pitfall_proportion": 0.01369863,
+          "recalculated_pitfall_proportion": 0.010967098703888335
+        },
+        {
+          "plot": 8,
+          "pair": 4,
+          "structure": "Tall",
+          "date": "2018-08-08",
+          "days": 7,
+          "infall": 584,
+          "pitfall": 1,
+          "source_interception": 0.996581197,
+          "recalculated_interception": 0.9965811965811966,
+          "reported_pitfall_proportion": 0.010967099,
+          "recalculated_pitfall_proportion": 0.0017094017094017094
+        },
+        {
+          "plot": 8,
+          "pair": 4,
+          "structure": "Tall",
+          "date": "2018-08-16",
+          "days": 8,
+          "infall": 1152,
+          "pitfall": 16,
+          "source_interception": 0.97260274,
+          "recalculated_interception": 0.9726027397260274,
+          "reported_pitfall_proportion": 0.001709402,
+          "recalculated_pitfall_proportion": 0.0136986301369863
+        }
+      ]
+    },
+    "tall_short_means": {
+      "Tall": {
+        "infall_rate": 143.86363636363635,
+        "pitfall_rate": 3.772727272727273,
+        "mean_interception": 0.9485952025736633,
+        "pooled_interception": 0.9461485630900477,
+        "pitfall_to_infall": 0.02781664650319572
+      },
+      "Short": {
+        "infall_rate": 194.09090909090907,
+        "pitfall_rate": 14.761363636363635,
+        "mean_interception": 0.8505359373913821,
+        "pooled_interception": 0.8539131195472959,
+        "pitfall_to_infall": 0.07941051119121297
+      }
+    },
+    "effects": {
+      "infall_rate": {
+        "estimate": 0.7412177985948478,
+        "n_units": 4,
+        "bootstrap95": [
+          0.6644880174291938,
+          0.8626078843013764
+        ],
+        "valid_draws": 19999,
+        "loo_range": [
+          0.6828597616865261,
+          0.7726986128625472
+        ]
+      },
+      "pitfall_rate": {
+        "estimate": 0.2555812163202464,
+        "n_units": 4,
+        "bootstrap95": [
+          0.1719939117199391,
+          0.3772342427093132
+        ],
+        "valid_draws": 19999,
+        "loo_range": [
+          0.20899718837863168,
+          0.290386521308226
+        ]
+      },
+      "pitfall_to_infall": {
+        "estimate": 0.3502892260221809,
+        "n_units": 4,
+        "bootstrap95": [
+          0.2279602771710457,
+          0.5322892990869927
+        ],
+        "valid_draws": 19999,
+        "loo_range": [
+          0.29776057371352876,
+          0.4114858494244629
+        ]
+      },
+      "mean_interception": {
+        "estimate": 0.09805926518228109,
+        "n_units": 4,
+        "bootstrap95": [
+          0.045536210169476066,
+          0.14552840524385335
+        ],
+        "valid_draws": 19999,
+        "loo_range": [
+          0.07609423463239391,
+          0.12339357236632342
+        ]
+      },
+      "pooled_interception": {
+        "estimate": 0.09223544354275193,
+        "n_units": 4,
+        "bootstrap95": [
+          0.049255963568946126,
+          0.11891037152101297
+        ],
+        "valid_draws": 19999,
+        "loo_range": [
+          0.08198273473728439,
+          0.11384762681334555
+        ]
+      }
+    }
+  },
+  "main": {
+    "complete_final_plots": 23,
+    "missing_final_plots": [
+      "37"
+    ],
+    "plots": [
+      {
+        "plot": "2",
+        "block": "1",
+        "treatment": "MI",
+        "infall_2017": 16.2,
+        "infall_2018": 37.73076923076923,
+        "infall_all": 31.061946902654867,
+        "predators": 20,
+        "herbivores": 1,
+        "spiders_identified": 9,
+        "total": 435
+      },
+      {
+        "plot": "3",
+        "block": "1",
+        "treatment": "I",
+        "infall_2017": 16.34285714285714,
+        "infall_2018": 5.0256410256410255,
+        "infall_all": 8.530973451327434,
+        "predators": 40,
+        "herbivores": 8,
+        "spiders_identified": 13,
+        "total": 676
+      },
+      {
+        "plot": "6",
+        "block": "1",
+        "treatment": "IT",
+        "infall_2017": 13.657142857142857,
+        "infall_2018": 12.935897435897436,
+        "infall_all": 13.15929203539823,
+        "predators": 104,
+        "herbivores": 1,
+        "spiders_identified": 20,
+        "total": 2817
+      },
+      {
+        "plot": "8",
+        "block": "1",
+        "treatment": "C",
+        "infall_2017": 25.257142857142856,
+        "infall_2018": 35.91025641025641,
+        "infall_all": 32.610619469026545,
+        "predators": 65,
+        "herbivores": 0,
+        "spiders_identified": 22,
+        "total": 1374
+      },
+      {
+        "plot": "9",
+        "block": "2",
+        "treatment": "I",
+        "infall_2017": 2.942857142857143,
+        "infall_2018": 10.461538461538462,
+        "infall_all": 8.132743362831858,
+        "predators": 32,
+        "herbivores": 6,
+        "spiders_identified": 16,
+        "total": 557
+      },
+      {
+        "plot": "12",
+        "block": "2",
+        "treatment": "C",
+        "infall_2017": 16.314285714285713,
+        "infall_2018": 40.51282051282051,
+        "infall_all": 33.017699115044245,
+        "predators": 78,
+        "herbivores": 7,
+        "spiders_identified": 8,
+        "total": 1156
+      },
+      {
+        "plot": "13",
+        "block": "2",
+        "treatment": "IT",
+        "infall_2017": 7.828571428571428,
+        "infall_2018": 5.5256410256410255,
+        "infall_all": 6.238938053097345,
+        "predators": 34,
+        "herbivores": 22,
+        "spiders_identified": 23,
+        "total": 580
+      },
+      {
+        "plot": "14",
+        "block": "2",
+        "treatment": "MI",
+        "infall_2017": 29.142857142857142,
+        "infall_2018": 42.98717948717949,
+        "infall_all": 38.69911504424779,
+        "predators": 27,
+        "herbivores": 2,
+        "spiders_identified": 18,
+        "total": 663
+      },
+      {
+        "plot": "17",
+        "block": "3",
+        "treatment": "I",
+        "infall_2017": 12.8,
+        "infall_2018": 4.012820512820513,
+        "infall_all": 6.734513274336283,
+        "predators": 12,
+        "herbivores": 0,
+        "spiders_identified": 8,
+        "total": 160
+      },
+      {
+        "plot": "18",
+        "block": "3",
+        "treatment": "IT",
+        "infall_2017": 5.142857142857143,
+        "infall_2018": 8.692307692307692,
+        "infall_all": 7.592920353982301,
+        "predators": 18,
+        "herbivores": 12,
+        "spiders_identified": 12,
+        "total": 305
+      },
+      {
+        "plot": "21",
+        "block": "3",
+        "treatment": "MI",
+        "infall_2017": 39.74285714285714,
+        "infall_2018": 33.91025641025641,
+        "infall_all": 35.716814159292035,
+        "predators": 20,
+        "herbivores": 3,
+        "spiders_identified": 14,
+        "total": 385
+      },
+      {
+        "plot": "23",
+        "block": "3",
+        "treatment": "C",
+        "infall_2017": 21.685714285714287,
+        "infall_2018": 75.65384615384616,
+        "infall_all": 58.93805309734513,
+        "predators": 35,
+        "herbivores": 5,
+        "spiders_identified": 16,
+        "total": 827
+      },
+      {
+        "plot": "25",
+        "block": "4",
+        "treatment": "I",
+        "infall_2017": 9.885714285714286,
+        "infall_2018": 19.79746835443038,
+        "infall_all": 16.75438596491228,
+        "predators": 12,
+        "herbivores": 3,
+        "spiders_identified": 3,
+        "total": 319
+      },
+      {
+        "plot": "28",
+        "block": "4",
+        "treatment": "C",
+        "infall_2017": 7.914285714285715,
+        "infall_2018": 70.64102564102564,
+        "infall_all": 51.21238938053097,
+        "predators": 34,
+        "herbivores": 9,
+        "spiders_identified": 5,
+        "total": 287
+      },
+      {
+        "plot": "29",
+        "block": "4",
+        "treatment": "MI",
+        "infall_2017": 43.628571428571426,
+        "infall_2018": 147.21518987341773,
+        "infall_all": 115.41228070175438,
+        "predators": 39,
+        "herbivores": 5,
+        "spiders_identified": 15,
+        "total": 324
+      },
+      {
+        "plot": "30",
+        "block": "4",
+        "treatment": "IT",
+        "infall_2017": 6.228571428571429,
+        "infall_2018": 20.911392405063292,
+        "infall_all": 16.403508771929825,
+        "predators": 33,
+        "herbivores": 11,
+        "spiders_identified": 13,
+        "total": 301
+      },
+      {
+        "plot": "35",
+        "block": "5",
+        "treatment": "I",
+        "infall_2017": 1.3714285714285714,
+        "infall_2018": 12.531645569620252,
+        "infall_all": 9.105263157894736,
+        "predators": 11,
+        "herbivores": 1,
+        "spiders_identified": 0,
+        "total": 245
+      },
+      {
+        "plot": "37",
+        "block": "5",
+        "treatment": "IT",
+        "infall_2017": 10,
+        "infall_2018": 17.556962025316455,
+        "infall_all": 15.236842105263158,
+        "predators": null,
+        "herbivores": null,
+        "spiders_identified": null,
+        "total": null
+      },
+      {
+        "plot": "38",
+        "block": "5",
+        "treatment": "C",
+        "infall_2017": 13.2,
+        "infall_2018": 150.31645569620252,
+        "infall_all": 108.21929824561404,
+        "predators": 27,
+        "herbivores": 9,
+        "spiders_identified": 7,
+        "total": 465
+      },
+      {
+        "plot": "39",
+        "block": "5",
+        "treatment": "MI",
+        "infall_2017": 21.457142857142856,
+        "infall_2018": 96.13924050632912,
+        "infall_all": 73.21052631578948,
+        "predators": 69,
+        "herbivores": 9,
+        "spiders_identified": 5,
+        "total": 937
+      },
+      {
+        "plot": "43",
+        "block": "6",
+        "treatment": "IT",
+        "infall_2017": 10.771428571428572,
+        "infall_2018": 19.556962025316455,
+        "infall_all": 16.859649122807017,
+        "predators": 65,
+        "herbivores": 8,
+        "spiders_identified": 22,
+        "total": 520
+      },
+      {
+        "plot": "45",
+        "block": "6",
+        "treatment": "MI",
+        "infall_2017": 12.885714285714286,
+        "infall_2018": 72.54430379746836,
+        "infall_all": 54.228070175438596,
+        "predators": 93,
+        "herbivores": 2,
+        "spiders_identified": 14,
+        "total": 615
+      },
+      {
+        "plot": "46",
+        "block": "6",
+        "treatment": "C",
+        "infall_2017": 43.371428571428574,
+        "infall_2018": 161.45569620253164,
+        "infall_all": 125.20175438596492,
+        "predators": 75,
+        "herbivores": 26,
+        "spiders_identified": 13,
+        "total": 599
+      },
+      {
+        "plot": "47",
+        "block": "6",
+        "treatment": "I",
+        "infall_2017": 9.142857142857142,
+        "infall_2018": 28.17721518987342,
+        "infall_all": 22.333333333333332,
+        "predators": 7,
+        "herbivores": 2,
+        "spiders_identified": 2,
+        "total": 338
+      }
+    ],
+    "endpoint_results": {
+      "infall_all": {
+        "all_arm_n": {
+          "C": 6,
+          "IT": 6,
+          "MI": 6,
+          "I": 6
+        },
+        "common_block_n": 6,
+        "common_block_arm_means": {
+          "C": 68.19996894892098,
+          "IT": 12.581858407079645,
+          "MI": 58.05479221652953,
+          "I": 11.93186875743932
+        },
+        "access_tall": {
+          "estimate": 5.420500433429275,
+          "n_units": 6,
+          "bootstrap95": [
+            3.5582621685865012,
+            7.2290937514924165
+          ],
+          "valid_draws": 19999,
+          "loo_range": [
+            4.843779417469558,
+            6.0585837273554946
+          ]
+        },
+        "access_short": {
+          "estimate": 4.865523866941072,
+          "n_units": 6,
+          "bootstrap95": [
+            3.198553168718608,
+            6.783074211208626
+          ],
+          "valid_draws": 19999,
+          "loo_range": [
+            4.247446235036976,
+            5.970632269045293
+          ]
+        },
+        "access_tall_common": {
+          "estimate": 5.420500433429275,
+          "n_units": 6,
+          "bootstrap95": [
+            3.5582621685865012,
+            7.239414016701098
+          ],
+          "valid_draws": 19999,
+          "loo_range": [
+            4.843779417469558,
+            6.0585837273554946
+          ]
+        },
+        "access_short_common": {
+          "estimate": 4.865523866941072,
+          "n_units": 6,
+          "bootstrap95": [
+            3.198553168718608,
+            6.783074211208626
+          ],
+          "valid_draws": 19999,
+          "loo_range": [
+            4.247446235036976,
+            5.970632269045293
+          ]
+        },
+        "tall_vs_short_access_interaction": {
+          "estimate": 1.1140630652865575,
+          "n_units": 6,
+          "bootstrap95": [
+            0.6338270185744913,
+            2.0460531902919734
+          ],
+          "valid_draws": 19999,
+          "loo_range": [
+            0.8112674167829935,
+            1.426406219666428
+          ]
+        },
+        "interaction_difference": {
+          "estimate": 9.495187082751125,
+          "n_units": 6,
+          "bootstrap95": [
+            -24.983504114267976,
+            42.01000103503598
+          ],
+          "valid_draws": 19999,
+          "loo_range": [
+            -3.89524918490918,
+            24.16402732494954
+          ]
+        }
+      },
+      "infall_2017": {
+        "all_arm_n": {
+          "C": 6,
+          "IT": 6,
+          "MI": 6,
+          "I": 6
+        },
+        "common_block_n": 6,
+        "common_block_arm_means": {
+          "C": 21.290476190476188,
+          "IT": 8.938095238095238,
+          "MI": 27.17619047619048,
+          "I": 8.747619047619049
+        },
+        "access_tall": {
+          "estimate": 2.381992541289291,
+          "n_units": 6,
+          "bootstrap95": [
+            1.561734693877551,
+            3.369965870307167
+          ],
+          "valid_draws": 19999,
+          "loo_range": [
+            1.9686666666666663,
+            2.625409299279633
+          ]
+        },
+        "access_short": {
+          "estimate": 3.106695699510071,
+          "n_units": 6,
+          "bootstrap95": [
+            1.7638190954773871,
+            5.846220677671589
+          ],
+          "valid_draws": 19999,
+          "loo_range": [
+            2.7029988465974624,
+            4.063241106719367
+          ]
+        },
+        "access_tall_common": {
+          "estimate": 2.381992541289291,
+          "n_units": 6,
+          "bootstrap95": [
+            1.564920273348519,
+            3.4170826400443697
+          ],
+          "valid_draws": 19999,
+          "loo_range": [
+            1.9686666666666663,
+            2.625409299279633
+          ]
+        },
+        "access_short_common": {
+          "estimate": 3.106695699510071,
+          "n_units": 6,
+          "bootstrap95": [
+            1.7138836772983117,
+            5.894160583941606
+          ],
+          "valid_draws": 19999,
+          "loo_range": [
+            2.7029988465974624,
+            4.063241106719367
+          ]
+        },
+        "tall_vs_short_access_interaction": {
+          "estimate": 0.766728631215775,
+          "n_units": 6,
+          "bootstrap95": [
+            0.31056160893739404,
+            1.5778372626835604
+          ],
+          "valid_draws": 19999,
+          "loo_range": [
+            0.5682015474378487,
+            0.9477113067819335
+          ]
+        },
+        "interaction_difference": {
+          "estimate": -6.076190476190476,
+          "n_units": 6,
+          "bootstrap95": [
+            -21.138095238095236,
+            10.904761904761905
+          ],
+          "valid_draws": 19999,
+          "loo_range": [
+            -13.062857142857144,
+            -0.879999999999999
+          ]
+        }
+      },
+      "infall_2018": {
+        "all_arm_n": {
+          "C": 6,
+          "IT": 6,
+          "MI": 6,
+          "I": 6
+        },
+        "common_block_n": 6,
+        "common_block_arm_means": {
+          "C": 89.0816834361138,
+          "IT": 14.19652710159039,
+          "MI": 71.75448988423672,
+          "I": 13.334388185654008
+        },
+        "access_tall": {
+          "estimate": 6.274892640900483,
+          "n_units": 6,
+          "bootstrap95": [
+            4.049482749282348,
+            8.39849777659534
+          ],
+          "valid_draws": 19999,
+          "loo_range": [
+            5.681176323772223,
+            7.21744466160629
+          ]
+        },
+        "access_short": {
+          "estimate": 5.381161016553786,
+          "n_units": 6,
+          "bootstrap95": [
+            3.5025804057937266,
+            7.672407906217993
+          ],
+          "valid_draws": 19999,
+          "loo_range": [
+            4.7054826458799965,
+            6.906979656888072
+          ]
+        },
+        "access_tall_common": {
+          "estimate": 6.274892640900483,
+          "n_units": 6,
+          "bootstrap95": [
+            4.067009789581029,
+            8.39849777659534
+          ],
+          "valid_draws": 19999,
+          "loo_range": [
+            5.681176323772223,
+            7.21744466160629
+          ]
+        },
+        "access_short_common": {
+          "estimate": 5.381161016553786,
+          "n_units": 6,
+          "bootstrap95": [
+            3.502580405793728,
+            7.684843101100171
+          ],
+          "valid_draws": 19999,
+          "loo_range": [
+            4.7054826458799965,
+            6.906979656888072
+          ]
+        },
+        "tall_vs_short_access_interaction": {
+          "estimate": 1.1660852781764672,
+          "n_units": 6,
+          "bootstrap95": [
+            0.5768932107004983,
+            2.2035022827314688
+          ],
+          "valid_draws": 19999,
+          "loo_range": [
+            0.823019113310121,
+            1.5338372712787933
+          ]
+        },
+        "interaction_difference": {
+          "estimate": 16.465054635940703,
+          "n_units": 6,
+          "bootstrap95": [
+            -27.34480147138377,
+            58.25043275992642
+          ],
+          "valid_draws": 19999,
+          "loo_range": [
+            0.25173644920479604,
+            35.295683219733846
+          ]
+        }
+      },
+      "predators": {
+        "all_arm_n": {
+          "C": 6,
+          "IT": 5,
+          "MI": 6,
+          "I": 6
+        },
+        "common_block_n": 5,
+        "common_block_arm_means": {
+          "C": 57.4,
+          "IT": 50.8,
+          "MI": 39.8,
+          "I": 20.6
+        },
+        "access_tall": {
+          "estimate": 1.1299212598425197,
+          "n_units": 5,
+          "bootstrap95": [
+            0.7614942528735633,
+            1.8978102189781023
+          ],
+          "valid_draws": 19999,
+          "loo_range": [
+            0.95,
+            1.48
+          ]
+        },
+        "access_short": {
+          "estimate": 2.350877192982456,
+          "n_units": 6,
+          "bootstrap95": [
+            0.9107142857142857,
+            6.0983606557377055
+          ],
+          "valid_draws": 19999,
+          "loo_range": [
+            1.6355140186915889,
+            3.3513513513513513
+          ]
+        },
+        "access_tall_common": {
+          "estimate": 1.1299212598425197,
+          "n_units": 5,
+          "bootstrap95": [
+            0.755700325732899,
+            1.8978102189781023
+          ],
+          "valid_draws": 19999,
+          "loo_range": [
+            0.95,
+            1.48
+          ]
+        },
+        "access_short_common": {
+          "estimate": 1.9320388349514561,
+          "n_units": 5,
+          "bootstrap95": [
+            0.7307692307692308,
+            5.68
+          ],
+          "valid_draws": 19999,
+          "loo_range": [
+            1.1041666666666667,
+            2.8412698412698414
+          ]
+        },
+        "tall_vs_short_access_interaction": {
+          "estimate": 0.5848336169034147,
+          "n_units": 5,
+          "bootstrap95": [
+            0.20814137159405033,
+            1.6974789915966384
+          ],
+          "valid_draws": 19999,
+          "loo_range": [
+            0.39215116279069767,
+            1.0158730158730158
+          ]
+        },
+        "interaction_difference": {
+          "estimate": -12.6,
+          "n_units": 5,
+          "bootstrap95": [
+            -47.6,
+            21.9099999999984
+          ],
+          "valid_draws": 19999,
+          "loo_range": [
+            -28,
+            3.25
+          ]
+        }
+      },
+      "herbivores": {
+        "all_arm_n": {
+          "C": 6,
+          "IT": 5,
+          "MI": 6,
+          "I": 6
+        },
+        "common_block_n": 5,
+        "common_block_arm_means": {
+          "C": 9.4,
+          "IT": 10.8,
+          "MI": 2.6,
+          "I": 3.8
+        },
+        "access_tall": {
+          "estimate": 0.8703703703703703,
+          "n_units": 5,
+          "bootstrap95": [
+            0.3275862068965517,
+            2.166666666666667
+          ],
+          "valid_draws": 19999,
+          "loo_range": [
+            0.45652173913043476,
+            1.25
+          ]
+        },
+        "access_short": {
+          "estimate": 1.0999999999999999,
+          "n_units": 6,
+          "bootstrap95": [
+            0.35714285714285715,
+            4.166666666666667
+          ],
+          "valid_draws": 19998,
+          "loo_range": [
+            0.6842105263157895,
+            1.7500000000000002
+          ]
+        },
+        "access_tall_common": {
+          "estimate": 0.8703703703703703,
+          "n_units": 5,
+          "bootstrap95": [
+            0.3275862068965517,
+            2.166666666666667
+          ],
+          "valid_draws": 19999,
+          "loo_range": [
+            0.45652173913043476,
+            1.25
+          ]
+        },
+        "access_short_common": {
+          "estimate": 0.6842105263157895,
+          "n_units": 5,
+          "bootstrap95": [
+            0.26666666666666666,
+            2.25
+          ],
+          "valid_draws": 19991,
+          "loo_range": [
+            0.5,
+            1.0909090909090908
+          ]
+        },
+        "tall_vs_short_access_interaction": {
+          "estimate": 1.272079772079772,
+          "n_units": 5,
+          "bootstrap95": [
+            0.28409090909090906,
+            4.571428571428572
+          ],
+          "valid_draws": 19999,
+          "loo_range": [
+            0.7055335968379446,
+            1.9000000000000001
+          ]
+        },
+        "interaction_difference": {
+          "estimate": -0.2,
+          "n_units": 5,
+          "bootstrap95": [
+            -9.2,
+            9.8
+          ],
+          "valid_draws": 19999,
+          "loo_range": [
+            -4.75,
+            2.5
+          ]
+        }
+      },
+      "spiders_identified": {
+        "all_arm_n": {
+          "C": 6,
+          "IT": 5,
+          "MI": 6,
+          "I": 6
+        },
+        "common_block_n": 5,
+        "common_block_arm_means": {
+          "C": 12.8,
+          "IT": 18,
+          "MI": 14,
+          "I": 8.4
+        },
+        "access_tall": {
+          "estimate": 0.7111111111111111,
+          "n_units": 5,
+          "bootstrap95": [
+            0.4148936170212766,
+            1.0641025641025643
+          ],
+          "valid_draws": 19999,
+          "loo_range": [
+            0.6,
+            0.835820895522388
+          ]
+        },
+        "access_short": {
+          "estimate": 1.7857142857142858,
+          "n_units": 6,
+          "bootstrap95": [
+            1.103448275862069,
+            4.466666666666667
+          ],
+          "valid_draws": 19999,
+          "loo_range": [
+            1.525,
+            2.2758620689655173
+          ]
+        },
+        "access_tall_common": {
+          "estimate": 0.7111111111111111,
+          "n_units": 5,
+          "bootstrap95": [
+            0.4148936170212766,
+            1.0641025641025643
+          ],
+          "valid_draws": 19999,
+          "loo_range": [
+            0.6,
+            0.835820895522388
+          ]
+        },
+        "access_short_common": {
+          "estimate": 1.6666666666666665,
+          "n_units": 5,
+          "bootstrap95": [
+            1.0303030303030303,
+            4
+          ],
+          "valid_draws": 19999,
+          "loo_range": [
+            1.4,
+            2.103448275862069
+          ]
+        },
+        "tall_vs_short_access_interaction": {
+          "estimate": 0.4266666666666667,
+          "n_units": 5,
+          "bootstrap95": [
+            0.15687746293863766,
+            0.9138655462184874
+          ],
+          "valid_draws": 19999,
+          "loo_range": [
+            0.28524590163934427,
+            0.5433293978748525
+          ]
+        },
+        "interaction_difference": {
+          "estimate": -10.8,
+          "n_units": 5,
+          "bootstrap95": [
+            -19.8,
+            -0.8
+          ],
+          "valid_draws": 19999,
+          "loo_range": [
+            -15,
+            -8.25
+          ]
+        }
+      },
+      "total": {
+        "all_arm_n": {
+          "C": 6,
+          "IT": 5,
+          "MI": 6,
+          "I": 6
+        },
+        "common_block_n": 5,
+        "common_block_arm_means": {
+          "C": 848.6,
+          "IT": 904.6,
+          "MI": 484.4,
+          "I": 410
+        },
+        "access_tall": {
+          "estimate": 0.9380941852752598,
+          "n_units": 5,
+          "bootstrap95": [
+            0.5781163740753009,
+            2.1022332506203476
+          ],
+          "valid_draws": 19999,
+          "loo_range": [
+            0.7829064164341871,
+            1.6817116060961312
+          ]
+        },
+        "access_short": {
+          "estimate": 1.4636165577342048,
+          "n_units": 6,
+          "bootstrap95": [
+            0.9182986536107712,
+            2.466346153846154
+          ],
+          "valid_draws": 19999,
+          "loo_range": [
+            1.1814634146341463,
+            1.8060531192093883
+          ]
+        },
+        "access_tall_common": {
+          "estimate": 0.9380941852752598,
+          "n_units": 5,
+          "bootstrap95": [
+            0.5781163740753009,
+            2.0765714285714285
+          ],
+          "valid_draws": 19999,
+          "loo_range": [
+            0.7829064164341871,
+            1.6817116060961312
+          ]
+        },
+        "access_short_common": {
+          "estimate": 1.1814634146341463,
+          "n_units": 5,
+          "bootstrap95": [
+            0.8033506182688472,
+            1.7694545454545456
+          ],
+          "valid_draws": 19999,
+          "loo_range": [
+            1.0554906542056075,
+            1.4461426491994178
+          ]
+        },
+        "tall_vs_short_access_interaction": {
+          "estimate": 0.7940103550017682,
+          "n_units": 5,
+          "bootstrap95": [
+            0.5927695625656682,
+            1.4875851487084537
+          ],
+          "valid_draws": 19999,
+          "loo_range": [
+            0.6645135188949638,
+            1.162894688865669
+          ]
+        },
+        "interaction_difference": {
+          "estimate": -130.4,
+          "n_units": 5,
+          "bootstrap95": [
+            -701.4,
+            303
+          ],
+          "valid_draws": 19999,
+          "loo_range": [
+            -280.5,
+            137.5
+          ]
+        }
+      }
+    }
+  },
+  "scope": "Two experiments within one non-ALAN programme. Pair labels for canopy and randomised main blocks are sampling units; bootstraps descriptive, especially k=4/5. Infall/pitfall ratio measures trap counts not individual interception or actual predation; canopy and arthropod results not a mediation analysis. Midge-access cages also affect other flying insects. No wetness or ALAN manipulation."
+}

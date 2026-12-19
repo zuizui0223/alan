@@ -1,0 +1,112 @@
+{
+  "run_id": 46839909231,
+  "commit": "beb99c9cd0cca8af228f7692f8f0e0130b2dc4ed",
+  "artifact_id": 15584251004,
+  "artifact_sha256": "sha256:0ef583a8e4535af3cbbde139590855c6e1a5c2743158317a417f33422012e1c1",
+  "result": {
+    "status": "computed",
+    "source_page": "https://pladias.cz/en/download/features",
+    "height_source": "Kaplan et al. 2019; Pladias Czech flora, mature generative plant height range in m",
+    "cohort": 363,
+    "candidate": 58,
+    "reference": 305,
+    "source_accounts": 272,
+    "source_status_counts": {
+      "matched": 267,
+      "height_field_absent": 5
+    },
+    "known_cases": 50,
+    "known_refs": 217,
+    "results": {
+      "log_height": {
+        "matched_cases": 47,
+        "matched_refs": 122,
+        "strata": 17,
+        "regions": 6,
+        "candidate_mean": -1.063678460080787,
+        "reference_mean": -0.9716289215209014,
+        "difference": -0.09204953855988551,
+        "p": 0.659,
+        "leave_one_region_range": [
+          -0.4533623788242803,
+          0.16073340349654638
+        ],
+        "geometric_mean_ratio": 0.9120599662886838
+      },
+      "log_min": {
+        "matched_cases": 47,
+        "matched_refs": 122,
+        "strata": 17,
+        "regions": 6,
+        "candidate_mean": -1.7622199933846485,
+        "reference_mean": -1.7309694978578263,
+        "difference": -0.03125049552682224,
+        "p": 0.8845,
+        "leave_one_region_range": [
+          -0.4623588144766991,
+          0.23206492060488007
+        ],
+        "geometric_mean_ratio": 0.9692327541953983
+      },
+      "log_max": {
+        "matched_cases": 47,
+        "matched_refs": 122,
+        "strata": 17,
+        "regions": 6,
+        "candidate_mean": -0.3651369267769256,
+        "reference_mean": -0.21228834518397657,
+        "difference": -0.15284858159294903,
+        "p": 0.46975,
+        "leave_one_region_range": [
+          -0.4443659431718616,
+          0.08940188638821282
+        ],
+        "geometric_mean_ratio": 0.8582596682848093
+      },
+      "unique_name_sensitivity": {
+        "matched_cases": 47,
+        "matched_refs": 121,
+        "strata": 17,
+        "regions": 6,
+        "candidate_mean": -1.063678460080787,
+        "reference_mean": -0.9721673935352348,
+        "difference": -0.09151106654555208,
+        "p": 0.66025,
+        "leave_one_region_range": [
+          -0.4524896828010504,
+          0.16073340349654638
+        ]
+      },
+      "insect_documented": {
+        "matched_cases": 22,
+        "matched_refs": 41,
+        "strata": 9,
+        "regions": 5,
+        "candidate_mean": -0.749793377408465,
+        "reference_mean": -0.764740191288994,
+        "difference": 0.014946813880528986,
+        "p": 0.964,
+        "leave_one_region_range": [
+          -0.07922013265808063,
+          0.2306429812625929
+        ]
+      },
+      "noninsect_documented": {
+        "matched_cases": 17,
+        "matched_refs": 42,
+        "strata": 13,
+        "regions": 5,
+        "candidate_mean": -0.8893657166030029,
+        "reference_mean": -1.1276853373026103,
+        "difference": 0.23831962069960744,
+        "p": 0.5115,
+        "leave_one_region_range": [
+          -0.5660067534199726,
+          0.5907793913846527
+        ]
+      }
+    },
+    "scope": "Species-level height, not local canopy or flower height. Post-hoc trait contrast on fixed candidate labels, no wetness-by-ALAN causal interaction; nominal permutation p, study geography and sampling strata matched. No raw Pladias traits redistributed."
+  },
+  "scope": "Aggregate only. Public species-account trait values not redistributed; regional trait ranges are species-level, not field-site canopy. No direct interaction coefficient or wetness moderation."
+}

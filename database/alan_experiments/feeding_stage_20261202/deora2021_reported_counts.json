@@ -1,0 +1,147 @@
+{
+  "doi": "10.1098/rsbl.2021.0320",
+  "source": "Primary article Results https://pmc.ncbi.nlm.nih.gov/articles/PMC8440038/",
+  "counts": {
+    "low": {
+      "lux": 0.1,
+      "tested": 59,
+      "interacted": 29,
+      "fed": 26
+    },
+    "high": {
+      "lux": 50,
+      "tested": 58,
+      "interacted": 26,
+      "fed": 15
+    }
+  },
+  "reported_total_success": 42,
+  "arm_sum_success": 41,
+  "scenarios": {
+    "printed_arm_counts": {
+      "interaction": {
+        "high_count": 26,
+        "high_denominator": 58,
+        "low_count": 29,
+        "low_denominator": 59,
+        "high_rate": 0.4482758620689655,
+        "low_rate": 0.4915254237288136,
+        "ratio": 0.9120095124851367,
+        "approx_wald95": [
+          0.6200576019922249,
+          1.3414259388014187
+        ]
+      },
+      "feeding_given_interaction": {
+        "high_count": 15,
+        "high_denominator": 26,
+        "low_count": 26,
+        "low_denominator": 29,
+        "high_rate": 0.5769230769230769,
+        "low_rate": 0.896551724137931,
+        "ratio": 0.6434911242603549,
+        "approx_wald95": [
+          0.45272875170479493,
+          0.9146333769229217
+        ]
+      },
+      "feeding_per_released_moth": {
+        "high_count": 15,
+        "high_denominator": 58,
+        "low_count": 26,
+        "low_denominator": 59,
+        "high_rate": 0.25862068965517243,
+        "low_rate": 0.4406779661016949,
+        "ratio": 0.586870026525199,
+        "approx_wald95": [
+          0.3482024537689965,
+          0.9891269412540662
+        ]
+      }
+    },
+    "one_extra_success_low": {
+      "interaction": {
+        "high_count": 26,
+        "high_denominator": 58,
+        "low_count": 29,
+        "low_denominator": 59,
+        "high_rate": 0.4482758620689655,
+        "low_rate": 0.4915254237288136,
+        "ratio": 0.9120095124851367,
+        "approx_wald95": [
+          0.6200576019922249,
+          1.3414259388014187
+        ]
+      },
+      "feeding_given_interaction": {
+        "high_count": 15,
+        "high_denominator": 26,
+        "low_count": 27,
+        "low_denominator": 29,
+        "high_rate": 0.5769230769230769,
+        "low_rate": 0.9310344827586207,
+        "ratio": 0.6196581196581196,
+        "approx_wald95": [
+          0.4394053649147022,
+          0.8738541126660441
+        ]
+      },
+      "feeding_per_released_moth": {
+        "high_count": 15,
+        "high_denominator": 58,
+        "low_count": 27,
+        "low_denominator": 59,
+        "high_rate": 0.25862068965517243,
+        "low_rate": 0.4576271186440678,
+        "ratio": 0.5651340996168582,
+        "approx_wald95": [
+          0.33707709372723293,
+          0.9474881458667155
+        ]
+      }
+    },
+    "one_extra_success_high": {
+      "interaction": {
+        "high_count": 26,
+        "high_denominator": 58,
+        "low_count": 29,
+        "low_denominator": 59,
+        "high_rate": 0.4482758620689655,
+        "low_rate": 0.4915254237288136,
+        "ratio": 0.9120095124851367,
+        "approx_wald95": [
+          0.6200576019922249,
+          1.3414259388014187
+        ]
+      },
+      "feeding_given_interaction": {
+        "high_count": 16,
+        "high_denominator": 26,
+        "low_count": 26,
+        "low_denominator": 29,
+        "high_rate": 0.6153846153846154,
+        "low_rate": 0.896551724137931,
+        "ratio": 0.6863905325443788,
+        "approx_wald95": [
+          0.4944178908523687,
+          0.9529023360265783
+        ]
+      },
+      "feeding_per_released_moth": {
+        "high_count": 16,
+        "high_denominator": 58,
+        "low_count": 26,
+        "low_denominator": 59,
+        "high_rate": 0.27586206896551724,
+        "low_rate": 0.4406779661016949,
+        "ratio": 0.6259946949602122,
+        "approx_wald95": [
+          0.377241478601796,
+          1.0387759044173765
+        ]
+      }
+    }
+  },
+  "design": "Laboratory artificial flower, 0.1 vs 50 lux; trial terminated if no contact within 10 min; one moth released per trial, chamber not independent field installation; random allocation and run blocking not reverified.",
+  "scope": "Arithmetic reconstruction from published arm counts; intervals assume independent moth trials, not author per-visit model. One-count discrepancy sensitivity does not repair original source. Feeding conditional on interaction is post-treatment selected; no causal mediation, pollen deposition, wetness or new eligible field meta effect."
+}

@@ -1,0 +1,468 @@
+{
+  "run_id": 46648111216,
+  "commit": "4098833456b4d54ed7382262c8de40cc94f6180f",
+  "artifacts": {
+    "moisture": {
+      "id": 15489290388,
+      "sha256": "b978c261c87543c480ac52b0606e7e4f1c4d2c6713a2f88661ba36b2bf17efa6"
+    },
+    "source_census": {
+      "id": 15487879867,
+      "sha256": "e2e89e12c6252bc4dcf2d9b841b5d2837fa63f14b162fa8f2ae78e5085336042"
+    }
+  },
+  "source_summary": {
+    "source_page_rows": 623,
+    "eiv_sha256": "ffeb2a5f45c95886625f970734e431098587c65baad7def786d35364a761dbba",
+    "all": {
+      "networks": 39,
+      "plants": 37,
+      "studies": 15,
+      "finite_median": 0.445802939694182,
+      "finite_count": 39,
+      "threshold_2p30_count": 2
+    },
+    "matched": {
+      "networks": 21,
+      "plants": 19,
+      "studies": 7,
+      "finite_median": 0.445802939694182,
+      "finite_count": 21,
+      "threshold_2p30_count": 0
+    },
+    "wet_gt7": {
+      "networks": 3,
+      "plants": 2,
+      "studies": 3,
+      "finite_median": 0.6780973689305767,
+      "finite_count": 3,
+      "threshold_2p30_count": 0
+    },
+    "other_le7": {
+      "networks": 18,
+      "plants": 17,
+      "studies": 7,
+      "finite_median": 0.4015219938691644,
+      "finite_count": 18,
+      "threshold_2p30_count": 0
+    },
+    "unmatched": {
+      "networks": 18,
+      "plants": 18,
+      "studies": 11,
+      "finite_median": 0.4582941368631368,
+      "finite_count": 18,
+      "threshold_2p30_count": 2
+    },
+    "mixed_wet_other_studies": [
+      "Ballantyne_2015_1",
+      "Cunnold_2018_1",
+      "Moquet_2017_1"
+    ],
+    "wet_moderator_gate_pass": false,
+    "continuous_within_study": {
+      "study_support": {
+        "Ballantyne_2015_1": {
+          "plants": 4,
+          "moist_min": 4.5,
+          "moist_max": 8.1,
+          "numerator": 0.1837637164283511,
+          "denominator": 1.7025,
+          "slope": 0.10793757205776863
+        },
+        "Cunnold_2018_1": {
+          "plants": 10,
+          "moist_min": 2.8,
+          "moist_max": 7.3,
+          "numerator": 0.13231742854661702,
+          "denominator": 1.7404,
+          "slope": 0.0760270216884722
+        },
+        "Moquet_2017_1": {
+          "plants": 3,
+          "moist_min": 4.8,
+          "moist_max": 8.1,
+          "numerator": 0.0003284992127813117,
+          "denominator": 1.9755555555555553,
+          "slope": 0.0001662819412278856
+        }
+      },
+      "supported_studies": 3,
+      "slope_diagnostic": 0.05839480289975506,
+      "loo": {
+        "Ballantyne_2015_1": 0.03569631707814305,
+        "Cunnold_2018_1": 0.05005150489450017,
+        "Moquet_2017_1": 0.09180665862353483
+      },
+      "cluster_bootstrap95": null,
+      "status": "support_only"
+    },
+    "moth_fly_moisture_support": [
+      {
+        "plant": "Polygaloides_vayredae",
+        "study": "Castro_2013_1",
+        "MOIST": null
+      },
+      {
+        "plant": "Amomum_subulatum",
+        "study": "Kishore_2012_1",
+        "MOIST": null
+      },
+      {
+        "plant": "Erythranthe_lutea",
+        "study": "Medel_2018_1",
+        "MOIST": null
+      },
+      {
+        "plant": "Silene_caroliniana",
+        "study": "Reynolds_2008_1",
+        "MOIST": null
+      }
+    ],
+    "scope": "Cross-study observational efficacy, not ALAN or in-situ soil moisture. A low-count wet contrast is not a fitted moderator."
+  },
+  "matched_rows": [
+    {
+      "study": "Ali_2011_1",
+      "plant": "Brassica_napus",
+      "period": "2009",
+      "visit_unit": "number of flowers visited per unit time per unit area",
+      "comparison": "fly_vs_other_insects",
+      "fly_q": 105.45912836767036,
+      "comparison_q": 190.08135206321333,
+      "fly_active_taxa": 4,
+      "comparison_active_taxa": 4,
+      "ratio": 0.5548104915236448,
+      "ratio_status": "finite",
+      "MOIST": 4.9
+    },
+    {
+      "study": "Ballantyne_2015_1",
+      "plant": "Calluna_vulgaris",
+      "period": "2013-2014",
+      "visit_unit": "number of flowers visited per unit time per unit area",
+      "comparison": "fly_vs_other_insects",
+      "fly_q": 18.013951612990276,
+      "comparison_q": 22.954654654654654,
+      "fly_active_taxa": 5,
+      "comparison_active_taxa": 4,
+      "ratio": 0.7847624755852067,
+      "ratio_status": "finite",
+      "MOIST": 5.6
+    },
+    {
+      "study": "Ballantyne_2015_1",
+      "plant": "Erica_cinerea",
+      "period": "2013-2014",
+      "visit_unit": "number of flowers visited per unit time per unit area",
+      "comparison": "fly_vs_other_insects",
+      "fly_q": 6.2,
+      "comparison_q": 32.030260115606936,
+      "fly_active_taxa": 2,
+      "comparison_active_taxa": 5,
+      "ratio": 0.19356695754646755,
+      "ratio_status": "finite",
+      "MOIST": 4.5
+    },
+    {
+      "study": "Ballantyne_2015_1",
+      "plant": "Erica_tetralix",
+      "period": "2013-2014",
+      "visit_unit": "number of flowers visited per unit time per unit area",
+      "comparison": "fly_vs_other_insects",
+      "fly_q": 8,
+      "comparison_q": 11.79771573604061,
+      "fly_active_taxa": 1,
+      "comparison_active_taxa": 7,
+      "ratio": 0.6780973689305767,
+      "ratio_status": "finite",
+      "MOIST": 8.1
+    },
+    {
+      "study": "Ballantyne_2015_1",
+      "plant": "Ulex_minor",
+      "period": "2013-2014",
+      "visit_unit": "number of flowers visited per unit time per unit area",
+      "comparison": "fly_vs_other_insects",
+      "fly_q": 16.5,
+      "comparison_q": 54.53619834710744,
+      "fly_active_taxa": 2,
+      "comparison_active_taxa": 4,
+      "ratio": 0.30255134204592293,
+      "ratio_status": "finite",
+      "MOIST": 6
+    },
+    {
+      "study": "Cunnold_2018_1",
+      "plant": "Buddleja_davidii",
+      "period": "2014-2015",
+      "visit_unit": "number of visits per unit time per unit area",
+      "comparison": "fly_vs_other_insects",
+      "fly_q": 197.51262626262627,
+      "comparison_q": 418.4049618320611,
+      "fly_active_taxa": 5,
+      "comparison_active_taxa": 9,
+      "ratio": 0.4720609081636648,
+      "ratio_status": "finite",
+      "MOIST": 5
+    },
+    {
+      "study": "Cunnold_2018_1",
+      "plant": "Calendula_officinalis",
+      "period": "2014-2015",
+      "visit_unit": "number of visits per unit time per unit area",
+      "comparison": "fly_vs_other_insects",
+      "fly_q": 11.779181818181819,
+      "comparison_q": 25.752736842105264,
+      "fly_active_taxa": 4,
+      "comparison_active_taxa": 2,
+      "ratio": 0.4573953397808604,
+      "ratio_status": "finite",
+      "MOIST": 4.6
+    },
+    {
+      "study": "Cunnold_2018_1",
+      "plant": "Calystegia_silvatica",
+      "period": "2014-2015",
+      "visit_unit": "number of visits per unit time per unit area",
+      "comparison": "fly_vs_other_insects",
+      "fly_q": 8.67,
+      "comparison_q": 93.55704761904762,
+      "fly_active_taxa": 1,
+      "comparison_active_taxa": 6,
+      "ratio": 0.09267073107419053,
+      "ratio_status": "finite",
+      "MOIST": 6
+    },
+    {
+      "study": "Cunnold_2018_1",
+      "plant": "Campanula_persicifolia",
+      "period": "2014-2015",
+      "visit_unit": "number of visits per unit time per unit area",
+      "comparison": "fly_vs_other_insects",
+      "fly_q": 0,
+      "comparison_q": 226.65713235294118,
+      "fly_active_taxa": 1,
+      "comparison_active_taxa": 6,
+      "ratio": 0,
+      "ratio_status": "finite",
+      "MOIST": 4.6
+    },
+    {
+      "study": "Cunnold_2018_1",
+      "plant": "Cistus_salviifolius",
+      "period": "2014-2015",
+      "visit_unit": "number of visits per unit time per unit area",
+      "comparison": "fly_vs_other_insects",
+      "fly_q": 38.62431818181818,
+      "comparison_q": 267.956091954023,
+      "fly_active_taxa": 4,
+      "comparison_active_taxa": 2,
+      "ratio": 0.14414420623975027,
+      "ratio_status": "finite",
+      "MOIST": 2.8
+    },
+    {
+      "study": "Cunnold_2018_1",
+      "plant": "Echinops_ritro",
+      "period": "2014-2015",
+      "visit_unit": "number of visits per unit time per unit area",
+      "comparison": "fly_vs_other_insects",
+      "fly_q": 11.897062937062937,
+      "comparison_q": 49.27691335740072,
+      "fly_active_taxa": 4,
+      "comparison_active_taxa": 8,
+      "ratio": 0.24143279532901507,
+      "ratio_status": "finite",
+      "MOIST": 2.9
+    },
+    {
+      "study": "Cunnold_2018_1",
+      "plant": "Echium_vulgare",
+      "period": "2014-2015",
+      "visit_unit": "number of visits per unit time per unit area",
+      "comparison": "fly_vs_other_insects",
+      "fly_q": 22.85,
+      "comparison_q": 56.31277634961439,
+      "fly_active_taxa": 1,
+      "comparison_active_taxa": 10,
+      "ratio": 0.40576937386530526,
+      "ratio_status": "finite",
+      "MOIST": 3.5
+    },
+    {
+      "study": "Cunnold_2018_1",
+      "plant": "Eupatorium_cannabinum",
+      "period": "2014-2015",
+      "visit_unit": "number of visits per unit time per unit area",
+      "comparison": "fly_vs_other_insects",
+      "fly_q": 121.00602739726027,
+      "comparison_q": 142.5074647887324,
+      "fly_active_taxa": 4,
+      "comparison_active_taxa": 4,
+      "ratio": 0.8491206237978618,
+      "ratio_status": "finite",
+      "MOIST": 7.3
+    },
+    {
+      "study": "Cunnold_2018_1",
+      "plant": "Nepeta_cataria",
+      "period": "2014-2015",
+      "visit_unit": "number of visits per unit time per unit area",
+      "comparison": "fly_vs_other_insects",
+      "fly_q": 1.1749,
+      "comparison_q": 11.918401319736052,
+      "fly_active_taxa": 2,
+      "comparison_active_taxa": 10,
+      "ratio": 0.09857865736191032,
+      "ratio_status": "finite",
+      "MOIST": 3.9
+    },
+    {
+      "study": "Cunnold_2018_1",
+      "plant": "Philadelphus_coronarius",
+      "period": "2014-2015",
+      "visit_unit": "number of visits per unit time per unit area",
+      "comparison": "fly_vs_other_insects",
+      "fly_q": 231.21563218390807,
+      "comparison_q": 476.0034328358209,
+      "fly_active_taxa": 4,
+      "comparison_active_taxa": 9,
+      "ratio": 0.48574362333150867,
+      "ratio_status": "finite",
+      "MOIST": 4
+    },
+    {
+      "study": "Gomez_1999_1",
+      "plant": "Hormathophylla_spinosa",
+      "period": "1988-1991",
+      "visit_unit": "number of flowers visited per unit time per unit area",
+      "comparison": "fly_vs_other_insects",
+      "fly_q": 121.16708023774146,
+      "comparison_q": 156.78260681542986,
+      "fly_active_taxa": 5,
+      "comparison_active_taxa": 3,
+      "ratio": 0.7728349636409843,
+      "ratio_status": "finite",
+      "MOIST": 1
+    },
+    {
+      "study": "Gyan_1987_1",
+      "plant": "Prunus_spinosa",
+      "period": "1981",
+      "visit_unit": "number of flowers visited per unit time per unit area",
+      "comparison": "fly_vs_other_insects",
+      "fly_q": 1.8,
+      "comparison_q": 6.9,
+      "fly_active_taxa": 1,
+      "comparison_active_taxa": 1,
+      "ratio": 0.2608695652173913,
+      "ratio_status": "finite",
+      "MOIST": 4
+    },
+    {
+      "study": "Moquet_2017_1",
+      "plant": "Calluna_vulgaris",
+      "period": "2015-2016",
+      "visit_unit": "number of flowers visited per unit time per unit area",
+      "comparison": "fly_vs_other_insects",
+      "fly_q": 5.929305457084337,
+      "comparison_q": 6.385486981377049,
+      "fly_active_taxa": 2,
+      "comparison_active_taxa": 3,
+      "ratio": 0.9285596344298966,
+      "ratio_status": "finite",
+      "MOIST": 5.6
+    },
+    {
+      "study": "Moquet_2017_1",
+      "plant": "Erica_tetralix",
+      "period": "2015-2016",
+      "visit_unit": "number of flowers visited per unit time per unit area",
+      "comparison": "fly_vs_other_insects",
+      "fly_q": 0.635897436,
+      "comparison_q": 1.2214781545238882,
+      "fly_active_taxa": 1,
+      "comparison_active_taxa": 4,
+      "ratio": 0.5205966505785462,
+      "ratio_status": "finite",
+      "MOIST": 8.1
+    },
+    {
+      "study": "Moquet_2017_1",
+      "plant": "Vaccinium_vitis-idaea",
+      "period": "2015-2016",
+      "visit_unit": "number of flowers visited per unit time per unit area",
+      "comparison": "fly_vs_other_insects",
+      "fly_q": 0.38999999999999996,
+      "comparison_q": 0.9816887019230768,
+      "fly_active_taxa": 2,
+      "comparison_active_taxa": 6,
+      "ratio": 0.3972746138730235,
+      "ratio_status": "finite",
+      "MOIST": 4.8
+    },
+    {
+      "study": "Rader_2009_1",
+      "plant": "Brassica_rapa",
+      "period": "2006-2007",
+      "visit_unit": "number of visits per unit time per unit area",
+      "comparison": "fly_vs_other_insects",
+      "fly_q": 57.024926590538335,
+      "comparison_q": 127.91509771034053,
+      "fly_active_taxa": 4,
+      "comparison_active_taxa": 4,
+      "ratio": 0.445802939694182,
+      "ratio_status": "finite",
+      "MOIST": 4.9
+    }
+  ],
+  "within_mixed_study_descriptive": {
+    "contrasts": [
+      {
+        "study": "Ballantyne_2015_1",
+        "wet_plant": [
+          "Erica_tetralix"
+        ],
+        "wet_ratio": 0.6780973689305767,
+        "other_mean_ratio": 0.42696025839253243,
+        "other_median_ratio": 0.30255134204592293,
+        "other_plants": 3,
+        "wet_minus_other_bounded": 0.2520723814890109
+      },
+      {
+        "study": "Cunnold_2018_1",
+        "wet_plant": [
+          "Eupatorium_cannabinum"
+        ],
+        "wet_ratio": 0.8491206237978618,
+        "other_mean_ratio": 0.26642173723846724,
+        "other_median_ratio": 0.24143279532901507,
+        "other_plants": 9,
+        "wet_minus_other_bounded": 0.5306016024230689
+      },
+      {
+        "study": "Moquet_2017_1",
+        "wet_plant": [
+          "Erica_tetralix"
+        ],
+        "wet_ratio": 0.5205966505785462,
+        "other_mean_ratio": 0.6629171241514601,
+        "other_median_ratio": 0.6629171241514601,
+        "other_plants": 2,
+        "wet_minus_other_bounded": -0.08107256607482927
+      }
+    ],
+    "equal_study_mean_bounded_difference": 0.2338671392790835,
+    "sign_flip_diagnostic_two_sided": 0.5,
+    "scope": "Three studies only; repeated wet species across studies, exchangeability not guaranteed; no confirmatory moderator."
+  },
+  "archive_census": {
+    "original_visitation_csv_rows": 623,
+    "average_effective_pollinator_SMD_rows": 185,
+    "most_effective_pollinator_SMD_rows": 185,
+    "metadata_docx": 1,
+    "full_1564_raw_SVE_table_found": false,
+    "scope": "The two derived honeybee SMD tables are not extra raw fly-vs-non-fly observations."
+  }
+}

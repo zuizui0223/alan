@@ -1,0 +1,45 @@
+name: ALAN Briolat activity supplementary source audit
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'database/alan_experiments/feeding_stage_20261202/briolat_supplement_audit.py'
+      - '.github/workflows/alan-briolat-activity-20261202.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Recover official supplemental files and check original Dryad version
+        run: python database/alan_experiments/feeding_stage_20261202/briolat_supplement_audit.py --out /tmp/briolat
+      - name: Extract original supplement text with layout retained
+        run: |
+          if [ -f /tmp/briolat/30998517_rspb20252704_si_001.pdf ]; then
+            python -m pip install -q pypdf==5.1.0
+            python - <<'PY'
+          from pathlib import Path
+          from pypdf import PdfReader
+          r=PdfReader("/tmp/briolat/30998517_rspb20252704_si_001.pdf")
+          Path("/tmp/briolat/supplement.txt").write_text("\f".join(p.extract_text(extraction_mode="layout") for p in r.pages))
+          PY
+            python - <<'PY'
+          from pathlib import Path
+          import re
+          t=Path("/tmp/briolat/supplement.txt").read_text()
+          pages=t.split("\f")
+          for i,page in enumerate(pages,1):
+              if re.search(r"Table\s+S(?:4|8|9)\b",page,re.I):
+                  print("BRIOLAT_SUPPLEMENT_PAGE",i)
+                  print(page[:12000])
+          PY
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: alan-briolat-official-supplement
+          path: /tmp/briolat/
+          if-no-files-found: error

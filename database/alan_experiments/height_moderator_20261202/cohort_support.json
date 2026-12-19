@@ -1,0 +1,82 @@
+{
+  "source": {
+    "ref": "23f35623462287c686cfb878bffab94318a5696a",
+    "path": "results/all_species_forest/wet_reproduction/species.csv",
+    "git_blob_sha": "c603e16c96f5ee90d06df05205836dba9d206198"
+  },
+  "total": {
+    "records": 363,
+    "unique_accepted": 361,
+    "verified_account": 272,
+    "verified_account_unique_name": 270
+  },
+  "by_group": {
+    "candidate": {
+      "all": {
+        "records": 58,
+        "unique_accepted": 58,
+        "verified_account": 51,
+        "verified_account_unique_name": 51
+      },
+      "by_documented_pollination": {
+        "insect_documented": {
+          "records": 27,
+          "unique_accepted": 27,
+          "verified_account": 27,
+          "verified_account_unique_name": 27
+        },
+        "noninsect_documented": {
+          "records": 19,
+          "unique_accepted": 19,
+          "verified_account": 19,
+          "verified_account_unique_name": 19
+        },
+        "unknown": {
+          "records": 12,
+          "unique_accepted": 12,
+          "verified_account": 5,
+          "verified_account_unique_name": 5
+        }
+      }
+    },
+    "reference": {
+      "all": {
+        "records": 305,
+        "unique_accepted": 303,
+        "verified_account": 221,
+        "verified_account_unique_name": 219
+      },
+      "by_documented_pollination": {
+        "insect_documented": {
+          "records": 113,
+          "unique_accepted": 112,
+          "verified_account": 113,
+          "verified_account_unique_name": 111
+        },
+        "noninsect_documented": {
+          "records": 87,
+          "unique_accepted": 87,
+          "verified_account": 87,
+          "verified_account_unique_name": 87
+        },
+        "unknown": {
+          "records": 105,
+          "unique_accepted": 104,
+          "verified_account": 21,
+          "verified_account_unique_name": 21
+        }
+      }
+    }
+  },
+  "duplicate_accepted_names": [
+    {
+      "name": "Nasturtium officinale",
+      "count": 2
+    },
+    {
+      "name": "Helosciadium nodiflorum",
+      "count": 2
+    }
+  ],
+  "scope": "Source-account eligibility only; no height observations or height effects. Noninsect_documented means source lists a syndrome but not insect-pollination, not proved absence of insect visitors."
+}

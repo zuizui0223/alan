@@ -1,0 +1,392 @@
+{
+  "base_commit": "23f35623462287c686cfb878bffab94318a5696a",
+  "inputs": [
+    {
+      "path": "database/alan_experiments/giavi_sources/giavi2021_pair_arm_means.csv",
+      "git_blob_sha": "920f9e6fd7aaa0178413c7ebdccef1062ac24c7c"
+    },
+    {
+      "path": "database/alan_experiments/lu_sources/visitation_original_rows.csv",
+      "git_blob_sha": "e2d28d9ba7e5e374fac98b85b53f9b687cf62813"
+    },
+    {
+      "path": "database/alan_experiments/boom2020_sources/reported_arm_summaries.csv",
+      "git_blob_sha": "4db43895d1049674a97884056ffb3ec539dc1f15"
+    },
+    {
+      "path": "database/alan_experiments/lu_jpe_sources/table_S4b.csv",
+      "git_blob_sha": "c8dd4ebd618e0fa679a4686acfe4cb6a280c2f47"
+    }
+  ],
+  "daytime_audit": {
+    "source_rows": 200,
+    "bad_lit": 7,
+    "bad_dark": 13,
+    "paired_sessions_all": [
+      20,
+      20,
+      20,
+      20,
+      20
+    ],
+    "paired_sessions_clean": [
+      15,
+      17,
+      15,
+      16,
+      17
+    ]
+  },
+  "daytime_effects": {
+    "giavi": {
+      "n": 6,
+      "mean_lit": {
+        "D": 15.115079365079355,
+        "H": 13.349206349206346,
+        "C": 4.1349206349206336,
+        "DHC": 32.599206349206334
+      },
+      "mean_dark": {
+        "D": 15.051587301587288,
+        "H": 12.452380952380956,
+        "C": 3.4880952380952386,
+        "DHC": 30.992063492063505
+      },
+      "D": {
+        "log_ratio": 0.004209424789705252,
+        "variance": 0.09502415372301815,
+        "ratio": 1.0042182968626419,
+        "ci95": [
+          0.4546634410061743,
+          2.2180239201154737
+        ]
+      },
+      "H": {
+        "log_ratio": 0.06954508779986017,
+        "variance": 0.10727727642854942,
+        "ratio": 1.0720203951561498,
+        "ci95": [
+          0.46190179351376276,
+          2.4880347809182197
+        ]
+      },
+      "C": {
+        "log_ratio": 0.1701123246281347,
+        "variance": 0.10613256103837397,
+        "ratio": 1.1854379977246865,
+        "ci95": [
+          0.513075824376761,
+          2.738899748699918
+        ]
+      },
+      "DHC": {
+        "log_ratio": 0.05055678763763595,
+        "variance": 0.008427854479254109,
+        "ratio": 1.0518565941101143,
+        "ci95": [
+          0.830745965648829,
+          1.33181783640539
+        ]
+      },
+      "D_over_H": {
+        "log_ratio": -0.06533566301015492,
+        "variance": 0.345644771863438,
+        "ratio": 0.9367529772755565,
+        "ci95": [
+          0.20667229272864876,
+          4.245881868580925
+        ]
+      }
+    },
+    "lu_all": {
+      "n": 5,
+      "mean_lit": {
+        "D": 7.710000000000001,
+        "H": 5.84,
+        "C": 0.64,
+        "DHC": 14.190000000000001
+      },
+      "mean_dark": {
+        "D": 5.2700000000000005,
+        "H": 7.3,
+        "C": 1.6700000000000004,
+        "DHC": 14.24
+      },
+      "D": {
+        "log_ratio": 0.38048782502196726,
+        "variance": 0.0067602665892549626,
+        "ratio": 1.4629981024667933,
+        "ci95": [
+          1.1644002822204125,
+          1.8381680943429064
+        ]
+      },
+      "H": {
+        "log_ratio": -0.2231435513142097,
+        "variance": 0.00582631591292926,
+        "ratio": 0.8,
+        "ci95": [
+          0.6472190616254758,
+          0.9888460305737207
+        ]
+      },
+      "C": {
+        "log_ratio": -0.9591107290570835,
+        "variance": 0.06480938262649474,
+        "ratio": 0.38323353293413165,
+        "ci95": [
+          0.18901489962185153,
+          0.7770177962637033
+        ]
+      },
+      "DHC": {
+        "log_ratio": -0.003517414811878328,
+        "variance": 0.005760317793353405,
+        "ratio": 0.9964887640449439,
+        "ci95": [
+          0.8071541639434209,
+          1.2302356863482966
+        ]
+      },
+      "D_over_H": {
+        "log_ratio": 0.6036313763361769,
+        "variance": 0.001562012931512606,
+        "ratio": 1.8287476280834916,
+        "ci95": [
+          1.638694444153364,
+          2.040842879008385
+        ]
+      }
+    },
+    "lu_clean": {
+      "n": 5,
+      "mean_lit": {
+        "D": 8.343676470588235,
+        "H": 6.180343137254901,
+        "C": 0.6327450980392156,
+        "DHC": 15.156764705882352
+      },
+      "mean_dark": {
+        "D": 5.323382352941176,
+        "H": 7.9761274509803926,
+        "C": 1.6813235294117646,
+        "DHC": 14.980833333333333
+      },
+      "D": {
+        "log_ratio": 0.44939506108920924,
+        "variance": 0.0036252968718983327,
+        "ratio": 1.5673637393298159,
+        "ci95": [
+          1.3260758398465815,
+          1.8525555006342318
+        ]
+      },
+      "H": {
+        "log_ratio": -0.2550792180864872,
+        "variance": 0.009151864361697477,
+        "ratio": 0.7748551129903571,
+        "ci95": [
+          0.5941111322020085,
+          1.0105860900164922
+        ]
+      },
+      "C": {
+        "log_ratio": -0.9772689250382272,
+        "variance": 0.10712980660187206,
+        "ratio": 0.37633750255109477,
+        "ci95": [
+          0.1516744904488242,
+          0.9337754516747954
+        ]
+      },
+      "DHC": {
+        "log_ratio": 0.0116753412665482,
+        "variance": 0.00467821445361657,
+        "ratio": 1.0117437640907172,
+        "ci95": [
+          0.8367528852697078,
+          1.223330641813695
+        ]
+      },
+      "D_over_H": {
+        "log_ratio": 0.7044742791756964,
+        "variance": 0.0015646617981702232,
+        "ratio": 2.022782986203669,
+        "ci95": [
+          1.8123960509078303,
+          2.257592101475569
+        ]
+      }
+    }
+  },
+  "two_programme_diagnostic_not_final_meta": {
+    "DHC": {
+      "all": {
+        "ratio": 1.0186074057050418,
+        "ci95": [
+          0.4844153221572487,
+          2.1418832136369694
+        ],
+        "tau2": 0
+      },
+      "clean": {
+        "ratio": 1.0258833875063678,
+        "ci95": [
+          0.5110139786134555,
+          2.059506723509087
+        ],
+        "tau2": 0
+      }
+    },
+    "D_over_H": {
+      "all": {
+        "ratio": 1.692696009061901,
+        "ci95": [
+          0.11178761105098102,
+          25.630924144066352
+        ],
+        "tau2": 0.050155057468423046
+      },
+      "clean": {
+        "ratio": 1.7212540312685425,
+        "ci95": [
+          0.03210275913584491,
+          92.28849855619221
+        ],
+        "tau2": 0.12269895671328776
+      }
+    }
+  },
+  "boom_arm_products_descriptive_only": [
+    {
+      "treatment": "Dark",
+      "intact_capsules_per_exposed_flower_product": 0.5256,
+      "relative_intact_capsule_product": 1,
+      "seed_product_ratio": 1,
+      "log_components": [
+        0,
+        0,
+        0
+      ],
+      "reported_estimated_seeds": 117
+    },
+    {
+      "treatment": "White",
+      "intact_capsules_per_exposed_flower_product": 0.4368000000000001,
+      "relative_intact_capsule_product": 0.8310502283105025,
+      "seed_product_ratio": 0.7271689497716897,
+      "log_components": [
+        0.06624938554120066,
+        -0.25131442828090594,
+        -0.13353139262452274
+      ],
+      "reported_estimated_seeds": 86
+    },
+    {
+      "treatment": "Green",
+      "intact_capsules_per_exposed_flower_product": 0.3525,
+      "relative_intact_capsule_product": 0.670662100456621,
+      "seed_product_ratio": 0.5149726842791911,
+      "log_components": [
+        0.02702867238791942,
+        -0.4265185173059967,
+        -0.2641515750415869
+      ],
+      "reported_estimated_seeds": 61
+    },
+    {
+      "treatment": "Red",
+      "intact_capsules_per_exposed_flower_product": 0.4756999999999999,
+      "relative_intact_capsule_product": 0.9050608828006087,
+      "seed_product_ratio": 0.759604669493368,
+      "log_components": [
+        -0.027779564107075706,
+        -0.07197349962508934,
+        -0.17520408902509077
+      ],
+      "reported_estimated_seeds": 90
+    }
+  ],
+  "lu_jpe_covariance_bounds_conditional_normal_approximation": [
+    {
+      "species_response": "P. kansuensis|Pollen number",
+      "contrast": "Diurnal_minus_Nocturnal",
+      "estimate": 12.95,
+      "max_se": 8.21,
+      "normal_95_worst_covariance": [
+        -3.1413043130734017,
+        29.0413043130734
+      ]
+    },
+    {
+      "species_response": "P. kansuensis|Pollen number",
+      "contrast": "Open_minus_Nocturnal",
+      "estimate": -4.43,
+      "max_se": 9.350000000000001,
+      "normal_95_worst_covariance": [
+        -22.755663255449004,
+        13.895663255449005
+      ]
+    },
+    {
+      "species_response": "P. kansuensis|Seed set",
+      "contrast": "Diurnal_minus_Nocturnal",
+      "estimate": 0.2018,
+      "max_se": 0.08299999999999999,
+      "normal_95_worst_covariance": [
+        0.03912298928318003,
+        0.36447701071682
+      ]
+    },
+    {
+      "species_response": "P. kansuensis|Seed set",
+      "contrast": "Open_minus_Nocturnal",
+      "estimate": 0.08870000000000001,
+      "max_se": 0.0748,
+      "normal_95_worst_covariance": [
+        -0.057905306043591995,
+        0.235305306043592
+      ]
+    },
+    {
+      "species_response": "E. regelii|Pollen number",
+      "contrast": "Diurnal_minus_Nocturnal",
+      "estimate": 4.721,
+      "max_se": 7.38,
+      "normal_95_worst_covariance": [
+        -9.7435342059052,
+        19.1855342059052
+      ]
+    },
+    {
+      "species_response": "E. regelii|Pollen number",
+      "contrast": "Open_minus_Nocturnal",
+      "estimate": 0.6799999999999999,
+      "max_se": 7.1899999999999995,
+      "normal_95_worst_covariance": [
+        -13.4121410488426,
+        14.772141048842599
+      ]
+    },
+    {
+      "species_response": "E. regelii|Seed set",
+      "contrast": "Diurnal_minus_Nocturnal",
+      "estimate": -0.0102,
+      "max_se": 0.0673,
+      "normal_95_worst_covariance": [
+        -0.142105576159542,
+        0.12170557615954201
+      ]
+    },
+    {
+      "species_response": "E. regelii|Seed set",
+      "contrast": "Open_minus_Nocturnal",
+      "estimate": 0.0054,
+      "max_se": 0.0648,
+      "normal_95_worst_covariance": [
+        -0.121605666198192,
+        0.132405666198192
+      ]
+    }
+  ]
+}

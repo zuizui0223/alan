@@ -1,0 +1,175 @@
+{
+  "source": "Macgregor et al. 2017, Table 3 (DOI 10.1111/gcb.13371)",
+  "source_table_blob": "ef4e1417e661efb671c504c8b231a46d2b6fb9dd",
+  "results": [
+    {
+      "method": "ground",
+      "endpoint": "pollen_carriage_probability",
+      "reported_n": 608,
+      "beta": -0.044,
+      "se": 0.277,
+      "reported_p": 0.875,
+      "exp_coefficient": 0.9569539574730467,
+      "exp_wald95": [
+        0.5560427919704054,
+        1.6469251826432554
+      ],
+      "scale": "exponentiated binary model coefficient; not risk ratio"
+    },
+    {
+      "method": "trap",
+      "endpoint": "pollen_carriage_probability",
+      "reported_n": 991,
+      "beta": -0.476,
+      "se": 0.219,
+      "reported_p": 0.031,
+      "exp_coefficient": 0.6212634822474618,
+      "exp_wald95": [
+        0.40444799672524984,
+        0.9543088790137801
+      ],
+      "scale": "exponentiated binary model coefficient; not risk ratio"
+    },
+    {
+      "method": "ground",
+      "endpoint": "likely_carriers_probability",
+      "reported_n": 460,
+      "beta": 0.101,
+      "se": 0.316,
+      "reported_p": 0.751,
+      "exp_coefficient": 1.1062766417634236,
+      "exp_wald95": [
+        0.5955031389317335,
+        2.0551495501884434
+      ],
+      "scale": "exponentiated binary model coefficient; not risk ratio"
+    },
+    {
+      "method": "trap",
+      "endpoint": "likely_carriers_probability",
+      "reported_n": 463,
+      "beta": -0.281,
+      "se": 0.253,
+      "reported_p": 0.267,
+      "exp_coefficient": 0.755028335480208,
+      "exp_wald95": [
+        0.4598426615629363,
+        1.2397018263604307
+      ],
+      "scale": "exponentiated binary model coefficient; not risk ratio"
+    },
+    {
+      "method": "ground",
+      "endpoint": "pollen_load_conditional_carrier",
+      "reported_n": 142,
+      "beta": 0.397,
+      "se": 0.361,
+      "reported_p": 0.272,
+      "exp_coefficient": 1.4873559300513066,
+      "exp_wald95": [
+        0.7330458716051851,
+        3.0178570650900305
+      ],
+      "scale": "multiplicative model response"
+    },
+    {
+      "method": "trap",
+      "endpoint": "pollen_load_conditional_carrier",
+      "reported_n": 221,
+      "beta": 0.411,
+      "se": 0.418,
+      "reported_p": 0.326,
+      "exp_coefficient": 1.508325356558058,
+      "exp_wald95": [
+        0.6648027189731933,
+        3.4221360958779847
+      ],
+      "scale": "multiplicative model response"
+    },
+    {
+      "method": "ground",
+      "endpoint": "pollen_types_conditional_carrier",
+      "reported_n": 142,
+      "beta": 0.067,
+      "se": 0.183,
+      "reported_p": 0.716,
+      "exp_coefficient": 1.0692954781746002,
+      "exp_wald95": [
+        0.7470124635588142,
+        1.530620806776706
+      ],
+      "scale": "multiplicative model response"
+    },
+    {
+      "method": "trap",
+      "endpoint": "pollen_types_conditional_carrier",
+      "reported_n": 221,
+      "beta": 0.12,
+      "se": 0.148,
+      "reported_p": 0.419,
+      "exp_coefficient": 1.1274968515793757,
+      "exp_wald95": [
+        0.8436018227394673,
+        1.5069303029635692
+      ],
+      "scale": "multiplicative model response"
+    },
+    {
+      "method": "ground",
+      "endpoint": "total_pollen_count_per_sample",
+      "reported_n": 43,
+      "beta": -0.686,
+      "se": 0.489,
+      "reported_p": 0.175,
+      "exp_coefficient": 0.5035863913063714,
+      "exp_wald95": [
+        0.1931240812853294,
+        1.313141539994155
+      ],
+      "scale": "multiplicative model response"
+    },
+    {
+      "method": "trap",
+      "endpoint": "total_pollen_count_per_sample",
+      "reported_n": 37,
+      "beta": -0.725,
+      "se": 0.639,
+      "reported_p": 0.247,
+      "exp_coefficient": 0.48432456895536247,
+      "exp_wald95": [
+        0.13842633306021573,
+        1.6945496056141216
+      ],
+      "scale": "multiplicative model response"
+    },
+    {
+      "method": "ground",
+      "endpoint": "pollen_types_per_sample",
+      "reported_n": 43,
+      "beta": -0.525,
+      "se": 0.211,
+      "reported_p": 0.013,
+      "exp_coefficient": 0.5915553643668151,
+      "exp_wald95": [
+        0.39119371741112785,
+        0.8945382646403438
+      ],
+      "scale": "multiplicative model response"
+    },
+    {
+      "method": "trap",
+      "endpoint": "pollen_types_per_sample",
+      "reported_n": 37,
+      "beta": -0.055,
+      "se": 0.191,
+      "reported_p": 0.773,
+      "exp_coefficient": 0.9464851479534838,
+      "exp_wald95": [
+        0.6509300314982287,
+        1.3762372174388855
+      ],
+      "scale": "multiplicative model response"
+    }
+  ],
+  "scope": "Published separate models; no paired raw analysis or independent new study. Conditional load excludes noncarriers; per-sample endpoints reflect abundance and composition. Do not multiply fitted coefficients or infer mediation."
+}

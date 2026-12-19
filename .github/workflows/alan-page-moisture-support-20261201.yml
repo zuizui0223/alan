@@ -1,0 +1,39 @@
+name: ALAN moisture support and Page source census
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'database/alan_experiments/functional_compensation_20261201/page_moisture_support.py'
+      - '.github/workflows/alan-page-moisture-support-20261201.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  moisture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Retrieve frozen EIV
+        run: |
+          curl --fail --location --retry 2 --max-time 90 https://www.sci.muni.cz/botany/juice/NET/sources/EIV_Europe.csv -o /tmp/EIV_Europe.csv
+          echo 'ffeb2a5f45c95886625f970734e431098587c65baad7def786d35364a761dbba  /tmp/EIV_Europe.csv' | sha256sum -c -
+      - name: Recompute measured fly efficacy and moisture support
+        run: python database/alan_experiments/functional_compensation_20261201/page_moisture_support.py --eiv /tmp/EIV_Europe.csv --out /tmp/page_moisture_support.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: alan-page-fly-moisture-support
+          path: /tmp/page_moisture_support.json
+          if-no-files-found: error
+  source-census:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Inspect original Page 168-study archive file schemas
+        run: python scripts/acquisition/alan_page2021_original_1564_sve_figshare.py --out /tmp/page_source_census.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: alan-page-full-source-census
+          path: /tmp/page_source_census.json
+          if-no-files-found: error

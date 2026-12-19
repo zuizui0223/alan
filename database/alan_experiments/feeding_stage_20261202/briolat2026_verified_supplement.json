@@ -1,0 +1,311 @@
+{
+  "paper_doi": "10.1098/rspb.2025.2704",
+  "source": {
+    "doi": "10.6084/m9.figshare.30998517.v1",
+    "file_id": 60782394,
+    "sha256": "003604ae74a5f26e236437030ce2593727038006ea98b6ce3a51d00a916d7e3c",
+    "md5": "bb0617f22b03ff04c07481bd6aab126c",
+    "run_id": 46814567074,
+    "verified_commit": "87f9f66608f752e325aad33aa318fa2da7c38fec",
+    "artifact_id": 15572676257,
+    "artifact_sha256": "36f07dfdd367588e10f0762062d18641a4e4145bf7852b01f28ec31c8fc7b104",
+    "pages": [
+      12,
+      13,
+      16
+    ],
+    "transcription": "Layout-extracted text. Visual screenshot retrieval failed. Numbers preserved as published; no new raw individual analysis."
+  },
+  "design": {
+    "main_individuals": 843,
+    "main_species": 23,
+    "phylogenetic_species": 21,
+    "restricted_main_n": 727,
+    "additional_individuals": 83,
+    "additional_species": 5
+  },
+  "S4": [
+    {
+      "spectrum": "white",
+      "lux": 10,
+      "estimate": -3.702,
+      "p": "<0.001",
+      "median_change_pct": -85.2,
+      "min_pct": -99.3,
+      "max_pct": 22.1,
+      "n_decreased": 20,
+      "n_species": 23,
+      "median_relative_activity": 0.14800000000000002
+    },
+    {
+      "spectrum": "broad_amber",
+      "lux": 10,
+      "estimate": -2.639,
+      "p": "<0.001",
+      "median_change_pct": -72.5,
+      "min_pct": -98.5,
+      "max_pct": 84.7,
+      "n_decreased": 21,
+      "n_species": 23,
+      "median_relative_activity": 0.275
+    },
+    {
+      "spectrum": "broad_amber",
+      "lux": 1,
+      "estimate": -1.068,
+      "p": "<0.01",
+      "median_change_pct": -23.6,
+      "min_pct": -90.5,
+      "max_pct": 240,
+      "n_decreased": 16,
+      "n_species": 23,
+      "median_relative_activity": 0.764
+    },
+    {
+      "spectrum": "broad_amber",
+      "lux": 0.1,
+      "estimate": -0.284,
+      "p": "0.969",
+      "median_change_pct": -27,
+      "min_pct": -83.9,
+      "max_pct": 618,
+      "n_decreased": 15,
+      "n_species": 23,
+      "median_relative_activity": 0.73
+    },
+    {
+      "spectrum": "narrow_amber",
+      "lux": 10,
+      "estimate": -2.294,
+      "p": "<0.001",
+      "median_change_pct": -56.8,
+      "min_pct": -100,
+      "max_pct": 54.6,
+      "n_decreased": 20,
+      "n_species": 23,
+      "median_relative_activity": 0.43200000000000005
+    },
+    {
+      "spectrum": "rgb_white",
+      "lux": 10,
+      "estimate": -4.237,
+      "p": "<0.001",
+      "median_change_pct": -93,
+      "min_pct": -100,
+      "max_pct": -24.8,
+      "n_decreased": 20,
+      "n_species": 20,
+      "median_relative_activity": 0.06999999999999995
+    },
+    {
+      "spectrum": "rgb_amber",
+      "lux": 10,
+      "estimate": -3.003,
+      "p": "<0.001",
+      "median_change_pct": -82.2,
+      "min_pct": -100,
+      "max_pct": 54.1,
+      "n_decreased": 18,
+      "n_species": 21,
+      "median_relative_activity": 0.17799999999999994
+    }
+  ],
+  "S5": [
+    {
+      "spectrum": "white",
+      "lux": 10,
+      "estimate": -3.754,
+      "p": "<0.01"
+    },
+    {
+      "spectrum": "broad_amber",
+      "lux": 10,
+      "estimate": -2.769,
+      "p": "<0.01"
+    },
+    {
+      "spectrum": "broad_amber",
+      "lux": 1,
+      "estimate": -0.927,
+      "p": "0.0413"
+    },
+    {
+      "spectrum": "broad_amber",
+      "lux": 0.1,
+      "estimate": -0.222,
+      "p": "0.995"
+    },
+    {
+      "spectrum": "narrow_amber",
+      "lux": 10,
+      "estimate": -2.559,
+      "p": "<0.01"
+    },
+    {
+      "spectrum": "rgb_white",
+      "lux": 10,
+      "estimate": -4.172,
+      "p": "<0.01"
+    },
+    {
+      "spectrum": "rgb_amber",
+      "lux": 10,
+      "estimate": -3.054,
+      "p": "<0.01"
+    },
+    {
+      "spectrum": "rgb_white_minus_white",
+      "lux": 10,
+      "estimate": -0.418,
+      "p": "0.875"
+    },
+    {
+      "spectrum": "rgb_amber_minus_broad_amber",
+      "lux": 10,
+      "estimate": -0.285,
+      "p": "0.985"
+    }
+  ],
+  "S8": [
+    {
+      "spectrum": "white",
+      "lux": 10,
+      "estimate": 32.36,
+      "lower": 9.714,
+      "upper": 56.355
+    },
+    {
+      "spectrum": "broad_amber",
+      "lux": 10,
+      "estimate": 25.12,
+      "lower": 8,
+      "upper": 40.663
+    },
+    {
+      "spectrum": "broad_amber",
+      "lux": 1,
+      "estimate": 12.52,
+      "lower": -2.101,
+      "upper": 29.116
+    },
+    {
+      "spectrum": "broad_amber",
+      "lux": 0.1,
+      "estimate": 3.1,
+      "lower": -11.695,
+      "upper": 18.429
+    },
+    {
+      "spectrum": "narrow_amber",
+      "lux": 10,
+      "estimate": 22.39,
+      "lower": 3.072,
+      "upper": 41.45
+    },
+    {
+      "spectrum": "rgb_white",
+      "lux": 10,
+      "estimate": 35.18,
+      "lower": 13.425,
+      "upper": 55.433
+    },
+    {
+      "spectrum": "rgb_amber",
+      "lux": 10,
+      "estimate": 27.44,
+      "lower": 11.084,
+      "upper": 45.02
+    },
+    {
+      "spectrum": "white_minus_rgb_white",
+      "lux": 10,
+      "estimate": 2.92,
+      "lower": -11.47,
+      "upper": 17.113
+    },
+    {
+      "spectrum": "broad_amber_minus_rgb_amber",
+      "lux": 10,
+      "estimate": 2.08,
+      "lower": -10.154,
+      "upper": 15.5
+    }
+  ],
+  "S9": [
+    {
+      "spectrum": "white",
+      "lux": 10,
+      "estimate": -2.998,
+      "p": "<0.01",
+      "median_change_pct": -98,
+      "min_pct": -99.5,
+      "max_pct": -50.2,
+      "median_relative_activity": 0.020000000000000018
+    },
+    {
+      "spectrum": "white",
+      "lux": 1,
+      "estimate": -3.064,
+      "p": "<0.01",
+      "median_change_pct": -99.6,
+      "min_pct": -100,
+      "max_pct": -51.4,
+      "median_relative_activity": 0.0040000000000000036
+    },
+    {
+      "spectrum": "white",
+      "lux": 0.1,
+      "estimate": -1.77,
+      "p": "0.245",
+      "median_change_pct": -53.2,
+      "min_pct": -83.6,
+      "max_pct": -41.4,
+      "median_relative_activity": 0.46799999999999997
+    },
+    {
+      "spectrum": "broad_amber",
+      "lux": 1,
+      "estimate": -2.44,
+      "p": "0.046",
+      "median_change_pct": -87,
+      "min_pct": -99.6,
+      "max_pct": -46.2,
+      "median_relative_activity": 0.13
+    },
+    {
+      "spectrum": "narrow_amber",
+      "lux": 1,
+      "estimate": -1.797,
+      "p": "0.213",
+      "median_change_pct": -72.7,
+      "min_pct": -98.5,
+      "max_pct": 3.17,
+      "median_relative_activity": 0.273
+    }
+  ],
+  "diagnostic": {
+    "high_lux_10": {
+      "spectra": 5,
+      "median_reduction_range_pct": [
+        56.8,
+        93
+      ],
+      "species_treatment_cells_decreased": 99,
+      "species_treatment_cells_tested": 110,
+      "phylogenetic_intervals_exclude_zero": 5
+    },
+    "broad_amber_1lx_main_vs_additional": {
+      "main_median_change_pct": -23.6,
+      "additional_median_change_pct": -87,
+      "main_phylogenetic_interval_crosses_zero": true,
+      "additional_nonphylogenetic_p": "0.046",
+      "not_direct_replication": "Different species subset, sampling duration and catch method; do not estimate study-level dose response or difference variance."
+    }
+  },
+  "scope": [
+    "S4 and S9 are species-median changes and ranges, not sampling CIs. Main and additional assays share a research programme.",
+    "S5 is the restricted data analysis on original model scale. S8 is control-minus-lit (positive denotes lower activity in lit) on reported posterior scale, not lnRR. Do not convert to sampling SE.",
+    "Species-treatment cells share controls and species; 99/110 is a descriptive fraction, not independent trials. No new pooled meta effect or wetness mechanism.",
+    "Original Dryad 2017 version 4898 confirmed same dataset; download 403, no data recovered."
+  ]
+}

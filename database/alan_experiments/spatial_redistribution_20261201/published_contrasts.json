@@ -1,0 +1,231 @@
+{
+  "model_responses": [
+    {
+      "season": "all",
+      "method": "ground",
+      "reported_pair_observations": 46,
+      "count": 605,
+      "beta": -0.648,
+      "se": 0.116,
+      "ratio": 0.5230909131025008,
+      "wald95": [
+        0.4167137173010063,
+        0.6566237011409927
+      ]
+    },
+    {
+      "season": "spring",
+      "method": "ground",
+      "reported_pair_observations": 6,
+      "count": 52,
+      "beta": 0.24,
+      "se": 0.432,
+      "ratio": 1.2712491503214047,
+      "wald95": [
+        0.5451444675779133,
+        2.9644883114619893
+      ]
+    },
+    {
+      "season": "early_summer",
+      "method": "ground",
+      "reported_pair_observations": 20,
+      "count": 332,
+      "beta": -0.79,
+      "se": 0.154,
+      "ratio": 0.45384479528235583,
+      "wald95": [
+        0.3356002855185086,
+        0.6137512603323568
+      ]
+    },
+    {
+      "season": "late_summer",
+      "method": "ground",
+      "reported_pair_observations": 20,
+      "count": 221,
+      "beta": -0.598,
+      "se": 0.184,
+      "ratio": 0.5499103577216016,
+      "wald95": [
+        0.3834165153932198,
+        0.7887020756509837
+      ]
+    },
+    {
+      "season": "all",
+      "method": "trap",
+      "reported_pair_observations": 42,
+      "count": 988,
+      "beta": -0.17,
+      "se": 0.099,
+      "ratio": 0.8436648165963837,
+      "wald95": [
+        0.6948658772121159,
+        1.0243276380447928
+      ]
+    },
+    {
+      "season": "spring",
+      "method": "trap",
+      "reported_pair_observations": 6,
+      "count": 76,
+      "beta": -0.24,
+      "se": 0.406,
+      "ratio": 0.7866278610665535,
+      "wald95": [
+        0.35496170174913794,
+        1.7432398728002876
+      ]
+    },
+    {
+      "season": "early_summer",
+      "method": "trap",
+      "reported_pair_observations": 19,
+      "count": 694,
+      "beta": -0.069,
+      "se": 0.127,
+      "ratio": 0.933326680078202,
+      "wald95": [
+        0.7276643272684629,
+        1.1971161139859163
+      ]
+    },
+    {
+      "season": "late_summer",
+      "method": "trap",
+      "reported_pair_observations": 17,
+      "count": 218,
+      "beta": -0.443,
+      "se": 0.215,
+      "ratio": 0.6421072070877952,
+      "wald95": [
+        0.4213075216713084,
+        0.9786240315826933
+      ]
+    },
+    {
+      "season": "all",
+      "method": "overhead",
+      "reported_pair_observations": 43,
+      "count": 434,
+      "beta": 0.557,
+      "se": 0.151,
+      "ratio": 1.7454283529493428,
+      "wald95": [
+        1.2982866560767654,
+        2.3465697047873846
+      ]
+    },
+    {
+      "season": "spring",
+      "method": "overhead",
+      "reported_pair_observations": 4,
+      "count": 30,
+      "beta": -0.426,
+      "se": 0.756,
+      "ratio": 0.6531163421206756,
+      "wald95": [
+        0.14841649942614654,
+        2.8740804290250233
+      ]
+    },
+    {
+      "season": "early_summer",
+      "method": "overhead",
+      "reported_pair_observations": 20,
+      "count": 313,
+      "beta": 0.446,
+      "se": 0.182,
+      "ratio": 1.562051466533744,
+      "wald95": [
+        1.093393928732899,
+        2.231588012316721
+      ]
+    },
+    {
+      "season": "late_summer",
+      "method": "overhead",
+      "reported_pair_observations": 19,
+      "count": 91,
+      "beta": 0.97,
+      "se": 0.269,
+      "ratio": 2.6379444593541526,
+      "wald95": [
+        1.557013694353033,
+        4.46929336323452
+      ]
+    }
+  ],
+  "overhead_vs_ground_contrasts": [
+    {
+      "season": "all",
+      "log_response_difference": 1.205,
+      "ratio_of_model_response_ratios": 3.336759078067415,
+      "possible_se_range": [
+        0.03499999999999999,
+        0.267
+      ],
+      "conservative_normal95": [
+        1.9772156469843791,
+        5.63113141555736
+      ],
+      "conservative_t19_sensitivity": [
+        1.9082041756163333,
+        5.834785023185024
+      ]
+    },
+    {
+      "season": "spring",
+      "log_response_difference": -0.6659999999999999,
+      "ratio_of_model_response_ratios": 0.5137595112299984,
+      "possible_se_range": [
+        0.324,
+        1.188
+      ],
+      "conservative_normal95": [
+        0.05006479494363477,
+        5.272144541417827
+      ],
+      "conservative_t19_sensitivity": [
+        0.04274459278536839,
+        6.175022808256519
+      ]
+    },
+    {
+      "season": "early_summer",
+      "log_response_difference": 1.236,
+      "ratio_of_model_response_ratios": 3.441818618988296,
+      "possible_se_range": [
+        0.027999999999999997,
+        0.33599999999999997
+      ],
+      "conservative_normal95": [
+        1.7814935779371068,
+        6.6495414593252695
+      ],
+      "conservative_t19_sensitivity": [
+        1.7036004408731318,
+        6.953576156591693
+      ]
+    },
+    {
+      "season": "late_summer",
+      "log_response_difference": 1.568,
+      "ratio_of_model_response_ratios": 4.797044504278355,
+      "possible_se_range": [
+        0.08500000000000002,
+        0.453
+      ],
+      "conservative_normal95": [
+        1.9741468197201026,
+        11.65649674388949
+      ],
+      "conservative_t19_sensitivity": [
+        1.8586680025798863,
+        12.38071347012287
+      ]
+    }
+  ],
+  "scope": "Worst-case covariance bound only, conditional on published SEs, not an exact paired reanalysis. t19 is a sensitivity, not verified residual degrees of freedom. Not movement or pollination."
+}

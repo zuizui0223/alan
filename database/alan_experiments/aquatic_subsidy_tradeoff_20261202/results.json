@@ -1,0 +1,304 @@
+{
+  "source": {
+    "source_records": [
+      {
+        "id": "Ogbeide2026",
+        "doi": "10.1111/1365-2435.70335",
+        "dataset": "10.5281/zenodo.14516568",
+        "primary_url": "https://besjournals.onlinelibrary.wiley.com/doi/full/10.1111/1365-2435.70335?campaign=woletoc",
+        "scope": "Results 3.1; 16 flumes, 4 per 2x2 cell; Tetragnatha extensa; isotope dietary proportions, not attack or consumption rates",
+        "arm_MAP": [
+          {
+            "treatment": "control",
+            "aquatic": 0.56,
+            "HDI": [
+              0.4,
+              0.64
+            ]
+          },
+          {
+            "treatment": "ALAN",
+            "aquatic": 0.57,
+            "HDI": [
+              0.49,
+              0.73
+            ]
+          },
+          {
+            "treatment": "crayfish",
+            "aquatic": 0.64,
+            "HDI": [
+              0.49,
+              0.79
+            ]
+          },
+          {
+            "treatment": "ALAN+crayfish",
+            "aquatic": 0.58,
+            "HDI": [
+              0.35,
+              0.79
+            ]
+          }
+        ],
+        "posterior_difference_MAP_vs_control": [
+          {
+            "treatment": "ALAN",
+            "difference": 0.087,
+            "HDI": [
+              -0.08,
+              0.25
+            ],
+            "BF": 6.7
+          },
+          {
+            "treatment": "crayfish",
+            "difference": 0.15,
+            "HDI": [
+              -0.07,
+              0.31
+            ],
+            "BF": 11.1
+          },
+          {
+            "treatment": "ALAN+crayfish",
+            "difference": 0.049,
+            "HDI": [
+              -0.21,
+              0.28
+            ],
+            "BF": 1.9
+          }
+        ],
+        "warning": "Marginal arm MAP and posterior-difference MAP are not necessarily consistent or joint posterior estimates; never subtract HDI endpoints as a credible interval. Only ALAN vs control isolates ALAN at crayfish absent. Potential terrestrial sources sampled were leafhoppers and weevils, not moths."
+      },
+      {
+        "id": "Manfrin2018",
+        "doi": "10.1111/oik.04696",
+        "dataset": "10.5061/dryad.3hf58",
+        "primary_url": "https://doi.org/10.1111/oik.04696",
+        "scope": "Westhavelland one illuminated reach and one control reach; repeated species-season contrasts not independent installations. Published abstract/Dryad/accepted text differ on season of positive aquatic shift. Retain positive-shift season unresolved; no effect variance.",
+        "terrestrial_fraction_summaries": [
+          {
+            "taxon": "Pachygnatha clercki",
+            "season": "positive aquatic shift; season held due to abstract conflict",
+            "control": 0.79,
+            "lit": 0.66
+          },
+          {
+            "taxon": "Pachygnatha clercki",
+            "season": "spring",
+            "control": 0.7,
+            "lit": 0.74
+          },
+          {
+            "taxon": "Pardosa prativaga",
+            "season": "spring",
+            "control": 0.68,
+            "lit": 0.77
+          },
+          {
+            "taxon": "Pardosa prativaga",
+            "season": "autumn",
+            "control": 0.67,
+            "lit": 0.72
+          },
+          {
+            "taxon": "Opiliones",
+            "season": "spring",
+            "control": 0.68,
+            "lit": 0.72
+          },
+          {
+            "taxon": "Opiliones",
+            "season": "autumn",
+            "control": 0.68,
+            "lit": 0.75
+          }
+        ]
+      },
+      {
+        "id": "Graf2017",
+        "doi": "10.1098/rsbl.2017.0129",
+        "dataset": "10.5061/dryad.24r3m",
+        "primary_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5454242/",
+        "scope": "Non-ALAN six-week mesocosm aquatic subsidy addition; 13+13 food web mesocosms and 6 plant-only; predator recruitment prevented; distinct programme from Ogbeide",
+        "reported": {
+          "herbivore_response_difference": {
+            "t": 2.9,
+            "df": 24,
+            "p": 0.009
+          },
+          "leafhopper_survival_p": 0.006,
+          "leafhopper_direction": "higher",
+          "weevil_survival_p": 0.088,
+          "weevil_direction": "lower",
+          "herbivory_ratio": 0.45,
+          "herbivory_p": 0.064,
+          "plant_dry_mass_ratio": 1.19,
+          "plant_dry_mass_p": 0.046,
+          "spider_survival_p": [
+            1,
+            0.405
+          ]
+        },
+        "warning": "No raw data recovered or original model replay; p-values as reported, not converted to sampling variance."
+      },
+      {
+        "id": "Dreyer2016",
+        "doi": "10.1111/een.12272",
+        "primary_url": "https://resjournals.onlinelibrary.wiley.com/doi/10.1111/een.12272",
+        "scope": "Non-ALAN lake shore enclosure midge and wolf spider density manipulation plus lab assay; abstract only in current review; no common quantitative effect adopted",
+        "reported": {
+          "predation_increased_without_midges_high_vs_low_spiders_pct": 30,
+          "predation_high_vs_low_spiders_with_midges": "reported equal, not equivalence test",
+          "lab_survival_increase_at_least_pct": 50,
+          "ambient_arthropod_response": "not detected"
+        }
+      },
+      {
+        "id": "Hoekman2019",
+        "doi": "10.1002/ecs2.2593",
+        "primary_url": "https://esajournals.onlinelibrary.wiley.com/doi/10.1002/ecs2.2593",
+        "scope": "Non-ALAN four-year midge-exclusion plot experiment; same Icelandic system as Dreyer; independent programme status not adjudicated.",
+        "reported": {
+          "midge_exclusion_deposition_ratio": 0.01,
+          "predator_density_exclusion_open_ratio": 0.7,
+          "predator_density_treatment_p": 0.032,
+          "herbivore_density_treatment_p": 0.845,
+          "herbivore_density_response": "not detected"
+        }
+      }
+    ],
+    "source_notes": "Numerical transcriptions from published results/abstracts, not original data extraction. Use primary model scales and author-reported uncertainty. No study pooling; supplementary mechanism context outside ALAN catalogue."
+  },
+  "parkinson_input": {
+    "path": "database/alan_experiments/riparian_stage_contrast_20261202/results.json",
+    "git_blob_sha": "f0edb7e8f7881043be79f294b9e408c7ddb7b735",
+    "ref": "0ed736ee8e2daea0464666972b62e151a3a0e6e1"
+  },
+  "formula": "F_T = G*(1-p_lit)/(1-p_dark), G = ratio of total assimilated dietary material per unit habitat per unit time. If G=D*C, D is predator abundance ratio and C is mean assimilated material per predator per time; assumes representative dietary fractions and consistent scale. Not a mortality or attack-rate model.",
+  "ogbeide_scenarios": [
+    {
+      "label": "marginal arm MAP scenario",
+      "p0": 0.56,
+      "p1": 0.57,
+      "terrestrial_share_ratio": 0.9772727272727275,
+      "max_combined_predator_consumption_multiplier_for_terrestrial_flux_not_to_increase": 1.0232558139534882
+    },
+    {
+      "label": "conditional shift at difference MAP",
+      "p0": 0.56,
+      "p1": 0.647,
+      "terrestrial_share_ratio": 0.8022727272727274,
+      "max_combined_predator_consumption_multiplier_for_terrestrial_flux_not_to_increase": 1.246458923512748
+    },
+    {
+      "label": "conditional shift at reported HDI endpoint 0",
+      "p0": 0.56,
+      "p1": 0.48000000000000004,
+      "terrestrial_share_ratio": 1.181818181818182,
+      "max_combined_predator_consumption_multiplier_for_terrestrial_flux_not_to_increase": 0.846153846153846
+    },
+    {
+      "label": "conditional shift at reported HDI endpoint 1",
+      "p0": 0.56,
+      "p1": 0.81,
+      "terrestrial_share_ratio": 0.43181818181818177,
+      "max_combined_predator_consumption_multiplier_for_terrestrial_flux_not_to_increase": 2.315789473684211
+    }
+  ],
+  "manfrin_scenarios": [
+    {
+      "taxon": "Pachygnatha clercki",
+      "season": "positive aquatic shift; season held due to abstract conflict",
+      "control": 0.79,
+      "lit": 0.66,
+      "terrestrial_diet_fraction_ratio": 0.8354430379746836,
+      "break_even_total_assimilated_flux_multiplier": 1.196969696969697
+    },
+    {
+      "taxon": "Pachygnatha clercki",
+      "season": "spring",
+      "control": 0.7,
+      "lit": 0.74,
+      "terrestrial_diet_fraction_ratio": 1.0571428571428572,
+      "break_even_total_assimilated_flux_multiplier": 0.9459459459459459
+    },
+    {
+      "taxon": "Pardosa prativaga",
+      "season": "spring",
+      "control": 0.68,
+      "lit": 0.77,
+      "terrestrial_diet_fraction_ratio": 1.1323529411764706,
+      "break_even_total_assimilated_flux_multiplier": 0.8831168831168832
+    },
+    {
+      "taxon": "Pardosa prativaga",
+      "season": "autumn",
+      "control": 0.67,
+      "lit": 0.72,
+      "terrestrial_diet_fraction_ratio": 1.0746268656716418,
+      "break_even_total_assimilated_flux_multiplier": 0.9305555555555557
+    },
+    {
+      "taxon": "Opiliones",
+      "season": "spring",
+      "control": 0.68,
+      "lit": 0.72,
+      "terrestrial_diet_fraction_ratio": 1.0588235294117645,
+      "break_even_total_assimilated_flux_multiplier": 0.9444444444444445
+    },
+    {
+      "taxon": "Opiliones",
+      "season": "autumn",
+      "control": 0.68,
+      "lit": 0.75,
+      "terrestrial_diet_fraction_ratio": 1.102941176470588,
+      "break_even_total_assimilated_flux_multiplier": 0.9066666666666667
+    }
+  ],
+  "scenario_grid": [
+    {
+      "combined_flux_multiplier": 1,
+      "aquatic_fraction_threshold_at_baseline_56pct": 0.56,
+      "required_increase_pp": 0
+    },
+    {
+      "combined_flux_multiplier": 1.25,
+      "aquatic_fraction_threshold_at_baseline_56pct": 0.648,
+      "required_increase_pp": 8.799999999999997
+    },
+    {
+      "combined_flux_multiplier": 1.5,
+      "aquatic_fraction_threshold_at_baseline_56pct": 0.7066666666666668,
+      "required_increase_pp": 14.666666666666671
+    },
+    {
+      "combined_flux_multiplier": 2,
+      "aquatic_fraction_threshold_at_baseline_56pct": 0.78,
+      "required_increase_pp": 21.999999999999996
+    },
+    {
+      "combined_flux_multiplier": 2.0439560439560442,
+      "aquatic_fraction_threshold_at_baseline_56pct": 0.784731182795699,
+      "required_increase_pp": 22.473118279569892
+    },
+    {
+      "combined_flux_multiplier": 2.0140186915887845,
+      "aquatic_fraction_threshold_at_baseline_56pct": 0.7815313225058005,
+      "required_increase_pp": 22.153132250580043
+    },
+    {
+      "combined_flux_multiplier": 3,
+      "aquatic_fraction_threshold_at_baseline_56pct": 0.8533333333333334,
+      "required_increase_pp": 29.333333333333332
+    }
+  ],
+  "parkinson_context": {
+    "spider_final_RR": 2.0439560439560442,
+    "spider_mean3_RR": 2.0140186915887845,
+    "scope": "Separate experiment; use abundance ratio only as hypothetical scenario assuming per-capita intake ratio 1, not a fitted cross-study predation estimate."
+  },
+  "nonidentification": "P_terrestrial cannot be inferred from a diet fraction alone, much less moth predation or wet-plant decline. No joint posterior or consumption amount; thresholds at endpoints are scenarios, not a credible interval. No source-group contrast between species or seasons is independent in Manfrin."
+}

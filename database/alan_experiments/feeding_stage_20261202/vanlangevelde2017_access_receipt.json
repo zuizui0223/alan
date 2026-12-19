@@ -1,0 +1,127 @@
+{
+  "run_id": 46812828844,
+  "commit": "db87874e3227ae1542cc9ce52e1831bf76295fe6",
+  "artifact_id": 15571143653,
+  "artifact_sha256": "e59a3f730749868ac72fb98eef2c7fbe9c490241059289c9db056d445c789bb7",
+  "source_receipt": {
+    "doi": "10.5061/dryad.8v212",
+    "attempts": [
+      {
+        "url": "https://datadryad.org/api/v2/datasets/doi%3A10.5061%2Fdryad.8v212",
+        "status": "retrieved",
+        "bytes": 5438,
+        "sha256": "37fab741fb91bf21cdb6db05c1c7940906b7bc05cd659595c4c7a7f3496b1bee",
+        "final_url": "https://datadryad.org/api/v2/datasets/doi%3A10.5061%2Fdryad.8v212",
+        "content_type": "application/json; charset=utf-8"
+      },
+      {
+        "url": "https://datadryad.org/api/v2/versions/34806",
+        "status": "retrieved",
+        "bytes": 5350,
+        "sha256": "aa48d0dafa5b0db343e5193f40b4fcbc0dcb93b7ff3bad52058f3efabba17cf4",
+        "final_url": "https://datadryad.org/api/v2/versions/34806",
+        "content_type": "application/json; charset=utf-8"
+      },
+      {
+        "url": "https://datadryad.org/api/v2/versions/34806/files",
+        "status": "retrieved",
+        "bytes": 2144,
+        "sha256": "43e5a89bd821a375995d71c5ca3c1c0f714f75d7727013be95aaf642dfec8fec",
+        "final_url": "https://datadryad.org/api/v2/versions/34806/files",
+        "content_type": "application/json; charset=utf-8"
+      },
+      {
+        "url": "https://datadryad.org/api/v2/files/27006/download",
+        "status": "access_hold",
+        "error": "HTTPError: HTTP Error 401: Unauthorized"
+      },
+      {
+        "url": "https://datadryad.org/downloads/file_stream/27006",
+        "status": "access_hold",
+        "error": "HTTPError: HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://datadryad.org/api/v2/files/27007/download",
+        "status": "access_hold",
+        "error": "HTTPError: HTTP Error 401: Unauthorized"
+      },
+      {
+        "url": "https://datadryad.org/downloads/file_stream/27007",
+        "status": "access_hold",
+        "error": "HTTPError: HTTP Error 403: Forbidden"
+      },
+      {
+        "url": "https://datadryad.org/stash/downloads/download_resource/34806",
+        "status": "access_hold",
+        "error": "HTTPError: HTTP Error 403: Forbidden"
+      }
+    ],
+    "files": {},
+    "metadata_title": "Data from: Artificial night lighting inhibits feeding in moths",
+    "file_metadata": [
+      {
+        "path": "Data_Moth_Foraging.txt",
+        "size": 420114,
+        "digest": "19fbaa06f0a9907d78a3f8a18ce10a81",
+        "digestType": "md5",
+        "links": {
+          "self": {
+            "href": "/api/v2/files/27006"
+          },
+          "stash:dataset": {
+            "href": "/api/v2/datasets/doi%3A10.5061%2Fdryad.8v212"
+          },
+          "stash:version": {
+            "href": "/api/v2/versions/4898"
+          },
+          "stash:files": {
+            "href": "/api/v2/versions/4898/files"
+          },
+          "stash:download": {
+            "href": "/api/v2/files/27006/download"
+          },
+          "curies": [
+            {
+              "name": "stash",
+              "href": "https://github.com/datadryad/dryad-app/blob/main/documentation/apis/link_relations.md#{rel}",
+              "templated": "true"
+            }
+          ]
+        }
+      },
+      {
+        "path": "Model_Moth_Foraging.R",
+        "size": 1353,
+        "digest": "4fbfcb866fdd8fec2fadd47e3cb872d0",
+        "digestType": "md5",
+        "links": {
+          "self": {
+            "href": "/api/v2/files/27007"
+          },
+          "stash:dataset": {
+            "href": "/api/v2/datasets/doi%3A10.5061%2Fdryad.8v212"
+          },
+          "stash:version": {
+            "href": "/api/v2/versions/4898"
+          },
+          "stash:files": {
+            "href": "/api/v2/versions/4898/files"
+          },
+          "stash:download": {
+            "href": "/api/v2/files/27007/download"
+          },
+          "curies": [
+            {
+              "name": "stash",
+              "href": "https://github.com/datadryad/dryad-app/blob/main/documentation/apis/link_relations.md#{rel}",
+              "templated": "true"
+            }
+          ]
+        }
+      }
+    ],
+    "raw_complete": false
+  },
+  "raw_effect_estimated": false,
+  "scope": "CI success means access audit completed, not original data recovered. Official file links returned 401 and public file_stream returned 403. No block-level inference executed."
+}
