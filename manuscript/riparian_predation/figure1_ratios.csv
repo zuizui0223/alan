@@ -1,0 +1,4 @@
+location,endpoint,lit_mean,dark_mean,ratio,low95,high95
+Melbourne,retained per web-hour,1.312,0.22608695652173913,5.803076923076923,,
+Michigan,prey per experimental unit,37.8,12.8,2.9531249999999996,1.356799068651301,6.4275893661202765
+Loire,prey per web on one bridge,39.19230769230769,7.777777777777778,5.039010989010989,,
