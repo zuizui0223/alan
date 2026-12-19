@@ -1,0 +1,33 @@
+name: Wetland context replay
+on:
+  push:
+    branches: [wet-management-20261220]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Recompute aggregate estimates when the analysis is present
+        run: |
+          if test -f results/wet_management_20261220/replay.py; then
+            pip install numpy scipy pandas
+            cd results/wet_management_20261220
+            python replay.py --check
+          fi
+      - name: Check availability of the public Copernicus mowing layer
+        run: |
+          python - <<'PY'
+          import urllib.request, urllib.parse, base64
+          api="https://land.copernicus.eu/cdse/gramd_europe_10m_yearly/"
+          code='//VERSION=3\nfunction setup(){return {input:["GRAMD1","GRAMD2","GRAMD3","GRAMD4","dataMask"],output:{bands:5,sampleType:"UINT16"}}} function evaluatePixel(s){return [s.GRAMD1,s.GRAMD2,s.GRAMD3,s.GRAMD4,s.dataMask]}'
+          p=dict(SERVICE="WMTS",VERSION="1.0.0",REQUEST="GetTile",LAYER="Grassland Mowing Dates 1st event",TILEMATRIXSET="PopularWebMercator256",TILEMATRIX=10,TILECOL=521,TILEROW=342,TIME="2019-01-01/2019-12-31",FORMAT="image/tiff",STYLE="default",EVALSCRIPT=base64.b64encode(code.encode()).decode(),UPSAMPLING="NEAREST",DOWNSAMPLING="NEAREST")
+          try:
+              with urllib.request.urlopen(api+'?'+urllib.parse.urlencode(p),timeout=50) as f:
+                  print("Regional sample", f.status, f.headers['Content-Type'],len(f.read()))
+          except OSError as e:
+              print("No additional mowing data available from this probe",str(e)[:90])
+          PY
