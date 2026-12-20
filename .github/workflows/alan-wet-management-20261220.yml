@@ -16,3 +16,4 @@ jobs:
         run: |
           python -m pip install numpy scipy pandas
           python replay.py --check
+          python guild/replay_guild.py --check
