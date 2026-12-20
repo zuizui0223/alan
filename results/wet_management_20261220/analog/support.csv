@@ -1,0 +1,21 @@
+sample,country,species,Fmin,Fmax,series,sites,multiF,blocks,multiF_blocks,taxa
+grass10_pool,BE,21,8.5,9.8,4548,853,774,7,7,Bidens cernua|Caltha palustris|Cardamine amara|Chrysosplenium oppositifolium|Comarum palustre|Iris pseudacorus|Lythrum salicaria|Mentha aquatica|Oenanthe aquatica|Ranunculus flammula|Ranunculus lingua|Ranunculus sceleratus|Ribes nigrum|Rorippa amphibia|Rorippa palustris|Scutellaria galericulata|Solanum dulcamara|Valeriana dioica|Veronica beccabunga|Veronica catenata|Viola palustris
+grass10_pool,UK,21,8.5,9.8,1359,451,302,14,13,Bidens cernua|Caltha palustris|Cardamine amara|Chrysosplenium oppositifolium|Comarum palustre|Iris pseudacorus|Lythrum salicaria|Mentha aquatica|Oenanthe aquatica|Ranunculus flammula|Ranunculus lingua|Ranunculus sceleratus|Ribes nigrum|Rorippa amphibia|Rorippa palustris|Scutellaria galericulata|Solanum dulcamara|Valeriana dioica|Veronica beccabunga|Veronica catenata|Viola palustris
+grass10_sedge,BE,6,8.8,9.8,1637,735,539,7,7,Caltha palustris|Comarum palustre|Iris pseudacorus|Mentha aquatica|Scutellaria galericulata|Viola palustris
+grass10_sedge,UK,6,8.8,9.8,468,281,149,14,11,Caltha palustris|Comarum palustre|Iris pseudacorus|Mentha aquatica|Scutellaria galericulata|Viola palustris
+grass10_deep,BE,2,8.8,9.0,723,574,149,7,6,Mentha aquatica|Scutellaria galericulata
+grass10_deep,UK,2,8.8,9.0,181,166,15,12,2,Mentha aquatica|Scutellaria galericulata
+grass10_rich,BE,2,8.8,9.4,1142,711,431,7,7,Iris pseudacorus|Mentha aquatica
+grass10_rich,UK,2,8.8,9.4,380,265,115,13,10,Iris pseudacorus|Mentha aquatica
+grass10_tall,BE,3,8.8,9.8,1167,715,440,7,7,Comarum palustre|Iris pseudacorus|Mentha aquatica
+grass10_tall,UK,3,8.8,9.8,382,267,115,13,10,Comarum palustre|Iris pseudacorus|Mentha aquatica
+grass10_reed,BE,7,8.8,9.8,1649,735,539,7,7,Caltha palustris|Comarum palustre|Iris pseudacorus|Mentha aquatica|Ranunculus lingua|Scutellaria galericulata|Viola palustris
+grass10_reed,UK,7,8.8,9.8,475,281,149,14,11,Caltha palustris|Comarum palustre|Iris pseudacorus|Mentha aquatica|Ranunculus lingua|Scutellaria galericulata|Viola palustris
+grass10_ends,BE,3,8.8,9.8,1154,713,431,7,7,Iris pseudacorus|Mentha aquatica|Ranunculus lingua
+grass10_ends,UK,3,8.8,9.8,387,265,116,13,10,Iris pseudacorus|Mentha aquatica|Ranunculus lingua
+grass10_target,BE,2,8.4,9.8,899,616,283,7,5,Glyceria maxima|Phalaris arundinacea
+grass10_target,UK,2,8.4,9.8,301,231,70,10,5,Glyceria maxima|Phalaris arundinacea
+grass5_sedge,BE,6,8.8,9.8,1245,575,419,7,6,Caltha palustris|Comarum palustre|Iris pseudacorus|Mentha aquatica|Scutellaria galericulata|Viola palustris
+grass5_sedge,UK,6,8.8,9.8,285,178,90,10,8,Caltha palustris|Comarum palustre|Iris pseudacorus|Mentha aquatica|Scutellaria galericulata|Viola palustris
+all10_sedge,BE,6,8.8,9.8,1695,761,559,7,7,Caltha palustris|Comarum palustre|Iris pseudacorus|Mentha aquatica|Scutellaria galericulata|Viola palustris
+all10_sedge,UK,6,8.8,9.8,441,265,139,13,10,Caltha palustris|Comarum palustre|Iris pseudacorus|Mentha aquatica|Scutellaria galericulata|Viola palustris
