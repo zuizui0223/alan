@@ -19,3 +19,4 @@ jobs:
           python guild/replay_guild.py --check
           python analog/replay.py --check
           python continuous/replay.py --check
+          python fragmentation/replay.py --check
