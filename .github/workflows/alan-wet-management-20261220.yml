@@ -18,3 +18,4 @@ jobs:
           python replay.py --check
           python guild/replay_guild.py --check
           python analog/replay.py --check
+          python continuous/replay.py --check

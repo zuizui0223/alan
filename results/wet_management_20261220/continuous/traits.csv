@@ -1,0 +1,62 @@
+sp,Height [m],Growth form,Type of clonal growth organ,Number of clonal offspring,Lateral spreading distance by clonal growth [m],Clonal index,guild
+Phalaris arundinacea,0.8–2.5,clonal herb,hypogeogenous rhizome,4.8,0.24,5,wind
+Achillea ptarmica,0.3–1,clonal herb,hypogeogenous rhizome,6,0.13,5,insect
+Berula erecta,0.2–1,clonal herb,hypogeogenous rhizome,3.5,0.21,6,insect
+Bidens cernua,0.15–0.9,annual herb,,,,,insect
+Butomus umbellatus,0.3–1.5,clonal herb,epigeogenous rhizome,5.7,0.13,6,insect
+Caltha palustris,0.2–0.7,clonal herb,epigeogenous rhizome,2,0.01,3,insect
+Cardamine amara,0.1–0.6,clonal herb,stolon,1,0.13,4,insect
+Chrysosplenium oppositifolium,0.03–0.15,clonal herb,stolon,3.5,0.13,5,insect
+Cirsium palustre,0.6–2.6,monocarpic perennial non-clonal herb,,,,,insect
+Comarum palustre,0.2–1,clonal herb,epigeogenous rhizome,1,0.13,4,insect
+Crepis paludosa,0.3–1,clonal herb,epigeogenous rhizome,1,0.01,3,insect
+Dactylorhiza majalis,0.2–0.7,clonal herb,root tuber,1.8,0.01,3,insect
+Epilobium hirsutum,0.5–1.5,clonal herb,hypogeogenous rhizome,6,0.27,6,insect
+Eupatorium cannabinum,0.5–1.6,clonal herb,hypogeogenous rhizome,1,0.13,4,insect
+Filipendula ulmaria,0.5–2,clonal herb,hypogeogenous rhizome,2.7,0.11,4,insect
+Frangula alnus,1–4,shrub,,,,,insect
+Hottonia palustris,0.15–0.8,clonal herb,stolon,3.5,0.13,7,insect
+Hydrocharis morsus-ranae,0.1–0.3,clonal herb,turion,6,0.33,7,insect
+Hypericum tetrapterum,0.3–0.6,clonal herb,stolon,1,0.13,4,insect
+Iris pseudacorus,0.6–1.2,clonal herb,epigeogenous rhizome,2.7,0.09,4,insect
+Lotus pedunculatus,0.1–1.1,polycarpic perennial non-clonal herb,,,,,insect
+Lythrum salicaria,0.3–1.8,polycarpic perennial non-clonal herb,,,,,insect
+Mentha aquatica,0.45–1.5,clonal herb,hypogeogenous rhizome,6,0.13,5,insect
+Mentha arvensis,0.2–0.6,clonal herb,hypogeogenous rhizome,6,0.13,5,insect
+Nasturtium microphyllum,0.2–0.7,clonal herb,stolon,3.5,0.13,5,insect
+Nasturtium officinale,0.2–0.8,clonal herb,,,,,insect
+Nuphar lutea,0.5–2.5,clonal herb,epigeogenous rhizome,0.5,0.13,3,insect
+Nymphaea alba,0.5–2,clonal herb,epigeogenous rhizome,0.7,0.18,4,insect
+Oenanthe aquatica,0.3–1.5,monocarpic perennial non-clonal herb,,0,,,insect
+Pedicularis sylvatica,0.05–0.2,monocarpic perennial non-clonal herb,,,,,insect
+Persicaria amphibia,0.2–0.8,clonal herb,hypogeogenous rhizome,3.5,0.35,6,insect
+Petasites hybridus,0.1–1.3,clonal herb,hypogeogenous rhizome,0.8,0.25,5,insect
+Ranunculus flammula,0.2–0.5,clonal herb,epigeogenous rhizome,1,0.13,4,insect
+Ranunculus lingua,0.6–1.2,clonal herb,epigeogenous rhizome,1,0.2,4,insect
+Ranunculus repens,0.1–0.4,clonal herb,stolon,5.1,0.25,6,insect
+Ranunculus sceleratus,0.1–1,annual herb,,,,,insect
+Reynoutria japonica,1.5–3,,,,,,insect
+Ribes nigrum,1–1.5,shrub,,,,,insect
+Rorippa amphibia,0.4–1,clonal herb,stolon,3.9,0.12,5,insect
+Rorippa palustris,0.15–0.6,annual herb,,,,,insect
+Sagittaria sagittifolia,0.3–1,clonal herb,belowground stem tuber,5.2,0.2,5,insect
+Salix purpurea,2–6,shrub,,,,,insect
+Scutellaria galericulata,0.2–0.7,clonal herb,hypogeogenous rhizome,6,0.27,6,insect
+Solanum dulcamara,0.3–3,clonal herb,stolon,4.3,0.19,5,insect
+Stachys palustris,0.3–1,clonal herb,belowground stem tuber,5.2,0.22,5,insect
+Succisa pratensis,0.3–0.8,clonal herb,epigeogenous rhizome,1.5,0.02,2,insect
+Symphytum officinale,0.4–1.2,polycarpic perennial non-clonal herb,,,,,insect
+Valeriana dioica,0.1–0.45,clonal herb,epigeogenous rhizome,1,0.07,4,insect
+Veronica beccabunga,0.05–0.2,clonal herb,stolon,3.9,0.13,5,insect
+Veronica catenata,0.15–0.7,annual herb,,,,,insect
+Viola palustris,0.05–0.15,clonal herb,epigeogenous rhizome,1.8,0.08,3,insect
+Carex demissa,0.1–0.4,clonal herb,epigeogenous rhizome,6,0.01,4,wind
+Carex paniculata,0.6–1.4,clonal herb,epigeogenous rhizome,6,0.01,4,wind
+Carex pseudocyperus,0.4–1,clonal herb,epigeogenous rhizome,6,0.01,4,wind
+Eleocharis palustris,0.2–0.6,clonal herb,,,,,wind
+Eriophorum angustifolium,0.2–0.6,clonal herb,hypogeogenous rhizome,1.6,0.2,4,wind
+Glyceria declinata,0.1–0.6,clonal herb,stolon,1,0.07,4,wind
+Glyceria maxima,0.8–2.5,clonal herb,hypogeogenous rhizome,3.5,0.13,4,wind
+Isolepis setacea,0.02–0.15,annual herb,,,,,wind
+Phragmites australis,1–4,clonal herb,hypogeogenous rhizome,3.1,0.31,5,wind
+Poa pratensis,0.3–1.2,clonal herb,,,,,wind
