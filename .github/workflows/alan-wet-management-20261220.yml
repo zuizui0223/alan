@@ -21,3 +21,4 @@ jobs:
           python continuous/replay.py --check
           python fragmentation/replay.py --check
           python dose_response/replay.py --check
+          OPENBLAS_NUM_THREADS=1 python full_context/replay.py --check
