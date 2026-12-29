@@ -1,0 +1,8 @@
+taxon,variable,evidence,source_url,scope
+Phalaris arundinacea,rhizome initiation,Main initiation months May-August,https://agris.fao.org/search/fr/records/65df18c463b8185d9caabf77,Primary historical study summary; exact monthly extension not available
+Phragmites australis,horizontal rhizome growth,Renewed horizontal growth in summer with bud formation in late summer,https://www.marlin.ac.uk/habitats/detail/304,British habitat review; no comparable monthly extension rates
+Glyceria maxima,seedling rhizome development,Seedling root-rhizome mat develops through summer and autumn,https://nre.tas.gov.au/invasive-species/weeds/weeds-index/non-declared-weeds-index/glyceria,Southern hemisphere seedling review; not mature European stand phenology
+Glyceria maxima,aboveground shoot turnover,Successive shoots through growing season,https://doi.org/10.1017/9781107340817.035,British plant communities; not rhizome elongation
+Iris pseudacorus,shoot regeneration,Spring resprouting from rhizome bud bank,https://www.cambridge.org/core/journals/invasive-plant-science-and-management/article/biology-of-invasive-plants-7-iris-pseudacorus-l-iridaceae/B68A2388EA4A74F4D2E86CF7C4D2CF4C,Review; shoot regeneration is not horizontal extension
+multiple (20 species),rhizome biomass and ramet ontogeny,Spring and autumn harvests across three years,https://doi.org/10.5061/dryad.k0p2ngfjd,Dataset identified; download requires login in observed page; no raw values used
+multiple (131 species),flood tolerance traits,Root porosity root-shoot ratio and shoot elongation,https://doi.org/10.5061/dryad.51c59zw9v,Dataset identified; download requires login in observed page; API attempt returned 404; no raw values used
