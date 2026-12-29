@@ -1,0 +1,744 @@
+{
+  "type": "Collection",
+  "id": "ndwi.gao_glad.landsat.ard2.seasconv",
+  "stac_version": "1.0.0",
+  "description": "[NDWI](Gao, 1996) indicates vegetation liquid water content, computed from 30-m bi-monthly aggregated and gapfilled GLAD Landsat ARD from 2000 to 2022.",
+  "links": [
+    {
+      "rel": "root",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "EcoDataCube"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20000101_20000228/ndwi.gao_glad.landsat.ard2.seasconv_20000101_20000228.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20000301_20000430/ndwi.gao_glad.landsat.ard2.seasconv_20000301_20000430.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20000501_20000630/ndwi.gao_glad.landsat.ard2.seasconv_20000501_20000630.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20000701_20000831/ndwi.gao_glad.landsat.ard2.seasconv_20000701_20000831.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20000901_20001031/ndwi.gao_glad.landsat.ard2.seasconv_20000901_20001031.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20001101_20001231/ndwi.gao_glad.landsat.ard2.seasconv_20001101_20001231.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20010101_20010228/ndwi.gao_glad.landsat.ard2.seasconv_20010101_20010228.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20010301_20010430/ndwi.gao_glad.landsat.ard2.seasconv_20010301_20010430.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20010501_20010630/ndwi.gao_glad.landsat.ard2.seasconv_20010501_20010630.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20010701_20010831/ndwi.gao_glad.landsat.ard2.seasconv_20010701_20010831.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20010901_20011031/ndwi.gao_glad.landsat.ard2.seasconv_20010901_20011031.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20011101_20011231/ndwi.gao_glad.landsat.ard2.seasconv_20011101_20011231.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20020101_20020228/ndwi.gao_glad.landsat.ard2.seasconv_20020101_20020228.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20020301_20020430/ndwi.gao_glad.landsat.ard2.seasconv_20020301_20020430.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20020501_20020630/ndwi.gao_glad.landsat.ard2.seasconv_20020501_20020630.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20020701_20020831/ndwi.gao_glad.landsat.ard2.seasconv_20020701_20020831.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20020901_20021031/ndwi.gao_glad.landsat.ard2.seasconv_20020901_20021031.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20021101_20021231/ndwi.gao_glad.landsat.ard2.seasconv_20021101_20021231.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20030101_20030228/ndwi.gao_glad.landsat.ard2.seasconv_20030101_20030228.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20030301_20030430/ndwi.gao_glad.landsat.ard2.seasconv_20030301_20030430.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20030501_20030630/ndwi.gao_glad.landsat.ard2.seasconv_20030501_20030630.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20030701_20030831/ndwi.gao_glad.landsat.ard2.seasconv_20030701_20030831.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20030901_20031031/ndwi.gao_glad.landsat.ard2.seasconv_20030901_20031031.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20031101_20031231/ndwi.gao_glad.landsat.ard2.seasconv_20031101_20031231.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20040101_20040228/ndwi.gao_glad.landsat.ard2.seasconv_20040101_20040228.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20040301_20040430/ndwi.gao_glad.landsat.ard2.seasconv_20040301_20040430.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20040501_20040630/ndwi.gao_glad.landsat.ard2.seasconv_20040501_20040630.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20040701_20040831/ndwi.gao_glad.landsat.ard2.seasconv_20040701_20040831.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20040901_20041031/ndwi.gao_glad.landsat.ard2.seasconv_20040901_20041031.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20041101_20041231/ndwi.gao_glad.landsat.ard2.seasconv_20041101_20041231.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20050101_20050228/ndwi.gao_glad.landsat.ard2.seasconv_20050101_20050228.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20050301_20050430/ndwi.gao_glad.landsat.ard2.seasconv_20050301_20050430.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20050501_20050630/ndwi.gao_glad.landsat.ard2.seasconv_20050501_20050630.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20050701_20050831/ndwi.gao_glad.landsat.ard2.seasconv_20050701_20050831.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20050901_20051031/ndwi.gao_glad.landsat.ard2.seasconv_20050901_20051031.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20051101_20051231/ndwi.gao_glad.landsat.ard2.seasconv_20051101_20051231.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20060101_20060228/ndwi.gao_glad.landsat.ard2.seasconv_20060101_20060228.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20060301_20060430/ndwi.gao_glad.landsat.ard2.seasconv_20060301_20060430.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20060501_20060630/ndwi.gao_glad.landsat.ard2.seasconv_20060501_20060630.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20060701_20060831/ndwi.gao_glad.landsat.ard2.seasconv_20060701_20060831.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20060901_20061031/ndwi.gao_glad.landsat.ard2.seasconv_20060901_20061031.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20061101_20061231/ndwi.gao_glad.landsat.ard2.seasconv_20061101_20061231.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20070101_20070228/ndwi.gao_glad.landsat.ard2.seasconv_20070101_20070228.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20070301_20070430/ndwi.gao_glad.landsat.ard2.seasconv_20070301_20070430.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20070501_20070630/ndwi.gao_glad.landsat.ard2.seasconv_20070501_20070630.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20070701_20070831/ndwi.gao_glad.landsat.ard2.seasconv_20070701_20070831.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20070901_20071031/ndwi.gao_glad.landsat.ard2.seasconv_20070901_20071031.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20071101_20071231/ndwi.gao_glad.landsat.ard2.seasconv_20071101_20071231.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20080101_20080228/ndwi.gao_glad.landsat.ard2.seasconv_20080101_20080228.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20080301_20080430/ndwi.gao_glad.landsat.ard2.seasconv_20080301_20080430.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20080501_20080630/ndwi.gao_glad.landsat.ard2.seasconv_20080501_20080630.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20080701_20080831/ndwi.gao_glad.landsat.ard2.seasconv_20080701_20080831.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20080901_20081031/ndwi.gao_glad.landsat.ard2.seasconv_20080901_20081031.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20081101_20081231/ndwi.gao_glad.landsat.ard2.seasconv_20081101_20081231.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20090101_20090228/ndwi.gao_glad.landsat.ard2.seasconv_20090101_20090228.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20090301_20090430/ndwi.gao_glad.landsat.ard2.seasconv_20090301_20090430.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20090501_20090630/ndwi.gao_glad.landsat.ard2.seasconv_20090501_20090630.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20090701_20090831/ndwi.gao_glad.landsat.ard2.seasconv_20090701_20090831.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20090901_20091031/ndwi.gao_glad.landsat.ard2.seasconv_20090901_20091031.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20091101_20091231/ndwi.gao_glad.landsat.ard2.seasconv_20091101_20091231.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20100101_20100228/ndwi.gao_glad.landsat.ard2.seasconv_20100101_20100228.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20100301_20100430/ndwi.gao_glad.landsat.ard2.seasconv_20100301_20100430.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20100501_20100630/ndwi.gao_glad.landsat.ard2.seasconv_20100501_20100630.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20100701_20100831/ndwi.gao_glad.landsat.ard2.seasconv_20100701_20100831.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20100901_20101031/ndwi.gao_glad.landsat.ard2.seasconv_20100901_20101031.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20101101_20101231/ndwi.gao_glad.landsat.ard2.seasconv_20101101_20101231.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20110101_20110228/ndwi.gao_glad.landsat.ard2.seasconv_20110101_20110228.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20110301_20110430/ndwi.gao_glad.landsat.ard2.seasconv_20110301_20110430.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20110501_20110630/ndwi.gao_glad.landsat.ard2.seasconv_20110501_20110630.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20110701_20110831/ndwi.gao_glad.landsat.ard2.seasconv_20110701_20110831.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20110901_20111031/ndwi.gao_glad.landsat.ard2.seasconv_20110901_20111031.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20111101_20111231/ndwi.gao_glad.landsat.ard2.seasconv_20111101_20111231.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20120101_20120228/ndwi.gao_glad.landsat.ard2.seasconv_20120101_20120228.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20120301_20120430/ndwi.gao_glad.landsat.ard2.seasconv_20120301_20120430.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20120701_20120831/ndwi.gao_glad.landsat.ard2.seasconv_20120701_20120831.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20120901_20121031/ndwi.gao_glad.landsat.ard2.seasconv_20120901_20121031.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20121101_20121231/ndwi.gao_glad.landsat.ard2.seasconv_20121101_20121231.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20130101_20130228/ndwi.gao_glad.landsat.ard2.seasconv_20130101_20130228.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20130301_20130430/ndwi.gao_glad.landsat.ard2.seasconv_20130301_20130430.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20130501_20130630/ndwi.gao_glad.landsat.ard2.seasconv_20130501_20130630.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20130701_20130831/ndwi.gao_glad.landsat.ard2.seasconv_20130701_20130831.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20130901_20131031/ndwi.gao_glad.landsat.ard2.seasconv_20130901_20131031.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20131101_20131231/ndwi.gao_glad.landsat.ard2.seasconv_20131101_20131231.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20140101_20140228/ndwi.gao_glad.landsat.ard2.seasconv_20140101_20140228.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20140301_20140430/ndwi.gao_glad.landsat.ard2.seasconv_20140301_20140430.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20140501_20140630/ndwi.gao_glad.landsat.ard2.seasconv_20140501_20140630.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20140701_20140831/ndwi.gao_glad.landsat.ard2.seasconv_20140701_20140831.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20140901_20141031/ndwi.gao_glad.landsat.ard2.seasconv_20140901_20141031.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20141101_20141231/ndwi.gao_glad.landsat.ard2.seasconv_20141101_20141231.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20150101_20150228/ndwi.gao_glad.landsat.ard2.seasconv_20150101_20150228.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20150301_20150430/ndwi.gao_glad.landsat.ard2.seasconv_20150301_20150430.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20150501_20150630/ndwi.gao_glad.landsat.ard2.seasconv_20150501_20150630.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20150901_20151031/ndwi.gao_glad.landsat.ard2.seasconv_20150901_20151031.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20151101_20151231/ndwi.gao_glad.landsat.ard2.seasconv_20151101_20151231.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20160101_20160228/ndwi.gao_glad.landsat.ard2.seasconv_20160101_20160228.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20160301_20160430/ndwi.gao_glad.landsat.ard2.seasconv_20160301_20160430.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20160501_20160630/ndwi.gao_glad.landsat.ard2.seasconv_20160501_20160630.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20160701_20160831/ndwi.gao_glad.landsat.ard2.seasconv_20160701_20160831.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20160901_20161031/ndwi.gao_glad.landsat.ard2.seasconv_20160901_20161031.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20161101_20161231/ndwi.gao_glad.landsat.ard2.seasconv_20161101_20161231.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20170101_20170228/ndwi.gao_glad.landsat.ard2.seasconv_20170101_20170228.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20170301_20170430/ndwi.gao_glad.landsat.ard2.seasconv_20170301_20170430.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20170501_20170630/ndwi.gao_glad.landsat.ard2.seasconv_20170501_20170630.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20170701_20170831/ndwi.gao_glad.landsat.ard2.seasconv_20170701_20170831.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20170901_20171031/ndwi.gao_glad.landsat.ard2.seasconv_20170901_20171031.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20171101_20171231/ndwi.gao_glad.landsat.ard2.seasconv_20171101_20171231.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20180101_20180228/ndwi.gao_glad.landsat.ard2.seasconv_20180101_20180228.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20180301_20180430/ndwi.gao_glad.landsat.ard2.seasconv_20180301_20180430.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20180501_20180630/ndwi.gao_glad.landsat.ard2.seasconv_20180501_20180630.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20180701_20180831/ndwi.gao_glad.landsat.ard2.seasconv_20180701_20180831.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20180901_20181031/ndwi.gao_glad.landsat.ard2.seasconv_20180901_20181031.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20181101_20181231/ndwi.gao_glad.landsat.ard2.seasconv_20181101_20181231.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20190101_20190228/ndwi.gao_glad.landsat.ard2.seasconv_20190101_20190228.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20190301_20190430/ndwi.gao_glad.landsat.ard2.seasconv_20190301_20190430.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20190701_20190831/ndwi.gao_glad.landsat.ard2.seasconv_20190701_20190831.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20190901_20191031/ndwi.gao_glad.landsat.ard2.seasconv_20190901_20191031.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20191101_20191231/ndwi.gao_glad.landsat.ard2.seasconv_20191101_20191231.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20200101_20200228/ndwi.gao_glad.landsat.ard2.seasconv_20200101_20200228.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20200301_20200430/ndwi.gao_glad.landsat.ard2.seasconv_20200301_20200430.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20200501_20200630/ndwi.gao_glad.landsat.ard2.seasconv_20200501_20200630.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20200701_20200831/ndwi.gao_glad.landsat.ard2.seasconv_20200701_20200831.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20200901_20201031/ndwi.gao_glad.landsat.ard2.seasconv_20200901_20201031.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20201101_20201231/ndwi.gao_glad.landsat.ard2.seasconv_20201101_20201231.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20210101_20210228/ndwi.gao_glad.landsat.ard2.seasconv_20210101_20210228.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20210301_20210430/ndwi.gao_glad.landsat.ard2.seasconv_20210301_20210430.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20210501_20210630/ndwi.gao_glad.landsat.ard2.seasconv_20210501_20210630.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20210701_20210831/ndwi.gao_glad.landsat.ard2.seasconv_20210701_20210831.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20210901_20211031/ndwi.gao_glad.landsat.ard2.seasconv_20210901_20211031.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20211101_20211231/ndwi.gao_glad.landsat.ard2.seasconv_20211101_20211231.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20220101_20220228/ndwi.gao_glad.landsat.ard2.seasconv_20220101_20220228.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20220301_20220430/ndwi.gao_glad.landsat.ard2.seasconv_20220301_20220430.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20220501_20220630/ndwi.gao_glad.landsat.ard2.seasconv_20220501_20220630.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20220701_20220831/ndwi.gao_glad.landsat.ard2.seasconv_20220701_20220831.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20220901_20221031/ndwi.gao_glad.landsat.ard2.seasconv_20220901_20221031.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "item",
+      "href": "./ndwi.gao_glad.landsat.ard2.seasconv_20221101_20221231/ndwi.gao_glad.landsat.ard2.seasconv_20221101_20221231.json",
+      "type": "application/json"
+    },
+    {
+      "rel": "parent",
+      "href": "../catalog.json",
+      "type": "application/json",
+      "title": "EcoDataCube"
+    }
+  ],
+  "stac_extensions": [
+    "https://stac-extensions.github.io/item-assets/v1.0.0/schema.json",
+    "https://stac-extensions.github.io/projection/v1.1.0/schema.json",
+    "https://stac-extensions.github.io/file/v2.1.0/schema.json"
+  ],
+  "class": "imagery",
+  "contact_email": "xuemeng.tian@opengeohub.org",
+  "contact_name": "Xuemeng Tian",
+  "doi": "https://doi.org/10.5281/zenodo.10884235",
+  "expression_json": "{ \"ndwi_m_s\": \"(data - 125) / 125\" }",
+  "version": "v1",
+  "title": "Cloud-free reconstructed Landsat bimonthly Normalized Difference Water Index (NDWI, Gao)",
+  "extent": {
+    "spatial": {
+      "bbox": [
+        [
+          -56.51881139294227,
+          24.275788389340878,
+          72.93153043046625,
+          72.64259665547773
+        ]
+      ]
+    },
+    "temporal": {
+      "interval": [
+        [
+          "2000-01-01T00:00:00Z",
+          "2022-12-31T00:00:00Z"
+        ]
+      ]
+    }
+  },
+  "license": "CC-BY-SA-4.0",
+  "keywords": [
+    "landsat",
+    "ndwi.gao",
+    "30-m"
+  ],
+  "providers": [
+    {
+      "name": "opengeohub",
+      "description": "OpenGeoHub Foundation",
+      "roles": [
+        "processor",
+        "host"
+      ],
+      "url": "http://opengeohub.org"
+    }
+  ]
+}
