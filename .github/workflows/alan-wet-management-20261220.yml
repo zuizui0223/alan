@@ -24,3 +24,4 @@ jobs:
           OPENBLAS_NUM_THREADS=1 python full_context/replay.py --check
           OPENBLAS_NUM_THREADS=1 python connectivity/replay.py --check
           OPENBLAS_NUM_THREADS=1 python patch/replay.py --check
+          OPENBLAS_NUM_THREADS=1 python hydrophase/replay.py --check
