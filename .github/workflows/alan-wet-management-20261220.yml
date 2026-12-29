@@ -27,3 +27,4 @@ jobs:
           OPENBLAS_NUM_THREADS=1 python hydrophase/replay.py --check
           OPENBLAS_NUM_THREADS=1 python moisture/replay.py --check
           OPENBLAS_NUM_THREADS=1 python ndmi240/replay.py --check
+          OPENBLAS_NUM_THREADS=1 python ndmi30/replay.py --check
